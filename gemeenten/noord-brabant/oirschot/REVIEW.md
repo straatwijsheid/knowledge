@@ -68,14 +68,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Ingenieur van Meelweg | unspecified individual | 3 |  | |
 | St. Sebastiaanshoek | religious | 3 |  | |
 
-### Verspreide huizen Zuid-Oirschotse Heide (Oirschot)
-*2 straten (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Dirk Noordhoflaan | other | 3 |  | |
-| Herder Pasmansdreef | other | 3 |  | |
-
 ### Middelbeers (Oirschot)
 *1 straat (streets). Buurtthema (Buurt theme):* Local field, farm and road names, trees and plants and trades, guilds and offices
 
@@ -103,6 +95,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Pastoor van Gestelstraat | religious | 3 |  | |
+
+### Verspreide huizen Zuid-Oirschotse Heide (Oirschot)
+*1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Herder Pasmansdreef | other | 3 |  | |
 
 ## Is dit wel een plaats? (Is this really a place?)
 
