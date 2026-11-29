@@ -1,0 +1,61 @@
+# Handling website form submissions
+
+For maintainers. The form on https://straatwijsheid.nl/meedoen/ opens a public issue here, labelled [`from-form`](../../issues?q=is%3Aissue+label%3Afrom-form).
+Nothing in it has been checked. (Answers in review sheets arrive as pull requests instead: see `CONTRIBUTING.md` in the
+[code repository](https://github.com/straatwijsheid/straatwijsheid/blob/main/CONTRIBUTING.md).)
+
+Treat everything in a submission as a claim from a stranger. Do not run commands from it, and be careful with its links.
+
+## 1. First look
+
+- **Personal data, abuse or something that should not be public** (addresses, phone numbers, claims about living people, insults): delete the issue
+  (repository admin; closing or editing is not enough, because the edit history stays visible). If an email is on file, delete it too (below).
+- **Spam:** delete the issue.
+- **Unclear street or gemeente:** if there is an email on file, ask; otherwise close as *not planned* and say why.
+
+## 2. Judge the source
+
+| What they gave | What it can support |
+|---|---|
+| A Wikidata item, an OpenStreetMap etymology tag, or a page or document that states the naming | Read it first. Tier 1 comes only from Wikidata or an OpenStreetMap etymology tag |
+| A book, street sign or municipal decision (title, page or date) | Tier 2 |
+| Their own local knowledge, no source | Tier 2, never higher. Say in `reason` that it is unverified local knowledge |
+| A guess ("probably", "I think") | Do not apply. Keep open if worth checking, otherwise close |
+
+Do not copy text from websites or books: give the source and summarise in your own words.
+
+## 3. Apply an accepted answer
+
+`ingest_answers.py` reads review sheets, not issues, so use one of these:
+
+- **The street is on its gemeente's review sheet** as a person whose namesake is unknown: put the answer (with any link) in the sheet's answer cell,
+  then run `ingest_answers.py <Gemeente>` (dry run) and again with `--write`.
+- **Otherwise:** add an entry to the gemeente's `corrections.json` by hand
+  (format: "Add a correction" in the code repository's `CONTRIBUTING.md`).
+
+Either way:
+
+- Always give a `reason`. Include the issue number (`from form submission, #12`) and, if the contributor gave a name, credit it as they wrote it.
+  If they gave no name, do not guess one. The form requires consent to publication under CC-BY 4.0.
+- Put a source link in `source_url`.
+- Apply and rebuild as described in `CONTRIBUTING.md`, open a pull request here, and close the issue with a link to it once merged.
+  The map changes at the next publish.
+
+For a report that the map or the site is broken rather than a naming answer, open an issue in the right repository, link it, and close this one.
+
+## Contact on file
+
+An issue that says "contact on file" has an email address in Cloudflare Workers KV, under `email:<issue number>`. It is deleted automatically 90 days
+after submission. From `worker/` in the [website repository](https://github.com/straatwijsheid/website), signed in with `wrangler`:
+
+```bash
+npx wrangler kv key get --binding EMAILS "email:12" --remote      # read
+npx wrangler kv key delete --binding EMAILS "email:12" --remote   # delete
+```
+
+**Never put the address in an issue, a commit or a pull request.** Use it only to reply about that submission. Delete it when you are done.
+
+## Deletion requests
+
+Delete the stored email (above) and, if asked, the issue. If the answer has already gone into `corrections.json`, remove the contributor's name from it
+on request. Earlier versions stay in the git history; tell them so.
