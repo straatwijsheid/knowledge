@@ -33,15 +33,15 @@ jobs:
           private-key: ${{ secrets.SHEET_REGENERATION_APP_PRIVATE_KEY }}
           permission-contents: write
           permission-pull-requests: write
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           path: knowledge
           token: ${{ steps.app.outputs.token }}        # so the push below is made by the App
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: straatwijsheid/straatwijsheid
           path: core
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.14"
       - name: Download the build's sheet inputs
