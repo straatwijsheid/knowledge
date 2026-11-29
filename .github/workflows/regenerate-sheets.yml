@@ -3,7 +3,11 @@ name: regenerate sheets
 # Re-renders every gemeente's REVIEW.md from the street data of a published build and opens a pull request if anything changed. Answers already in the
 # sheets are kept (src/review_sheet.py). No network lookups and no build: the sheets are made from `review-inputs.json.gz`, a release asset of the code
 # repository that is exported when a map is published (docs/publishing.md there). Run it after a new release.
-# Needs: Settings, Actions, General, "Allow GitHub Actions to create and approve pull requests".
+#
+# The pull request is opened by the GitHub App "Straatwijsheid Sheet Regeneration", not with the workflow's own token: GitHub starts no workflows for
+# events made with that token, so the required check would never run. The App exists only for this workflow (Contents and Pull requests: write,
+# installed on this repository only). Configuration in this repository: variable SHEET_REGENERATION_APP_CLIENT_ID and secret
+# SHEET_REGENERATION_APP_PRIVATE_KEY. check.yml exempts pull requests by this App's bot account: rename them together.
 
 on:
   workflow_dispatch:
@@ -13,17 +17,26 @@ on:
         required: false
         default: ""
 
+# The workflow's own token only reads; pushing and opening the pull request use the App's token.
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 
 jobs:
   regenerate:
     runs-on: ubuntu-latest
     steps:
+      - name: Get a token for the Sheet Regeneration App
+        id: app
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc   # v3.4.0, pinned: it handles the App's private key
+        with:
+          client-id: ${{ vars.SHEET_REGENERATION_APP_CLIENT_ID }}
+          private-key: ${{ secrets.SHEET_REGENERATION_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
       - uses: actions/checkout@v4
         with:
           path: knowledge
+          token: ${{ steps.app.outputs.token }}        # so the push below is made by the App
       - uses: actions/checkout@v4
         with:
           repository: straatwijsheid/straatwijsheid
@@ -43,13 +56,15 @@ jobs:
       - name: Open a pull request if anything changed
         working-directory: knowledge
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          APP_SLUG: ${{ steps.app.outputs.app-slug }}
           TAG: ${{ inputs.tag }}
         run: |
           if git diff --quiet; then echo "The sheets are already current."; exit 0; fi
           branch="regenerate-sheets/$(date -u +%Y%m%d-%H%M)"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          bot_id=$(gh api "/users/${APP_SLUG}[bot]" --jq .id)
+          git config user.name "${APP_SLUG}[bot]"
+          git config user.email "${bot_id}+${APP_SLUG}[bot]@users.noreply.github.com"
           git checkout -b "$branch"
           git commit -qam "Regenerate review sheets${TAG:+ from $TAG}"
           git push -q origin "$branch"
