@@ -1,0 +1,3769 @@
+{
+ "drawn_from": {
+  "code": "360704156266",
+  "knowledge": "162ec4466293"
+ },
+ "seed": 20261129,
+ "population": {
+  "external": 4403,
+  "general": 11073,
+  "derived": 3129,
+  "kind_name": 6330,
+  "theme": 1499,
+  "kind_other": 939
+ },
+ "main": [
+  {
+   "id": "001",
+   "stratum": "theme",
+   "key": "GM0796|Aartshertogenlaan",
+   "gemeente": "'s-Hertogenbosch",
+   "gemeente_code": "GM0796",
+   "street": "Aartshertogenlaan",
+   "buurt": "De Vliert",
+   "claim": {
+    "category": "person",
+    "subcategory": "artist_visual",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "002",
+   "stratum": "general",
+   "key": "GM0796|Afrikalaan",
+   "gemeente": "'s-Hertogenbosch",
+   "gemeente_code": "GM0796",
+   "street": "Afrikalaan",
+   "buurt": "Bedrijventerrein De Herven",
+   "claim": {
+    "category": "place",
+    "subcategory": "country",
+    "label": "Afrika"
+   },
+   "description": "Continent"
+  },
+  {
+   "id": "003",
+   "stratum": "general",
+   "key": "GM0796|Bankirai",
+   "gemeente": "'s-Hertogenbosch",
+   "gemeente_code": "GM0796",
+   "street": "Bankirai",
+   "buurt": "De Lanen",
+   "claim": {
+    "category": "thing",
+    "subcategory": "wood_type",
+    "label": "Bankirai"
+   },
+   "description": "Tropical wood"
+  },
+  {
+   "id": "004",
+   "stratum": "derived",
+   "key": "GM0796|Berlicumseweg",
+   "gemeente": "'s-Hertogenbosch",
+   "gemeente_code": "GM0796",
+   "street": "Berlicumseweg",
+   "buurt": "Maliskamp west",
+   "claim": {
+    "category": "place",
+    "subcategory": "dutch_town",
+    "label": "Berlicum"
+   },
+   "description": "Road named after the place it leads to"
+  },
+  {
+   "id": "005",
+   "stratum": "kind_name",
+   "key": "GM0796|Burgemeester Nieuwenhuijzenstraat",
+   "gemeente": "'s-Hertogenbosch",
+   "gemeente_code": "GM0796",
+   "street": "Burgemeester Nieuwenhuijzenstraat",
+   "buurt": "Rosmalen centrum",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "006",
+   "stratum": "general",
+   "key": "GM0796|Celsiusstraat",
+   "gemeente": "'s-Hertogenbosch",
+   "gemeente_code": "GM0796",
+   "street": "Celsiusstraat",
+   "buurt": "Boschveld",
+   "claim": {
+    "category": "person",
+    "subcategory": "scientist",
+    "label": "Celsius"
+   },
+   "description": "Scientist"
+  },
+  {
+   "id": "007",
+   "stratum": "theme",
+   "key": "GM0796|De Saren",
+   "gemeente": "'s-Hertogenbosch",
+   "gemeente_code": "GM0796",
+   "street": "De Saren",
+   "buurt": "Abdijenbuurt",
+   "claim": {
+    "category": "place",
+    "subcategory": "local_landmark",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "008",
+   "stratum": "theme",
+   "key": "GM0796|De Visserhof",
+   "gemeente": "'s-Hertogenbosch",
+   "gemeente_code": "GM0796",
+   "street": "De Visserhof",
+   "buurt": "De Staatsliedenbuurt",
+   "claim": {
+    "category": "person",
+    "subcategory": "politician_statesman",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "009",
+   "stratum": "general",
+   "key": "GM0796|Domela Nieuwenhuisstraat",
+   "gemeente": "'s-Hertogenbosch",
+   "gemeente_code": "GM0796",
+   "street": "Domela Nieuwenhuisstraat",
+   "buurt": "De Staatsliedenbuurt",
+   "claim": {
+    "category": "person",
+    "subcategory": "politician_statesman",
+    "label": "Domela Nieuwenhuis"
+   },
+   "description": "Dutch politician / social reformer"
+  },
+  {
+   "id": "010",
+   "stratum": "theme",
+   "key": "GM0796|Driekoningenplein",
+   "gemeente": "'s-Hertogenbosch",
+   "gemeente_code": "GM0796",
+   "street": "Driekoningenplein",
+   "buurt": "Bokhoven",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "011",
+   "stratum": "derived",
+   "key": "GM0796|Leliënhuyze",
+   "gemeente": "'s-Hertogenbosch",
+   "gemeente_code": "GM0796",
+   "street": "Leliënhuyze",
+   "buurt": "De Haverleij",
+   "claim": {
+    "category": "place",
+    "subcategory": "local_landscape_feature",
+    "label": "Leliënhuyze"
+   },
+   "description": "square (OpenStreetMap place=square); the street is named after this local place"
+  },
+  {
+   "id": "012",
+   "stratum": "general",
+   "key": "GM0796|Lupinevallei",
+   "gemeente": "'s-Hertogenbosch",
+   "gemeente_code": "GM0796",
+   "street": "Lupinevallei",
+   "buurt": "Maasvallei",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora_flower",
+    "label": "Lupin"
+   },
+   "description": "Lupinus; Dutch name 'lupine'"
+  },
+  {
+   "id": "013",
+   "stratum": "theme",
+   "key": "GM0796|Vaars",
+   "gemeente": "'s-Hertogenbosch",
+   "gemeente_code": "GM0796",
+   "street": "Vaars",
+   "buurt": "Boschveld",
+   "claim": {
+    "category": "person",
+    "subcategory": "scientist",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "014",
+   "stratum": "external",
+   "key": "GM0796|Van Boendalestraat",
+   "gemeente": "'s-Hertogenbosch",
+   "gemeente_code": "GM0796",
+   "street": "Van Boendalestraat",
+   "buurt": "Bazeldonk",
+   "claim": {
+    "category": "person",
+    "subcategory": "writer_poet",
+    "label": "Jan van Boendale"
+   },
+   "description": "Flemish writer"
+  },
+  {
+   "id": "015",
+   "stratum": "theme",
+   "key": "GM0796|Vliertsesteeg",
+   "gemeente": "'s-Hertogenbosch",
+   "gemeente_code": "GM0796",
+   "street": "Vliertsesteeg",
+   "buurt": "Graafsebuurt noord",
+   "claim": {
+    "category": "person",
+    "subcategory": "artist_visual",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "016",
+   "stratum": "derived",
+   "key": "GM0796|Vlietdijkpad",
+   "gemeente": "'s-Hertogenbosch",
+   "gemeente_code": "GM0796",
+   "street": "Vlietdijkpad",
+   "buurt": "Vlietdijk",
+   "claim": {
+    "category": "place",
+    "subcategory": "local_landscape_feature",
+    "label": "Vlietdijk"
+   },
+   "description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place"
+  },
+  {
+   "id": "017",
+   "stratum": "theme",
+   "key": "GM0796|Werfpad",
+   "gemeente": "'s-Hertogenbosch",
+   "gemeente_code": "GM0796",
+   "street": "Werfpad",
+   "buurt": "Orthenpoort",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "018",
+   "stratum": "external",
+   "key": "GM0796|Wim van Heumenplantsoen",
+   "gemeente": "'s-Hertogenbosch",
+   "gemeente_code": "GM0796",
+   "street": "Wim van Heumenplantsoen",
+   "buurt": "Graafsebuurt noord",
+   "claim": {
+    "category": "person",
+    "subcategory": "politician_statesman",
+    "label": "Wim van Heumen"
+   },
+   "description": "Dutch field hockey coach (1928–1992)"
+  },
+  {
+   "id": "019",
+   "stratum": "derived",
+   "key": "GM1723|Houtgoorstraat",
+   "gemeente": "Alphen-Chaam",
+   "gemeente_code": "GM1723",
+   "street": "Houtgoorstraat",
+   "buurt": "Buitengebied Chaam",
+   "claim": {
+    "category": "place",
+    "subcategory": "local_landscape_feature",
+    "label": "Houtgoor"
+   },
+   "description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+  },
+  {
+   "id": "020",
+   "stratum": "kind_name",
+   "key": "GM1959|Burgemeester D.A. van der Schansstraat",
+   "gemeente": "Altena",
+   "gemeente_code": "GM1959",
+   "street": "Burgemeester D.A. van der Schansstraat",
+   "buurt": "Drongelen",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "021",
+   "stratum": "kind_name",
+   "key": "GM1959|Het Schansgat",
+   "gemeente": "Altena",
+   "gemeente_code": "GM1959",
+   "street": "Het Schansgat",
+   "buurt": "Buitengebied Nieuwendijk noordoost",
+   "claim": {
+    "category": "place",
+    "subcategory": "local_landmark",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "022",
+   "stratum": "external",
+   "key": "GM1959|Jan de Waalstraat",
+   "gemeente": "Altena",
+   "gemeente_code": "GM1959",
+   "street": "Jan de Waalstraat",
+   "buurt": "Sleeuwijk west",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": "Jan de Waal"
+   },
+   "description": "judoka"
+  },
+  {
+   "id": "023",
+   "stratum": "kind_name",
+   "key": "GM1959|Schmitzstraat",
+   "gemeente": "Altena",
+   "gemeente_code": "GM1959",
+   "street": "Schmitzstraat",
+   "buurt": "Veen",
+   "claim": {
+    "category": "person",
+    "subcategory": "unspecified_individual",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "024",
+   "stratum": "kind_name",
+   "key": "GM1959|Trekschuit",
+   "gemeente": "Altena",
+   "gemeente_code": "GM1959",
+   "street": "Trekschuit",
+   "buurt": "Werkense polder",
+   "claim": {
+    "category": "thing",
+    "subcategory": "vessel_type",
+    "label": null
+   },
+   "description": "Historic vessel type"
+  },
+  {
+   "id": "025",
+   "stratum": "derived",
+   "key": "GM1959|Woudrichemsedijk",
+   "gemeente": "Altena",
+   "gemeente_code": "GM1959",
+   "street": "Woudrichemsedijk",
+   "buurt": "Buitengebied Woudrichem",
+   "claim": {
+    "category": "place",
+    "subcategory": "dutch_town",
+    "label": "Woudrichem"
+   },
+   "description": "Road named after the place it leads to"
+  },
+  {
+   "id": "026",
+   "stratum": "general",
+   "key": "GM0743|Bovist",
+   "gemeente": "Asten",
+   "gemeente_code": "GM0743",
+   "street": "Bovist",
+   "buurt": "Paddenstoelenbuurt",
+   "claim": {
+    "category": "thing",
+    "subcategory": "fungus",
+    "label": "Bovist"
+   },
+   "description": "Fungus"
+  },
+  {
+   "id": "027",
+   "stratum": "kind_other",
+   "key": "GM0743|Onze Lieve Vrouweplein",
+   "gemeente": "Asten",
+   "gemeente_code": "GM0743",
+   "street": "Onze Lieve Vrouweplein",
+   "buurt": "Ommel centrum",
+   "claim": {
+    "category": "thing",
+    "subcategory": null,
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "028",
+   "stratum": "derived",
+   "key": "GM0744|Christinastraat",
+   "gemeente": "Baarle-Nassau",
+   "gemeente_code": "GM0744",
+   "street": "Christinastraat",
+   "buurt": "Dorp Noord",
+   "claim": {
+    "category": "person",
+    "subcategory": "monarch_statesman",
+    "label": "Princess Christina"
+   },
+   "description": null
+  },
+  {
+   "id": "029",
+   "stratum": "kind_other",
+   "key": "GM0744|De La Sallestraat",
+   "gemeente": "Baarle-Nassau",
+   "gemeente_code": "GM0744",
+   "street": "De La Sallestraat",
+   "buurt": "Centrumgebied Baarle-Nassau",
+   "claim": {
+    "category": "person",
+    "subcategory": "religious",
+    "label": null
+   },
+   "description": "Probably named after a person; kind inferred from the buurt 'Centrumgebied Baarle-Nassau', where 4 other streets are named after the same kind of person"
+  },
+  {
+   "id": "030",
+   "stratum": "kind_name",
+   "key": "GM1724|Bisschop Rythoviusdreef",
+   "gemeente": "Bergeijk",
+   "gemeente_code": "GM1724",
+   "street": "Bisschop Rythoviusdreef",
+   "buurt": "Buitengebied Noord 2",
+   "claim": {
+    "category": "person",
+    "subcategory": "religious",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "031",
+   "stratum": "kind_name",
+   "key": "GM1724|Jan Roeststraat",
+   "gemeente": "Bergeijk",
+   "gemeente_code": "GM1724",
+   "street": "Jan Roeststraat",
+   "buurt": "Van den Valgaetstraat e.o.",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "032",
+   "stratum": "external",
+   "key": "GM0748|Adriaan Poirtersstraat",
+   "gemeente": "Bergen op Zoom",
+   "gemeente_code": "GM0748",
+   "street": "Adriaan Poirtersstraat",
+   "buurt": "Warande-West",
+   "claim": {
+    "category": "person",
+    "subcategory": "writer_poet",
+    "label": "Adriaan Poirters"
+   },
+   "description": "Dutch poet and writer (1605-1674)"
+  },
+  {
+   "id": "033",
+   "stratum": "external",
+   "key": "GM0748|Beatrixpad",
+   "gemeente": "Bergen op Zoom",
+   "gemeente_code": "GM0748",
+   "street": "Beatrixpad",
+   "buurt": "Bergse Plaat",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": "Beatrix"
+   },
+   "description": "countesse of Genève"
+  },
+  {
+   "id": "034",
+   "stratum": "general",
+   "key": "GM0748|Berkenlaan",
+   "gemeente": "Bergen op Zoom",
+   "gemeente_code": "GM0748",
+   "street": "Berkenlaan",
+   "buurt": "De Schans en Oude Molen",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora",
+    "label": "Birch"
+   },
+   "description": "Betula; Dutch name 'berk'"
+  },
+  {
+   "id": "035",
+   "stratum": "general",
+   "key": "GM0748|Hof van Voorne",
+   "gemeente": "Bergen op Zoom",
+   "gemeente_code": "GM0748",
+   "street": "Hof van Voorne",
+   "buurt": "Langeweg",
+   "claim": {
+    "category": "place",
+    "subcategory": "castle_estate",
+    "label": "Voorne"
+   },
+   "description": "Noble house or title"
+  },
+  {
+   "id": "036",
+   "stratum": "general",
+   "key": "GM0748|Klipper",
+   "gemeente": "Bergen op Zoom",
+   "gemeente_code": "GM0748",
+   "street": "Klipper",
+   "buurt": "Bergse Plaat",
+   "claim": {
+    "category": "thing",
+    "subcategory": "vessel_type",
+    "label": "Klipper"
+   },
+   "description": "Vessel type"
+  },
+  {
+   "id": "037",
+   "stratum": "derived",
+   "key": "GM0748|Konijnenberg",
+   "gemeente": "Bergen op Zoom",
+   "gemeente_code": "GM0748",
+   "street": "Konijnenberg",
+   "buurt": "Halsteren-Centrum",
+   "claim": {
+    "category": "thing",
+    "subcategory": "fauna_mammal",
+    "label": "Rabbit"
+   },
+   "description": "Oryctolagus cuniculus; Dutch name 'konijn'"
+  },
+  {
+   "id": "038",
+   "stratum": "general",
+   "key": "GM0748|Olympialaan",
+   "gemeente": "Bergen op Zoom",
+   "gemeente_code": "GM0748",
+   "street": "Olympialaan",
+   "buurt": "Warande-Oost",
+   "claim": {
+    "category": "thing",
+    "subcategory": "sport",
+    "label": "Olympic Games"
+   },
+   "description": null
+  },
+  {
+   "id": "039",
+   "stratum": "general",
+   "key": "GM0748|Petuniapad",
+   "gemeente": "Bergen op Zoom",
+   "gemeente_code": "GM0748",
+   "street": "Petuniapad",
+   "buurt": "Tuinwijk",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora_flower",
+    "label": "Petunia"
+   },
+   "description": "Petunia; Dutch name 'petunia'"
+  },
+  {
+   "id": "040",
+   "stratum": "kind_name",
+   "key": "GM1721|Meerkensloop",
+   "gemeente": "Bernheze",
+   "gemeente_code": "GM1721",
+   "street": "Meerkensloop",
+   "buurt": "De Hoef 2",
+   "claim": {
+    "category": "place",
+    "subcategory": "river",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "041",
+   "stratum": "kind_name",
+   "key": "GM1721|Wiekenas",
+   "gemeente": "Bernheze",
+   "gemeente_code": "GM1721",
+   "street": "Wiekenas",
+   "buurt": "Zwarte Molen",
+   "claim": {
+    "category": "thing",
+    "subcategory": "technology_term",
+    "label": null
+   },
+   "description": "Mill or farm tool"
+  },
+  {
+   "id": "042",
+   "stratum": "kind_name",
+   "key": "GM1721|Windwijzer",
+   "gemeente": "Bernheze",
+   "gemeente_code": "GM1721",
+   "street": "Windwijzer",
+   "buurt": "Zwarte Molen",
+   "claim": {
+    "category": "thing",
+    "subcategory": "technology_term",
+    "label": null
+   },
+   "description": "Mill or farm tool"
+  },
+  {
+   "id": "043",
+   "stratum": "derived",
+   "key": "GM0753|Beuk",
+   "gemeente": "Best",
+   "gemeente_code": "GM0753",
+   "street": "Beuk",
+   "buurt": "Salderes",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora",
+    "label": "Beech"
+   },
+   "description": null
+  },
+  {
+   "id": "044",
+   "stratum": "general",
+   "key": "GM0753|Prunus",
+   "gemeente": "Best",
+   "gemeente_code": "GM0753",
+   "street": "Prunus",
+   "buurt": "Salderes",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora",
+    "label": "Prunus (cherry/plum)"
+   },
+   "description": "Prunus; Dutch name 'prunus'"
+  },
+  {
+   "id": "045",
+   "stratum": "general",
+   "key": "GM0755|Churchillstraat",
+   "gemeente": "Boekel",
+   "gemeente_code": "GM0755",
+   "street": "Churchillstraat",
+   "buurt": "Boekel",
+   "claim": {
+    "category": "person",
+    "subcategory": "politician_statesman",
+    "label": "Churchill"
+   },
+   "description": null
+  },
+  {
+   "id": "046",
+   "stratum": "theme",
+   "key": "GM0757|Charpentierstraat",
+   "gemeente": "Boxtel",
+   "gemeente_code": "GM0757",
+   "street": "Charpentierstraat",
+   "buurt": "Boxtel-Oost",
+   "claim": {
+    "category": "person",
+    "subcategory": "musician_composer",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "047",
+   "stratum": "general",
+   "key": "GM0757|Huygensstraat",
+   "gemeente": "Boxtel",
+   "gemeente_code": "GM0757",
+   "street": "Huygensstraat",
+   "buurt": "Munsel-Selissen",
+   "claim": {
+    "category": "person",
+    "subcategory": "scientist",
+    "label": "Huygens"
+   },
+   "description": "Scientist or inventor"
+  },
+  {
+   "id": "048",
+   "stratum": "external",
+   "key": "GM0757|Lennisheuvel",
+   "gemeente": "Boxtel",
+   "gemeente_code": "GM0757",
+   "street": "Lennisheuvel",
+   "buurt": "Lennisheuvel",
+   "claim": {
+    "category": "place",
+    "subcategory": "village",
+    "label": "Lennisheuvel"
+   },
+   "description": "village in Boxtel, the Netherlands"
+  },
+  {
+   "id": "049",
+   "stratum": "theme",
+   "key": "GM0757|Petershof",
+   "gemeente": "Boxtel",
+   "gemeente_code": "GM0757",
+   "street": "Petershof",
+   "buurt": "Boxtel-Oost",
+   "claim": {
+    "category": "person",
+    "subcategory": "musician_composer",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "050",
+   "stratum": "external",
+   "key": "GM0758|Amstenradestraat",
+   "gemeente": "Breda",
+   "gemeente_code": "GM0758",
+   "street": "Amstenradestraat",
+   "buurt": "Ypelaar",
+   "claim": {
+    "category": "place",
+    "subcategory": "village",
+    "label": "Amstenrade"
+   },
+   "description": "village in Beekdaelen, Netherlands"
+  },
+  {
+   "id": "051",
+   "stratum": "general",
+   "key": "GM0758|Drakesteinstraat",
+   "gemeente": "Breda",
+   "gemeente_code": "GM0758",
+   "street": "Drakesteinstraat",
+   "buurt": "Ypelaar",
+   "claim": {
+    "category": "place",
+    "subcategory": "castle_estate",
+    "label": "Drakestein"
+   },
+   "description": "Castle or noble estate"
+  },
+  {
+   "id": "052",
+   "stratum": "kind_name",
+   "key": "GM0758|Graaf Engelbertlaan",
+   "gemeente": "Breda",
+   "gemeente_code": "GM0758",
+   "street": "Graaf Engelbertlaan",
+   "buurt": "Ruitersbos",
+   "claim": {
+    "category": "person",
+    "subcategory": "musician_composer",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "053",
+   "stratum": "external",
+   "key": "GM0758|Loo-akker",
+   "gemeente": "Breda",
+   "gemeente_code": "GM0758",
+   "street": "Loo-akker",
+   "buurt": "Bavel",
+   "claim": {
+    "category": "place",
+    "subcategory": "village",
+    "label": "Loo"
+   },
+   "description": "village in Duiven, Netherlands"
+  },
+  {
+   "id": "054",
+   "stratum": "kind_other",
+   "key": "GM0758|Nova Zemblastraat",
+   "gemeente": "Breda",
+   "gemeente_code": "GM0758",
+   "street": "Nova Zemblastraat",
+   "buurt": "Heuvel",
+   "claim": {
+    "category": "thing",
+    "subcategory": null,
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "055",
+   "stratum": "external",
+   "key": "GM0758|Rombout Keldermansstraat",
+   "gemeente": "Breda",
+   "gemeente_code": "GM0758",
+   "street": "Rombout Keldermansstraat",
+   "buurt": "Geeren-zuid",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": "Rombout I Keldermans"
+   },
+   "description": "Flemish stained glass artist"
+  },
+  {
+   "id": "056",
+   "stratum": "external",
+   "key": "GM0758|Rouppe van der Voortlaan",
+   "gemeente": "Breda",
+   "gemeente_code": "GM0758",
+   "street": "Rouppe van der Voortlaan",
+   "buurt": "Buitengebied Ulvenhout",
+   "claim": {
+    "category": "person",
+    "subcategory": "politician_statesman",
+    "label": "Ludovicus Henricus Rouppe van der Voort"
+   },
+   "description": null
+  },
+  {
+   "id": "057",
+   "stratum": "kind_other",
+   "key": "GM0758|Struijshof",
+   "gemeente": "Breda",
+   "gemeente_code": "GM0758",
+   "street": "Struijshof",
+   "buurt": "Overakker",
+   "claim": {
+    "category": "person",
+    "subcategory": "scientist",
+    "label": null
+   },
+   "description": "Probably named after a person; kind inferred from the buurt 'Overakker', where 3 other streets are named after the same kind of person"
+  },
+  {
+   "id": "058",
+   "stratum": "general",
+   "key": "GM1706|Konijnenberg",
+   "gemeente": "Cranendonck",
+   "gemeente_code": "GM1706",
+   "street": "Konijnenberg",
+   "buurt": "Kamersven",
+   "claim": {
+    "category": "thing",
+    "subcategory": "fauna_mammal",
+    "label": "Rabbit"
+   },
+   "description": "Oryctolagus cuniculus; Dutch name 'konijn'"
+  },
+  {
+   "id": "059",
+   "stratum": "kind_name",
+   "key": "GM1706|Markt",
+   "gemeente": "Cranendonck",
+   "gemeente_code": "GM1706",
+   "street": "Markt",
+   "buurt": "Budel",
+   "claim": {
+    "category": "place",
+    "subcategory": "local_landmark",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "060",
+   "stratum": "kind_name",
+   "key": "GM1706|Thijssenstraat",
+   "gemeente": "Cranendonck",
+   "gemeente_code": "GM1706",
+   "street": "Thijssenstraat",
+   "buurt": "Budel-Dorplein",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "061",
+   "stratum": "derived",
+   "key": "GM1706|Wilgenroosstraat",
+   "gemeente": "Cranendonck",
+   "gemeente_code": "GM1706",
+   "street": "Wilgenroosstraat",
+   "buurt": "Maarheeze",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora_flower",
+    "label": "Rosebay willowherb"
+   },
+   "description": "Chamaenerion angustifolium; Dutch name 'wilgenroos'"
+  },
+  {
+   "id": "062",
+   "stratum": "general",
+   "key": "GM0766|Klaproos",
+   "gemeente": "Dongen",
+   "gemeente_code": "GM0766",
+   "street": "Klaproos",
+   "buurt": "Beljaart",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora_flower",
+    "label": "Corn poppy"
+   },
+   "description": "Papaver rhoeas; Dutch name 'klaproos'"
+  },
+  {
+   "id": "063",
+   "stratum": "external",
+   "key": "GM0766|Willem van Duvenvoordestraat",
+   "gemeente": "Dongen",
+   "gemeente_code": "GM0766",
+   "street": "Willem van Duvenvoordestraat",
+   "buurt": "Oud Dongen",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": "Willem van Duvenvoorde"
+   },
+   "description": "Dutch private banker, Lord of Oosterhout and Breda"
+  },
+  {
+   "id": "064",
+   "stratum": "general",
+   "key": "GM1719|Berkenhof",
+   "gemeente": "Drimmelen",
+   "gemeente_code": "GM1719",
+   "street": "Berkenhof",
+   "buurt": "Zeggepolder-zuid",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora",
+    "label": "Birch"
+   },
+   "description": "Betula; Dutch name 'berk'"
+  },
+  {
+   "id": "065",
+   "stratum": "external",
+   "key": "GM1719|Schotenstraat",
+   "gemeente": "Drimmelen",
+   "gemeente_code": "GM1719",
+   "street": "Schotenstraat",
+   "buurt": "Molenpolder",
+   "claim": {
+    "category": "place",
+    "subcategory": "village",
+    "label": "Schoten"
+   },
+   "description": "town in Schoten municipality, Belgium"
+  },
+  {
+   "id": "066",
+   "stratum": "derived",
+   "key": "GM0770|Bergeijksedijk",
+   "gemeente": "Eersel",
+   "gemeente_code": "GM0770",
+   "street": "Bergeijksedijk",
+   "buurt": "Stokkelen en Hoogstraat",
+   "claim": {
+    "category": "place",
+    "subcategory": "dutch_town",
+    "label": "Bergeijk"
+   },
+   "description": "Road named after the place it leads to"
+  },
+  {
+   "id": "067",
+   "stratum": "external",
+   "key": "GM0772|Ariadnelaan",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Ariadnelaan",
+   "buurt": "Oude Gracht-West",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": "Ariadne"
+   },
+   "description": "Byzantine empress as the wife of Zeno and Anastasius I"
+  },
+  {
+   "id": "068",
+   "stratum": "theme",
+   "key": "GM0772|Hof van Gestel",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Hof van Gestel",
+   "buurt": "Bennekel-Oost",
+   "claim": {
+    "category": "person",
+    "subcategory": "musician_composer",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "069",
+   "stratum": "theme",
+   "key": "GM0772|Jacobus Deckersstraat",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Jacobus Deckersstraat",
+   "buurt": "Eliasterrein, Vonderkwartier",
+   "claim": {
+    "category": "person",
+    "subcategory": "monarch_statesman",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "070",
+   "stratum": "theme",
+   "key": "GM0772|Kastelenplein",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Kastelenplein",
+   "buurt": "Hanevoet",
+   "claim": {
+    "category": "place",
+    "subcategory": "castle_estate",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "071",
+   "stratum": "theme",
+   "key": "GM0772|Klein Tongelreplein",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Klein Tongelreplein",
+   "buurt": "Lakerlopen",
+   "claim": {
+    "category": "person",
+    "subcategory": "artist_visual",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "072",
+   "stratum": "general",
+   "key": "GM0772|Mimosaplein",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Mimosaplein",
+   "buurt": "Nieuwe Erven",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora",
+    "label": "Mimosa"
+   },
+   "description": "Mimosa; Dutch name 'mimosa'"
+  },
+  {
+   "id": "073",
+   "stratum": "kind_name",
+   "key": "GM0772|Nassaustraat",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Nassaustraat",
+   "buurt": "Eliasterrein, Vonderkwartier",
+   "claim": {
+    "category": "person",
+    "subcategory": "monarch_statesman",
+    "label": "House of Nassau"
+   },
+   "description": "Name shared by several people; only the kind of namesake is asserted"
+  },
+  {
+   "id": "074",
+   "stratum": "external",
+   "key": "GM0772|Nicolaas Beetsstraat",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Nicolaas Beetsstraat",
+   "buurt": "Schrijversbuurt",
+   "claim": {
+    "category": "person",
+    "subcategory": "scientist",
+    "label": "Nicolaas Beets"
+   },
+   "description": "Dutch theologian, professor, writer and poet, also known as Hildebrand (1814-1903)"
+  },
+  {
+   "id": "075",
+   "stratum": "theme",
+   "key": "GM0772|Parmentierweg",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Parmentierweg",
+   "buurt": "Flight Forum",
+   "claim": {
+    "category": "person",
+    "subcategory": "aviation_pioneer",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "076",
+   "stratum": "external",
+   "key": "GM0772|Robert Stolzlaan",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Robert Stolzlaan",
+   "buurt": "Blaarthem",
+   "claim": {
+    "category": "person",
+    "subcategory": "writer_poet",
+    "label": "Robert Stolz"
+   },
+   "description": "Austrian conductor and composer (1880–1975)"
+  },
+  {
+   "id": "077",
+   "stratum": "external",
+   "key": "GM0772|Samuel Richardsonlaan",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Samuel Richardsonlaan",
+   "buurt": "Blixembosch-Oost",
+   "claim": {
+    "category": "person",
+    "subcategory": "writer_poet",
+    "label": "Samuel Richardson"
+   },
+   "description": "English writer and printer (1689–1761)"
+  },
+  {
+   "id": "078",
+   "stratum": "general",
+   "key": "GM0772|Zandhoen",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Zandhoen",
+   "buurt": "Zandrijk",
+   "claim": {
+    "category": "thing",
+    "subcategory": "fauna",
+    "label": "Sandgrouse"
+   },
+   "description": "Pteroclidae family; Dutch name 'zandhoen'"
+  },
+  {
+   "id": "079",
+   "stratum": "kind_other",
+   "key": "GM0777|Kelsdonk",
+   "gemeente": "Etten-Leur",
+   "gemeente_code": "GM0777",
+   "street": "Kelsdonk",
+   "buurt": "Noord landelijk gebied 2",
+   "claim": {
+    "category": "thing",
+    "subcategory": null,
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "080",
+   "stratum": "kind_name",
+   "key": "GM0777|Pottenbakkerstraat",
+   "gemeente": "Etten-Leur",
+   "gemeente_code": "GM0777",
+   "street": "Pottenbakkerstraat",
+   "buurt": "Attelaken",
+   "claim": {
+    "category": "thing",
+    "subcategory": "occupation_guild",
+    "label": null
+   },
+   "description": "Trade term"
+  },
+  {
+   "id": "081",
+   "stratum": "kind_name",
+   "key": "GM0777|Van Rooylaan",
+   "gemeente": "Etten-Leur",
+   "gemeente_code": "GM0777",
+   "street": "Van Rooylaan",
+   "buurt": "Baai 2",
+   "claim": {
+    "category": "person",
+    "subcategory": "unspecified_individual",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "082",
+   "stratum": "derived",
+   "key": "GM0779|Burgemeester Allardstraat",
+   "gemeente": "Geertruidenberg",
+   "gemeente_code": "GM0779",
+   "street": "Burgemeester Allardstraat",
+   "buurt": "Geertruidenberg-West",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": "Burgemeester Allard Aldringa"
+   },
+   "description": "painting by onbekend"
+  },
+  {
+   "id": "083",
+   "stratum": "theme",
+   "key": "GM1771|Vespuccistraat",
+   "gemeente": "Geldrop-Mierlo",
+   "gemeente_code": "GM1771",
+   "street": "Vespuccistraat",
+   "buurt": "Coevering",
+   "claim": {
+    "category": "person",
+    "subcategory": "explorer",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "084",
+   "stratum": "kind_name",
+   "key": "GM1652|Pater Rossaertstraat",
+   "gemeente": "Gemert-Bakel",
+   "gemeente_code": "GM1652",
+   "street": "Pater Rossaertstraat",
+   "buurt": "Elsendorp",
+   "claim": {
+    "category": "person",
+    "subcategory": "religious",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "085",
+   "stratum": "derived",
+   "key": "GM1652|Schouw",
+   "gemeente": "Gemert-Bakel",
+   "gemeente_code": "GM1652",
+   "street": "Schouw",
+   "buurt": "Verspreide huizen ten zuidwesten van Bakel",
+   "claim": {
+    "category": "place",
+    "subcategory": "local_landscape_feature",
+    "label": "Schouw"
+   },
+   "description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+  },
+  {
+   "id": "086",
+   "stratum": "external",
+   "key": "GM0784|Aletta Jacobsstraat",
+   "gemeente": "Gilze en Rijen",
+   "gemeente_code": "GM0784",
+   "street": "Aletta Jacobsstraat",
+   "buurt": "Vliegende Vennen",
+   "claim": {
+    "category": "person",
+    "subcategory": "physician_medical",
+    "label": "Aletta Jacobs"
+   },
+   "description": "Dutch physician and feminist, editor (1854–1929)"
+  },
+  {
+   "id": "087",
+   "stratum": "derived",
+   "key": "GM0784|Hultenseweg",
+   "gemeente": "Gilze en Rijen",
+   "gemeente_code": "GM0784",
+   "street": "Hultenseweg",
+   "buurt": "Buitengebied Hulten",
+   "claim": {
+    "category": "place",
+    "subcategory": "dutch_town",
+    "label": "Hulten"
+   },
+   "description": "Road named after the place it leads to"
+  },
+  {
+   "id": "088",
+   "stratum": "derived",
+   "key": "GM0784|Oosterhoutseweg",
+   "gemeente": "Gilze en Rijen",
+   "gemeente_code": "GM0784",
+   "street": "Oosterhoutseweg",
+   "buurt": "Grote Spie",
+   "claim": {
+    "category": "place",
+    "subcategory": "dutch_town",
+    "label": "Oosterhout"
+   },
+   "description": "Road named after the place it leads to"
+  },
+  {
+   "id": "089",
+   "stratum": "general",
+   "key": "GM0784|van Bleiswijkhof",
+   "gemeente": "Gilze en Rijen",
+   "gemeente_code": "GM0784",
+   "street": "van Bleiswijkhof",
+   "buurt": "Vijf Eiken",
+   "claim": {
+    "category": "place",
+    "subcategory": "castle_estate",
+    "label": "Bleiswijk"
+   },
+   "description": "Noble family or house"
+  },
+  {
+   "id": "090",
+   "stratum": "kind_other",
+   "key": "GM0785|Annaplein",
+   "gemeente": "Goirle",
+   "gemeente_code": "GM0785",
+   "street": "Annaplein",
+   "buurt": "Wildackers",
+   "claim": {
+    "category": "thing",
+    "subcategory": null,
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "091",
+   "stratum": "kind_name",
+   "key": "GM0785|Van Hogendorpplein",
+   "gemeente": "Goirle",
+   "gemeente_code": "GM0785",
+   "street": "Van Hogendorpplein",
+   "buurt": "Geestelijken",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "092",
+   "stratum": "kind_other",
+   "key": "GM1655|De Burgemeester",
+   "gemeente": "Halderberge",
+   "gemeente_code": "GM1655",
+   "street": "De Burgemeester",
+   "buurt": "Oud Gastel",
+   "claim": {
+    "category": "thing",
+    "subcategory": null,
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "093",
+   "stratum": "general",
+   "key": "GM1658|Mezenlaan",
+   "gemeente": "Heeze-Leende",
+   "gemeente_code": "GM1658",
+   "street": "Mezenlaan",
+   "buurt": "Villawijk Boschhoven",
+   "claim": {
+    "category": "thing",
+    "subcategory": "fauna",
+    "label": "Tit"
+   },
+   "description": "Paridae; Dutch name 'mezen'"
+  },
+  {
+   "id": "094",
+   "stratum": "derived",
+   "key": "GM0794|Berkendonksepad",
+   "gemeente": "Helmond",
+   "gemeente_code": "GM0794",
+   "street": "Berkendonksepad",
+   "buurt": "Rijpelberg-Oost",
+   "claim": {
+    "category": "place",
+    "subcategory": "dutch_town",
+    "label": "Berkendonk"
+   },
+   "description": "Road named after the place it leads to"
+  },
+  {
+   "id": "095",
+   "stratum": "theme",
+   "key": "GM0794|Glanzerhof",
+   "gemeente": "Helmond",
+   "gemeente_code": "GM0794",
+   "street": "Glanzerhof",
+   "buurt": "Rijpelberg-West",
+   "claim": {
+    "category": "place",
+    "subcategory": "dutch_region",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "096",
+   "stratum": "theme",
+   "key": "GM0794|Huub Keijzersstraat",
+   "gemeente": "Helmond",
+   "gemeente_code": "GM0794",
+   "street": "Huub Keijzersstraat",
+   "buurt": "Heipoort",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "097",
+   "stratum": "theme",
+   "key": "GM0794|Jan van der Spekstraat",
+   "gemeente": "Helmond",
+   "gemeente_code": "GM0794",
+   "street": "Jan van der Spekstraat",
+   "buurt": "Leonardus",
+   "claim": {
+    "category": "person",
+    "subcategory": "religious",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "098",
+   "stratum": "general",
+   "key": "GM0794|Johanna Westerdijkstraat",
+   "gemeente": "Helmond",
+   "gemeente_code": "GM0794",
+   "street": "Johanna Westerdijkstraat",
+   "buurt": "Oranjebuurt",
+   "claim": {
+    "category": "person",
+    "subcategory": "scientist",
+    "label": "Johanna Westerdijk"
+   },
+   "description": "Dutch plant pathologist (1883-1961)"
+  },
+  {
+   "id": "099",
+   "stratum": "theme",
+   "key": "GM0794|Kerkstraat",
+   "gemeente": "Helmond",
+   "gemeente_code": "GM0794",
+   "street": "Kerkstraat",
+   "buurt": "Centrum",
+   "claim": {
+    "category": "place",
+    "subcategory": "local_landmark",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "100",
+   "stratum": "theme",
+   "key": "GM0794|Noord Koninginnewal",
+   "gemeente": "Helmond",
+   "gemeente_code": "GM0794",
+   "street": "Noord Koninginnewal",
+   "buurt": "Centrum",
+   "claim": {
+    "category": "place",
+    "subcategory": "local_landmark",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "101",
+   "stratum": "theme",
+   "key": "GM0794|Springendaldreef",
+   "gemeente": "Helmond",
+   "gemeente_code": "GM0794",
+   "street": "Springendaldreef",
+   "buurt": "Kern Dierdonk",
+   "claim": {
+    "category": "place",
+    "subcategory": "castle_estate",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "102",
+   "stratum": "general",
+   "key": "GM0794|Tjerk Hiddesstraat",
+   "gemeente": "Helmond",
+   "gemeente_code": "GM0794",
+   "street": "Tjerk Hiddesstraat",
+   "buurt": "Beisterveldse Broek",
+   "claim": {
+    "category": "person",
+    "subcategory": "military_naval_or_politician",
+    "label": "Tjerk Hiddes de Vries"
+   },
+   "description": "Dutch admiral (1622-1666)"
+  },
+  {
+   "id": "103",
+   "stratum": "theme",
+   "key": "GM0794|Van Someren Downer Laan",
+   "gemeente": "Helmond",
+   "gemeente_code": "GM0794",
+   "street": "Van Someren Downer Laan",
+   "buurt": "Kroon",
+   "claim": {
+    "category": "person",
+    "subcategory": "scientist",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "104",
+   "stratum": "theme",
+   "key": "GM0794|Vleeschhouwerijsteeg",
+   "gemeente": "Helmond",
+   "gemeente_code": "GM0794",
+   "street": "Vleeschhouwerijsteeg",
+   "buurt": "Centrum",
+   "claim": {
+    "category": "place",
+    "subcategory": "local_landmark",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "105",
+   "stratum": "general",
+   "key": "GM0797|Spieringstraat",
+   "gemeente": "Heusden",
+   "gemeente_code": "GM0797",
+   "street": "Spieringstraat",
+   "buurt": "Herpt",
+   "claim": {
+    "category": "thing",
+    "subcategory": "fauna_fish",
+    "label": "Smelt"
+   },
+   "description": "Osmerus eperlanus; Dutch name 'spiering'"
+  },
+  {
+   "id": "106",
+   "stratum": "kind_other",
+   "key": "GM0797|Waterspin",
+   "gemeente": "Heusden",
+   "gemeente_code": "GM0797",
+   "street": "Waterspin",
+   "buurt": "Vijfhoeven",
+   "claim": {
+    "category": "thing",
+    "subcategory": null,
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "107",
+   "stratum": "general",
+   "key": "GM0798|Eendenkom",
+   "gemeente": "Hilvarenbeek",
+   "gemeente_code": "GM0798",
+   "street": "Eendenkom",
+   "buurt": "Hilvarenbeek",
+   "claim": {
+    "category": "thing",
+    "subcategory": "fauna",
+    "label": "Duck"
+   },
+   "description": "Anas platyrhynchos; Dutch name 'eenden'"
+  },
+  {
+   "id": "108",
+   "stratum": "general",
+   "key": "GM0798|Prins Hendriklaan",
+   "gemeente": "Hilvarenbeek",
+   "gemeente_code": "GM0798",
+   "street": "Prins Hendriklaan",
+   "buurt": "Verspreide huizen Esbeek",
+   "claim": {
+    "category": "person",
+    "subcategory": "monarch_statesman",
+    "label": "Prince Hendrik"
+   },
+   "description": null
+  },
+  {
+   "id": "109",
+   "stratum": "kind_other",
+   "key": "GM0798|Vier Winden",
+   "gemeente": "Hilvarenbeek",
+   "gemeente_code": "GM0798",
+   "street": "Vier Winden",
+   "buurt": "Verspreide huizen Esbeek",
+   "claim": {
+    "category": "thing",
+    "subcategory": null,
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "110",
+   "stratum": "derived",
+   "key": "GM1659|Beeksedijk",
+   "gemeente": "Laarbeek",
+   "gemeente_code": "GM1659",
+   "street": "Beeksedijk",
+   "buurt": "Verspreide huizen Beek en Donk",
+   "claim": {
+    "category": "place",
+    "subcategory": "dutch_town",
+    "label": "Beek"
+   },
+   "description": "Road named after the place it leads to"
+  },
+  {
+   "id": "111",
+   "stratum": "general",
+   "key": "GM1659|De Trompetter",
+   "gemeente": "Laarbeek",
+   "gemeente_code": "GM1659",
+   "street": "De Trompetter",
+   "buurt": "Aarle-Rixtel",
+   "claim": {
+    "category": "thing",
+    "subcategory": "instrument",
+    "label": "Trompetter"
+   },
+   "description": "Musical instrument"
+  },
+  {
+   "id": "112",
+   "stratum": "general",
+   "key": "GM1982|Dassenburcht",
+   "gemeente": "Land van Cuijk",
+   "gemeente_code": "GM1982",
+   "street": "Dassenburcht",
+   "buurt": "Cuijk Padbroek",
+   "claim": {
+    "category": "thing",
+    "subcategory": "fauna_mammal",
+    "label": "Badger"
+   },
+   "description": "Meles meles; Dutch name 'dassen'"
+  },
+  {
+   "id": "113",
+   "stratum": "kind_name",
+   "key": "GM1982|Jachthoornstraat",
+   "gemeente": "Land van Cuijk",
+   "gemeente_code": "GM1982",
+   "street": "Jachthoornstraat",
+   "buurt": "Sint Hubert",
+   "claim": {
+    "category": "thing",
+    "subcategory": "occupation_guild",
+    "label": null
+   },
+   "description": "Civic militia / hunting term"
+  },
+  {
+   "id": "114",
+   "stratum": "general",
+   "key": "GM1982|Jan van Cuykdijk",
+   "gemeente": "Land van Cuijk",
+   "gemeente_code": "GM1982",
+   "street": "Jan van Cuykdijk",
+   "buurt": "Esterveld",
+   "claim": {
+    "category": "person",
+    "subcategory": "monarch_statesman",
+    "label": "Jan van Cuyk"
+   },
+   "description": null
+  },
+  {
+   "id": "115",
+   "stratum": "external",
+   "key": "GM1982|Jutta van Nassaulaan",
+   "gemeente": "Land van Cuijk",
+   "gemeente_code": "GM1982",
+   "street": "Jutta van Nassaulaan",
+   "buurt": "Rijkevoort buitengebied",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": "Jutta of Nassau"
+   },
+   "description": "German countess"
+  },
+  {
+   "id": "116",
+   "stratum": "general",
+   "key": "GM1982|Plataanstraat",
+   "gemeente": "Land van Cuijk",
+   "gemeente_code": "GM1982",
+   "street": "Plataanstraat",
+   "buurt": "Langenboom",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora",
+    "label": "Plane tree"
+   },
+   "description": "Platanus; Dutch name 'plataan'"
+  },
+  {
+   "id": "117",
+   "stratum": "general",
+   "key": "GM1982|Populier",
+   "gemeente": "Land van Cuijk",
+   "gemeente_code": "GM1982",
+   "street": "Populier",
+   "buurt": "Langenboom",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora",
+    "label": "Poplar"
+   },
+   "description": "Populus; Dutch name 'populier'"
+  },
+  {
+   "id": "118",
+   "stratum": "kind_other",
+   "key": "GM1982|Villa Novaweg",
+   "gemeente": "Land van Cuijk",
+   "gemeente_code": "GM1982",
+   "street": "Villa Novaweg",
+   "buurt": "Escharen buitengebied-Oost",
+   "claim": {
+    "category": "thing",
+    "subcategory": null,
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "119",
+   "stratum": "general",
+   "key": "GM1982|Vroegeling",
+   "gemeente": "Land van Cuijk",
+   "gemeente_code": "GM1982",
+   "street": "Vroegeling",
+   "buurt": "De Stoof",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora_flower",
+    "label": "Early apple (apple variety)"
+   },
+   "description": "Malus domestica; Dutch name 'vroegeling'"
+  },
+  {
+   "id": "120",
+   "stratum": "derived",
+   "key": "GM1685|Hop",
+   "gemeente": "Landerd",
+   "gemeente_code": "GM1685",
+   "street": "Hop",
+   "buurt": "Reek",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora_flower",
+    "label": "Hop"
+   },
+   "description": "Humulus lupulus; Dutch name 'hop'"
+  },
+  {
+   "id": "121",
+   "stratum": "general",
+   "key": "GM0809|Aa",
+   "gemeente": "Loon op Zand",
+   "gemeente_code": "GM0809",
+   "street": "Aa",
+   "buurt": "Draaiboom",
+   "claim": {
+    "category": "place",
+    "subcategory": "river",
+    "label": "Aa"
+   },
+   "description": "Waterway"
+  },
+  {
+   "id": "122",
+   "stratum": "theme",
+   "key": "GM0809|Huygenstraat",
+   "gemeente": "Loon op Zand",
+   "gemeente_code": "GM0809",
+   "street": "Huygenstraat",
+   "buurt": "Schrijversbuurt",
+   "claim": {
+    "category": "person",
+    "subcategory": "writer_poet",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "123",
+   "stratum": "general",
+   "key": "GM1709|Gierzwaluw",
+   "gemeente": "Moerdijk",
+   "gemeente_code": "GM1709",
+   "street": "Gierzwaluw",
+   "buurt": "Fijnaart",
+   "claim": {
+    "category": "thing",
+    "subcategory": "fauna",
+    "label": "Common swift"
+   },
+   "description": "Apus apus; Dutch name 'gierzwaluw'"
+  },
+  {
+   "id": "124",
+   "stratum": "derived",
+   "key": "GM1709|Gildelaan",
+   "gemeente": "Moerdijk",
+   "gemeente_code": "GM1709",
+   "street": "Gildelaan",
+   "buurt": "Centrum",
+   "claim": {
+    "category": "thing",
+    "subcategory": "occupation_guild",
+    "label": "Gilde (guild)"
+   },
+   "description": "Generic reference to a medieval trade guild"
+  },
+  {
+   "id": "125",
+   "stratum": "general",
+   "key": "GM1709|Sint Elisabethstraat",
+   "gemeente": "Moerdijk",
+   "gemeente_code": "GM1709",
+   "street": "Sint Elisabethstraat",
+   "buurt": "Torenveld",
+   "claim": {
+    "category": "person",
+    "subcategory": "religious",
+    "label": "Saint Elizabeth"
+   },
+   "description": null
+  },
+  {
+   "id": "126",
+   "stratum": "general",
+   "key": "GM1709|Sint Jorisstraat",
+   "gemeente": "Moerdijk",
+   "gemeente_code": "GM1709",
+   "street": "Sint Jorisstraat",
+   "buurt": "Centrum",
+   "claim": {
+    "category": "person",
+    "subcategory": "religious",
+    "label": "Saint George"
+   },
+   "description": null
+  },
+  {
+   "id": "127",
+   "stratum": "theme",
+   "key": "GM0820|Beth van de Rijtlaan",
+   "gemeente": "Nuenen",
+   "gemeente_code": "GM0820",
+   "street": "Beth van de Rijtlaan",
+   "buurt": "Nuenen-Oost",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "128",
+   "stratum": "theme",
+   "key": "GM0820|De Hal",
+   "gemeente": "Nuenen",
+   "gemeente_code": "GM0820",
+   "street": "De Hal",
+   "buurt": "Nuenen-Oost",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "129",
+   "stratum": "derived",
+   "key": "GM0820|Hool",
+   "gemeente": "Nuenen",
+   "gemeente_code": "GM0820",
+   "street": "Hool",
+   "buurt": "Gerwen",
+   "claim": {
+    "category": "place",
+    "subcategory": "local_landscape_feature",
+    "label": "Hool"
+   },
+   "description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+  },
+  {
+   "id": "130",
+   "stratum": "general",
+   "key": "GM0820|Sparrenlaan",
+   "gemeente": "Nuenen",
+   "gemeente_code": "GM0820",
+   "street": "Sparrenlaan",
+   "buurt": "Nuenen-Noord",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora",
+    "label": "Spruce"
+   },
+   "description": "Picea abies; Dutch name 'sparren'"
+  },
+  {
+   "id": "131",
+   "stratum": "kind_other",
+   "key": "GM0823|Brouwerij",
+   "gemeente": "Oirschot",
+   "gemeente_code": "GM0823",
+   "street": "Brouwerij",
+   "buurt": "Middelbeers",
+   "claim": {
+    "category": "thing",
+    "subcategory": null,
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "132",
+   "stratum": "derived",
+   "key": "GM0824|Heusdensebaan",
+   "gemeente": "Oisterwijk",
+   "gemeente_code": "GM0824",
+   "street": "Heusdensebaan",
+   "buurt": "Buitengebied Oisterwijk Noord",
+   "claim": {
+    "category": "place",
+    "subcategory": "dutch_town",
+    "label": "Heusden"
+   },
+   "description": "Road named after the place it leads to"
+  },
+  {
+   "id": "133",
+   "stratum": "derived",
+   "key": "GM0824|Hondsberg",
+   "gemeente": "Oisterwijk",
+   "gemeente_code": "GM0824",
+   "street": "Hondsberg",
+   "buurt": "buitengebied Oisterwijk Zuid",
+   "claim": {
+    "category": "thing",
+    "subcategory": "fauna",
+    "label": "Dog"
+   },
+   "description": "Canis lupus familiaris; Dutch name 'hond'"
+  },
+  {
+   "id": "134",
+   "stratum": "kind_name",
+   "key": "GM0824|Pater Helmerplein",
+   "gemeente": "Oisterwijk",
+   "gemeente_code": "GM0824",
+   "street": "Pater Helmerplein",
+   "buurt": "Omg. Prinsessenbuurt",
+   "claim": {
+    "category": "person",
+    "subcategory": "religious",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "135",
+   "stratum": "kind_name",
+   "key": "GM0824|Van Swinderenlaan",
+   "gemeente": "Oisterwijk",
+   "gemeente_code": "GM0824",
+   "street": "Van Swinderenlaan",
+   "buurt": "buitengebied Oisterwijk Zuid",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "136",
+   "stratum": "general",
+   "key": "GM0826|Barkentijn",
+   "gemeente": "Oosterhout",
+   "gemeente_code": "GM0826",
+   "street": "Barkentijn",
+   "buurt": "Kanaleneiland",
+   "claim": {
+    "category": "thing",
+    "subcategory": "vessel_type",
+    "label": "Barkentijn"
+   },
+   "description": "Vessel or ship part"
+  },
+  {
+   "id": "137",
+   "stratum": "derived",
+   "key": "GM0826|Drebbelstraat",
+   "gemeente": "Oosterhout",
+   "gemeente_code": "GM0826",
+   "street": "Drebbelstraat",
+   "buurt": "Natuurkundigenbuurt",
+   "claim": {
+    "category": "person",
+    "subcategory": "scientist",
+    "label": "Cornelis Drebbel"
+   },
+   "description": "Chosen because the buurt 'Natuurkundigenbuurt' has 12 other streets named after the same kind of person; other gemeenten' same-named streets agree"
+  },
+  {
+   "id": "138",
+   "stratum": "kind_other",
+   "key": "GM0826|Koeienpad",
+   "gemeente": "Oosterhout",
+   "gemeente_code": "GM0826",
+   "street": "Koeienpad",
+   "buurt": "Steenoven",
+   "claim": {
+    "category": "thing",
+    "subcategory": null,
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "139",
+   "stratum": "derived",
+   "key": "GM0826|Thorbeckestraat",
+   "gemeente": "Oosterhout",
+   "gemeente_code": "GM0826",
+   "street": "Thorbeckestraat",
+   "buurt": "Slotjes-Midden",
+   "claim": {
+    "category": "person",
+    "subcategory": "politician_statesman",
+    "label": "Johan Rudolph Thorbecke"
+   },
+   "description": "Chosen because the buurt 'Slotjes-Midden' has 3 other streets named after the same kind of person; other gemeenten' same-named streets agree"
+  },
+  {
+   "id": "140",
+   "stratum": "general",
+   "key": "GM0826|Wiardi Beckmanhof",
+   "gemeente": "Oosterhout",
+   "gemeente_code": "GM0826",
+   "street": "Wiardi Beckmanhof",
+   "buurt": "Staatsliedenbuurt",
+   "claim": {
+    "category": "person",
+    "subcategory": "politician_statesman",
+    "label": "Hans Wiardi Beckman"
+   },
+   "description": null
+  },
+  {
+   "id": "141",
+   "stratum": "kind_name",
+   "key": "GM0828|Johan Stijkelstraat",
+   "gemeente": "Oss",
+   "gemeente_code": "GM0828",
+   "street": "Johan Stijkelstraat",
+   "buurt": "Verzetsheldenbuurt I",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "142",
+   "stratum": "general",
+   "key": "GM0828|Karel V-straat",
+   "gemeente": "Oss",
+   "gemeente_code": "GM0828",
+   "street": "Karel V-straat",
+   "buurt": "Hertogenbuurt",
+   "claim": {
+    "category": "person",
+    "subcategory": "monarch_statesman",
+    "label": "Charles V"
+   },
+   "description": null
+  },
+  {
+   "id": "143",
+   "stratum": "derived",
+   "key": "GM0828|Kleine Beer",
+   "gemeente": "Oss",
+   "gemeente_code": "GM0828",
+   "street": "Kleine Beer",
+   "buurt": "Loovelt",
+   "claim": {
+    "category": "thing",
+    "subcategory": "astronomy",
+    "label": "Ursa Minor"
+   },
+   "description": null
+  },
+  {
+   "id": "144",
+   "stratum": "kind_name",
+   "key": "GM0828|Kloosterhof",
+   "gemeente": "Oss",
+   "gemeente_code": "GM0828",
+   "street": "Kloosterhof",
+   "buurt": "Haren",
+   "claim": {
+    "category": "place",
+    "subcategory": "local_landmark",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "145",
+   "stratum": "general",
+   "key": "GM0828|Paganinistraat",
+   "gemeente": "Oss",
+   "gemeente_code": "GM0828",
+   "street": "Paganinistraat",
+   "buurt": "Dichtersbuurt",
+   "claim": {
+    "category": "person",
+    "subcategory": "musician_composer",
+    "label": "Paganini"
+   },
+   "description": "Composer"
+  },
+  {
+   "id": "146",
+   "stratum": "external",
+   "key": "GM0828|Vianenstraat",
+   "gemeente": "Oss",
+   "gemeente_code": "GM0828",
+   "street": "Vianenstraat",
+   "buurt": "Kortfoort",
+   "claim": {
+    "category": "place",
+    "subcategory": "city",
+    "label": "Vianen"
+   },
+   "description": "city and former municipality in the Netherlands"
+  },
+  {
+   "id": "147",
+   "stratum": "derived",
+   "key": "GM1667|Bakkerstraat",
+   "gemeente": "Reusel-De Mierden",
+   "gemeente_code": "GM1667",
+   "street": "Bakkerstraat",
+   "buurt": "Reusel",
+   "claim": {
+    "category": "thing",
+    "subcategory": "occupation_guild",
+    "label": "Bakker (baker)"
+   },
+   "description": null
+  },
+  {
+   "id": "148",
+   "stratum": "general",
+   "key": "GM1674|Edisonstraat",
+   "gemeente": "Roosendaal",
+   "gemeente_code": "GM1674",
+   "street": "Edisonstraat",
+   "buurt": "Kalsdonk",
+   "claim": {
+    "category": "person",
+    "subcategory": "scientist",
+    "label": "Thomas Edison"
+   },
+   "description": "Scientist or inventor"
+  },
+  {
+   "id": "149",
+   "stratum": "kind_other",
+   "key": "GM1674|Krampenlooppad",
+   "gemeente": "Roosendaal",
+   "gemeente_code": "GM1674",
+   "street": "Krampenlooppad",
+   "buurt": "Kortendijk L",
+   "claim": {
+    "category": "thing",
+    "subcategory": null,
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "150",
+   "stratum": "general",
+   "key": "GM1674|Laan van Henegouwen",
+   "gemeente": "Roosendaal",
+   "gemeente_code": "GM1674",
+   "street": "Laan van Henegouwen",
+   "buurt": "Vrouwenhof",
+   "claim": {
+    "category": "place",
+    "subcategory": "dutch_region",
+    "label": "Hainaut"
+   },
+   "description": null
+  },
+  {
+   "id": "151",
+   "stratum": "general",
+   "key": "GM1674|Leliestraat",
+   "gemeente": "Roosendaal",
+   "gemeente_code": "GM1674",
+   "street": "Leliestraat",
+   "buurt": "Haiink",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora_flower",
+    "label": "Lily"
+   },
+   "description": "Lilium; Dutch name 'lelie'"
+  },
+  {
+   "id": "152",
+   "stratum": "derived",
+   "key": "GM1674|Mill Hillplein",
+   "gemeente": "Roosendaal",
+   "gemeente_code": "GM1674",
+   "street": "Mill Hillplein",
+   "buurt": "Vrouwenhof",
+   "claim": {
+    "category": "thing",
+    "subcategory": "religious_order",
+    "label": "Mill Hill Missionaries"
+   },
+   "description": "Catholic missionary society"
+  },
+  {
+   "id": "153",
+   "stratum": "general",
+   "key": "GM0840|Frans Halsstraat",
+   "gemeente": "Rucphen",
+   "gemeente_code": "GM0840",
+   "street": "Frans Halsstraat",
+   "buurt": "Rucphen",
+   "claim": {
+    "category": "person",
+    "subcategory": "artist_visual",
+    "label": "Frans Hals"
+   },
+   "description": "Painter"
+  },
+  {
+   "id": "154",
+   "stratum": "derived",
+   "key": "GM0840|Martenstraat",
+   "gemeente": "Rucphen",
+   "gemeente_code": "GM0840",
+   "street": "Martenstraat",
+   "buurt": "Verspreide huizen Sprundel",
+   "claim": {
+    "category": "thing",
+    "subcategory": "fauna",
+    "label": "Marten"
+   },
+   "description": "Martes; Dutch name 'marter'"
+  },
+  {
+   "id": "155",
+   "stratum": "external",
+   "key": "GM0845|Dommelstraat",
+   "gemeente": "Sint-Michielsgestel",
+   "gemeente_code": "GM0845",
+   "street": "Dommelstraat",
+   "buurt": "Sint-Michielsgestel",
+   "claim": {
+    "category": "place",
+    "subcategory": "river",
+    "label": "Dommel"
+   },
+   "description": "small river in Belgium and the Netherlands"
+  },
+  {
+   "id": "156",
+   "stratum": "theme",
+   "key": "GM0846|C. Rossemsstraat",
+   "gemeente": "Sint-Oedenrode",
+   "gemeente_code": "GM0846",
+   "street": "C. Rossemsstraat",
+   "buurt": "Eerschot",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "157",
+   "stratum": "theme",
+   "key": "GM0846|Jonker de Jegerstraat",
+   "gemeente": "Sint-Oedenrode",
+   "gemeente_code": "GM0846",
+   "street": "Jonker de Jegerstraat",
+   "buurt": "Eerschot",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "158",
+   "stratum": "derived",
+   "key": "GM0846|Louisestraat",
+   "gemeente": "Sint-Oedenrode",
+   "gemeente_code": "GM0846",
+   "street": "Louisestraat",
+   "buurt": "Kienehoef Zuid",
+   "claim": {
+    "category": "person",
+    "subcategory": "monarch_statesman",
+    "label": "Louise (House of Orange)"
+   },
+   "description": "Dutch royal"
+  },
+  {
+   "id": "159",
+   "stratum": "theme",
+   "key": "GM0848|Dutmellapad",
+   "gemeente": "Son en Breugel",
+   "gemeente_code": "GM0848",
+   "street": "Dutmellapad",
+   "buurt": "Verspreide huizen Son",
+   "claim": {
+    "category": "thing",
+    "subcategory": "fauna",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "160",
+   "stratum": "theme",
+   "key": "GM0848|Glanslibel",
+   "gemeente": "Son en Breugel",
+   "gemeente_code": "GM0848",
+   "street": "Glanslibel",
+   "buurt": "Verspreide huizen Son",
+   "claim": {
+    "category": "thing",
+    "subcategory": "fauna",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "161",
+   "stratum": "derived",
+   "key": "GM0848|Sallandpad",
+   "gemeente": "Son en Breugel",
+   "gemeente_code": "GM0848",
+   "street": "Sallandpad",
+   "buurt": "De Gentiaan",
+   "claim": {
+    "category": "place",
+    "subcategory": "dutch_region",
+    "label": "Salland"
+   },
+   "description": null
+  },
+  {
+   "id": "162",
+   "stratum": "general",
+   "key": "GM0848|Watermanlaan",
+   "gemeente": "Son en Breugel",
+   "gemeente_code": "GM0848",
+   "street": "Watermanlaan",
+   "buurt": "'t Eigen en Hoogstraat",
+   "claim": {
+    "category": "thing",
+    "subcategory": "astronomy",
+    "label": "Aquarius"
+   },
+   "description": null
+  },
+  {
+   "id": "163",
+   "stratum": "general",
+   "key": "GM0851|Irisstraat",
+   "gemeente": "Steenbergen",
+   "gemeente_code": "GM0851",
+   "street": "Irisstraat",
+   "buurt": "Steenbergen-Zuid",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora_flower",
+    "label": "Iris"
+   },
+   "description": "Iris; Dutch name 'iris'"
+  },
+  {
+   "id": "164",
+   "stratum": "kind_name",
+   "key": "GM0855|Bloemisterijstraat",
+   "gemeente": "Tilburg",
+   "gemeente_code": "GM0855",
+   "street": "Bloemisterijstraat",
+   "buurt": "Ezelvense Akkers",
+   "claim": {
+    "category": "thing",
+    "subcategory": "occupation_guild",
+    "label": null
+   },
+   "description": "Trade, industry or profession term"
+  },
+  {
+   "id": "165",
+   "stratum": "theme",
+   "key": "GM0855|Boedijnpad",
+   "gemeente": "Tilburg",
+   "gemeente_code": "GM0855",
+   "street": "Boedijnpad",
+   "buurt": "Heikant Zuid-Oost",
+   "claim": {
+    "category": "person",
+    "subcategory": "musician_composer",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "166",
+   "stratum": "kind_name",
+   "key": "GM0855|Burgemeester Baron van Voorst tot Voorstweg",
+   "gemeente": "Tilburg",
+   "gemeente_code": "GM0855",
+   "street": "Burgemeester Baron van Voorst tot Voorstweg",
+   "buurt": "Wandelbos Noord-West",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "167",
+   "stratum": "kind_name",
+   "key": "GM0855|Dom S. Dubuissonstraat",
+   "gemeente": "Tilburg",
+   "gemeente_code": "GM0855",
+   "street": "Dom S. Dubuissonstraat",
+   "buurt": "Berkel Noord",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "168",
+   "stratum": "theme",
+   "key": "GM0855|Frans van Spaendonckplein",
+   "gemeente": "Tilburg",
+   "gemeente_code": "GM0855",
+   "street": "Frans van Spaendonckplein",
+   "buurt": "Rooi Pannen",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "169",
+   "stratum": "theme",
+   "key": "GM0855|Galgenpad",
+   "gemeente": "Tilburg",
+   "gemeente_code": "GM0855",
+   "street": "Galgenpad",
+   "buurt": "Bedrijventerrein Het Laar",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "170",
+   "stratum": "derived",
+   "key": "GM0855|Mahlerpad",
+   "gemeente": "Tilburg",
+   "gemeente_code": "GM0855",
+   "street": "Mahlerpad",
+   "buurt": "Heikant West",
+   "claim": {
+    "category": "person",
+    "subcategory": "musician_composer",
+    "label": "Gustav Mahler"
+   },
+   "description": null
+  },
+  {
+   "id": "171",
+   "stratum": "general",
+   "key": "GM0855|Olmenstraat",
+   "gemeente": "Tilburg",
+   "gemeente_code": "GM0855",
+   "street": "Olmenstraat",
+   "buurt": "Bomenbuurt Midden",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora",
+    "label": "Elm"
+   },
+   "description": "Ulmus; Dutch name 'olmen'"
+  },
+  {
+   "id": "172",
+   "stratum": "external",
+   "key": "GM0855|Piet Heinstraat",
+   "gemeente": "Tilburg",
+   "gemeente_code": "GM0855",
+   "street": "Piet Heinstraat",
+   "buurt": "Trouwlaan",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": "Piet Pieterszoon Hein"
+   },
+   "description": "Dutch admiral (1578-1629)"
+  },
+  {
+   "id": "173",
+   "stratum": "kind_name",
+   "key": "GM0855|Plantagehof",
+   "gemeente": "Tilburg",
+   "gemeente_code": "GM0855",
+   "street": "Plantagehof",
+   "buurt": "Visserijbuurt",
+   "claim": {
+    "category": "thing",
+    "subcategory": "occupation_guild",
+    "label": null
+   },
+   "description": "Trade, industry or profession term"
+  },
+  {
+   "id": "174",
+   "stratum": "kind_name",
+   "key": "GM0855|Rueckertbaan",
+   "gemeente": "Tilburg",
+   "gemeente_code": "GM0855",
+   "street": "Rueckertbaan",
+   "buurt": "Tweestedenziekenhuis",
+   "claim": {
+    "category": "person",
+    "subcategory": "unspecified_individual",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "175",
+   "stratum": "general",
+   "key": "GM0855|Sint Bernadettestraat",
+   "gemeente": "Tilburg",
+   "gemeente_code": "GM0855",
+   "street": "Sint Bernadettestraat",
+   "buurt": "Hoevenseweg",
+   "claim": {
+    "category": "person",
+    "subcategory": "religious",
+    "label": "Bernadette Soubirous"
+   },
+   "description": null
+  },
+  {
+   "id": "176",
+   "stratum": "general",
+   "key": "GM0855|Staringstraat",
+   "gemeente": "Tilburg",
+   "gemeente_code": "GM0855",
+   "street": "Staringstraat",
+   "buurt": "Schrijversbuurt",
+   "claim": {
+    "category": "person",
+    "subcategory": "writer_poet",
+    "label": "Anthony Christiaan Winand Staring"
+   },
+   "description": "Writer or poet"
+  },
+  {
+   "id": "177",
+   "stratum": "external",
+   "key": "GM0855|Van Hogendorpstraat",
+   "gemeente": "Tilburg",
+   "gemeente_code": "GM0855",
+   "street": "Van Hogendorpstraat",
+   "buurt": "Kasteel Oost",
+   "claim": {
+    "category": "person",
+    "subcategory": "politician_statesman",
+    "label": "Gijsbert Karel van Hogendorp"
+   },
+   "description": "Dutch politician (1762–1834)"
+  },
+  {
+   "id": "178",
+   "stratum": "general",
+   "key": "GM0855|Visitandinenstraat",
+   "gemeente": "Tilburg",
+   "gemeente_code": "GM0855",
+   "street": "Visitandinenstraat",
+   "buurt": "Het Zand Noord-West",
+   "claim": {
+    "category": "thing",
+    "subcategory": "religious_order",
+    "label": "Visitandines"
+   },
+   "description": "Religious order"
+  },
+  {
+   "id": "179",
+   "stratum": "derived",
+   "key": "GM0858|Bergeijksedijk",
+   "gemeente": "Valkenswaard",
+   "gemeente_code": "GM0858",
+   "street": "Bergeijksedijk",
+   "buurt": "Verspreide huizen Klein Borkel en Achterste Brug",
+   "claim": {
+    "category": "place",
+    "subcategory": "dutch_town",
+    "label": "Bergeijk"
+   },
+   "description": "Road named after the place it leads to"
+  },
+  {
+   "id": "180",
+   "stratum": "kind_name",
+   "key": "GM0858|Evelinadal",
+   "gemeente": "Valkenswaard",
+   "gemeente_code": "GM0858",
+   "street": "Evelinadal",
+   "buurt": "Agnetendal",
+   "claim": {
+    "category": "person",
+    "subcategory": "religious",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "181",
+   "stratum": "general",
+   "key": "GM0858|Gagelstraat",
+   "gemeente": "Valkenswaard",
+   "gemeente_code": "GM0858",
+   "street": "Gagelstraat",
+   "buurt": "Het Gegraaf",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora",
+    "label": "Bog myrtle"
+   },
+   "description": "Myrica gale; Dutch name 'gagel'"
+  },
+  {
+   "id": "182",
+   "stratum": "kind_other",
+   "key": "GM0858|Hanenberg",
+   "gemeente": "Valkenswaard",
+   "gemeente_code": "GM0858",
+   "street": "Hanenberg",
+   "buurt": "Geenhoven",
+   "claim": {
+    "category": "person",
+    "subcategory": "monarch_statesman",
+    "label": null
+   },
+   "description": "Probably named after a person; kind inferred from the buurt 'Geenhoven', where 9 other streets are named after the same kind of person"
+  },
+  {
+   "id": "183",
+   "stratum": "kind_name",
+   "key": "GM0858|Plaveierwei",
+   "gemeente": "Valkenswaard",
+   "gemeente_code": "GM0858",
+   "street": "Plaveierwei",
+   "buurt": "Schepelweijen",
+   "claim": {
+    "category": "thing",
+    "subcategory": "occupation_guild",
+    "label": null
+   },
+   "description": "Trade or guild term"
+  },
+  {
+   "id": "184",
+   "stratum": "kind_other",
+   "key": "GM0858|Stationskwartier",
+   "gemeente": "Valkenswaard",
+   "gemeente_code": "GM0858",
+   "street": "Stationskwartier",
+   "buurt": "Centrum",
+   "claim": {
+    "category": "thing",
+    "subcategory": null,
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "185",
+   "stratum": "derived",
+   "key": "GM0860|Hurkske",
+   "gemeente": "Veghel",
+   "gemeente_code": "GM0860",
+   "street": "Hurkske",
+   "buurt": "Buitengebied Hurkske en Hoek",
+   "claim": {
+    "category": "place",
+    "subcategory": "local_landscape_feature",
+    "label": "Hurkske"
+   },
+   "description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+  },
+  {
+   "id": "186",
+   "stratum": "general",
+   "key": "GM0860|Irisstraat",
+   "gemeente": "Veghel",
+   "gemeente_code": "GM0860",
+   "street": "Irisstraat",
+   "buurt": "Bloemenwijk",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora_flower",
+    "label": "Iris"
+   },
+   "description": "Iris; Dutch name 'iris'"
+  },
+  {
+   "id": "187",
+   "stratum": "derived",
+   "key": "GM0860|Udenseweg",
+   "gemeente": "Veghel",
+   "gemeente_code": "GM0860",
+   "street": "Udenseweg",
+   "buurt": "Bunderse Hoek Zuid",
+   "claim": {
+    "category": "place",
+    "subcategory": "dutch_town",
+    "label": "Uden"
+   },
+   "description": "Road named after the place it leads to"
+  },
+  {
+   "id": "188",
+   "stratum": "theme",
+   "key": "GM0860|Vlierelaar",
+   "gemeente": "Veghel",
+   "gemeente_code": "GM0860",
+   "street": "Vlierelaar",
+   "buurt": "Laarbunders",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "189",
+   "stratum": "general",
+   "key": "GM0861|Amberbos",
+   "gemeente": "Veldhoven",
+   "gemeente_code": "GM0861",
+   "street": "Amberbos",
+   "buurt": "Verspreide huizen Zittard",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora",
+    "label": "Sweetgum"
+   },
+   "description": "Liquidambar styraciflua; Dutch name 'amberboom'"
+  },
+  {
+   "id": "190",
+   "stratum": "theme",
+   "key": "GM0861|Veken",
+   "gemeente": "Veldhoven",
+   "gemeente_code": "GM0861",
+   "street": "Veken",
+   "buurt": "Cobbeek en Centrum",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "191",
+   "stratum": "derived",
+   "key": "GM0861|Zittardsestraat",
+   "gemeente": "Veldhoven",
+   "gemeente_code": "GM0861",
+   "street": "Zittardsestraat",
+   "buurt": "Oerle",
+   "claim": {
+    "category": "place",
+    "subcategory": "dutch_town",
+    "label": "Sittard"
+   },
+   "description": "Road named after the place it leads to"
+  },
+  {
+   "id": "192",
+   "stratum": "general",
+   "key": "GM0865|Atlantis",
+   "gemeente": "Vught",
+   "gemeente_code": "GM0865",
+   "street": "Atlantis",
+   "buurt": "Vughtse Heide en Lunetten",
+   "claim": {
+    "category": "thing",
+    "subcategory": "vessel_type",
+    "label": "Atlantis (ship)"
+   },
+   "description": "Ship"
+  },
+  {
+   "id": "193",
+   "stratum": "general",
+   "key": "GM0865|Eksterpad",
+   "gemeente": "Vught",
+   "gemeente_code": "GM0865",
+   "street": "Eksterpad",
+   "buurt": "Villapark",
+   "claim": {
+    "category": "thing",
+    "subcategory": "fauna",
+    "label": "Magpie"
+   },
+   "description": "Pica pica; Dutch name 'ekster'"
+  },
+  {
+   "id": "194",
+   "stratum": "general",
+   "key": "GM0865|Goya",
+   "gemeente": "Vught",
+   "gemeente_code": "GM0865",
+   "street": "Goya",
+   "buurt": "Vughtse Heide en Lunetten",
+   "claim": {
+    "category": "thing",
+    "subcategory": "vessel_type",
+    "label": "Goya (ship)"
+   },
+   "description": "Ship"
+  },
+  {
+   "id": "195",
+   "stratum": "general",
+   "key": "GM0866|Hendrik van Cuyklaan",
+   "gemeente": "Waalre",
+   "gemeente_code": "GM0866",
+   "street": "Hendrik van Cuyklaan",
+   "buurt": "Waalre",
+   "claim": {
+    "category": "person",
+    "subcategory": "architect_or_historian",
+    "label": "Hendrik van Cuyk"
+   },
+   "description": null
+  },
+  {
+   "id": "196",
+   "stratum": "general",
+   "key": "GM0866|Rossinilaan",
+   "gemeente": "Waalre",
+   "gemeente_code": "GM0866",
+   "street": "Rossinilaan",
+   "buurt": "Ekenrooi",
+   "claim": {
+    "category": "person",
+    "subcategory": "musician_composer",
+    "label": "Gioachino Rossini"
+   },
+   "description": "Composer"
+  },
+  {
+   "id": "197",
+   "stratum": "external",
+   "key": "GM0867|Antoon Coolenstraat",
+   "gemeente": "Waalwijk",
+   "gemeente_code": "GM0867",
+   "street": "Antoon Coolenstraat",
+   "buurt": "Landgoed Driessen",
+   "claim": {
+    "category": "person",
+    "subcategory": "writer_poet",
+    "label": "Antoon Coolen"
+   },
+   "description": "Dutch novelist (1897-1961)"
+  },
+  {
+   "id": "198",
+   "stratum": "external",
+   "key": "GM0867|August Sniedersstraat",
+   "gemeente": "Waalwijk",
+   "gemeente_code": "GM0867",
+   "street": "August Sniedersstraat",
+   "buurt": "Antoniusparochie",
+   "claim": {
+    "category": "person",
+    "subcategory": "writer_poet",
+    "label": "August Snieders"
+   },
+   "description": "journalist, writer (1825-1904)"
+  },
+  {
+   "id": "199",
+   "stratum": "external",
+   "key": "GM0867|Wilhelmina Druckerstraat",
+   "gemeente": "Waalwijk",
+   "gemeente_code": "GM0867",
+   "street": "Wilhelmina Druckerstraat",
+   "buurt": "De Hoef",
+   "claim": {
+    "category": "person",
+    "subcategory": "writer_poet",
+    "label": "Wilhelmina Drucker"
+   },
+   "description": "Dutch activist, editor (1847-1925)"
+  },
+  {
+   "id": "200",
+   "stratum": "derived",
+   "key": "GM0879|Pauwstraat",
+   "gemeente": "Zundert",
+   "gemeente_code": "GM0879",
+   "street": "Pauwstraat",
+   "buurt": "Zundert",
+   "claim": {
+    "category": "thing",
+    "subcategory": "fauna",
+    "label": "Pavo"
+   },
+   "description": null
+  }
+ ],
+ "eindhoven": [
+  {
+   "id": "E01",
+   "stratum": "derived",
+   "key": "GM0772|Scherpenering",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Scherpenering",
+   "buurt": null,
+   "claim": {
+    "category": "place",
+    "subcategory": "local_landscape_feature",
+    "label": "Scherpenering"
+   },
+   "description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+  },
+  {
+   "id": "E02",
+   "stratum": "general",
+   "key": "GM0772|Béziershof",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Béziershof",
+   "buurt": "Achtse Barrier-Hoeven",
+   "claim": {
+    "category": "place",
+    "subcategory": "foreign_town_wwii",
+    "label": "Béziers"
+   },
+   "description": null
+  },
+  {
+   "id": "E03",
+   "stratum": "theme",
+   "key": "GM0772|Bergeraclaan",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Bergeraclaan",
+   "buurt": "Achtse Barrier-Spaaihoef",
+   "claim": {
+    "category": "place",
+    "subcategory": "foreign_town",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "E04",
+   "stratum": "external",
+   "key": "GM0772|Vauclusepad",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Vauclusepad",
+   "buurt": "Achtse Barrier-Spaaihoef",
+   "claim": {
+    "category": "place",
+    "subcategory": "mountain",
+    "label": "Vaucluse"
+   },
+   "description": "mountain in France"
+  },
+  {
+   "id": "E05",
+   "stratum": "external",
+   "key": "GM0772|Alard du Hamelstraat",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Alard du Hamelstraat",
+   "buurt": "Barrier",
+   "claim": {
+    "category": "person",
+    "subcategory": "artist_visual",
+    "label": "Alaert du Hamel"
+   },
+   "description": "N. Netherlands architect, sculptor, printmaker and draughtsman (1449–1509)"
+  },
+  {
+   "id": "E06",
+   "stratum": "kind_name",
+   "key": "GM0772|Dirk Noordhoflaan",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Dirk Noordhoflaan",
+   "buurt": "BeA2",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "E07",
+   "stratum": "general",
+   "key": "GM0772|de Presstraat",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "de Presstraat",
+   "buurt": "Bennekel-Oost",
+   "claim": {
+    "category": "person",
+    "subcategory": "musician_composer",
+    "label": "Josquin des Prez"
+   },
+   "description": "Franco-Flemish Renaissance composer (c.1450–1521), among the most celebrated of his era"
+  },
+  {
+   "id": "E08",
+   "stratum": "external",
+   "key": "GM0772|Averkampstraat",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Averkampstraat",
+   "buurt": "Bennekel-West, Gagelbosch",
+   "claim": {
+    "category": "person",
+    "subcategory": "artist_visual",
+    "label": "Anton Averkamp"
+   },
+   "description": "composer from the Netherlands (1861-1934)"
+  },
+  {
+   "id": "E09",
+   "stratum": "external",
+   "key": "GM0772|Cornelis Schuytstraat",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Cornelis Schuytstraat",
+   "buurt": "Bennekel-West, Gagelbosch",
+   "claim": {
+    "category": "person",
+    "subcategory": "musician_composer",
+    "label": "Cornelis Schuyt"
+   },
+   "description": "Dutch organist and composer"
+  },
+  {
+   "id": "E10",
+   "stratum": "kind_other",
+   "key": "GM0772|16",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "16",
+   "buurt": "Bergen",
+   "claim": {
+    "category": "thing",
+    "subcategory": null,
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "E11",
+   "stratum": "kind_other",
+   "key": "GM0772|9",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "9",
+   "buurt": "Bergen",
+   "claim": {
+    "category": "thing",
+    "subcategory": null,
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "E12",
+   "stratum": "external",
+   "key": "GM0772|Duke Ellingtonlaan",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Duke Ellingtonlaan",
+   "buurt": "Blixembosch-Oost",
+   "claim": {
+    "category": "person",
+    "subcategory": "musician_composer",
+    "label": "Duke Ellington"
+   },
+   "description": "American jazz pianist and composer (1899–1974)"
+  },
+  {
+   "id": "E13",
+   "stratum": "general",
+   "key": "GM0772|Julierpas",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Julierpas",
+   "buurt": "Driehoeksbos",
+   "claim": {
+    "category": "place",
+    "subcategory": "alpine_geography",
+    "label": "Julier Pass"
+   },
+   "description": "Alpine pass in Switzerland"
+  },
+  {
+   "id": "E14",
+   "stratum": "general",
+   "key": "GM0772|Simplonpas",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Simplonpas",
+   "buurt": "Driehoeksbos",
+   "claim": {
+    "category": "place",
+    "subcategory": "alpine_geography",
+    "label": "Simplon Pass"
+   },
+   "description": "Alpine pass between Switzerland and Italy"
+  },
+  {
+   "id": "E15",
+   "stratum": "general",
+   "key": "GM0772|Ruusbroeclaan",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Ruusbroeclaan",
+   "buurt": "Elzent-Noord",
+   "claim": {
+    "category": "person",
+    "subcategory": "writer_poet",
+    "label": "Jan van Ruusbroec"
+   },
+   "description": "Flemish mystic writer (1293–1381)"
+  },
+  {
+   "id": "E16",
+   "stratum": "theme",
+   "key": "GM0772|Wickenburg",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Wickenburg",
+   "buurt": "Genderbeemd",
+   "claim": {
+    "category": "place",
+    "subcategory": "castle_estate",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "E17",
+   "stratum": "external",
+   "key": "GM0772|Vivaldistraat",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Vivaldistraat",
+   "buurt": "Genderdal",
+   "claim": {
+    "category": "person",
+    "subcategory": "musician_composer",
+    "label": "Antonio Vivaldi"
+   },
+   "description": "Italian composer and violinist (1678–1741)"
+  },
+  {
+   "id": "E18",
+   "stratum": "kind_name",
+   "key": "GM0772|Generaal Pelpad",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Generaal Pelpad",
+   "buurt": "Generalenbuurt",
+   "claim": {
+    "category": "person",
+    "subcategory": "military",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "E19",
+   "stratum": "kind_name",
+   "key": "GM0772|Generaal van Haersoltelaan",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Generaal van Haersoltelaan",
+   "buurt": "Generalenbuurt",
+   "claim": {
+    "category": "person",
+    "subcategory": "military",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "E20",
+   "stratum": "external",
+   "key": "GM0772|Herman Gorterlaan",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Herman Gorterlaan",
+   "buurt": "Genneperzijde",
+   "claim": {
+    "category": "person",
+    "subcategory": "writer_poet",
+    "label": "Herman Gorter"
+   },
+   "description": "Dutch poet and communist (1864–1927)"
+  },
+  {
+   "id": "E21",
+   "stratum": "general",
+   "key": "GM0772|Verwerstraat",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Verwerstraat",
+   "buurt": "Gildebuurt",
+   "claim": {
+    "category": "thing",
+    "subcategory": "occupation_guild",
+    "label": "Verwer (dyer)"
+   },
+   "description": "Medieval guild trade: textile dyeing"
+  },
+  {
+   "id": "E22",
+   "stratum": "general",
+   "key": "GM0772|Jongemastate",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Jongemastate",
+   "buurt": "Hanevoet",
+   "claim": {
+    "category": "place",
+    "subcategory": "castle_estate",
+    "label": "Jongemastate"
+   },
+   "description": "Frisian noble house ('state') in Raerd, Friesland"
+  },
+  {
+   "id": "E23",
+   "stratum": "kind_name",
+   "key": "GM0772|Woenselse Markt",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Woenselse Markt",
+   "buurt": "Hemelrijken",
+   "claim": {
+    "category": "place",
+    "subcategory": "local_landmark",
+    "label": null
+   },
+   "description": "Literal local market square, not a person"
+  },
+  {
+   "id": "E24",
+   "stratum": "external",
+   "key": "GM0772|van Speijkstraat",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "van Speijkstraat",
+   "buurt": "Hemelrijken",
+   "claim": {
+    "category": "person",
+    "subcategory": "military_naval_or_politician",
+    "label": "Jan van Speyk"
+   },
+   "description": "Dutch naval lieutenant (1802-1831)"
+  },
+  {
+   "id": "E25",
+   "stratum": "kind_name",
+   "key": "GM0772|Havensingel",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Havensingel",
+   "buurt": "Irisbuurt",
+   "claim": {
+    "category": "place",
+    "subcategory": "local_landmark",
+    "label": null
+   },
+   "description": "Literal harbor reference (Eindhovensch Kanaal), not a person"
+  },
+  {
+   "id": "E26",
+   "stratum": "theme",
+   "key": "GM0772|Muntplein",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Muntplein",
+   "buurt": "Irisbuurt",
+   "claim": {
+    "category": "person",
+    "subcategory": "artist_visual",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "E27",
+   "stratum": "general",
+   "key": "GM0772|Stuiverstraat",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Stuiverstraat",
+   "buurt": "Irisbuurt",
+   "claim": {
+    "category": "thing",
+    "subcategory": "currency",
+    "label": "Stuiver"
+   },
+   "description": "Historic Dutch coin"
+  },
+  {
+   "id": "E28",
+   "stratum": "external",
+   "key": "GM0772|Heliasweg",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Heliasweg",
+   "buurt": "Jagershoef",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": "Helias"
+   },
+   "description": "Danish priest"
+  },
+  {
+   "id": "E29",
+   "stratum": "external",
+   "key": "GM0772|IJsselstraat",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "IJsselstraat",
+   "buurt": "Kerkdorp Acht",
+   "claim": {
+    "category": "place",
+    "subcategory": "river",
+    "label": "IJssel"
+   },
+   "description": "branch of the Rhine in the Netherlands"
+  },
+  {
+   "id": "E30",
+   "stratum": "external",
+   "key": "GM0772|Jan Glaserlaan",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Jan Glaserlaan",
+   "buurt": "Kerkdorp Acht",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": "Jan Glaser"
+   },
+   "description": "Holocaust victim (born 1910)"
+  },
+  {
+   "id": "E31",
+   "stratum": "general",
+   "key": "GM0772|Papaverstraat",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Papaverstraat",
+   "buurt": "Kerstroosplein",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora_flower",
+    "label": "Poppy"
+   },
+   "description": "Papaver"
+  },
+  {
+   "id": "E32",
+   "stratum": "external",
+   "key": "GM0772|Piersonhof",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Piersonhof",
+   "buurt": "Koudenhoven",
+   "claim": {
+    "category": "person",
+    "subcategory": "politician_statesman",
+    "label": "Nicolaas Pierson"
+   },
+   "description": "Dutch politician (1839-1909)"
+  },
+  {
+   "id": "E33",
+   "stratum": "external",
+   "key": "GM0772|De Steenmarter",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "De Steenmarter",
+   "buurt": "Kronehoef",
+   "claim": {
+    "category": "thing",
+    "subcategory": "fauna",
+    "label": "beech marten"
+   },
+   "description": "species of marten"
+  },
+  {
+   "id": "E34",
+   "stratum": "external",
+   "key": "GM0772|Hermelijnstraat",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Hermelijnstraat",
+   "buurt": "Kronehoef",
+   "claim": {
+    "category": "thing",
+    "subcategory": "fauna",
+    "label": "Mustela erminea"
+   },
+   "description": "species of mustelid (Mustelidae)"
+  },
+  {
+   "id": "E35",
+   "stratum": "general",
+   "key": "GM0772|Rubensstraat",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Rubensstraat",
+   "buurt": "Lakerlopen",
+   "claim": {
+    "category": "person",
+    "subcategory": "artist_visual",
+    "label": "Peter Paul Rubens"
+   },
+   "description": "Flemish Baroque painter (1577–1640)"
+  },
+  {
+   "id": "E36",
+   "stratum": "theme",
+   "key": "GM0772|Rodenburgweg",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Rodenburgweg",
+   "buurt": "Lievendaal",
+   "claim": {
+    "category": "person",
+    "subcategory": "legal_scholar",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "E37",
+   "stratum": "theme",
+   "key": "GM0772|Schultinghstraat",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Schultinghstraat",
+   "buurt": "Lievendaal",
+   "claim": {
+    "category": "person",
+    "subcategory": "legal_scholar",
+    "label": null
+   },
+   "description": null
+  },
+  {
+   "id": "E38",
+   "stratum": "external",
+   "key": "GM0772|Willem Schorerstraat",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Willem Schorerstraat",
+   "buurt": "Lievendaal",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": "Willem Schorer"
+   },
+   "description": "15 Dec 1652 Middelburg - 15 Dec 1702 Middelburg"
+  },
+  {
+   "id": "E39",
+   "stratum": "external",
+   "key": "GM0772|Antony van Leeuwenhoeklaan",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Antony van Leeuwenhoeklaan",
+   "buurt": "Limbeek-Noord",
+   "claim": {
+    "category": "person",
+    "subcategory": "scientist",
+    "label": "Antonie van Leeuwenhoek"
+   },
+   "description": "Dutch scientist known as \"the Father of Microbiology\", and one of the first microscopists (1632–1723)"
+  },
+  {
+   "id": "E40",
+   "stratum": "general",
+   "key": "GM0772|Arieslaan",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Arieslaan",
+   "buurt": "Luytelaer",
+   "claim": {
+    "category": "thing",
+    "subcategory": "astronomy",
+    "label": "Aries"
+   },
+   "description": "The Ram constellation"
+  },
+  {
+   "id": "E41",
+   "stratum": "external",
+   "key": "GM0772|Palamedesweg",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Palamedesweg",
+   "buurt": "Oude Gracht-Oost",
+   "claim": {
+    "category": "person",
+    "subcategory": "artist_visual",
+    "label": "Anthonie Palamedesz."
+   },
+   "description": "Dutch painter (1602-1673)"
+  },
+  {
+   "id": "E42",
+   "stratum": "general",
+   "key": "GM0772|Calchaslaan",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Calchaslaan",
+   "buurt": "Oude Gracht-West",
+   "claim": {
+    "category": "person",
+    "subcategory": "mythological_figure",
+    "label": "Calchas"
+   },
+   "description": "Prophet/seer of the Greeks in the Trojan War"
+  },
+  {
+   "id": "E43",
+   "stratum": "kind_name",
+   "key": "GM0772|Oude Bossche Baan",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Oude Bossche Baan",
+   "buurt": "Prinsejagt",
+   "claim": {
+    "category": "place",
+    "subcategory": "local_landmark",
+    "label": null
+   },
+   "description": "Old road toward 's-Hertogenbosch, not a person"
+  },
+  {
+   "id": "E44",
+   "stratum": "external",
+   "key": "GM0772|Sint Rochusstraat",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Sint Rochusstraat",
+   "buurt": "Rochusbuurt",
+   "claim": {
+    "category": "person",
+    "subcategory": "other",
+    "label": "Saint Roch"
+   },
+   "description": "Christian saint (c.1348 - c.1376)"
+  },
+  {
+   "id": "E45",
+   "stratum": "general",
+   "key": "GM0772|Hobostraat",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Hobostraat",
+   "buurt": "Tongelresche Akkers",
+   "claim": {
+    "category": "thing",
+    "subcategory": "instrument",
+    "label": "Oboe"
+   },
+   "description": "Woodwind instrument"
+  },
+  {
+   "id": "E46",
+   "stratum": "general",
+   "key": "GM0772|Paukenstraat",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Paukenstraat",
+   "buurt": "Tongelresche Akkers",
+   "claim": {
+    "category": "thing",
+    "subcategory": "instrument",
+    "label": "Timpani"
+   },
+   "description": "Percussion instrument"
+  },
+  {
+   "id": "E47",
+   "stratum": "external",
+   "key": "GM0772|Abrikozenstraat",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Abrikozenstraat",
+   "buurt": "Vaartbroek",
+   "claim": {
+    "category": "thing",
+    "subcategory": "flora",
+    "label": "Prunus armeniaca"
+   },
+   "description": "species of plant; the apricot"
+  },
+  {
+   "id": "E48",
+   "stratum": "general",
+   "key": "GM0772|Sperwerlaan",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Sperwerlaan",
+   "buurt": "Villapark",
+   "claim": {
+    "category": "thing",
+    "subcategory": "fauna",
+    "label": "Eurasian sparrowhawk"
+   },
+   "description": "Accipiter nisus"
+  },
+  {
+   "id": "E49",
+   "stratum": "external",
+   "key": "GM0772|Edisonplein",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Edisonplein",
+   "buurt": "Woensel-West",
+   "claim": {
+    "category": "person",
+    "subcategory": "scientist",
+    "label": "Thomas Edison"
+   },
+   "description": "American inventor and businessman (1847–1931)"
+  },
+  {
+   "id": "E50",
+   "stratum": "general",
+   "key": "GM0772|Zuiderzeelaan",
+   "gemeente": "Eindhoven",
+   "gemeente_code": "GM0772",
+   "street": "Zuiderzeelaan",
+   "buurt": "Woenselse Heide",
+   "claim": {
+    "category": "place",
+    "subcategory": "dutch_region",
+    "label": "Zuiderzee"
+   },
+   "description": "Former inland sea, now the IJsselmeer"
+  }
+ ]
+}
