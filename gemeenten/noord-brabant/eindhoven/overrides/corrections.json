@@ -123,6 +123,18 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Generaal Pelpad",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Johan Pel",
+   "entity_description": "Dutch major general in the East Indies army (1823–1876)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://nl.wikipedia.org/wiki/Johannes_Ludovicius_Jakobus_Hubertus_Pel",
+   "notes": "Reviewed correction: the maintainer's local knowledge, unverified (accuracy audit, 2026-11-29). The linked page describes the person and does not mention the street"
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Glaslaan",
    "category": "thing",
    "subcategory": "technology_term",
@@ -216,6 +228,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: review sheet: a directional road toward Tilburg (<Place>seweg)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Winston Churchilllaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Winston Churchill",
+   "entity_description": "British statesman, soldier and writer (1874–1965)",
+   "confidence": 0.9,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q8016",
+   "notes": "Reviewed correction: Churchill is honoured as the wartime prime minister, not as a painter or soldier (the occupation priority picked those); OSM supplies the namesake"
   }
  ]
 }
