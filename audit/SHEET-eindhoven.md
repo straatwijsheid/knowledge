@@ -22,7 +22,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E01 | Scherpenering |  | **Scherpenering**: hamlet (OpenStreetMap place=hamlet); the street is named after this local place · a place (local landscape feature) |  |  |
+| E01 | Scherpenering |  | **Scherpenering**: hamlet (OpenStreetMap place=hamlet); the street is named after this local place · a place (local landscape feature) | ? |  |
 
 ## Eindhoven: Achtse Barrier-Hoeven
 
@@ -30,7 +30,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E02 | Béziershof | Achtse Barrier-Hoeven | **Béziers** · a place (foreign town wwii) |  |  |
+| E02 | Béziershof | Achtse Barrier-Hoeven | **Béziers** · a place (foreign town wwii) | ? |  |
 
 ## Eindhoven: Achtse Barrier-Spaaihoef
 
@@ -38,8 +38,8 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E03 | Bergeraclaan | Achtse Barrier-Spaaihoef | a place (foreign town); no namesake named |  |  |
-| E04 | Vauclusepad | Achtse Barrier-Spaaihoef | **Vaucluse**: mountain in France · a place (mountain) |  |  |
+| E03 | Bergeraclaan | Achtse Barrier-Spaaihoef | a place (foreign town); no namesake named | ? |  |
+| E04 | Vauclusepad | Achtse Barrier-Spaaihoef | **Vaucluse**: mountain in France · a place (mountain) | ? |  |
 
 ## Eindhoven: Barrier
 
@@ -47,7 +47,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E05 | Alard du Hamelstraat | Barrier | **Alaert du Hamel**: N. Netherlands architect, sculptor, printmaker and draughtsman (1449–1509) · a person (artist visual) |  |  |
+| E05 | Alard du Hamelstraat | Barrier | **Alaert du Hamel**: N. Netherlands architect, sculptor, printmaker and draughtsman (1449–1509) · a person (artist visual) | Y |  |
 
 ## Eindhoven: BeA2
 
@@ -55,7 +55,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E06 | Dirk Noordhoflaan | BeA2 | a person; no namesake named |  |  |
+| E06 | Dirk Noordhoflaan | BeA2 | a person; no namesake named | P | Named after former CEO of Philips, Dirk Noordhof - https://indebuurt.nl/eindhoven/nieuws/verkeer/automobilisten-opgelet-eindhoven-heeft-er-een-nieuwe-weg-bij-en-hier-vind-je-m~158043/ |
 
 ## Eindhoven: Bennekel-Oost
 
@@ -63,7 +63,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E07 | de Presstraat | Bennekel-Oost | **Josquin des Prez**: Franco-Flemish Renaissance composer (c.1450–1521), among the most celebrated of his era · a person (musician composer) |  |  |
+| E07 | de Presstraat | Bennekel-Oost | **Josquin des Prez**: Franco-Flemish Renaissance composer (c.1450–1521), among the most celebrated of his era · a person (musician composer) | Y |  |
 
 ## Eindhoven: Bennekel-West, Gagelbosch
 
@@ -71,8 +71,8 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E08 | Averkampstraat | Bennekel-West, Gagelbosch | **Anton Averkamp**: composer from the Netherlands (1861-1934) · a person (artist visual) |  |  |
-| E09 | Cornelis Schuytstraat | Bennekel-West, Gagelbosch | **Cornelis Schuyt**: Dutch organist and composer · a person (musician composer) |  |  |
+| E08 | Averkampstraat | Bennekel-West, Gagelbosch | **Anton Averkamp**: composer from the Netherlands (1861-1934) · a person (artist visual) | Y |  |
+| E09 | Cornelis Schuytstraat | Bennekel-West, Gagelbosch | **Cornelis Schuyt**: Dutch organist and composer · a person (musician composer) | Y |  |
 
 ## Eindhoven: Bergen
 
@@ -80,8 +80,8 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E10 | 16 | Bergen | a thing or concept; no namesake named |  |  |
-| E11 | 9 | Bergen | a thing or concept; no namesake named |  |  |
+| E10 | 16 | Bergen | a thing or concept; no namesake named | N | This is just a numbered path. |
+| E11 | 9 | Bergen | a thing or concept; no namesake named | N | This is just a numbered path. |
 
 ## Eindhoven: Blixembosch-Oost
 
@@ -89,7 +89,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E12 | Duke Ellingtonlaan | Blixembosch-Oost | **Duke Ellington**: American jazz pianist and composer (1899–1974) · a person (musician composer) |  |  |
+| E12 | Duke Ellingtonlaan | Blixembosch-Oost | **Duke Ellington**: American jazz pianist and composer (1899–1974) · a person (musician composer) | Y |  |
 
 ## Eindhoven: Driehoeksbos
 
@@ -97,8 +97,8 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E13 | Julierpas | Driehoeksbos | **Julier Pass**: Alpine pass in Switzerland · a place (alpine geography) |  |  |
-| E14 | Simplonpas | Driehoeksbos | **Simplon Pass**: Alpine pass between Switzerland and Italy · a place (alpine geography) |  |  |
+| E13 | Julierpas | Driehoeksbos | **Julier Pass**: Alpine pass in Switzerland · a place (alpine geography) | Y |  |
+| E14 | Simplonpas | Driehoeksbos | **Simplon Pass**: Alpine pass between Switzerland and Italy · a place (alpine geography) | Y |  |
 
 ## Eindhoven: Elzent-Noord
 
@@ -106,7 +106,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E15 | Ruusbroeclaan | Elzent-Noord | **Jan van Ruusbroec**: Flemish mystic writer (1293–1381) · a person (writer poet) |  |  |
+| E15 | Ruusbroeclaan | Elzent-Noord | **Jan van Ruusbroec**: Flemish mystic writer (1293–1381) · a person (writer poet) | Y |  |
 
 ## Eindhoven: Genderbeemd
 
@@ -114,7 +114,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E16 | Wickenburg | Genderbeemd | a place (castle estate); no namesake named |  |  |
+| E16 | Wickenburg | Genderbeemd | a place (castle estate); no namesake named | ? |  |
 
 ## Eindhoven: Genderdal
 
@@ -122,7 +122,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E17 | Vivaldistraat | Genderdal | **Antonio Vivaldi**: Italian composer and violinist (1678–1741) · a person (musician composer) |  |  |
+| E17 | Vivaldistraat | Genderdal | **Antonio Vivaldi**: Italian composer and violinist (1678–1741) · a person (musician composer) | Y |  |
 
 ## Eindhoven: Generalenbuurt
 
@@ -130,8 +130,8 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E18 | Generaal Pelpad | Generalenbuurt | a person (military); no namesake named |  |  |
-| E19 | Generaal van Haersoltelaan | Generalenbuurt | a person (military); no namesake named |  |  |
+| E18 | Generaal Pelpad | Generalenbuurt | a person (military); no namesake named | P | Named after Johannes Ludovicius Jakobus Hubertus Pel (https://nl.wikipedia.org/wiki/Johannes_Ludovicius_Jakobus_Hubertus_Pel) |
+| E19 | Generaal van Haersoltelaan | Generalenbuurt | a person (military); no namesake named | ? |  |
 
 ## Eindhoven: Genneperzijde
 
@@ -139,7 +139,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E20 | Herman Gorterlaan | Genneperzijde | **Herman Gorter**: Dutch poet and communist (1864–1927) · a person (writer poet) |  |  |
+| E20 | Herman Gorterlaan | Genneperzijde | **Herman Gorter**: Dutch poet and communist (1864–1927) · a person (writer poet) | Y |  |
 
 ## Eindhoven: Gildebuurt
 
@@ -147,7 +147,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E21 | Verwerstraat | Gildebuurt | **Verwer (dyer)**: Medieval guild trade: textile dyeing · a thing or concept (occupation guild) |  |  |
+| E21 | Verwerstraat | Gildebuurt | **Verwer (dyer)**: Medieval guild trade: textile dyeing · a thing or concept (occupation guild) | ? |  |
 
 ## Eindhoven: Hanevoet
 
@@ -155,7 +155,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E22 | Jongemastate | Hanevoet | **Jongemastate**: Frisian noble house ('state') in Raerd, Friesland · a place (castle estate) |  |  |
+| E22 | Jongemastate | Hanevoet | **Jongemastate**: Frisian noble house ('state') in Raerd, Friesland · a place (castle estate) | ? |  |
 
 ## Eindhoven: Hemelrijken
 
@@ -163,8 +163,8 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E23 | Woenselse Markt | Hemelrijken | a place (local landmark); no namesake named |  |  |
-| E24 | van Speijkstraat | Hemelrijken | **Jan van Speyk**: Dutch naval lieutenant (1802-1831) · a person (military naval or politician) |  |  |
+| E23 | Woenselse Markt | Hemelrijken | a place (local landmark); no namesake named | Y | The name of the local market |
+| E24 | van Speijkstraat | Hemelrijken | **Jan van Speyk**: Dutch naval lieutenant (1802-1831) · a person (military naval or politician) | Y |  |
 
 ## Eindhoven: Irisbuurt
 
@@ -172,9 +172,9 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E25 | Havensingel | Irisbuurt | a place (local landmark); no namesake named |  |  |
-| E26 | Muntplein | Irisbuurt | a person (artist visual); no namesake named |  |  |
-| E27 | Stuiverstraat | Irisbuurt | **Stuiver**: Historic Dutch coin · a thing or concept (currency) |  |  |
+| E25 | Havensingel | Irisbuurt | a place (local landmark); no namesake named | ? |  |
+| E26 | Muntplein | Irisbuurt | a person (artist visual); no namesake named | ? |  |
+| E27 | Stuiverstraat | Irisbuurt | **Stuiver**: Historic Dutch coin · a thing or concept (currency) | Y |  |
 
 ## Eindhoven: Jagershoef
 
@@ -182,7 +182,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E28 | Heliasweg | Jagershoef | **Helias**: Danish priest · a person |  |  |
+| E28 | Heliasweg | Jagershoef | **Helias**: Danish priest · a person | ? |  |
 
 ## Eindhoven: Kerkdorp Acht
 
@@ -190,8 +190,8 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E29 | IJsselstraat | Kerkdorp Acht | **IJssel**: branch of the Rhine in the Netherlands · a place (river) |  |  |
-| E30 | Jan Glaserlaan | Kerkdorp Acht | **Jan Glaser**: Holocaust victim (born 1910) · a person |  |  |
+| E29 | IJsselstraat | Kerkdorp Acht | **IJssel**: branch of the Rhine in the Netherlands · a place (river) | Y |  |
+| E30 | Jan Glaserlaan | Kerkdorp Acht | **Jan Glaser**: Holocaust victim (born 1910) · a person | Y |  |
 
 ## Eindhoven: Kerstroosplein
 
@@ -199,7 +199,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E31 | Papaverstraat | Kerstroosplein | **Poppy**: Papaver · a thing or concept (flora flower) |  |  |
+| E31 | Papaverstraat | Kerstroosplein | **Poppy**: Papaver · a thing or concept (flora flower) | Y |  |
 
 ## Eindhoven: Koudenhoven
 
@@ -207,7 +207,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E32 | Piersonhof | Koudenhoven | **Nicolaas Pierson**: Dutch politician (1839-1909) · a person (politician statesman) |  |  |
+| E32 | Piersonhof | Koudenhoven | **Nicolaas Pierson**: Dutch politician (1839-1909) · a person (politician statesman) | ? |  |
 
 ## Eindhoven: Kronehoef
 
@@ -215,8 +215,8 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E33 | De Steenmarter | Kronehoef | **beech marten**: species of marten · a thing or concept (fauna) |  |  |
-| E34 | Hermelijnstraat | Kronehoef | **Mustela erminea**: species of mustelid (Mustelidae) · a thing or concept (fauna) |  |  |
+| E33 | De Steenmarter | Kronehoef | **beech marten**: species of marten · a thing or concept (fauna) | Y |  |
+| E34 | Hermelijnstraat | Kronehoef | **Mustela erminea**: species of mustelid (Mustelidae) · a thing or concept (fauna) | Y |  |
 
 ## Eindhoven: Lakerlopen
 
@@ -224,7 +224,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E35 | Rubensstraat | Lakerlopen | **Peter Paul Rubens**: Flemish Baroque painter (1577–1640) · a person (artist visual) |  |  |
+| E35 | Rubensstraat | Lakerlopen | **Peter Paul Rubens**: Flemish Baroque painter (1577–1640) · a person (artist visual) | ? |  |
 
 ## Eindhoven: Lievendaal
 
@@ -232,9 +232,9 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E36 | Rodenburgweg | Lievendaal | a person (legal scholar); no namesake named |  |  |
-| E37 | Schultinghstraat | Lievendaal | a person (legal scholar); no namesake named |  |  |
-| E38 | Willem Schorerstraat | Lievendaal | **Willem Schorer**: 15 Dec 1652 Middelburg - 15 Dec 1702 Middelburg · a person |  |  |
+| E36 | Rodenburgweg | Lievendaal | a person (legal scholar); no namesake named | ? |  |
+| E37 | Schultinghstraat | Lievendaal | a person (legal scholar); no namesake named | ? |  |
+| E38 | Willem Schorerstraat | Lievendaal | **Willem Schorer**: 15 Dec 1652 Middelburg - 15 Dec 1702 Middelburg · a person | ? |  |
 
 ## Eindhoven: Limbeek-Noord
 
@@ -242,7 +242,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E39 | Antony van Leeuwenhoeklaan | Limbeek-Noord | **Antonie van Leeuwenhoek**: Dutch scientist known as "the Father of Microbiology", and one of the first microscopists (1632–1723) · a person (scientist) |  |  |
+| E39 | Antony van Leeuwenhoeklaan | Limbeek-Noord | **Antonie van Leeuwenhoek**: Dutch scientist known as "the Father of Microbiology", and one of the first microscopists (1632–1723) · a person (scientist) | Y |  |
 
 ## Eindhoven: Luytelaer
 
@@ -250,7 +250,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E40 | Arieslaan | Luytelaer | **Aries**: The Ram constellation · a thing or concept (astronomy) |  |  |
+| E40 | Arieslaan | Luytelaer | **Aries**: The Ram constellation · a thing or concept (astronomy) | Y |  |
 
 ## Eindhoven: Oude Gracht-Oost
 
@@ -258,7 +258,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E41 | Palamedesweg | Oude Gracht-Oost | **Anthonie Palamedesz.**: Dutch painter (1602-1673) · a person (artist visual) |  |  |
+| E41 | Palamedesweg | Oude Gracht-Oost | **Anthonie Palamedesz.**: Dutch painter (1602-1673) · a person (artist visual) | Y |  |
 
 ## Eindhoven: Oude Gracht-West
 
@@ -266,7 +266,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E42 | Calchaslaan | Oude Gracht-West | **Calchas**: Prophet/seer of the Greeks in the Trojan War · a person (mythological figure) |  |  |
+| E42 | Calchaslaan | Oude Gracht-West | **Calchas**: Prophet/seer of the Greeks in the Trojan War · a person (mythological figure) | Y |  |
 
 ## Eindhoven: Prinsejagt
 
@@ -274,7 +274,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E43 | Oude Bossche Baan | Prinsejagt | a place (local landmark); no namesake named |  |  |
+| E43 | Oude Bossche Baan | Prinsejagt | a place (local landmark); no namesake named | ? |  |
 
 ## Eindhoven: Rochusbuurt
 
@@ -282,7 +282,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E44 | Sint Rochusstraat | Rochusbuurt | **Saint Roch**: Christian saint (c.1348 - c.1376) · a person |  |  |
+| E44 | Sint Rochusstraat | Rochusbuurt | **Saint Roch**: Christian saint (c.1348 - c.1376) · a person | Y |  |
 
 ## Eindhoven: Tongelresche Akkers
 
@@ -290,8 +290,8 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E45 | Hobostraat | Tongelresche Akkers | **Oboe**: Woodwind instrument · a thing or concept (instrument) |  |  |
-| E46 | Paukenstraat | Tongelresche Akkers | **Timpani**: Percussion instrument · a thing or concept (instrument) |  |  |
+| E45 | Hobostraat | Tongelresche Akkers | **Oboe**: Woodwind instrument · a thing or concept (instrument) | Y |  |
+| E46 | Paukenstraat | Tongelresche Akkers | **Timpani**: Percussion instrument · a thing or concept (instrument) | Y |  |
 
 ## Eindhoven: Vaartbroek
 
@@ -299,7 +299,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E47 | Abrikozenstraat | Vaartbroek | **Prunus armeniaca**: species of plant; the apricot · a thing or concept (flora) |  |  |
+| E47 | Abrikozenstraat | Vaartbroek | **Prunus armeniaca**: species of plant; the apricot · a thing or concept (flora) | Y |  |
 
 ## Eindhoven: Villapark
 
@@ -307,7 +307,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E48 | Sperwerlaan | Villapark | **Eurasian sparrowhawk**: Accipiter nisus · a thing or concept (fauna) |  |  |
+| E48 | Sperwerlaan | Villapark | **Eurasian sparrowhawk**: Accipiter nisus · a thing or concept (fauna) | Y |  |
 
 ## Eindhoven: Woensel-West
 
@@ -315,7 +315,7 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E49 | Edisonplein | Woensel-West | **Thomas Edison**: American inventor and businessman (1847–1931) · a person (scientist) |  |  |
+| E49 | Edisonplein | Woensel-West | **Thomas Edison**: American inventor and businessman (1847–1931) · a person (scientist) | Y |  |
 
 ## Eindhoven: Woenselse Heide
 
@@ -323,4 +323,4 @@ empty. A short sitting at a time is fine. Do not use the `|` character in a note
 
 | # | Street | Buurt | The map says | Verdict | Notes |
 |---|---|---|---|---|---|
-| E50 | Zuiderzeelaan | Woenselse Heide | **Zuiderzee**: Former inland sea, now the IJsselmeer · a place (dutch region) |  |  |
+| E50 | Zuiderzeelaan | Woenselse Heide | **Zuiderzee**: Former inland sea, now the IJsselmeer · a place (dutch region) | Y |  |
