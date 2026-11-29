@@ -12,6 +12,7 @@ grouped by buurt. Add what you know in the *Your answer* column and open a pull 
 sign, an OpenStreetMap or Wikidata link); a plausible guess is welcome too, marked as such. The sheets are Dutch first with English beside it.
 
 Step by step, what counts as a source and what happens to your answer: **[REVIEWING.md](REVIEWING.md)** (Nederlands / English).
+Maintainers: submissions from the website form are handled as described in [TRIAGE.md](TRIAGE.md).
 
 ## Contributing
 
