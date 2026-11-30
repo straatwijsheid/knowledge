@@ -111,6 +111,18 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Beemdstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Beemd",
+   "entity_description": "Dutch field-name word for grassland in a stream valley, used in Brabant, Limburg and Belgium",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": "https://nl.wikipedia.org/wiki/Beemd",
+   "notes": "Reviewed correction: from form submission, #33, credited to Marius Strom: a beemd is grassland, and the street runs along the northern side of the Genderbeemd neighbourhood (our map data agrees for much of its length). The linked page supports what the word means; it does not say why this street got the name."
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Borneolaan",
    "category": "place",
    "subcategory": "dutch_east_indies",
