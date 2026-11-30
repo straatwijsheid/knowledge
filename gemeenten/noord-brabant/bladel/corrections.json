@@ -9,6 +9,17 @@
    "entity_description": null,
    "confidence": 0.4,
    "reason": "The Wikidata match on a person named Valens does not fit. A person may be meant; which one is not established"
+  },
+  {
+   "gemeente": "Bladel",
+   "street": "Beemdstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Beemd",
+   "entity_description": "Dutch field-name word for grassland in a stream valley, used in Brabant, Limburg and Belgium",
+   "confidence": 0.7,
+   "source_url": "https://nl.wikipedia.org/wiki/Beemd",
+   "reason": "same plain name as Eindhoven's Beemdstraat (form submission, #33). The linked page supports what the word means; no source states that this street is named for it; that rests on reading the name. The street adjoins a local field name; the area is now built up. Water and land use as mapped in OpenStreetMap today."
   }
  ]
 }

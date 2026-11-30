@@ -15,6 +15,18 @@
   },
   {
    "gemeente": "Zundert",
+   "street": "Beemdstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Beemd",
+   "entity_description": "Dutch field-name word for grassland in a stream valley, used in Brabant, Limburg and Belgium",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": "https://nl.wikipedia.org/wiki/Beemd",
+   "notes": "Reviewed correction: same plain name as Eindhoven's Beemdstraat (form submission, #33). The linked page supports what the word means; no source states that this street is named for it; that rests on reading the name. The Aa of Weerijs is about 151 m away, there is some grassland nearby, and the street adjoins Stokbeemd. Water and land use as mapped in OpenStreetMap today."
+  },
+  {
+   "gemeente": "Zundert",
    "street": "Den Hof",
    "category": "place",
    "subcategory": "local_landscape_feature",

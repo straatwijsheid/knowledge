@@ -49,6 +49,17 @@
    "entity_description": "Peat, cut from the bog for fuel",
    "confidence": 0.75,
    "reason": "general knowledge, not checked against a naming record; the Dutch word; rural peat roads. The Wikidata match on a person named Turf does not fit."
+  },
+  {
+   "gemeente": "Zundert",
+   "street": "Beemdstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Beemd",
+   "entity_description": "Dutch field-name word for grassland in a stream valley, used in Brabant, Limburg and Belgium",
+   "confidence": 0.75,
+   "source_url": "https://nl.wikipedia.org/wiki/Beemd",
+   "reason": "same plain name as Eindhoven's Beemdstraat (form submission, #33). The linked page supports what the word means; no source states that this street is named for it; that rests on reading the name. The Aa of Weerijs is about 151 m away, there is some grassland nearby, and the street adjoins Stokbeemd. Water and land use as mapped in OpenStreetMap today."
   }
  ]
 }
