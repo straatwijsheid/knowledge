@@ -1,0 +1,17 @@
+{
+ "layer": "corrections",
+ "overrides": [
+  {
+   "gemeente": "Goirle",
+   "street": "Sint Jacobsbaan",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint James",
+   "entity_description": "Apostle and saint",
+   "confidence": 0.65,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; a Sint street named after the saint; the earlier match was a moth named after him"
+  }
+ ]
+}

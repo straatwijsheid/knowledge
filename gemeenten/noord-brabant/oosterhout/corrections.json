@@ -9,6 +9,56 @@
    "entity_description": "Historic region in North Brabant, now the gemeente Altena",
    "confidence": 0.4,
    "reason": "Wikidata matched a German town; the street names the Dutch Altena"
+  },
+  {
+   "gemeente": "Oosterhout",
+   "street": "Prinses Amaliastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Princess Catharina-Amalia",
+   "entity_description": "Princess of Orange (born 2003)",
+   "confidence": 0.75,
+   "reason": "general knowledge, not checked against a naming record; streets named after Maxima and her daughters adjoin or share the neighbourhood"
+  },
+  {
+   "gemeente": "Oosterhout",
+   "street": "Koningin Máximalaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Queen Máxima",
+   "entity_description": "Queen of the Netherlands (born 1971)",
+   "confidence": 0.85,
+   "reason": "general knowledge, not checked against a naming record; the title and name leave no other likely person"
+  },
+  {
+   "gemeente": "Oosterhout",
+   "street": "Generaal Maczekstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Stanisław Maczek",
+   "entity_description": "Polish general whose armoured division liberated Breda in 1944 (1892-1994)",
+   "confidence": 0.85,
+   "reason": "general knowledge, not checked against a naming record; the title and name leave no other likely person"
+  },
+  {
+   "gemeente": "Oosterhout",
+   "street": "Doctor Vlimmenstraat",
+   "category": "person",
+   "subcategory": "literary_mythical_figure",
+   "entity_label": "Doctor Vlimmen",
+   "entity_description": "Veterinarian in Anton Roothaert's novel (1936)",
+   "confidence": 0.8,
+   "reason": "general knowledge, not checked against a naming record; adjoins streets named after other characters from Dutch novels"
+  },
+  {
+   "gemeente": "Oosterhout",
+   "street": "Monseigneur Frenckenstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "the title says a Catholic cleric; who Frencken was is not established here"
   }
  ]
 }

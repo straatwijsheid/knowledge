@@ -49,6 +49,46 @@
    "entity_description": null,
    "confidence": 0.3,
    "reason": "Wikidata matched an obscure place abroad; in context this is a local field, farm or road name"
+  },
+  {
+   "gemeente": "Breda",
+   "street": "Generaal Maczekstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Stanisław Maczek",
+   "entity_description": "Polish general whose armoured division liberated Breda in 1944 (1892-1994)",
+   "confidence": 0.85,
+   "reason": "general knowledge, not checked against a naming record; the title and name leave no other likely person"
+  },
+  {
+   "gemeente": "Breda",
+   "street": "Graaf Hendrik III laan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Henry III of Nassau-Breda",
+   "entity_description": "Count of Nassau and lord of Breda (1483-1538)",
+   "confidence": 0.8,
+   "reason": "general knowledge, not checked against a naming record; the count of that name and number who was lord of Breda"
+  },
+  {
+   "gemeente": "Breda",
+   "street": "Graaf Hendrik III plein",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Henry III of Nassau-Breda",
+   "entity_description": "Count of Nassau and lord of Breda (1483-1538)",
+   "confidence": 0.8,
+   "reason": "general knowledge, not checked against a naming record; the count of that name and number who was lord of Breda"
+  },
+  {
+   "gemeente": "Breda",
+   "street": "Monseigneur Frenckenstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "the title says a Catholic cleric; who Frencken was is not established here"
   }
  ]
 }

@@ -1,0 +1,29 @@
+{
+ "layer": "corrections",
+ "overrides": [
+  {
+   "gemeente": "Steenbergen",
+   "street": "Prins Florisstraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Prince Floris",
+   "entity_description": "Dutch prince (born 1975)",
+   "confidence": 0.65,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins streets named after Willem-Alexander, Marijke and Pieter Christiaan"
+  },
+  {
+   "gemeente": "Steenbergen",
+   "street": "Prinses Marijkestraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Princess Christina (Marijke)",
+   "entity_description": "Dutch princess (1947-2019), known as Marijke until 1963",
+   "confidence": 0.85,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; Marijke was the name Princess Christina went by as a child"
+  }
+ ]
+}

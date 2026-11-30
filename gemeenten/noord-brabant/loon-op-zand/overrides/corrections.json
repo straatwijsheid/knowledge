@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Loon op Zand",
+   "street": "Burgemeester van Erplaan",
+   "category": "person",
+   "subcategory": "mayor_local",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the title says a mayor; which one is not established"
+  },
+  {
+   "gemeente": "Loon op Zand",
    "street": "Huygenstraat",
    "category": "person",
    "subcategory": "writer_poet",
@@ -12,6 +24,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: inferred from the adjoining streets (Vondelstraat, van Eedenstraat) in the Schrijversbuurt; the maintainer agreed this is more likely than Christiaan Huygens (2026-11-30). No naming record"
+  },
+  {
+   "gemeente": "Loon op Zand",
+   "street": "President Kennedyplein",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "John F. Kennedy",
+   "entity_description": "President of the United States (1917-1963)",
+   "confidence": 0.85,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the title and name leave no other likely person"
+  },
+  {
+   "gemeente": "Loon op Zand",
+   "street": "Prinses Marijkestraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Princess Christina (Marijke)",
+   "entity_description": "Dutch princess (1947-2019), known as Marijke until 1963",
+   "confidence": 0.85,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; Marijke was the name Princess Christina went by as a child"
   }
  ]
 }
