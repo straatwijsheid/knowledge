@@ -379,7 +379,6 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Torenstraat | Centrum | place: local landmark | Canal, harbour and castle terms, plus a few local notables | |
 | Varennadreef | Kern Dierdonk | place: castle estate | Dutch country estates, plus wildflowers and water plants | |
 | Veestraat | Centrum | place: local landmark | Canal, harbour and castle terms, plus a few local notables | |
-| Vleeschhouwerijsteeg | Centrum | place: local landmark | Canal, harbour and castle terms, plus a few local notables | |
 | Volderhof | Rijpelberg-West | place: dutch region | Dutch regions, castles/estates, and tree names (-rode) | |
 | Voorste Straakven | Rijpelberg-West | place: dutch region | Dutch regions, castles/estates, and tree names (-rode) | |
 | Vossenbergdreef | Kern Dierdonk | place: castle estate | Dutch country estates, plus wildflowers and water plants | |

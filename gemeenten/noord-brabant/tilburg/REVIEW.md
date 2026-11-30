@@ -831,14 +831,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Professor Verbernelaan | other | 3 |  | |
 | Professor de Moorplein | other | 3 |  | |
 
-### Wandelbos Noord-West (Tilburg)
-*2 straten (streets). Buurtthema (Buurt theme):* local people, herbs and spices and saints and clergy
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Burgemeester Baron van Voorst tot Voorstweg | other | 3 |  | |
-| Karel Boddenweg | other | 3 |  | |
-
 ### Westend (Tilburg)
 *2 straten (streets). Buurtthema (Buurt theme):* Mostly writers and poets
 
@@ -1078,6 +1070,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Professor van Buchemlaan | other | 3 |  | |
+
+### Wandelbos Noord-West (Tilburg)
+*1 straat (streets). Buurtthema (Buurt theme):* local people, herbs and spices and saints and clergy
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Karel Boddenweg | other | 3 |  | |
 
 ### Wijkevoort (Tilburg)
 *1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
