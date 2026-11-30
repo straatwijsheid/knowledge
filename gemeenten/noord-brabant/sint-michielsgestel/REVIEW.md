@@ -117,3 +117,10 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Pastoor Verlindenstraat | religious | 3 |  | |
 
+### Verspreide huizen ten noorden van Berlicum (Sint-Michielsgestel)
+*1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Paulinapad | unspecified individual | 3 |  | |
+

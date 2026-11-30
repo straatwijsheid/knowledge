@@ -47,7 +47,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | van der Duynstraat | unspecified individual | 3 |  | |
 
 ### Geertruidenberg-West (Geertruidenberg)
-*10 straten (streets). Buurtthema (Buurt theme):* local people, unspecified_individual and local field, farm and road names
+*11 straten (streets). Buurtthema (Buurt theme):* local people, unspecified_individual and local field, farm and road names
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -60,6 +60,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Vollevensstraat | monarch statesman | 4 |  | |
 | de Lannoystraat | other | 3 |  | |
 | van Beverenlaan | monarch statesman | 4 |  | |
+| van Galenstraat | unspecified individual | 3 |  | |
 | van der Waalstraat | unspecified individual | 3 |  | |
 
 ### Raamsdonksveer (Geertruidenberg)

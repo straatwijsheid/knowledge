@@ -484,9 +484,9 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Doctor Leijdsstraat | other | 3 |  | |
-| Generaal Bothastraat | other | 3 |  | |
+| Generaal Bothastraat | boer war figure | 3 |  | |
 | Peter Panhuijzenplein | other | 3 |  | |
-| President Steijnstraat | other | 3 |  | |
+| President Steijnstraat | boer war figure | 3 |  | |
 
 ### Fatima West (Tilburg)
 *4 straten (streets). Buurtthema (Buurt theme):* archaeology_term, unspecified_individual and local people
@@ -563,9 +563,9 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Generaal Hertzogstraat | other | 3 |  | |
+| Generaal Hertzogstraat | boer war figure | 3 |  | |
 | Generaal Kockstraat | other | 3 |  | |
-| Generaal Smutslaan | other | 3 |  | |
+| Generaal Smutslaan | boer war figure | 3 |  | |
 
 ### Bokhamer (Tilburg)
 *3 straten (streets). Buurtthema (Buurt theme):* Mostly local people
