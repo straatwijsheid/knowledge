@@ -48,12 +48,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van Wesemaelstraat | other | 3 |  | |
 
 ### Dinteloord (Steenbergen)
-*8 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, technology and tools and local people
+*9 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, technology and tools and local people
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Burgemeester Meester H. Popstraat | unspecified individual | 3 |  | |
 | Johan Frisolaan | other | 3 |  | |
+| Princehof | unspecified individual | 3 |  | |
 | Prins Pieter Christiaanstraat | unspecified individual | 3 |  | |
 | Van Heemskerckstraat | other | 3 |  | |
 | Van Hogendorpstraat | other | 3 |  | |
@@ -160,4 +161,11 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Dam Bustersstraat | other | 3 |  | |
+
+### Westelijke polders (Steenbergen)
+*1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Princeweg | unspecified individual | 3 |  | |
 

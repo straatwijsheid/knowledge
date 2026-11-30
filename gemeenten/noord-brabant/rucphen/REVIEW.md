@@ -68,10 +68,11 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pastoor van Waesstraat | other | 3 |  | |
 
 ### Sprundel (Rucphen)
-*2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
+*3 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
+| Aleidisstraat | unspecified individual | 3 |  | |
 | Anna Salomestraat | other | 3 |  | |
 | Graaf Ansfriedstraat | unspecified individual | 3 |  | |
 

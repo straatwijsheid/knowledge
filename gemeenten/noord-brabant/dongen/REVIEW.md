@@ -55,6 +55,15 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Miet Cornelissenstraat | other | 3 |  | |
 | Theo Swartjesstraat | other | 3 |  | |
 
+### West 1 (Dongen)
+*3 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, rivers and mythological figures
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Constancestraat | other | 3 |  | |
+| Glorieux | other | 3 |  | |
+| Reparatusstraat | unspecified individual | 3 |  | |
+
 ### 's Gravenmoer (Dongen)
 *2 straten (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
 
@@ -62,14 +71,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Dokter Koekkoeklaan | other | 3 |  | |
 | Wilhelminalaan | monarch statesman | 3 |  | |
-
-### West 1 (Dongen)
-*2 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, rivers and mythological figures
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Constancestraat | other | 3 |  | |
-| Glorieux | other | 3 |  | |
 
 ### Buitengebied Oost (Dongen)
 *1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and birds

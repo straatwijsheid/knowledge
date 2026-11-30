@@ -381,6 +381,15 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Picushof | artist visual | 4 |  | |
 | Terwestenstraat | artist visual | 4 |  | |
 
+### Oude Gracht-Oost (Eindhoven)
+*3 straten (streets). Buurtthema (Buurt theme):* Greco-Roman mythology
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Agrippastraat | unspecified individual | 3 |  | |
+| Dardanuspad | mythological figure | 4 |  | |
+| Lucretiastraat | mythological figure | 4 |  | |
+
 ### Schrijversbuurt (Eindhoven)
 *3 straten (streets). Buurtthema (Buurt theme):* Dutch & Flemish writers
 
@@ -445,14 +454,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Anna Walravenpad | activist | 4 |  | |
 | Kabelstraat | activist | 4 |  | |
-
-### Oude Gracht-Oost (Eindhoven)
-*2 straten (streets). Buurtthema (Buurt theme):* Greco-Roman mythology
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Dardanuspad | mythological figure | 4 |  | |
-| Lucretiastraat | mythological figure | 4 |  | |
 
 ### Oude Toren (Eindhoven)
 *2 straten (streets). Buurtthema (Buurt theme):* Polar and maritime explorers
@@ -547,6 +548,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Bert Oosterboschpad | other | 3 |  | |
+
+### Witte Dame (Eindhoven)
+*1 straat (streets). Buurtthema (Buurt theme):* Former Philips light-bulb factory heritage ('De Witte Dame')
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Mathildelaan | unspecified individual | 3 |  | |
 
 ### Woensel-West (Eindhoven)
 *1 straat (streets). Buurtthema (Buurt theme):* Physicists, inventors, and engineers, plus a small timber-type sub-cluster (Douglashout, Grenenhout, Loofhout, Naaldhout)

@@ -144,6 +144,17 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pater Luijtenpad | other | 3 |  | |
 | Peter Vineloolaan | other | 3 |  | |
 
+### Halsteren-Centrum (Bergen op Zoom)
+*5 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local landmarks and institutions and unspecified_individual
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Burgemeester Mastboomplein | unspecified individual | 3 |  | |
+| Hadrianushof | unspecified individual | 3 |  | |
+| Hoge Braak | other | 3 |  | |
+| Kapelaan Molstraat | religious | 3 |  | |
+| Laurent Rampartstraat | other | 3 |  | |
+
 ### Meilust Zuid (Bergen op Zoom)
 *5 straten (streets). Buurtthema (Buurt theme):* composers, unspecified_individual and local field, farm and road names
 
@@ -164,16 +175,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Mechelinenblok | other | 3 |  | |
 | Talmastraat | politician statesman | 3 |  | |
 | Van Houtenstraat | other | 3 |  | |
-
-### Halsteren-Centrum (Bergen op Zoom)
-*4 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local landmarks and institutions and unspecified_individual
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Burgemeester Mastboomplein | unspecified individual | 3 |  | |
-| Hoge Braak | other | 3 |  | |
-| Kapelaan Molstraat | religious | 3 |  | |
-| Laurent Rampartstraat | other | 3 |  | |
 
 ### Warande-West (Bergen op Zoom)
 *4 straten (streets). Buurtthema (Buurt theme):* writers and poets, local people and countries and regions

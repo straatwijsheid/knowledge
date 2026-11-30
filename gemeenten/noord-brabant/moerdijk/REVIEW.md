@@ -40,10 +40,12 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pastoor van Kessellaan | other | 3 |  | |
 
 ### Klundert (Moerdijk)
-*5 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local landmarks and institutions
+*7 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local landmarks and institutions
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
+| Aleidstraat | unspecified individual | 3 |  | |
+| Beatrijsweg | unspecified individual | 3 |  | |
 | Graaf Engelbrechtstraat | unspecified individual | 3 |  | |
 | Van Gaasbeekstraat | other | 3 |  | |
 | Van Hoornestraat | other | 3 |  | |

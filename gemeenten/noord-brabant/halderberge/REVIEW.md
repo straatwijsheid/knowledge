@@ -35,13 +35,14 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Vader Vincentiusstraat | other | 3 |  | |
 
 ### Oud Gastel (Halderberge)
-*14 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
+*15 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Cuypersbos | other | 3 |  | |
 | Dautzenbergstraat | other | 3 |  | |
 | Johan Frisostraat | other | 3 |  | |
+| Karolinastraat | unspecified individual | 3 |  | |
 | Kolonel den Oudenstraat | unspecified individual | 3 |  | |
 | Maximalaan | monarch statesman | 3 |  | |
 | Monseigneur Meeuwissenstraat | unspecified individual | 3 |  | |
