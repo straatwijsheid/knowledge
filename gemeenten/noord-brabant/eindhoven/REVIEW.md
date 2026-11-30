@@ -574,6 +574,119 @@ Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend
 | Overakker | place: village (Over) | place: local landscape feature | Ordinary Dutch word / field name; Wikidata matched an unrelated place of the same name | |
 | Veronapad | place: city (Verona) | place: foreign town (Verona) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Aarlenlaan | Tempel | place: city (Arlon) | |
+| Aarschotlaan | Tempel | place: town (Aarschot) | |
+| Alblasstraat | Kerkdorp Acht | place: river (Alblas) | |
+| Alzira | Blixembosch-Oost | place: human settlement (Alzira) | |
+| Antwerpenlaan | Tempel | place: city (Antwerp) | |
+| Arendonkstraat | Tempel | place: village (Arendonk) | |
+| Asberg | Muschberg, Geestenberg | place: mountain (Asberg) | |
+| Baaldepad | Muschberg, Geestenberg | place: human settlement (Baalder) | |
+| Baarle Hertoglaan | Tempel | place: village (Baarle-Hertog) | |
+| Barneveldstraat | Drents Dorp | place: village (Barneveld) | |
+| Bernard Clementstraat | Kronehoef | person: politician statesman (Bernard Clement) | |
+| Bokrijkstraat | Tempel | place: human settlement (Bokrijk) | |
+| Boxhornpad | Muschberg, Geestenberg | place: village (Boxhorn) | |
+| De Pannelaan | Tempel | place: village (De Panne) | |
+| Diekirchlaan | Winkelcentrum | place: city (Diekirch) | |
+| Diestlaan | Tempel | place: town (Diest) | |
+| Diksmuidepad | Tempel | place: town (Diksmuide) | |
+| Dinantlaan | Tempel | place: town (Dinant) | |
+| Don Carlos | Blixembosch-Oost | person: musician composer (Don Carlos) | |
+| Eeklopad | Tempel | place: town (Eeklo) | |
+| Elckerlyclaan | Jagershoef | person: other (Elckerlyc) | |
+| Elegaststraat | Jagershoef | person: other (Elegast Monbaliu) | |
+| Elsthof | Drents Dorp | place: village (Elst) | |
+| Emilie Wertheimlaan | Kerkdorp Acht | person: other (Emilie Wertheimer) | |
+| Eschweilerhof | 't Hool | place: village (Eschweiler) | |
+| Ettelbrückhof | 't Hool | place: city (Ettelbruck) | |
+| Frankrijkstraat | Kronehoef | place: village (Frankrijk) | |
+| Frans van Mierislaan | Doornakkers-Oost | person: artist visual (Frans van Mieris the Elder) | |
+| Gaasbeekstraat | Tempel | place: village (Gaasbeek) | |
+| Gerard Bruningstraat | Genneperzijde | person: artist visual (Gerard Bruning) | |
+| Grevenmacherhof | 't Hool | place: city (Grevenmacher) | |
+| Grobbendonkstraat | Tempel | place: village (Grobbendonk) | |
+| Groot-Bijgaardenlaan | Tempel | place: village (Groot-Bijgaarden) | |
+| Grote Beekstraat | Vredeoord | place: river (Grote Laak) | |
+| Gustaaf de Smetstraat | Burghplan | person: other (Gustaaf De Smet) | |
+| Hans van Esplein | TU-terrein | person: politician statesman (Hans van Es) | |
+| Herentalsweg | Tempel | place: town (Herentals) | |
+| Hobokenlaan | Tempel | place: village (Hoboken) | |
+| Jacob Oppenheimerpark | Lievendaal | person: other (Jacob Oppenheimer) | |
+| Jan Gielenlaan | Kerkdorp Acht | person: other (Jan Gielens) | |
+| Jan Hollanderstraat | Bennekel-Oost | person: writer poet (Jan Hollander) | |
+| Jan Molenaerstraat | Burghplan | person: artist visual (Jan  Molenaer (II)) | |
+| Jan Weenixlaan | Doornakkers-Oost | person: artist visual (Jan Weenix) | |
+| Jan van Hooffstraat | Binnenstad | person: scientist (Jan van Hooff) | |
+| Jan van Lieshoutstraat | Binnenstad | person: politician statesman (Jan van Lieshout) | |
+| Jan van den Eyndestraat | Barrier | person: other (Jan van den Eynde) | |
+| Joris Minnestraat | Rapenland | person: artist visual (Joris Minne) | |
+| Jozef Eliasweg | Eliasterrein, Vonderkwartier | person: scientist (Jozef Eliáš) | |
+| Laarstraat | Gennep | place: village (Laar) | |
+| Lenningenhof | 't Hool | place: human settlement (Lenningen) | |
+| Liesbergstraat | Woenselse Heide | place: human settlement (Liesberg) | |
+| Loostraat | 't Hofke | place: village (Loo) | |
+| Maaseikstraat | Tempel | place: town (Maaseik) | |
+| Maldegempad | Tempel | place: village (Maldegem) | |
+| Malmedylaan | Tempel | place: town (Malmedy) | |
+| Melsbroekhof | Tempel | place: human settlement (Melsbroek) | |
+| Middelkerkelaan | Tempel | place: village (Middelkerke) | |
+| Moezellaan | Achtse Barrier-Spaaihoef | place: river (Mûzel) | |
+| Namenlaan | Tempel | place: city (Namur) | |
+| Nazarethlaan | Vlokhoven | place: city (Nazareth) | |
+| Nicolaus Everardistraat | Lievendaal | person: other (Nicolaas Everaerts) | |
+| Nieuwerhoek | Genderbeemd | place: human settlement (Nieuwerhoek) | |
+| Nieuwpoortstraat | Tempel | place: town (Nieuwpoort) | |
+| Nijvelstraat | Tempel | place: town (Nivelles) | |
+| Noordhoek | Castiliëlaan | place: village (Noordhoek) | |
+| Nîmeslaan | Achtse Barrier-Spaaihoef | place: village (Nismes) | |
+| Oostendelaan | Tempel | place: town (Ostend) | |
+| Oudenaardepad | Tempel | place: town (Oudenaarde) | |
+| Overpeltlaan | Tempel | place: village (Overpelt) | |
+| Paasberglaan | Woenselse Heide | place: mountain (Paasberg) | |
+| Palamedesweg | Oude Gracht-Oost | person: artist visual (Anthonie Palamedesz.) | |
+| Pieter Borpad | Prinsejagt | person: other (Pieter Bor) | |
+| Pieter Neefspad | Burghplan | person: artist visual (Pieter Neefs the Elder) | |
+| Pieter Stockmanslaan | Lievendaal | person: other (Pieter Stockmans) | |
+| Pieter de Swartstraat | Mensfort | person: other (Pieter de Swart) | |
+| Privaspad | Achtse Barrier-Spaaihoef | person: other (Privas Tchikpe) | |
+| Rauwveld | Muschberg, Geestenberg | place: human settlement (Rauw) | |
+| Retiestraat | Tempel | place: village (Retie) | |
+| Riel | Riel | place: village (Riel) | |
+| Rijkevorselstraat | Tempel | place: village (Rijkevorsel) | |
+| Ronsepad | Tempel | place: town (Ronse) | |
+| Rozebekepad | Tempel | place: village (Westrozebeke) | |
+| Sallustiuslaan | Prinsejagt | person: writer poet (Sallustius) | |
+| Sartènelaan | Achtse Barrier-Spaaihoef | place: village (Sarteneja) | |
+| Schaarbeekhof | Tempel | place: human settlement (Schaerbeek - Schaarbeek) | |
+| Scherpenheuvellaan | Tempel | place: town (Scherpenheuvel) | |
+| Simon van Leeuwenstraat | Lievendaal | person: other (Simon van Leeuwen) | |
+| Tervurenhof | Tempel | place: village (Tervuren) | |
+| Turnhoutlaan | Tempel | place: town (Turnhout) | |
+| Vauclusepad | Achtse Barrier-Spaaihoef | place: mountain (Vaucluse) | |
+| Vendéepad | Achtse Barrier-Hoeven | place: river (Vendée) | |
+| Viandenhof | 't Hool | place: city (Vianden) | |
+| Vliststraat | Kerkdorp Acht | place: river (Vlist) | |
+| Vorselaarstraat | Tempel | place: village (Vorselaar) | |
+| Waverstraat | Kerkdorp Acht | place: river (Waver) | |
+| Westerlostraat | Tempel | place: village (Westerlo) | |
+| Westmallestraat | Tempel | place: village (Westmalle) | |
+| Willem Schorerstraat | Lievendaal | person: other (Willem Schorer) | |
+| Willem van Hornestraat | Rochusbuurt | person: other (Willem van Hornes) | |
+| Willem van de Veldestraat | Doornakkers-West | person: other (Willem van de Velde) | |
+| Winselerhof | 't Hool | place: village (Winseler) | |
+| Woldberglaan | Woenselse Heide | place: mountain (Woldberg) | |
+| Wuustwezelstraat | Tempel | place: village (Wuustwezel) | |
+| Zandhovenstraat | Tempel | place: village (Zandhoven) | |
+| van Langerenpad | Muschberg, Geestenberg | person: other (Jacob van Langeren) | |
+| van der Helststraat | Doornakkers-Oost | person: other (Van der Helst) | |
+
 ## Gelezen via het buurtthema (Read from the buurt's theme only)
 
 Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de naam zelf. Klopt het? *The kind here follows from the buurt's theme alone, not from the name itself. Is it right?*

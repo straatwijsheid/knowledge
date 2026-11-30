@@ -290,3 +290,34 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Lorweg | other | 3 |  | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Antwerpenstraat | Meerdijk | place: city (Antwerp) | |
+| Bovenkerkweg | Buitengebied Waspik | place: village (Bovenkerk) | |
+| Charlotte de Bourbonstraat | Vrijhoeve | person: other (Charlotte de Bourbon) | |
+| Cornelis Koemanstraat | Besoyen | person: scientist (Cornelis Koeman) | |
+| Cornelis Verhoevenstraat | Landgoed Driessen | person: scientist (Cornelis Verhoeven) | |
+| Dellenweg | Buitengebied Capelle | place: village (Dellen) | |
+| Erve | De Hoef | place: river (Erve) | |
+| Floris V-laan | Besoyen | person: other (Floris V) | |
+| Franz von Suppéstraat | Zanddonk | person: other (Franz von Suppé) | |
+| Gantelstraat | Industrieterrein Haven | place: river (Gantel) | |
+| Gemma Frisiusstraat | Besoyen | person: scientist (Gemma Frisius) | |
+| Jan de Rooijstraat | Sprang | person: other (Jan de Rooij) | |
+| Jan van Erpstraat | Waspik boven | person: other (Jan van Erp) | |
+| Johannes van Breestraat | Zanddonk | person: other (Johannes van Breen) | |
+| Karl Zellerstraat | Zanddonk | person: politician statesman (Karl Zeller) | |
+| Namenstraat | Meerdijk | place: city (Namur) | |
+| Peter Corneliusstraat | Zanddonk | person: scientist (Peter Cornelius) | |
+| Theo van Delftstraat | Meerdijk | person: artist visual (Theo van Delft) | |
+| Tielenstraat | Industrieterrein Haven | place: village (Tielen) | |
+| Van Brederodelaan | Centrum | person: other (Zr. van Brederode) | |
+| Victoriestraat | Centrum | person: writer poet (Victorien Sardou) | |
+| Vrijhoeveplein | Vrijhoeve | place: village (Vrijhoeve) | |
+| Weteringweg | Industrieterrein Haven | place: village (Wetering) | |
+| Zijlweg | Industrieterrein Haven | place: river (Zijl) | |
+

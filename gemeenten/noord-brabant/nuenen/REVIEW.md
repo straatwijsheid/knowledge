@@ -237,6 +237,22 @@ Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend
 | De Rijt | place: river (De Rijt) | place: local landscape feature | Ordinary Dutch word / field name; Wikidata matched an unrelated place of the same name | |
 | Looppad | place: human settlement (Loop) | place: foreign town (Loop) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Achterbos | Verspreide huizen Boord, Opwetten | place: human settlement (Achterbos) | |
+| Broekdreef | Verspreide huizen Nederwetten | place: village (Broek) | |
+| De Mortel | Gerwen | place: village (De Mortel) | |
+| Everard van Doernelaan | Nuenen-Noord | person: other (Everard van Doerne) | |
+| Evert de Vriesdreef | Verspreide huizen Gerwen | person: other (Evert de Vries) | |
+| Jan van Oosterhouthof | Nuenen-Noord | person: other (Jan van Oosterhout) | |
+| Laarhoeve | Verspreide huizen Boord, Opwetten | place: village (Laar) | |
+| Lissepad | Nuenen-Noord | place: village (Lisse) | |
+| Van Lenthof | Nuenen-Noord | person: other (Van Lent) | |
+
 ## Gelezen via het buurtthema (Read from the buurt's theme only)
 
 Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de naam zelf. Klopt het? *The kind here follows from the buurt's theme alone, not from the name itself. Is it right?*

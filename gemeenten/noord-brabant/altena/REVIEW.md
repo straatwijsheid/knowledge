@@ -354,6 +354,32 @@ Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend
 | Melkpad | place: river (Melk) | place: local landscape feature | Ordinary Dutch word / field name; Wikidata matched an unrelated place of the same name | |
 | Olmenhof | place: human settlement (Olmen) | place: foreign town (Olmen) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Bakkerskilstraat | Burchtpolder | place: river (Bakkerskil) | |
+| Bakkerskilweg | Buitengebied Oostwaard | place: river (Bakkerskil) | |
+| De Geer | Rijswijk (NB) | person: scientist (Charles De Geer) | |
+| Dussen Dijk | Dussen | place: village (Dussen) | |
+| Gantelweg | Uppel | place: river (Gantel) | |
+| Hilweg | Buitengebied Biesbosch | place: human settlement (Hil) | |
+| Jacob de Wittstraat | Sleeuwijk west | person: politician statesman (Jacob de Witt) | |
+| Jan de Waalstraat | Sleeuwijk west | person: other (Jan de Waal) | |
+| Jan van Arkelstraat | Sleeuwijk west | person: other (Jan van Arkel) | |
+| Jan van Egmondstraat | Sleeuwijk west | person: other (Jan van Egmond) | |
+| Pieter Maasstraat | Woudrichem noord | person: other (Pieter Maas) | |
+| Polstraat | Aalburg | place: country (Poland) | |
+| Ridderhof | Giessen | place: city (Ridder) | |
+| Ruttensteeg | Buitengebied Dussen noord | place: village (Rutten) | |
+| Spijk | Spijk | place: village (Spijk) | |
+| Waardhuizen | Waardhuizen | place: village (Waardhuizen) | |
+| Zevenhuizen | Centrum Werkendam | place: village (Zevenhuizen) | |
+| de Graaff | Vervoornepolder zuid | person: other (De Graaff) | |
+| van der Dussenlaan | Dussen | person: artist visual (Jan Peeter Verdussen) | |
+
 ## Gelezen via het buurtthema (Read from the buurt's theme only)
 
 Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de naam zelf. Klopt het? *The kind here follows from the buurt's theme alone, not from the name itself. Is it right?*

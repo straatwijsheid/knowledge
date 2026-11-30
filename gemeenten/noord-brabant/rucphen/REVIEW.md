@@ -98,3 +98,15 @@ Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend
 |---|---|---|---|---|
 | Kleinheidepad | place: human settlement (Kleinheide) | place: foreign town (Kleinheide) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Duivenstraat | Sint Willebrord | place: human settlement (Duiven) | |
+| Kerkakkerspad | Rucphen | place: human settlement (Kerkakkers) | |
+| Neerhof | Sprundel | place: village (Neer) | |
+| Noordhoekstraat | Verspreide huizen Zegge | place: village (Noordhoek) | |
+| Repestraat | Verspreide huizen Zegge | place: river (Repe) | |
+

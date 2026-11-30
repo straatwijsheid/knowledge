@@ -279,6 +279,40 @@ Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend
 | Penstraat | place: human settlement (Pen) | place: foreign town (Pen) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
 | Van Allenpad | place: human settlement (Van Allen) | place: foreign town (Van Allen) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Abraham de Haanstraat | Warande-West | person: other (Abraham de Haan) | |
+| Adriaan Brouwerstraat | Nieuw Borgvliet | person: other (Adriaan Brouwer) | |
+| Adriaen Pauwstraat | Zeekant | person: politician statesman (Adriaen Pauw) | |
+| Ariëlstraat | Warande-Oost | place: city (Ariel) | |
+| Boxhornstraat | Vestinggronden-Noord | place: village (Boxhorn) | |
+| Bruynzeel | Lage Meren | person: artist visual (Bruynzeel-van Leeuwen) | |
+| Cornelis Pronkstraat | Warande-West | person: artist visual (Cornelis Pronk) | |
+| Frankrijkstraat | Noordgeest | place: village (Frankrijk) | |
+| Jan Bodeweg | Verspreide huizen Oud Glymespolder | person: other (Jan Bode) | |
+| Jan de Wittstraat | Het Fort | person: politician statesman (Jan de Witt) | |
+| Kaatsbaan | Centrum | place: village (Kaatsheuvel) | |
+| Ligneweg | Verspreide huizen Vrederust | place: river (Ligne) | |
+| Loolaan | Verspreide huizen Vrederust | place: village (Loo) | |
+| Lorkstraat | Gageldonk-West | place: village (Lorkhani) | |
+| Marathonstraat | Warande-Oost | place: town (Marathon) | |
+| Markiezaatskade | Buitengebied-West | place: lake (Markiezaatsmeer) | |
+| Markiezaatsweg | De Markiezaten | place: lake (Markiezaatsmeer) | |
+| Nieuwe Molenweg | Jankenberg | place: human settlement (Nieuwemolen) | |
+| Oosterland | Bergse Plaat | place: human settlement (Oosterland) | |
+| Paulus Buyslaan | Zeekant | person: politician statesman (Paulus Buys) | |
+| Rijkebuurtstraat | Havenkwartier | place: human settlement (Rijkebuurt) | |
+| San Marinopad | Noordgeest | place: country (San Marino) | |
+| Sint-Annastraat | Centrum | place: village (Sint-Anna) | |
+| Spartastraat | Nieuw Borgvliet | place: town (Sparta) | |
+| Westerland | Bergse Plaat | place: town (Westerland) | |
+| Wierlaan | Warande-Oost | place: village (Wier) | |
+| Witteveenweg | Waterfront-Industriegebied | place: village (Witteveen) | |
+
 ## Gelezen via het buurtthema (Read from the buurt's theme only)
 
 Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de naam zelf. Klopt het? *The kind here follows from the buurt's theme alone, not from the name itself. Is it right?*

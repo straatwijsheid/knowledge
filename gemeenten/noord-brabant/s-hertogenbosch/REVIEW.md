@@ -642,6 +642,47 @@ Hier noemt de kaart een naamgever die we alleen hebben afgeleid, bijvoorbeeld ui
 |---|---|---|---|
 | Raktstraat |  | thing: (Rakt) | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Adelheidplein | Orthen west | person: other (Adelheid van Metz) | |
+| Adelheidstraat | Orthen west | person: other (Adelheid van Metz) | |
+| Ahornpad | De Herven | place: mountain (Ahorn) | |
+| Boskant | Binckhorst | place: village (Boskant) | |
+| Broeklandpad | Broekland | place: village (Broekland) | |
+| Clarastraat | Binnenstad oost | place: human settlement (Clara) | |
+| Cornelis Bosstraat | Hintham zuid | person: scientist (Cornelis Bos) | |
+| Frans van der Meerplein | Hintham zuid | person: other (Frans van der Meer) | |
+| Gasselstraat | Binnenstad centrum | place: village (Gassel) | |
+| Geert van Woustraat | De Muntel | person: other (Geert van Wou I) | |
+| Geesteren | Lokeren | place: village (Geesteren) | |
+| Gerard Bruningstraat | Molenhoek | person: artist visual (Gerard Bruning) | |
+| Gervenstraat | Binnenstad noord | person: other (F. van Gerven) | |
+| Gewande | De Koornwaard | place: village (Gewande) | |
+| Groote Wielenlaan | Broekland | place: lake (Groote Wielen) | |
+| Harenweg | Brabantpoort | place: village (Haren) | |
+| Heikant | Binckhorst | place: human settlement (Heikant) | |
+| Jan van Delftstraat | Hintham zuid | person: artist visual (Jan van Delft) | |
+| Kanostraat | Maasvallei | place: city (Kano) | |
+| Kortenbergstraat | De Kruiskamp | place: village (Kortenberg) | |
+| Lucas Gasselstraat | Hintham zuid | person: artist visual (Lucas Gassel) | |
+| Mariënburg | Orthen | place: village (Mariënburg) | |
+| Otto Copesstraat | Aawijk noord | person: other (Otto Copes) | |
+| Oude Dieze | Binnenstad oost | place: river (Oude Dieze) | |
+| Pedro Cabralstraat | De Schutskamp | person: other (Pedro Cabral) | |
+| Piet Slagerstraat | Aawijk noord | person: artist visual (Piet Slager) | |
+| Pieter Borstraat | De Vliert | person: other (Pieter Bor) | |
+| Ridderstraat | Binnenstad centrum | place: city (Ridder) | |
+| Spechtenpad | Binckhorst | place: mountain (Spechtenköpfe) | |
+| St. Luciaplein | Het Zand | person: musician composer (St. Lucia) | |
+| Viandenstraat | De Kruiskamp | place: city (Vianden) | |
+| Weteringstraat | Het Vinkel | place: village (Wetering) | |
+| Willem van Nassaulaan | De Muntel | person: military (William of Nassau) | |
+| Zeggepad | Kom Nuland | place: village (Zegge) | |
+
 ## Gelezen via het buurtthema (Read from the buurt's theme only)
 
 Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de naam zelf. Klopt het? *The kind here follows from the buurt's theme alone, not from the name itself. Is it right?*

@@ -125,3 +125,23 @@ Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend
 |---|---|---|---|---|
 | Ritseweg | place: human settlement (Ritsem) | place: foreign town (Ritsem) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Goorbaan | Verspreide huizen Zundert | place: human settlement (Goor) | |
+| Grote Heistraat | Verspreide huizen Wernhout | place: human settlement (Grote Heide) | |
+| Heerdhof | Zundert | place: village (Heerde) | |
+| Hellegatweg | Verspreide huizen in het Westen | place: human settlement (Hellegat, Niel) | |
+| Kogveld | Klein-Zundert | place: human settlement (Kog) | |
+| Laarpark | Zundert | place: village (Laar) | |
+| Minoorstraat | Verspreide huizen Wernhout | person: other (Minoor Lamyian) | |
+| Parkietstraat | Verspreide huizen Zundert | place: village (Parkietenbos) | |
+| Paul Windhausenstraat | Rijsbergen | person: artist visual (Paul Windhausen) | |
+| Wildert | Verspreide huizen in het Westen | place: village (Wildert) | |
+| Wildertstraat | Verspreide huizen Wernhout | place: village (Wildert) | |
+| Willem Passtoorsstraat | Zundert | person: politician statesman (Willem Passtoors) | |
+| van Lanschotstraat | Verspreide huizen Achtmaal | person: politician statesman (Frans Johan van Lanschot) | |
+

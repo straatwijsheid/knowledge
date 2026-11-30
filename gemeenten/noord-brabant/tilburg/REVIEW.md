@@ -1119,6 +1119,203 @@ Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend
 | Puinweg | place: human settlement (Puin) | place: foreign town (Puin) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
 | Ravensteinerf | place: town (Ravenstein) | place: foreign town (Ravenstein) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Aalsumstraat | Witbrant Oost | place: village (Aalsum) | |
+| Alteveerstraat | Witbrant Oost | place: village (Alteveer) | |
+| Americastraat | Witbrant Oost | place: village (America) | |
+| Baflostraat | Gesworen Hoek Zuid | place: village (Baflo) | |
+| Bakkumpad | Gesworen Hoek Oost | place: village (Bakkum) | |
+| Bakkumsingel | Gesworen Hoek Oost | place: village (Bakkum) | |
+| Bakkumstraat | Gesworen Hoek Oost | place: village (Bakkum) | |
+| Barapad | Smariusterrein | place: village (Bara) | |
+| Barneveldstraat | Gesworen Hoek Oost | place: village (Barneveld) | |
+| Bedastraat | Tiendschuur | person: writer poet (Bede) | |
+| Beertastraat | Gesworen Hoek Oost | place: village (Beerta) | |
+| Beilenstraat | Gesworen Hoek Zuid | place: village (Beilen) | |
+| Bemmelstraat | Gesworen Hoek Zuid | place: village (Bemmel) | |
+| Bergeijkstraat | Gesworen Hoek Zuid | place: village (Bergeijk) | |
+| Beuningenstraat | Gesworen Hoek Zuid | place: village (Beuningen) | |
+| Bladelstraat | Moerse Dreef | place: village (Bladel) | |
+| Blaricumsingel | Gesworen Hoek Oost | place: village (Blaricum) | |
+| Bodehof | Binnenstad Oost | place: river (Bode) | |
+| Boekelstraat | Gesworen Hoek West | place: village (Boekel) | |
+| Bolakker | Berkel Noord | place: city (Bol) | |
+| Bolswardstraat | Gesworen Hoek Oost | place: city (Bolsward) | |
+| Bonaireplein | Goirke Noord | place: human settlement (Bonaire) | |
+| Borculolaan | Gesworen Hoek Oost | place: human settlement (Borculo) | |
+| Borculopad | Gesworen Hoek Oost | place: human settlement (Borculo) | |
+| Borculopark | Gesworen Hoek Oost | place: human settlement (Borculo) | |
+| Boxmeerpad | Gesworen Hoek Oost | place: village (Boxmeer) | |
+| Boxmeersingel | Gesworen Hoek Oost | place: village (Boxmeer) | |
+| Boxmeerstraat | Gesworen Hoek Oost | place: village (Boxmeer) | |
+| Brummenpad | Moerse Dreef | place: village (Brummen) | |
+| Brummenweg | Gesworen Hoek West | place: village (Brummen) | |
+| Bunnikstraat | Gesworen Hoek Oost | place: village (Bunnik) | |
+| Bunschotenstraat | Gesworen Hoek Zuid | place: village (Bunschoten) | |
+| Caspar Houbenplein | Jeruzalem Zuid | person: other (Caspar Houben) | |
+| Caspar Houbenstraat | Jeruzalem Noord | person: other (Caspar Houben) | |
+| Christiaan Eykmanlaan | Ruiven | person: other (Christiaan Eykman) | |
+| Clarastraat | Tiendschuur | place: human settlement (Clara) | |
+| Conventstraat | Eikenbosch | place: mountain (Convent) | |
+| Cornelis Danckertsstraat | Bouwmeestersbuurt Noord | person: other (Cornelis Danckerts) | |
+| Coromandelstraat | Notre Dame | place: town (Coromandel) | |
+| Dalemdreef | Dalem Zuid II | place: village (Dalem) | |
+| Dalenstraat | Huibeven Midden | place: village (Dalen) | |
+| Dalfsenlaan | Huibeven Oost | place: village (Dalfsen) | |
+| Deurnehof | Huibeven Midden | place: town (Deurne) | |
+| Domburgsingel | Huibeven Oost | place: city (Domburg) | |
+| Doornsingel | Huibeven Oost | place: village (Doorn) | |
+| Driehuizendijk | Leijhoeven | place: village (Driehuizen) | |
+| Drielstraat | Huibeven Oost | place: village (Driel) | |
+| Drimmelenstraat | Huibeven Midden | place: village (Drimmelen) | |
+| Drontenhof | Huibeven Oost | place: town (Dronten) | |
+| Dubbeldampad | Huibeven Midden | place: human settlement (Dubbeldam) | |
+| Dubbeldamstraat | Huibeven West | place: human settlement (Dubbeldam) | |
+| Dussenpad | De Blaak Zuid-West | place: village (Dussen) | |
+| Dwingeloostraat | Huibeven Oost | place: village (Dwingeloo) | |
+| Ellingtonlaan | Quirijnstok Zuid-West | place: village (Ellington) | |
+| Esterelstraat | Zuiderpark | person: other (Esterel Tillard) | |
+| Galderstraat | Huibeven West | place: village (Galder) | |
+| Geesterenstraat | Huibeven West | place: village (Geesteren) | |
+| Geldermalsenstraat | Huibeven West | place: village (Geldermalsen) | |
+| Gennepstraat | Huibeven West | place: human settlement (Gennep) | |
+| Giessenhof | Huibeven West | place: village (Giessen) | |
+| Giessenstraat | Huibeven West | place: village (Giessen) | |
+| Gorsselhof | Huibeven West | place: village (Gorssel) | |
+| Gossecstraat | Lijnse Hoek West | place: mountain (Gosseck) | |
+| Grijpskerkstraat | Huibeven West | place: village (Grijpskerk) | |
+| Groedehof | Huibeven West | place: human settlement (Groede) | |
+| Grubbenvorststraat | Huibeven West | place: village (Grubbenvorst) | |
+| Haelenstraat | Heerevelden West | place: village (Haelen) | |
+| Heikantlaan | Heikant Zuid-West | place: human settlement (Heikant) | |
+| Henk Timmerhof | Stappegoor Zuid | person: other (Henk Timmer) | |
+| Heusdenlaan | Heerevelden Oost | place: village (Heusden) | |
+| Hoevelakenstraat | Heerevelden West | place: village (Hoevelaken) | |
+| Hooglandstraat | Heerevelden Oost | place: village (Hoogland) | |
+| Hubertushof | Zeshoeven | person: other (Hubertus) | |
+| Jan Backstraat | Fatima West | person: other (Jan O Back) | |
+| Jan Truijenerf | Ezelvense Akkers | person: politician statesman (Jan Truijen) | |
+| Jan Wierhof | Tivoli | person: scientist (Jan Wiersig) | |
+| Jan de Wittstraat | Staatsliedenbuurt West | person: politician statesman (Jan de Witt) | |
+| Jan van der Leestraat | Trouwlaan | person: other (Jan van der Lee) | |
+| Jolstraat | Hoogvenne West | place: village (Jol) | |
+| Joop de Jongstraat | Rooi Pannen | person: other (Joop de Jong) | |
+| Kalenbergpad | Campenhoef Oost | place: village (Kalenberg) | |
+| Lakenstraat | Textielbuurt Oost | place: village (Laeken) | |
+| Leekstraat | De Kievit Noord-Oost | place: village (Leek) | |
+| Limanstraat | Fatima Noord | place: city (Liman) | |
+| Limmenstraat | De Kievit Noord-Oost | place: village (Limmen) | |
+| Lissestraat | De Kievit Zuid-Oost | place: village (Lisse) | |
+| Louis Bouwmeesterplein | Oude Dijk | person: other (Louis Bouwmeester) | |
+| Louis Regoutstraat | Station Universiteit | person: politician statesman (Louis Regout) | |
+| Magrietpad | De Kuil | person: other (Magriet Muls) | |
+| Maldenhof | De Kievit Noord-West | place: village (Malden) | |
+| Maldenstraat | De Kievit Noord-West | place: village (Malden) | |
+| Markelostraat | Leeuwerik Oost | place: village (Markelo) | |
+| Meddostraat | Leeuwerik Zuid | place: village (Meddo) | |
+| Meerssenstraat | De Kievit Zuid-Oost | place: village (Meerssen) | |
+| Melsbroekstraat | Luchthavenbuurt Oost | place: human settlement (Melsbroek) | |
+| Minnertsgastraat | Leeuwerik Midden | place: village (Minnertsga) | |
+| Monsterstraat | Leeuwerik West | place: village (Monster) | |
+| Mookpad | De Kievit Zuid-West | place: village (Mook) | |
+| Mookstraat | De Kievit Noord-West | place: village (Mook) | |
+| Nazarethstraat | Trouwlaan | place: city (Nazareth) | |
+| Nederweertstraat | De Kievit Zuid-West | place: village (Nederweert) | |
+| Neerijnenstraat | De Kievit Zuid-West | place: village (Neerijnen) | |
+| Nicolaas Pieckstraat | Besterd | person: other (Nicholas Pieck) | |
+| Nieuwkoopplein | De Kievit Zuid-West | place: village (Nieuwkoop) | |
+| Nijkerkstraat | De Kievit Zuid-Oost | place: city (Nijkerk) | |
+| Noorbeekpad | De Blaak Zuid-Oost | place: village (Noorbeek) | |
+| Noordhoekring | Binnenstad West | place: village (Noordhoek) | |
+| Noordwijkstraat | De Kievit Zuid-Oost | place: village (Noordwijk) | |
+| Nunspeetstraat | De Kievit Zuid-Oost | place: village (Nunspeet) | |
+| Oijensingel | Dongewijk Noord | place: village (Oijen) | |
+| Okerhof | Kleurenbuurt Noord | place: river (Oker) | |
+| Oldebroekstraat | Dongewijk Zuid | place: human settlement (Oldebroek) | |
+| Oldenzaalpad | Dalem Zuid II | place: human settlement (Oldenzaal) | |
+| Oldenzaalsingel | Dongewijk Noord | place: human settlement (Oldenzaal) | |
+| Oosterbeekstraat | Dongewijk Noord | place: village (Oosterbeek) | |
+| Osseveld | Den Bogerd | place: river (Osse) | |
+| Papiermolen | Berkel Noord | place: human settlement (Papiermolen) | |
+| Parkietstraat | Vogeltjesbuurt Oost | place: village (Parkietenbos) | |
+| Piet Retiefstraat | Afrikaanderbuurt Midden | place: town (Piet Retief) | |
+| Pieter Borstraat | Hoefstraat Zuid | person: other (Pieter Bor) | |
+| Puttendijk | Buitengebied Gilzerbaan West | place: village (Putten) | |
+| Raaltestraat | Dalem Noord II | place: village (Raalte) | |
+| Randwijkstraat | Dalem Noord II | place: village (Randwijk) | |
+| Reedijkdreef | Stadsrand Dalem Noord | place: village (Reedijk) | |
+| Reimerswaalstraat | Dalem Noord II | place: city (Reimerswaal) | |
+| Reinier Claeszenstraat | Trouwlaan | person: military (Reinier Claeszen) | |
+| Reinier de Graafstraat | Tivoli | person: scientist (Reinier de Graaf) | |
+| Renesselaan | Stadsrand Dalem Noord | place: human settlement (Renesse) | |
+| Renkumlaan | Dalem Noord I | place: village (Renkum) | |
+| Rhedenstraat | Stadsrand Dalem Noord | place: village (Rheden) | |
+| Rhoonstraat | Dalem Noord II | place: village (Rhoon) | |
+| Ridderstraat | Fatima West | place: city (Ridder) | |
+| Rijsbergenstraat | Dalem Noord II | place: village (Rijsbergen) | |
+| Roland Holsthof | Auteursbuurt | person: other (Roland Holst) | |
+| Rolducstraat | Dalem Noord II | place: human settlement (Rolducerveld) | |
+| Roosterenstraat | Dalem Noord II | place: village (Roosteren) | |
+| Ruwerstraat | Textielbuurt West | place: river (Ruwer) | |
+| Sambeekerf | Dalem Zuid II | place: village (Sambeek) | |
+| Santpoortplein | Dalem Zuid I | place: village (Santpoort) | |
+| Sappemeersingel | Dalem Zuid II | place: village (Sappemeer) | |
+| Sassenheimstraat | Dalem Zuid II | place: village (Sassenheim) | |
+| Schagenstraat | Dalem Zuid II | place: human settlement (Schagen) | |
+| Schalk Burgerstraat | Afrikaanderbuurt Midden | person: other (Schalk Burger) | |
+| Scherpenheuvelstraat | Hoevenseweg | place: town (Scherpenheuvel) | |
+| Scherpenzeelerf | Dalem Zuid II | place: village (Scherpenzeel) | |
+| Schinveldstraat | Dalem Zuid II | place: village (Schinveld) | |
+| Schipluidenlaan | Dalem Zuid I | place: village (Schipluiden) | |
+| Schotelplein | Hoefstraat Noord | person: engineer (Schotel ing.) | |
+| Serooskerkestraat | Dalem Zuid II | place: human settlement (Serooskerke) | |
+| Silvrettapad | Groenewoud Midden | place: mountain (Silvrettahorn) | |
+| Simpelveldstraat | Dalem Zuid II | place: village (Simpelveld) | |
+| Slochterenstraat | Dalem Zuid I | place: village (Slochteren) | |
+| Sloe | De Blaak Noord-West | place: lake (Sloe) | |
+| Slotenstraat | Dalem Zuid II | place: village (Sloten) | |
+| Sloterdijkstraat | Stadsrand Dalem Zuid | place: village (Sloterdijk) | |
+| Soeststraat | Dalem Zuid I | place: town (Soest) | |
+| Somerenerf | Dalem Zuid I | place: village (Someren) | |
+| Spaarnwoudelaan | Dalem Zuid II | place: village (Spaarnwoude) | |
+| Spaarnwoudepad | Dalem Zuid I | place: village (Spaarnwoude) | |
+| Spakenburglaan | Dalem Zuid II | place: village (Spakenburg) | |
+| Sprundelerf | Dalem Zuid II | place: village (Sprundel) | |
+| Steenselerf | Dalem Zuid II | place: village (Steensel) | |
+| Steenwijksingel | Dalem Zuid II | place: village (Steenwijksmoer) | |
+| Stipsteeg | Binnenstad West | place: city (Štip) | |
+| Tafelbergstraat | Afrikaanderbuurt Midden | place: mountain (Tafelberg) | |
+| Valkenswaardstraat | Koolhoven Noord | place: village (Valkenswaard) | |
+| Van Alphenstraat | Hoefstraat Zuid | person: other (van Alphen) | |
+| Van Ginnekenweg | Buitengebied Udenhout Zuid-Oost | person: politician statesman (Van Ginneken) | |
+| Van Oosterzeestraat | Quirijnstok Noord-West | person: other (van Oosterzee) | |
+| Varikstraat | Koolhoven Noord | place: village (Varik) | |
+| Velpstraat | Koolhoven Noord | place: town (Velp) | |
+| Vlagtweddestraat | Koolhoven Zuid | place: village (Vlagtwedde) | |
+| Vlijmenstraat | Buitengebied Koolhoven | place: village (Vlijmen) | |
+| Voerendaalstraat | Koolhoven Noord | place: village (Voerendaal) | |
+| Vordenstraat | Koolhoven Zuid | place: village (Vorden) | |
+| Vurenstraat | Koolhoven Zuid | place: village (Vuren) | |
+| Weteringlaan | De Blaak Zuid-West | place: village (Wetering) | |
+| Willem Passtoorsstraat | Theresia Oost | person: politician statesman (Willem Passtoors) | |
+| Winkelakker | Den Bogerd | place: village (Winkel) | |
+| Winkellaan | Amarant Piusoord | place: village (Winkel) | |
+| Wolvegastraat | Witbrant West | place: village (Wolvega) | |
+| Zaltbommelstraat | Koolhoven Buiten | place: town (Zaltbommel) | |
+| Zanderijpad | Luchthavenbuurt Oost | place: human settlement (Zanderij) | |
+| Zijpe | De Blaak Noord-West | place: human settlement (Zijpe) | |
+| Zuidbroekstraat | Koolhoven Buiten | place: village (Zuidbroek) | |
+| Zuidhornstraat | Koolhoven Oost | place: village (Zuidhorn) | |
+| Zundertstraat | Koolhoven Oost | place: village (Zundert) | |
+| Zwaagerf | Koolhoven Oost | place: human settlement (Zwaag) | |
+| Zwartsluishof | Koolhoven Oost | place: village (Zwartsluis) | |
+| baden powellaan | Kleurenbuurt Noord | person: musician composer (Baden Powell) | |
+
 ## Gelezen via het buurtthema (Read from the buurt's theme only)
 
 Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de naam zelf. Klopt het? *The kind here follows from the buurt's theme alone, not from the name itself. Is it right?*

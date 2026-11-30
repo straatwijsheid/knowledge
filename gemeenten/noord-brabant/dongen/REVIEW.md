@@ -101,3 +101,19 @@ Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend
 |---|---|---|---|---|
 | Trimbaan | place: human settlement (Trim) | place: foreign town (Trim) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Crispijnhof | Oud Dongen | person: other (Crispin) | |
+| Doelstraat | Buitengebied West 1 | place: village (Doel) | |
+| E. du Perronstraat | Hoge Akker | person: scientist (C.E. du Perron) | |
+| Hubertusstraat | Dongen-Vaart | person: other (Hubertus) | |
+| Jan Mertenslaan | Centrum | person: other (Jan Mertens) | |
+| Jan de Rooijstraat | Hoge Akker | person: other (Jan de Rooij) | |
+| Marisstraat | West 2 | person: artist visual (Jacob Maris) | |
+| Modestusstraat | West 1 | person: other (Modestus) | |
+| Piet Heynstraat | West 2 | person: other (Piet Heyn) | |
+

@@ -218,6 +218,31 @@ Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend
 |---|---|---|---|---|
 | Brugpad | place: city (Bruges) | place: local landscape feature | Ordinary Dutch word / field name; Wikidata matched an unrelated place of the same name | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Adriaan Brouwerlaan | Schildersbuurt | person: other (Adriaan Brouwer) | |
+| André Mullerpad | Bosgebied Dorst | person: other (André Muller) | |
+| Anton Wachterstraat | Vrachelen-Noord | person: other (Anton Wachter) | |
+| Basielhof | Kruidenbuurt | person: other (Basiel Cole) | |
+| Berlaar | Larenbuurt | place: village (Berlaar) | |
+| Brandaris | Kanaleneiland | place: mountain (Brandaris) | |
+| Carel van Manderdreef | Schildersbuurt | person: other (Karel van Mander) | |
+| Elckerlycplein | Vrachelen-Noord | person: other (Elckerlyc) | |
+| Elegaststraat | Vrachelen-Noord | person: other (Elegast Monbaliu) | |
+| Heikant | Buitengebied-Oosteind-Zuid | place: human settlement (Heikant) | |
+| Hertenpad | Steenoven | place: village (Herten) | |
+| Hondstraat | Vrachelen-Zuidwest | place: country (Honduras) | |
+| Jan de Rooijdreef | Vrachelen-Zuidoost | person: other (Jan de Rooij) | |
+| Leeuwenstraat | Centrum | place: village (Leeuwen) | |
+| Ridderstraat | Centrum | place: city (Ridder) | |
+| Rotselaar | Larenbuurt | place: village (Rotselaar) | |
+| Vorselaar | Larenbuurt | place: village (Vorselaar) | |
+| Zeggeweg | Buitengebied Den Hout | place: village (Zegge) | |
+
 ## Gelezen via het buurtthema (Read from the buurt's theme only)
 
 Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de naam zelf. Klopt het? *The kind here follows from the buurt's theme alone, not from the name itself. Is it right?*

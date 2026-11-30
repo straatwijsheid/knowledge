@@ -53,3 +53,19 @@ Deze naam staat in Wikidata als achternaam, maar is ook een gewoon woord. Ons vo
 |---|---|---|---|---|
 | Tommel | person: unspecified individual (Tommel) | place: local landscape feature | Single word in a buurt where few streets are named after people; likely a place/field name rather than a surname; no namesake identified | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Goorweg | Buitengebied Baarle-Nassau | place: human settlement (Goor) | |
+| Heikant | Buitengebied Baarle-Nassau | place: human settlement (Heikant) | |
+| Koloniebaan | Buitengebied Baarle-Nassau | place: human settlement (Kolonie) | |
+| Loveren | Buitengebied Baarle-Nassau | place: human settlement (Loveren) | |
+| Maria Reginastraat | Centrumgebied Baarle-Nassau | person: other (Maria Regina) | |
+| Maria Verhoevenstraat |  | person: other (Maria Verhoeven) | |
+| Noordwoldepad | Buitengebied Baarle-Nassau | place: village (Noordwolde) | |
+| Zevenhuizenbaan | Buitengebied Baarle-Nassau | place: village (Zevenhuizen) | |
+| Zonnebloempad | Buitengebied Baarle-Nassau | place: mountain (Zonnebloem) | |
+

@@ -118,6 +118,23 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Van Schendelstraat | other | 3 |  | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Antwerpenplein | Stuivezand | place: city (Antwerp) | |
+| Duivenhof | Hoogerheide | place: human settlement (Duiven) | |
+| Ecomastraat | Stuivezand | place: mountain (Écoma) | |
+| Hezelaar | Zeggepolder-oost | place: human settlement (Hezelaar) | |
+| Liedekerkestraat | Molenpolder | place: village (Liedekerke) | |
+| Lignestraat | Stuivezand | place: river (Ligne) | |
+| Schotenstraat | Molenpolder | place: village (Schoten) | |
+| Zeggelaan | Zeggepolder-oost | place: village (Zegge) | |
+| Zeggepad | Verspreide huizen Terheijden | place: village (Zegge) | |
+| Zeggeweg | Verspreide huizen Drimmelen | place: village (Zegge) | |
+
 ## Gelezen via het buurtthema (Read from the buurt's theme only)
 
 Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de naam zelf. Klopt het? *The kind here follows from the buurt's theme alone, not from the name itself. Is it right?*

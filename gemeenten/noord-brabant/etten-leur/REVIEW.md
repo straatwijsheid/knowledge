@@ -149,6 +149,29 @@ Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend
 |---|---|---|---|---|
 | Pilsestraat | place: city (Plzeň) | place: foreign town (Plzeň) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Chris Mollaan | Banakkers 4 | person: politician statesman (Chris Mol) | |
+| Deurnestraat | Noord landelijk gebied 4 | place: town (Deurne) | |
+| Elshoutweg | Noord landelijk gebied 4 | place: village (Elshout) | |
+| Goorstraat | Noord landelijk gebied 1 | place: human settlement (Goor) | |
+| Hamiltonstraat | Baai 2 | place: city (Hamilton) | |
+| Heerma van Vossstraat | Noord 2 | person: other (Heerma van Voss) | |
+| Hellegatweg | Zuid landelijk gebied 4 | place: human settlement (Hellegat, Niel) | |
+| Hubertuslaan | Schoenmakershoek | person: other (Hubertus) | |
+| Kalimba | Grauwe Polder 5 | person: other (Kalimba Marichal) | |
+| Kwadestraat | De Keen | place: human settlement (Kwade) | |
+| Marathon | Hoge Neerstraat | place: town (Marathon) | |
+| Namenstraat | Baai 4 | place: city (Namur) | |
+| Neerhof | Centrum West 1 | place: village (Neer) | |
+| Noordwiek | Centrum Oost 2 | place: village (Noordwijkerhout) | |
+| Ridderstraat | Centrum Zuid | place: city (Ridder) | |
+| Wildert | Zuid landelijk gebied 1 | place: village (Wildert) | |
+
 ## Gelezen via het buurtthema (Read from the buurt's theme only)
 
 Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de naam zelf. Klopt het? *The kind here follows from the buurt's theme alone, not from the name itself. Is it right?*
