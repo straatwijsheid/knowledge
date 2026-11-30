@@ -39,6 +39,42 @@
   },
   {
    "gemeente": "Waalwijk",
+   "street": "Gen de la Reystraat",
+   "category": "person",
+   "subcategory": "boer_war_figure",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+  },
+  {
+   "gemeente": "Waalwijk",
+   "street": "Generaal Cronjéstraat",
+   "category": "person",
+   "subcategory": "boer_war_figure",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+  },
+  {
+   "gemeente": "Waalwijk",
+   "street": "Generaal Joubertstraat",
+   "category": "person",
+   "subcategory": "boer_war_figure",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+  },
+  {
+   "gemeente": "Waalwijk",
    "street": "Gompenstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -48,6 +84,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: Wikidata matched an obscure place abroad; in context this is a local field, farm or road name"
+  },
+  {
+   "gemeente": "Waalwijk",
+   "street": "Hugo de Grootstraat",
+   "category": "person",
+   "subcategory": "legal_scholar",
+   "entity_label": "Hugo Grotius",
+   "entity_description": "Dutch jurist (1583-1645)",
+   "confidence": 0.85,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the usual meaning of the name. Replaces a Wikidata match on a 20th-century conductor."
+  },
+  {
+   "gemeente": "Waalwijk",
+   "street": "Paul Krügerstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Paul Kruger",
+   "entity_description": "President of the South African Republic (1825-1904)",
+   "confidence": 0.85,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; Boer War streets adjoin or share the buurt. Replaces a Wikidata match on a German jurist."
   },
   {
    "gemeente": "Waalwijk",

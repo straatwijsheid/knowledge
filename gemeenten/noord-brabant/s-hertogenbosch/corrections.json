@@ -40,6 +40,26 @@
    "entity_description": null,
    "confidence": 0.7,
    "reason": "the title says a mayor; which one is not established"
+  },
+  {
+   "gemeente": "'s-Hertogenbosch",
+   "street": "Bernadetteplein",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Bernadette",
+   "entity_description": "Bernadette Soubirous, saint of Lourdes (1844-1879)",
+   "confidence": 0.7,
+   "reason": "general knowledge, not checked against a naming record; the usual meaning of a street of that name; some adjoin Lourdes or saint streets. Replaces a Wikidata match on a singer born 1959."
+  },
+  {
+   "gemeente": "'s-Hertogenbosch",
+   "street": "Paulinapad",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "reason": "Wikidata matched the mother of the emperor Hadrian; which Pauline is meant is not established"
   }
  ]
 }

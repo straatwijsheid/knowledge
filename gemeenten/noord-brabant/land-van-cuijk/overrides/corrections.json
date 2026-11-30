@@ -39,6 +39,30 @@
   },
   {
    "gemeente": "Land van Cuijk",
+   "street": "Jan van Eijckstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan van Eyck",
+   "entity_description": "Flemish painter (about 1390-1441)",
+   "confidence": 0.85,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; a buurt of painters. Replaces a Wikidata match on a footballer."
+  },
+  {
+   "gemeente": "Land van Cuijk",
+   "street": "Jan van der Heijdenstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan van der Heyden",
+   "entity_description": "Dutch painter and inventor (1637-1712)",
+   "confidence": 0.8,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the buurt names painters, inventors or scientists. Replaces a Wikidata match on a 20th-century artist."
+  },
+  {
+   "gemeente": "Land van Cuijk",
    "street": "Kolzinstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -63,6 +87,18 @@
   },
   {
    "gemeente": "Land van Cuijk",
+   "street": "Lodewijk Napoleonstraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Louis Bonaparte",
+   "entity_description": "King of Holland from 1806 to 1810 (1778-1846)",
+   "confidence": 0.8,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the name of the street. Replaces a Wikidata match on a soldier in the Indies with those first names."
+  },
+  {
+   "gemeente": "Land van Cuijk",
    "street": "Meester Theo Plein",
    "category": "person",
    "subcategory": "unspecified_individual",
@@ -84,6 +120,42 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: Wikidata matched an obscure place abroad; in context this is a local field, farm or road name"
+  },
+  {
+   "gemeente": "Land van Cuijk",
+   "street": "Piet Heinstraat",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Piet Pieterszoon Hein",
+   "entity_description": "Dutch admiral (1577-1629)",
+   "confidence": 0.85,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins streets named after naval officers. Replaces a Wikidata match on a 20th-century Danish writer."
+  },
+  {
+   "gemeente": "Land van Cuijk",
+   "street": "Pieter Brueghelstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Pieter Bruegel the Elder",
+   "entity_description": "Flemish painter (about 1525-1569)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins or shares a buurt with other painters; his son Pieter is also possible. Replaces a Wikidata match on Pieter Brueghel III."
+  },
+  {
+   "gemeente": "Land van Cuijk",
+   "street": "Van Galenweg",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: Wikidata matched a painter named Van Gaelen; nothing nearby shows which Van Galen is meant"
   }
  ]
 }

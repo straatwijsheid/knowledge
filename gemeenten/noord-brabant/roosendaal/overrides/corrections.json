@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Roosendaal",
+   "street": "Jan van Eijckplein",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan van Eyck",
+   "entity_description": "Flemish painter (about 1390-1441)",
+   "confidence": 0.85,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; a buurt of painters. Replaces a Wikidata match on a footballer."
+  },
+  {
+   "gemeente": "Roosendaal",
    "street": "Maïsberg",
    "category": "thing",
    "subcategory": "flora_food",
@@ -39,6 +51,18 @@
   },
   {
    "gemeente": "Roosendaal",
+   "street": "Pieter Brueghelstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Pieter Bruegel the Elder",
+   "entity_description": "Flemish painter (about 1525-1569)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins or shares a buurt with other painters; his son Pieter is also possible. Replaces a Wikidata match on Pieter Brueghel III."
+  },
+  {
+   "gemeente": "Roosendaal",
    "street": "President Kennedylaan",
    "category": "person",
    "subcategory": "politician_statesman",
@@ -60,6 +84,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: Wikidata matched a German municipality"
+  },
+  {
+   "gemeente": "Roosendaal",
+   "street": "Vincentiusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Vincent",
+   "entity_description": "Christian saint; which Vincent is not established",
+   "confidence": 0.65,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the Latin form used for saints. Replaces a Wikidata match on a 5th-century poet."
   }
  ]
 }

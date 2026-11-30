@@ -3,6 +3,42 @@
  "overrides": [
   {
    "gemeente": "Woensdrecht",
+   "street": "Emmahoeve",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: Wikidata matched a Frankish queen; a path named after a farm, and which Emma is not established"
+  },
+  {
+   "gemeente": "Woensdrecht",
+   "street": "Hugo de Grootstraat",
+   "category": "person",
+   "subcategory": "legal_scholar",
+   "entity_label": "Hugo Grotius",
+   "entity_description": "Dutch jurist (1583-1645)",
+   "confidence": 0.85,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the usual meaning of the name. Replaces a Wikidata match on a 20th-century conductor."
+  },
+  {
+   "gemeente": "Woensdrecht",
+   "street": "Jan van der Heijdenstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan van der Heyden",
+   "entity_description": "Dutch painter and inventor (1637-1712)",
+   "confidence": 0.8,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the buurt names painters, inventors or scientists. Replaces a Wikidata match on a 20th-century artist."
+  },
+  {
+   "gemeente": "Woensdrecht",
    "street": "Monseigneur Frenckenstraat",
    "category": "person",
    "subcategory": "religious",

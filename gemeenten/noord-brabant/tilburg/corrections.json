@@ -81,6 +81,126 @@
    "entity_description": null,
    "confidence": 0.7,
    "reason": "the title says a mayor; which one is not established"
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "Baden Powelllaan",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": "Robert Baden-Powell",
+   "entity_description": "British army officer and founder of the Scout movement (1857-1941)",
+   "confidence": 0.65,
+   "reason": "general knowledge, not checked against a naming record; the usual meaning of a street of that name. Replaces a Wikidata match on a Brazilian guitarist."
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "Emmastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Queen Emma",
+   "entity_description": "Queen consort and regent of the Netherlands (1858-1934)",
+   "confidence": 0.7,
+   "reason": "general knowledge, not checked against a naming record; the usual meaning of the name; adjoins Hendrikhof. Replaces a Wikidata match on a Frankish queen."
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "Generaal Bothastraat",
+   "category": "person",
+   "subcategory": "boer_war_figure",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.75,
+   "reason": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "Generaal Hertzogstraat",
+   "category": "person",
+   "subcategory": "boer_war_figure",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.75,
+   "reason": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "Generaal Smutslaan",
+   "category": "person",
+   "subcategory": "boer_war_figure",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.75,
+   "reason": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "Hugo de Grootstraat",
+   "category": "person",
+   "subcategory": "legal_scholar",
+   "entity_label": "Hugo Grotius",
+   "entity_description": "Dutch jurist (1583-1645)",
+   "confidence": 0.85,
+   "reason": "general knowledge, not checked against a naming record; the usual meaning of the name. Replaces a Wikidata match on a 20th-century conductor."
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "Isidorusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Isidore of Seville",
+   "entity_description": "Bishop and Doctor of the Church (about 560-636)",
+   "confidence": 0.75,
+   "reason": "general knowledge, not checked against a naming record; adjoins streets named after Church scholars. Replaces a Wikidata match on an Egyptian priest."
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "Jan van der Heijdenstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan van der Heyden",
+   "entity_description": "Dutch painter and inventor (1637-1712)",
+   "confidence": 0.8,
+   "reason": "general knowledge, not checked against a naming record; the buurt names painters, inventors or scientists. Replaces a Wikidata match on a 20th-century artist."
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "Paul Krügerstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Paul Kruger",
+   "entity_description": "President of the South African Republic (1825-1904)",
+   "confidence": 0.85,
+   "reason": "general knowledge, not checked against a naming record; Boer War streets adjoin or share the buurt. Replaces a Wikidata match on a German jurist."
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "President Steijnstraat",
+   "category": "person",
+   "subcategory": "boer_war_figure",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.75,
+   "reason": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "Vincentiuspad",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Vincent",
+   "entity_description": "Christian saint; which Vincent is not established",
+   "confidence": 0.65,
+   "reason": "general knowledge, not checked against a naming record; the Latin form used for saints. Replaces a Wikidata match on a 5th-century poet."
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "Vincentiusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Vincent",
+   "entity_description": "Christian saint; which Vincent is not established",
+   "confidence": 0.65,
+   "reason": "general knowledge, not checked against a naming record; the Latin form used for saints. Replaces a Wikidata match on a 5th-century poet."
   }
  ]
 }
