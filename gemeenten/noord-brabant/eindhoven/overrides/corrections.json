@@ -243,6 +243,30 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Pieter Breughelstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Pieter Bruegel the Elder",
+   "entity_description": "Flemish painter (about 1525-1569)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins or shares a buurt with other painters; his son Pieter is also possible. Replaces a Wikidata match on Pieter Brueghel III."
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Servaasplein",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Servatius",
+   "entity_description": "4th-century bishop and saint",
+   "confidence": 0.85,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins Sint Servaasweg."
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Sint Theresiaplein",
    "category": "person",
    "subcategory": "religious",

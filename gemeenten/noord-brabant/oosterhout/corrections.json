@@ -59,6 +59,26 @@
    "entity_description": null,
    "confidence": 0.7,
    "reason": "the title says a Catholic cleric; who Frencken was is not established here"
+  },
+  {
+   "gemeente": "Oosterhout",
+   "street": "Jan van Eijckhof",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan van Eyck",
+   "entity_description": "Flemish painter (about 1390-1441)",
+   "confidence": 0.85,
+   "reason": "general knowledge, not checked against a naming record; a buurt of painters. Replaces a Wikidata match on a footballer."
+  },
+  {
+   "gemeente": "Oosterhout",
+   "street": "Lodewijk Napoleonlaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Louis Bonaparte",
+   "entity_description": "King of Holland from 1806 to 1810 (1778-1846)",
+   "confidence": 0.8,
+   "reason": "general knowledge, not checked against a naming record; the name of the street. Replaces a Wikidata match on a soldier in the Indies with those first names."
   }
  ]
 }

@@ -1,0 +1,17 @@
+{
+ "layer": "corrections",
+ "overrides": [
+  {
+   "gemeente": "Etten-Leur",
+   "street": "Vincentiushof",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Vincent",
+   "entity_description": "Christian saint; which Vincent is not established",
+   "confidence": 0.65,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the Latin form used for saints. Replaces a Wikidata match on a 5th-century poet."
+  }
+ ]
+}

@@ -39,6 +39,16 @@
    "entity_description": null,
    "confidence": 0.7,
    "reason": "the title says a mayor; which one is not established"
+  },
+  {
+   "gemeente": "Loon op Zand",
+   "street": "Baden Powellweg",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": "Robert Baden-Powell",
+   "entity_description": "British army officer and founder of the Scout movement (1857-1941)",
+   "confidence": 0.65,
+   "reason": "general knowledge, not checked against a naming record; the usual meaning of a street of that name. Replaces a Wikidata match on a Brazilian guitarist."
   }
  ]
 }

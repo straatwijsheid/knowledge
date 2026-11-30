@@ -29,6 +29,16 @@
    "entity_description": null,
    "confidence": 0.3,
    "reason": "Wikidata matched an obscure place abroad; in context this is a local field, farm or road name"
+  },
+  {
+   "gemeente": "Gilze en Rijen",
+   "street": "Bernadettestraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Bernadette",
+   "entity_description": "Bernadette Soubirous, saint of Lourdes (1844-1879)",
+   "confidence": 0.7,
+   "reason": "general knowledge, not checked against a naming record; the usual meaning of a street of that name; some adjoin Lourdes or saint streets. Replaces a Wikidata match on a singer born 1959."
   }
  ]
 }

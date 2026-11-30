@@ -75,6 +75,30 @@
   },
   {
    "gemeente": "Breda",
+   "street": "Hertzogstraat",
+   "category": "person",
+   "subcategory": "boer_war_figure",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+  },
+  {
+   "gemeente": "Breda",
+   "street": "Jan van der Heijdenstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan van der Heyden",
+   "entity_description": "Dutch painter and inventor (1637-1712)",
+   "confidence": 0.8,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the buurt names painters, inventors or scientists. Replaces a Wikidata match on a 20th-century artist."
+  },
+  {
+   "gemeente": "Breda",
    "street": "Monseigneur Frenckenstraat",
    "category": "person",
    "subcategory": "religious",
@@ -84,6 +108,54 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: the title says a Catholic cleric; who Frencken was is not established here"
+  },
+  {
+   "gemeente": "Breda",
+   "street": "Paul Krügerlaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Paul Kruger",
+   "entity_description": "President of the South African Republic (1825-1904)",
+   "confidence": 0.85,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; Boer War streets adjoin or share the buurt. Replaces a Wikidata match on a German jurist."
+  },
+  {
+   "gemeente": "Breda",
+   "street": "Paulinastraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: Wikidata matched the mother of the emperor Hadrian; which Pauline is meant is not established"
+  },
+  {
+   "gemeente": "Breda",
+   "street": "Pieter Brueghelstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Pieter Bruegel the Elder",
+   "entity_description": "Flemish painter (about 1525-1569)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins or shares a buurt with other painters; his son Pieter is also possible. Replaces a Wikidata match on Pieter Brueghel III."
+  },
+  {
+   "gemeente": "Breda",
+   "street": "Pieter-Christiaanstraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Prince Pieter Christiaan",
+   "entity_description": "Dutch prince (born 1972)",
+   "confidence": 0.8,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins streets named after the royal family. Replaces a Wikidata match on an art dealer."
   },
   {
    "gemeente": "Breda",
@@ -108,6 +180,66 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: Wikidata matched an obscure place abroad; in context this is a local field, farm or road name"
+  },
+  {
+   "gemeente": "Breda",
+   "street": "Steijnlaan",
+   "category": "person",
+   "subcategory": "boer_war_figure",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+  },
+  {
+   "gemeente": "Breda",
+   "street": "Willebrordstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Willibrord",
+   "entity_description": "Early medieval missionary and saint",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins a street named after Pope Pius XII. Replaces a Wikidata match on the astronomer Snellius."
+  },
+  {
+   "gemeente": "Breda",
+   "street": "de Wetstraat",
+   "category": "person",
+   "subcategory": "boer_war_figure",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+  },
+  {
+   "gemeente": "Breda",
+   "street": "de la Reijweg",
+   "category": "person",
+   "subcategory": "boer_war_figure",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+  },
+  {
+   "gemeente": "Breda",
+   "street": "van Galenweg",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Johan van Galen",
+   "entity_description": "Dutch naval commander (1604-1653)",
+   "confidence": 0.8,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins or shares a buurt with streets named after naval officers. Replaces a Wikidata match on a painter."
   }
  ]
 }

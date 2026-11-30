@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Loon op Zand",
+   "street": "Baden Powellweg",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": "Robert Baden-Powell",
+   "entity_description": "British army officer and founder of the Scout movement (1857-1941)",
+   "confidence": 0.65,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the usual meaning of a street of that name. Replaces a Wikidata match on a Brazilian guitarist."
+  },
+  {
+   "gemeente": "Loon op Zand",
    "street": "Burgemeester van Erplaan",
    "category": "person",
    "subcategory": "mayor_local",
