@@ -27,6 +27,18 @@
   },
   {
    "gemeente": "Tilburg",
+   "street": "Burgemeester Jansenstraat",
+   "category": "person",
+   "subcategory": "mayor_local",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the title says a mayor; which one is not established"
+  },
+  {
+   "gemeente": "Tilburg",
    "street": "Diepenstraat",
    "category": "person",
    "subcategory": "artist_visual",
@@ -48,6 +60,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: the buurt names trees and flowers; 'essen' are ash trees"
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "Kardinaal Alfrinkstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Cardinal Bernardus Alfrink",
+   "entity_description": "Archbishop of Utrecht and cardinal (1900-1987)",
+   "confidence": 0.85,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the neighbourhood names Catholic clergy"
   },
   {
    "gemeente": "Tilburg",

@@ -10,6 +10,36 @@
    "confidence": 0.85,
    "from_osm": true,
    "reason": "Churchill is filed as a statesman with a description, as in Eindhoven; OSM supplies the namesake"
+  },
+  {
+   "gemeente": "'s-Hertogenbosch",
+   "street": "Sint Jacobshof",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint James",
+   "entity_description": "Apostle and saint",
+   "confidence": 0.65,
+   "reason": "general knowledge, not checked against a naming record; a Sint street named after the saint; the earlier match was a moth named after him"
+  },
+  {
+   "gemeente": "'s-Hertogenbosch",
+   "street": "Sint Jansstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint John",
+   "entity_description": "Christian saint; which John is not established",
+   "confidence": 0.75,
+   "reason": "general knowledge, not checked against a naming record; replaces the painter Geertgen tot Sint Jans; in 's-Hertogenbosch the adjoining Sint Janssingel is named after the saint"
+  },
+  {
+   "gemeente": "'s-Hertogenbosch",
+   "street": "Burgemeester van Erpstraat",
+   "category": "person",
+   "subcategory": "mayor_local",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "the title says a mayor; which one is not established"
   }
  ]
 }

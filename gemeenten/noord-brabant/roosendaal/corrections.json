@@ -29,6 +29,26 @@
    "entity_description": "Castle and town in North Brabant; the buurt (Landerije) names castles",
    "confidence": 0.45,
    "reason": "Wikidata matched a German municipality"
+  },
+  {
+   "gemeente": "Roosendaal",
+   "street": "President Kennedylaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "John F. Kennedy",
+   "entity_description": "President of the United States (1917-1963)",
+   "confidence": 0.85,
+   "reason": "general knowledge, not checked against a naming record; the title and name leave no other likely person"
+  },
+  {
+   "gemeente": "Roosendaal",
+   "street": "Monseigneur Frenckenstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "the title says a Catholic cleric; who Frencken was is not established here"
   }
  ]
 }

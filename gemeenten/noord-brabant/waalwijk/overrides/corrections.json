@@ -15,6 +15,18 @@
   },
   {
    "gemeente": "Waalwijk",
+   "street": "Burgemeester Smitstraat",
+   "category": "person",
+   "subcategory": "mayor_local",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the title says a mayor; which one is not established"
+  },
+  {
+   "gemeente": "Waalwijk",
    "street": "Essendreef",
    "category": "thing",
    "subcategory": "flora",
@@ -36,6 +48,42 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: Wikidata matched an obscure place abroad; in context this is a local field, farm or road name"
+  },
+  {
+   "gemeente": "Waalwijk",
+   "street": "President Kennedystraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "John F. Kennedy",
+   "entity_description": "President of the United States (1917-1963)",
+   "confidence": 0.85,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the title and name leave no other likely person"
+  },
+  {
+   "gemeente": "Waalwijk",
+   "street": "President Steynstraat",
+   "category": "person",
+   "subcategory": "boer_war_figure",
+   "entity_label": "Martinus Theunis Steyn",
+   "entity_description": "Last president of the Orange Free State (1857-1916)",
+   "confidence": 0.85,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins streets named after the Boer generals Cronje and Joubert"
+  },
+  {
+   "gemeente": "Waalwijk",
+   "street": "Sint Antoniuspad",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Anthony",
+   "entity_description": "Christian saint; which Anthony is not established",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the saint, as on the Sint Antoniusstraat nearby where there is one"
   }
  ]
 }

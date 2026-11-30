@@ -15,6 +15,30 @@
   },
   {
    "gemeente": "Rucphen",
+   "street": "Sint Antoniushof",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Anthony",
+   "entity_description": "Christian saint; which Anthony is not established",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the saint, as on the Sint Antoniusstraat nearby where there is one"
+  },
+  {
+   "gemeente": "Rucphen",
+   "street": "Sint Maartenstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Martin",
+   "entity_description": "Martin of Tours, 4th-century bishop and saint",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; a Sint street named after the saint"
+  },
+  {
+   "gemeente": "Rucphen",
    "street": "Thornerstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",

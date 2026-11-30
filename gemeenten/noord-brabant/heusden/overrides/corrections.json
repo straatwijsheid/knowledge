@@ -15,6 +15,30 @@
   },
   {
    "gemeente": "Heusden",
+   "street": "Koning Willem II plein",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "King William II",
+   "entity_description": "King of the Netherlands (1792-1849)",
+   "confidence": 0.8,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins streets named after the royal family"
+  },
+  {
+   "gemeente": "Heusden",
+   "street": "Prinses Marijkestraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Princess Christina (Marijke)",
+   "entity_description": "Dutch princess (1947-2019), known as Marijke until 1963",
+   "confidence": 0.85,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; Marijke was the name Princess Christina went by as a child"
+  },
+  {
+   "gemeente": "Heusden",
    "street": "Waterspin",
    "category": "thing",
    "subcategory": "fauna",

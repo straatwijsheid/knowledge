@@ -1,0 +1,53 @@
+{
+ "layer": "corrections",
+ "overrides": [
+  {
+   "gemeente": "Moerdijk",
+   "street": "Koning Haakonstraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "King Haakon VII",
+   "entity_description": "King of Norway (1872-1957)",
+   "confidence": 0.65,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins a street named after Count Bernadotte"
+  },
+  {
+   "gemeente": "Moerdijk",
+   "street": "Prins Johan Frisostraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Prince Friso of Orange-Nassau",
+   "entity_description": "Dutch prince (1968-2013)",
+   "confidence": 0.85,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins streets named after other members of the royal family"
+  },
+  {
+   "gemeente": "Moerdijk",
+   "street": "Prinses Amaliastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Princess Catharina-Amalia",
+   "entity_description": "Princess of Orange (born 2003)",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; streets named after Maxima and her daughters adjoin or share the neighbourhood"
+  },
+  {
+   "gemeente": "Moerdijk",
+   "street": "Sint Janspad",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint John",
+   "entity_description": "Christian saint; which John is not established",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; replaces the painter Geertgen tot Sint Jans; in 's-Hertogenbosch the adjoining Sint Janssingel is named after the saint"
+  }
+ ]
+}
