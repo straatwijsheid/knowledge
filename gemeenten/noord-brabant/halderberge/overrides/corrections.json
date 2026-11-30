@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Halderberge",
+   "street": "De Burgemeester",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Burgemeester",
+   "entity_description": "The office of mayor, not a particular person",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the maintainer's note from the accuracy audit (2026-11-30)"
+  },
+  {
+   "gemeente": "Halderberge",
    "street": "Vredepark",
    "category": "place",
    "subcategory": "local_landscape_feature",

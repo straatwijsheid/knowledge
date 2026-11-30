@@ -1,0 +1,24 @@
+{
+ "corrections": [
+  {
+   "gemeente": "Helmond",
+   "street": "Vleeschhouwerijsteeg",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": "Butchery",
+   "entity_description": "Old Dutch word for a butcher's trade or shop",
+   "confidence": 0.7,
+   "reason": "the maintainer's note from the accuracy audit (2026-11-30)"
+  },
+  {
+   "gemeente": "Helmond",
+   "street": "Churchill-laan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Winston Churchill",
+   "entity_description": "British statesman and wartime prime minister (1874-1965)",
+   "confidence": 0.55,
+   "reason": "Churchill is filed as a statesman with a description, following the maintainer's note from the accuracy audit (2026-11-30) and the Winston Churchilllaan correction"
+  }
+ ]
+}
