@@ -46,6 +46,21 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van Someren-Downerlaan | other | 3 |  | |
 | Vondelinghof | politician statesman | 4 |  | |
 
+### Centrum (Oosterhout)
+*9 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local field, farm and road names and local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Burgemeester Hallungiusstraat | unspecified individual | 3 |  | |
+| Klappeijstraat | other | 3 |  | |
+| Mathildastraat | unspecified individual | 3 |  | |
+| Pastoor Bressersstraat | unspecified individual | 3 |  | |
+| Prins Frederikstraat | unspecified individual | 3 |  | |
+| Santrijnhof | other | 3 |  | |
+| Santrijnpark | other | 3 |  | |
+| Van Liedekerkestraat | other | 3 |  | |
+| Van Reesstraat | other | 3 |  | |
+
 ### Schrijversbuurt (Oosterhout)
 *9 straten (streets). Buurtthema (Buurt theme):* writers and poets, local people and unspecified_individual
 
@@ -60,20 +75,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van Veldekestraat | other | 3 |  | |
 | Van Velthemstraat | other | 3 |  | |
 | Verweijstraat | writer poet | 4 |  | |
-
-### Centrum (Oosterhout)
-*8 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local field, farm and road names and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Burgemeester Hallungiusstraat | unspecified individual | 3 |  | |
-| Klappeijstraat | other | 3 |  | |
-| Pastoor Bressersstraat | unspecified individual | 3 |  | |
-| Prins Frederikstraat | unspecified individual | 3 |  | |
-| Santrijnhof | other | 3 |  | |
-| Santrijnpark | other | 3 |  | |
-| Van Liedekerkestraat | other | 3 |  | |
-| Van Reesstraat | other | 3 |  | |
 
 ### Leijsenakkers (Oosterhout)
 *8 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people

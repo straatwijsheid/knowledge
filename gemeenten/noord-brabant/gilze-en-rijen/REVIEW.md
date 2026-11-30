@@ -50,10 +50,11 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Wethouder van den Wildenbergstraat | other | 3 |  | |
 
 ### Strijpakkers-Laars (Gilze en Rijen)
-*8 straten (streets). Buurtthema (Buurt theme):* local people, noble houses and estates and unspecified_individual
+*9 straten (streets). Buurtthema (Buurt theme):* local people, noble houses and estates and unspecified_individual
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
+| Augustinastraat | unspecified individual | 3 |  | |
 | Laarspad | unspecified individual | 3 |  | |
 | Pastoor Conincxstraat | other | 3 |  | |
 | Pastoor Coomansstraat | other | 3 |  | |

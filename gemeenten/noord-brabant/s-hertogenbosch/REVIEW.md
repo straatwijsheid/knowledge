@@ -336,6 +336,19 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | St. Rochusstraat | religious | 3 |  | |
 | Van der Griendtstraat | other | 3 |  | |
 
+### Binnenstad centrum ('s-Hertogenbosch)
+*7 straten (streets). Buurtthema (Buurt theme):* Medieval city: gates, harbours, religious houses, guild streets
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Burgemeester Loeffplein | religious | 3 |  | |
+| Handelskade | musician composer | 3 |  | |
+| Jan Heinsstraat | other | 3 |  | |
+| Lintermansstraat | other | 3 |  | |
+| Mathildastraat | unspecified individual | 3 |  | |
+| Pastoor de Kroonstraat | religious | 3 |  | |
+| Snellestraat | other | 3 |  | |
+
 ### Zuid ('s-Hertogenbosch)
 *7 straten (streets). Buurtthema (Buurt theme):* Classical composers, ancient authors, Burgundian dukes
 
@@ -348,18 +361,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pettelaarseweg | musician composer | 4 |  | |
 | Vonk en Vlamlaantje | musician composer | 4 |  | |
 | Zuiderstrandweg | musician composer | 4 |  | |
-
-### Binnenstad centrum ('s-Hertogenbosch)
-*6 straten (streets). Buurtthema (Buurt theme):* Medieval city: gates, harbours, religious houses, guild streets
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Burgemeester Loeffplein | religious | 3 |  | |
-| Handelskade | musician composer | 3 |  | |
-| Jan Heinsstraat | other | 3 |  | |
-| Lintermansstraat | other | 3 |  | |
-| Pastoor de Kroonstraat | religious | 3 |  | |
-| Snellestraat | other | 3 |  | |
 
 ### Graafsebuurt noord ('s-Hertogenbosch)
 *6 straten (streets). Buurtthema (Buurt theme):* Flemish and Dutch painters, plus shrubs

@@ -45,13 +45,14 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van den Elsenstraat | other | 3 |  | |
 
 ### Hoogeloon (Bladel)
-*3 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, trades, guilds and offices and local people
+*4 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, trades, guilds and offices and local people
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Jan Baldukstraat | other | 3 |  | |
 | Jan Goossensstraat | other | 3 |  | |
 | Sjef Seuntiënsstraat | other | 3 |  | |
+| Valensplein | unspecified individual | 3 |  | |
 
 ### Netersel (Bladel)
 *3 straten (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names

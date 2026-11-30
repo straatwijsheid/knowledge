@@ -47,7 +47,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | van der Duyn van Maasdamstraat | other | 3 |  | |
 
 ### Ginneken (Breda)
-*18 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and unspecified_individual
+*19 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and unspecified_individual
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -63,6 +63,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Prins Alexanderlaan | other | 3 |  | |
 | Prins Frederiklaan | other | 3 |  | |
 | Teijchinélaan | other | 3 |  | |
+| Vivianehof | unspecified individual | 3 |  | |
 | Willem III laan | other | 3 |  | |
 | van Brechtstraat | unspecified individual | 3 |  | |
 | van Duijvenvoordestraat | unspecified individual | 3 |  | |
@@ -266,6 +267,19 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Schipperspad | unspecified individual | 3 |  | |
 | Schrauwenhof | musician composer | 4 |  | |
 
+### Bavel (Breda)
+*7 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Deken Doctor Dirckxweg | unspecified individual | 3 |  | |
+| Jan Oomenstraat | other | 3 |  | |
+| Margarethastraat | unspecified individual | 3 |  | |
+| Pastoor Doensstraat | unspecified individual | 3 |  | |
+| Pastoor Leijtenstraat | unspecified individual | 3 |  | |
+| Pater Verschurenstraat | unspecified individual | 3 |  | |
+| Zuster Boomaarsstraat | religious | 3 |  | |
+
 ### Brabantpark (Breda)
 *7 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, mammals and unspecified_individual
 
@@ -291,18 +305,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Paulinastraat | unspecified individual | 3 |  | |
 | Wethouder Romboutsstraat | other | 3 |  | |
 | de Roy van Zuidewijnlaan | other | 3 |  | |
-
-### Bavel (Breda)
-*6 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Deken Doctor Dirckxweg | unspecified individual | 3 |  | |
-| Jan Oomenstraat | other | 3 |  | |
-| Pastoor Doensstraat | unspecified individual | 3 |  | |
-| Pastoor Leijtenstraat | unspecified individual | 3 |  | |
-| Pater Verschurenstraat | unspecified individual | 3 |  | |
-| Zuster Boomaarsstraat | religious | 3 |  | |
 
 ### Chassé (Breda)
 *6 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local field, farm and road names and local people
@@ -393,6 +395,14 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Meester Van Meelstraat | other | 3 |  | |
 | Pastoor Anssemsstraat | other | 3 |  | |
 
+### Fellenoord (Breda)
+*2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and local landmarks and institutions
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Oede van Hoornestraat | other | 3 |  | |
+| Reinierstraat | unspecified individual | 3 |  | |
+
 ### Station (Breda)
 *2 straten (streets). Buurtthema (Buurt theme):* local landmarks and institutions, trades, guilds and offices and royals and nobility
 
@@ -422,13 +432,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Charles Stulemeijerweg | other | 3 |  | |
-
-### Fellenoord (Breda)
-*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and local landmarks and institutions
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Oede van Hoornestraat | other | 3 |  | |
 
 ### Heilaar (Breda)
 *1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names

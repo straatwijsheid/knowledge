@@ -126,6 +126,22 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van Bylandtstraat | unspecified individual | 3 |  | |
 | Willem de Rijkestraat | other | 3 |  | |
 
+### Berkel Noord (Tilburg)
+*10 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, technology and tools and local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Blomhof | unspecified individual | 3 |  | |
+| Burgemeester Brendersstraat | unspecified individual | 3 |  | |
+| Busselakker | unspecified individual | 3 |  | |
+| Dom S. Dubuissonstraat | other | 3 |  | |
+| Elvira | unspecified individual | 3 |  | |
+| Gerardusplein | unspecified individual | 3 |  | |
+| Gerardusstraat | unspecified individual | 3 |  | |
+| Kransakker | unspecified individual | 3 |  | |
+| Pastoor Goossensstraat | unspecified individual | 3 |  | |
+| Pastoor van Tilborgstraat | unspecified individual | 3 |  | |
+
 ### Quirijnstok West (Tilburg)
 *10 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, composers and local people
 
@@ -175,7 +191,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van Speijkstraat | other | 3 |  | |
 
 ### Bedrijventerrein Kraaiven (Tilburg)
-*8 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and unspecified_individual
+*9 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and unspecified_individual
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -187,20 +203,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Ledeboerstraat | unspecified individual | 3 |  | |
 | Lombartsstraat | other | 3 |  | |
 | Simon de Cockstraat | other | 3 |  | |
-
-### Berkel Noord (Tilburg)
-*8 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, technology and tools and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Blomhof | unspecified individual | 3 |  | |
-| Burgemeester Brendersstraat | unspecified individual | 3 |  | |
-| Busselakker | unspecified individual | 3 |  | |
-| Dom S. Dubuissonstraat | other | 3 |  | |
-| Elvira | unspecified individual | 3 |  | |
-| Kransakker | unspecified individual | 3 |  | |
-| Pastoor Goossensstraat | unspecified individual | 3 |  | |
-| Pastoor van Tilborgstraat | unspecified individual | 3 |  | |
+| Wolterbeekstraat | unspecified individual | 3 |  | |
 
 ### Binnenstad Oost (Tilburg)
 *8 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, trades, guilds and offices and local people
@@ -215,6 +218,20 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Roemerhof | unspecified individual | 3 |  | |
 | Van Delfthof | other | 3 |  | |
 | Willem II-straat | other | 3 |  | |
+
+### Kasteel Oost (Tilburg)
+*8 straten (streets). Buurtthema (Buurt theme):* Mostly local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Catherinedreef | other | 4 |  | |
+| Diederikdreef | unspecified individual | 3 |  | |
+| Edmond Meeliserf | other | 3 |  | |
+| Gijsbertdreef | unspecified individual | 3 |  | |
+| Jacobadreef | unspecified individual | 3 |  | |
+| Kasteelpad | other | 4 |  | |
+| Lambert de Wijsstraat | other | 3 |  | |
+| Margarethadreef | unspecified individual | 3 |  | |
 
 ### Sint Pieterspark (Tilburg)
 *8 straten (streets). Buurtthema (Buurt theme):* Mostly saints and clergy
@@ -390,6 +407,17 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Keldermansstraat | unspecified individual | 3 |  | |
 | Van Lawickhof | other | 3 |  | |
 
+### Fatima West (Tilburg)
+*5 straten (streets). Buurtthema (Buurt theme):* archaeology_term, unspecified_individual and local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Gildestraat | unspecified individual | 3 |  | |
+| Mechtildisstraat | unspecified individual | 3 |  | |
+| Pagestraat | unspecified individual | 3 |  | |
+| Valkenierstraat | unspecified individual | 3 |  | |
+| Van de Coulsterstraat | other | 3 |  | |
+
 ### Lijnse Hoek Oost (Tilburg)
 *5 straten (streets). Buurtthema (Buurt theme):* Mostly unspecified_individual
 
@@ -488,16 +516,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Peter Panhuijzenplein | other | 3 |  | |
 | President Steijnstraat | boer war figure | 3 |  | |
 
-### Fatima West (Tilburg)
-*4 straten (streets). Buurtthema (Buurt theme):* archaeology_term, unspecified_individual and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Gildestraat | unspecified individual | 3 |  | |
-| Pagestraat | unspecified individual | 3 |  | |
-| Valkenierstraat | unspecified individual | 3 |  | |
-| Van de Coulsterstraat | other | 3 |  | |
-
 ### Ind.terrein Loven Zuid (Tilburg)
 *4 straten (streets). Buurtthema (Buurt theme):* local people, unspecified_individual and local field, farm and road names
 
@@ -507,16 +525,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Kapitein Hatterasstraat | other | 3 |  | |
 | Kapitein Rondairestraat | other | 3 |  | |
 | Paganelstraat | unspecified individual | 3 |  | |
-
-### Kasteel Oost (Tilburg)
-*4 straten (streets). Buurtthema (Buurt theme):* Mostly local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Catherinedreef | other | 4 |  | |
-| Edmond Meeliserf | other | 3 |  | |
-| Kasteelpad | other | 4 |  | |
-| Lambert de Wijsstraat | other | 3 |  | |
 
 ### Landbouwbuurt (Tilburg)
 *4 straten (streets). Buurtthema (Buurt theme):* local people, politicians and trades, guilds and offices
@@ -736,6 +744,14 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Clercxstraat | other | 3 |  | |
 | Jan Aartestraat | other | 3 |  | |
 
+### Ind.terrein Kanaalzone Oost (Tilburg)
+*2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Dijksterhuisstraat | unspecified individual | 3 |  | |
+| Eginhardstraat | unspecified individual | 3 |  | |
+
 ### Kastelenbuurt Noord (Tilburg)
 *2 straten (streets). Buurtthema (Buurt theme):* Mostly noble houses and estates
 
@@ -869,6 +885,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Schepersdijk | unspecified individual | 3 |  | |
 
+### Bomenbuurt Oost (Tilburg)
+*1 straat (streets). Buurtthema (Buurt theme):* trees and plants, local people and local field, farm and road names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Dionysiusstraat | unspecified individual | 3 |  | |
+
 ### Bosscheweg (Tilburg)
 *1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and saints and clergy
 
@@ -973,13 +996,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Professor Romeinstraat | other | 3 |  | |
-
-### Ind.terrein Kanaalzone Oost (Tilburg)
-*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Dijksterhuisstraat | unspecified individual | 3 |  | |
 
 ### Jagersbuurt West (Tilburg)
 *1 straat (streets). Buurtthema (Buurt theme):* trades, guilds and offices, birds and unspecified_individual

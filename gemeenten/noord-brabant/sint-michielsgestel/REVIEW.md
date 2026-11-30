@@ -95,6 +95,14 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Laan ten Habraken | other | 3 |  | |
 | Pastoor van Kesselhof | religious | 3 |  | |
 
+### Maaskantje (Sint-Michielsgestel)
+*2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and fruit and crops
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Ortwinpad | unspecified individual | 3 |  | |
+| St.Jacobusstraat | religious | 3 |  | |
+
 ### Verspreide huizen Middelrode (Sint-Michielsgestel)
 *2 straten (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
 
@@ -102,13 +110,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Assendelftseweg | other | 3 |  | |
 | Haffertsestraat | other | 3 |  | |
-
-### Maaskantje (Sint-Michielsgestel)
-*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and fruit and crops
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| St.Jacobusstraat | religious | 3 |  | |
 
 ### Middelrode (Sint-Michielsgestel)
 *1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, royals and nobility and birds
@@ -123,4 +124,11 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Paulinapad | unspecified individual | 3 |  | |
+
+### Verspreide huizen ten westen van Gemonde (Sint-Michielsgestel)
+*1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Bierensstraat | unspecified individual | 3 |  | |
 

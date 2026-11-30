@@ -9,12 +9,13 @@ Welkom! Dit blad vraagt om uw lokale kennis. Waar we een straatnaam niet kunnen 
 Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was weten we niet. Per buurt: het naamgevingsthema dat we zagen. *We read these as a kind of person but have not identified who; per buurt, the naming theme we detected.*
 
 ### Laageinde (Waalwijk)
-*37 straten (streets). Buurtthema (Buurt theme):* Mostly local people
+*38 straten (streets). Buurtthema (Buurt theme):* Mostly local people
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Ambrosiusweg | other | 4 |  | |
 | Bergansiusstraat | other | 4 |  | |
+| Diederikhof | unspecified individual | 3 |  | |
 | Doctor Colijnstraat | other | 3 |  | |
 | Doctor Donker Curtiusstraat | other | 3 |  | |
 | Doctor Kortenhorststraat | other | 3 |  | |

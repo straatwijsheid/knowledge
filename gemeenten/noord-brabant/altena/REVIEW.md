@@ -126,10 +126,11 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | van der Elststraat | unspecified individual | 3 |  | |
 
 ### Almkerk west (Altena)
-*4 straten (streets). Buurtthema (Buurt theme):* technology and tools, local field, farm and road names and local people
+*5 straten (streets). Buurtthema (Buurt theme):* technology and tools, local field, farm and road names and local people
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
+| Antonialaan | unspecified individual | 3 |  | |
 | Dirk van Clevestraat | other | 3 |  | |
 | Fabriciusstraat | other | 3 |  | |
 | Graaf van Nieuwenaarstraat | other | 3 |  | |
@@ -293,6 +294,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Schenkeldijk | unspecified individual | 3 |  | |
+
+### Buitengebied Nieuwendijk zuid (Altena)
+*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and lakes
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Gijsbertweg | unspecified individual | 3 |  | |
 
 ### Buitengebied Wijk en Aalburg west (Altena)
 *1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and flowers

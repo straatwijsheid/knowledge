@@ -170,6 +170,19 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Professor Alberdingk Thijmstraat | other | 3 |  | |
 | Professor van de Brinkstraat | other | 3 |  | |
 
+### Haps kern (Land van Cuijk)
+*7 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, flowers and local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Bogaersstraat | unspecified individual | 3 |  | |
+| Burgemeester Moorenstraat | other | 3 |  | |
+| Burgemeester van Hultenstraat | other | 3 |  | |
+| Johan-Frisolaan | other | 3 |  | |
+| Pastoor Hermansstraat | other | 3 |  | |
+| Pastoor Pompestraat | other | 3 |  | |
+| Vivellihof | other | 3 |  | |
+
 ### Maashees Centrum (Land van Cuijk)
 *7 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
 
@@ -195,18 +208,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pastoor van Berkelstraat | other | 3 |  | |
 | Pater Bunsstraat | other | 3 |  | |
 | Stevenshof | unspecified individual | 3 |  | |
-
-### Haps kern (Land van Cuijk)
-*6 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, flowers and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Burgemeester Moorenstraat | other | 3 |  | |
-| Burgemeester van Hultenstraat | other | 3 |  | |
-| Johan-Frisolaan | other | 3 |  | |
-| Pastoor Hermansstraat | other | 3 |  | |
-| Pastoor Pompestraat | other | 3 |  | |
-| Vivellihof | other | 3 |  | |
 
 ### Beers kern (Land van Cuijk)
 *5 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and technology and tools

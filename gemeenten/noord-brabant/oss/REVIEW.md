@@ -85,6 +85,20 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pastoor Roesweg | other | 3 |  | |
 | Van Irhovenstraat | other | 3 |  | |
 
+### Herpen (Oss)
+*8 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Alard van Herpenplein | other | 3 |  | |
+| Aldesteijnstraat | other | 3 |  | |
+| Burgemeester van der Sijpstraat | other | 3 |  | |
+| Hein de Leeuw | other | 3 |  | |
+| Pastoor Bartenstraat | religious | 3 |  | |
+| Pastoor Strijboschstraat | other | 3 |  | |
+| Rutgerstraat | unspecified individual | 3 |  | |
+| Teekenhof | other | 3 |  | |
+
 ### Megen (Oss)
 *8 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
 
@@ -111,19 +125,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pastoor van der Kampstraat | other | 3 |  | |
 | Thijmstraat | other | 3 |  | |
 | Van Coothstraat | other | 3 |  | |
-
-### Herpen (Oss)
-*7 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Alard van Herpenplein | other | 3 |  | |
-| Aldesteijnstraat | other | 3 |  | |
-| Burgemeester van der Sijpstraat | other | 3 |  | |
-| Hein de Leeuw | other | 3 |  | |
-| Pastoor Bartenstraat | religious | 3 |  | |
-| Pastoor Strijboschstraat | other | 3 |  | |
-| Teekenhof | other | 3 |  | |
 
 ### Macharen (Oss)
 *7 straten (streets). Buurtthema (Buurt theme):* Mostly local people

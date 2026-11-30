@@ -210,6 +210,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Doctor de Quayweg | other | 3 |  | |
 
+### Verspreide huizen Rooije Hoef (Gemert-Bakel)
+*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, rivers and trees and plants
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Grietsteeg | unspecified individual | 3 |  | |
+
 ## Gelezen via het buurtthema (Read from the buurt's theme only)
 
 Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de naam zelf. Klopt het? *The kind here follows from the buurt's theme alone, not from the name itself. Is it right?*

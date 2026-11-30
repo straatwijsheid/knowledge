@@ -51,6 +51,16 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Rietbergen | unspecified individual | 3 |  | |
 | Weimerpad | unspecified individual | 3 |  | |
 
+### Verspreide huizen Achtmaal (Zundert)
+*4 straten (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Aloysius Bodenstraat | other | 3 |  | |
+| Jos Tilborghsstraat | other | 3 |  | |
+| Lambertus van der Meerstraat | other | 3 |  | |
+| Mathildalaan | unspecified individual | 3 |  | |
+
 ### Verspreide huizen Zundert (Zundert)
 *4 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, trees and plants and roads named after nearby places
 
@@ -60,15 +70,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Frans Baantje | other | 3 |  | |
 | Juul deKortere | other | 3 |  | |
 | Waaijenbergstraat | other | 3 |  | |
-
-### Verspreide huizen Achtmaal (Zundert)
-*3 straten (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Aloysius Bodenstraat | other | 3 |  | |
-| Jos Tilborghsstraat | other | 3 |  | |
-| Lambertus van der Meerstraat | other | 3 |  | |
 
 ### Achtmaal (Zundert)
 *2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and saints and clergy
