@@ -1,0 +1,41 @@
+{
+ "layer": "unconfirmed_match",
+ "overrides": [
+  {
+   "gemeente": "Heusden",
+   "street": "Kees Verhoevenstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Kees Verhoeven",
+   "entity_description": "Dutch former politician",
+   "confidence": 0.9,
+   "source": "wikidata_unconfirmed",
+   "source_url": null,
+   "notes": "Automatic Wikidata match, unconfirmed: nothing else supports it over Kees Verhoeven (no description, Q41261327)"
+  },
+  {
+   "gemeente": "Heusden",
+   "street": "Mexicoplein",
+   "category": "place",
+   "subcategory": "country",
+   "entity_label": "Mexico",
+   "entity_description": "country in North America",
+   "confidence": 0.85,
+   "source": "wikidata_unconfirmed",
+   "source_url": null,
+   "notes": "Automatic Wikidata match, unconfirmed: nothing else supports it over Mexico City (capital and largest city of Mexico, Q1489); State of Mexico (most populous state of Mexico, Q82112); Mexico (city in and county seat of Audrain County, Missouri, United States, Q178652); and 16 more"
+  },
+  {
+   "gemeente": "Heusden",
+   "street": "Panamastraat",
+   "category": "place",
+   "subcategory": "country",
+   "entity_label": "Panama",
+   "entity_description": "sovereign state in Central America",
+   "confidence": 0.85,
+   "source": "wikidata_unconfirmed",
+   "source_url": null,
+   "notes": "Automatic Wikidata match, unconfirmed: nothing else supports it over Panama City (capital of Panama, Q3306); Panamá Province (Province of Panama, Q557506); Panama (city in Shelby County, Iowa, Q1927777); and 15 more"
+  }
+ ]
+}
