@@ -307,6 +307,14 @@ Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend
 |---|---|---|---|---|
 | Flintpad | place: town (Flint) | place: foreign town (Flint) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
 
+## Naam afgeleid, graag bevestigen (Name inferred: please confirm)
+
+Hier noemt de kaart een naamgever die we alleen hebben afgeleid, bijvoorbeeld uit de straten eromheen of een onzekere overeenkomst. Klopt dat? *The map names a namesake here that we have only inferred, for example from the surrounding streets or an uncertain match. Is it right?*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Boomdijk |  | thing: (Boom) | |
+
 ## Gelezen via het buurtthema (Read from the buurt's theme only)
 
 Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de naam zelf. Klopt het? *The kind here follows from the buurt's theme alone, not from the name itself. Is it right?*
