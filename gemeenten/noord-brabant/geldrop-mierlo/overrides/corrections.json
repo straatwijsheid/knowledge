@@ -1,0 +1,17 @@
+{
+ "layer": "corrections",
+ "overrides": [
+  {
+   "gemeente": "Geldrop-Mierlo",
+   "street": "Vespuccistraat",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Amerigo Vespucci",
+   "entity_description": "Italian explorer (1454-1512), after whom America is named",
+   "confidence": 0.8,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the maintainer's note from the accuracy audit (2026-11-30); the adjoining street is Vasco da Gamastraat"
+  }
+ ]
+}
