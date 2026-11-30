@@ -12,6 +12,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: Wikidata matched a German town; the street names the Dutch Altena"
+  },
+  {
+   "gemeente": "Alphen-Chaam",
+   "street": "Erikaweg",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The Wikidata match on a person named Erika does not fit. What the name refers to is not established"
+  },
+  {
+   "gemeente": "Alphen-Chaam",
+   "street": "Turfbaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Peat",
+   "entity_description": "Peat, cut from the bog for fuel",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the Dutch word; rural peat roads. The Wikidata match on a person named Turf does not fit."
   }
  ]
 }

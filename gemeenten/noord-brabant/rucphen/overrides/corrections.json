@@ -3,6 +3,66 @@
  "overrides": [
   {
    "gemeente": "Rucphen",
+   "street": "Aleidisstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The Wikidata match on a person named Aleidis does not fit. A person may be meant; which one is not established"
+  },
+  {
+   "gemeente": "Rucphen",
+   "street": "Alexiastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Princess Alexia",
+   "entity_description": "Dutch princess (born 2005)",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; royal buurten; one adjoins her sisters. The Wikidata match on a person named Alexia does not fit."
+  },
+  {
+   "gemeente": "Rucphen",
+   "street": "Arianapad",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Princess Ariane",
+   "entity_description": "Dutch princess (born 2007)",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins Alexia, Máxima, Claus. The Wikidata match on a person named Ariana does not fit."
+  },
+  {
+   "gemeente": "Rucphen",
+   "street": "Benedictastraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Benedicta, first abbess of Thorn",
+   "entity_description": "Traditionally the daughter of Hilsondis and first abbess of Thorn; Dutch Wikipedia says the name Benedicta was supplied by a 13th-century chronicler",
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": "https://nl.wikipedia.org/wiki/Hilsondis",
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins Thorn abbey, Hilsondis or Ansfried streets. The Wikidata match on a person named Benedicta does not fit."
+  },
+  {
+   "gemeente": "Rucphen",
+   "street": "Fatimastraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Our Lady of Fátima",
+   "entity_description": "The Virgin Mary as venerated at Fátima in Portugal",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the usual meaning in Catholic Brabant. The Wikidata match on a person named Fatima does not fit."
+  },
+  {
+   "gemeente": "Rucphen",
    "street": "Gradinastraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -48,6 +108,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: Wikidata matched an obscure place abroad; in context this is a local field, farm or road name"
+  },
+  {
+   "gemeente": "Rucphen",
+   "street": "Turfstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Peat",
+   "entity_description": "Peat, cut from the bog for fuel",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the Dutch word; rural peat roads. The Wikidata match on a person named Turf does not fit."
   },
   {
    "gemeente": "Rucphen",

@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Halderberge",
+   "street": "Alexiahof",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Princess Alexia",
+   "entity_description": "Dutch princess (born 2005)",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; royal buurten; one adjoins her sisters. The Wikidata match on a person named Alexia does not fit."
+  },
+  {
+   "gemeente": "Halderberge",
    "street": "De Burgemeester",
    "category": "thing",
    "subcategory": null,
@@ -12,6 +24,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: the maintainer's note from the accuracy audit (2026-11-30)"
+  },
+  {
+   "gemeente": "Halderberge",
+   "street": "Karolinastraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The Wikidata match on a person named Karolina does not fit. A person may be meant; which one is not established"
   },
   {
    "gemeente": "Halderberge",

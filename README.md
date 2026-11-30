@@ -54,5 +54,5 @@ A street is identified by `(gemeente code, street)`: the CBS gemeentecode (GM###
 ## Corrections
 
 `corrections.json` holds `{"corrections": [ {gemeente, street, category, subcategory, entity_label, entity_description, confidence, reason, from_osm?}, ... ]}`.
-`category` is `person`, `place` or `thing`. `from_osm: true` takes the namesake from the street's OpenStreetMap etymology tag and keeps the kind given here.
+`category` is `person`, `place` or `thing`, or `unresolved` to withdraw a wrong answer when nothing is known instead (then give no name or subcategory). `from_osm: true` takes the namesake from the street's OpenStreetMap etymology tag and keeps the kind given here.
 Always give a `reason`.

@@ -27,6 +27,18 @@
   },
   {
    "gemeente": "Oirschot",
+   "street": "Egidiusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Giles (Egidius)",
+   "entity_description": "Hermit and saint",
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the usual saint of the name. The Wikidata match on a person named Egidius does not fit."
+  },
+  {
+   "gemeente": "Oirschot",
    "street": "Sint Antoniusweg",
    "category": "person",
    "subcategory": "religious",
@@ -36,6 +48,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: general knowledge, not checked against a naming record; the saint, as on the Sint Antoniusstraat nearby where there is one"
+  },
+  {
+   "gemeente": "Oirschot",
+   "street": "Tankbaan",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "Tank (armoured vehicle)",
+   "entity_description": "Armoured military vehicle",
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; a track on a military heath. The Wikidata match on a person named Tank does not fit."
   }
  ]
 }

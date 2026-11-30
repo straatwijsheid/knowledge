@@ -15,6 +15,18 @@
   },
   {
    "gemeente": "Oosterhout",
+   "street": "Aurelia",
+   "category": "thing",
+   "subcategory": "fauna_butterfly",
+   "entity_label": "Aurelia (a butterfly)",
+   "entity_description": "As in the Dutch gehakkelde aurelia, the comma butterfly",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; butterfly buurt. The Wikidata match on a person named Aurelia does not fit."
+  },
+  {
+   "gemeente": "Oosterhout",
    "street": "Doctor Vlimmenstraat",
    "category": "person",
    "subcategory": "literary_mythical_figure",
@@ -24,6 +36,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins streets named after other characters from Dutch novels"
+  },
+  {
+   "gemeente": "Oosterhout",
+   "street": "Gaffelstraat",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "Fork or gaff",
+   "entity_description": "A tool or spar called gaffel",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins farm tools or boat types. The Wikidata match on a person named Gaffel does not fit."
   },
   {
    "gemeente": "Oosterhout",
@@ -39,6 +63,30 @@
   },
   {
    "gemeente": "Oosterhout",
+   "street": "Hortensiahof",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Hydrangea",
+   "entity_description": "Flowering shrub (hortensia in Dutch)",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; flower buurt. The Wikidata match on a person named Hortensia does not fit."
+  },
+  {
+   "gemeente": "Oosterhout",
+   "street": "Indigohof",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The Wikidata match on a person named Indigo does not fit. What the name refers to is not established"
+  },
+  {
+   "gemeente": "Oosterhout",
    "street": "Jan van Eijckhof",
    "category": "person",
    "subcategory": "artist_visual",
@@ -48,6 +96,42 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: general knowledge, not checked against a naming record; a buurt of painters. Replaces a Wikidata match on a footballer."
+  },
+  {
+   "gemeente": "Oosterhout",
+   "street": "Kamillepad",
+   "category": "thing",
+   "subcategory": "flora_herb",
+   "entity_label": "Chamomile",
+   "entity_description": "Flowering herb",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; herb, flower and fruit buurten. The Wikidata match on a person named Kamille does not fit."
+  },
+  {
+   "gemeente": "Oosterhout",
+   "street": "Kegelstraat",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The Wikidata match on a person named Kegel does not fit. What the name refers to is not established"
+  },
+  {
+   "gemeente": "Oosterhout",
+   "street": "Keiweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The Wikidata match on a person named Kei does not fit. The word reads as a local name with no namesake"
   },
   {
    "gemeente": "Oosterhout",
@@ -75,6 +159,18 @@
   },
   {
    "gemeente": "Oosterhout",
+   "street": "Mathildastraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The Wikidata match on a person named Mathilda does not fit. A person may be meant; which one is not established"
+  },
+  {
+   "gemeente": "Oosterhout",
    "street": "Monseigneur Frenckenstraat",
    "category": "person",
    "subcategory": "religious",
@@ -96,6 +192,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: general knowledge, not checked against a naming record; streets named after Maxima and her daughters adjoin or share the neighbourhood"
+  },
+  {
+   "gemeente": "Oosterhout",
+   "street": "Schimmer",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The Wikidata match on a person named Schimmer does not fit. The word reads as a local name with no namesake"
   }
  ]
 }

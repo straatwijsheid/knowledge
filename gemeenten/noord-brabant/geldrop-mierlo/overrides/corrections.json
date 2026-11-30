@@ -3,6 +3,30 @@
  "overrides": [
   {
    "gemeente": "Geldrop-Mierlo",
+   "street": "Josephinehof",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The Wikidata match on a person named Josephine does not fit. What the name refers to is not established"
+  },
+  {
+   "gemeente": "Geldrop-Mierlo",
+   "street": "Meriadoc",
+   "category": "person",
+   "subcategory": "literary_mythical_figure",
+   "entity_label": "Meriadoc Brandybuck",
+   "entity_description": "Hobbit in Tolkien's The Lord of the Rings",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; Tolkien buurt. The Wikidata match on a person named Meriasek does not fit."
+  },
+  {
+   "gemeente": "Geldrop-Mierlo",
    "street": "Vespuccistraat",
    "category": "person",
    "subcategory": "explorer",

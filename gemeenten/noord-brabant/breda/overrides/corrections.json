@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Breda",
+   "street": "Benedictastraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Benedicta, first abbess of Thorn",
+   "entity_description": "Traditionally the daughter of Hilsondis and first abbess of Thorn; Dutch Wikipedia says the name Benedicta was supplied by a 13th-century chronicler",
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": "https://nl.wikipedia.org/wiki/Hilsondis",
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins Thorn abbey, Hilsondis or Ansfried streets. The Wikidata match on a person named Benedicta does not fit."
+  },
+  {
+   "gemeente": "Breda",
    "street": "Croystraat",
    "category": "place",
    "subcategory": "castle_estate",
@@ -36,6 +48,42 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: directional road in a buurt of directional roads"
+  },
+  {
+   "gemeente": "Breda",
+   "street": "Fatimaplein",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Our Lady of Fátima",
+   "entity_description": "The Virgin Mary as venerated at Fátima in Portugal",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the usual meaning in Catholic Brabant. The Wikidata match on a person named Fatima does not fit."
+  },
+  {
+   "gemeente": "Breda",
+   "street": "Fatimastraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Our Lady of Fátima",
+   "entity_description": "The Virgin Mary as venerated at Fátima in Portugal",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the usual meaning in Catholic Brabant. The Wikidata match on a person named Fatima does not fit."
+  },
+  {
+   "gemeente": "Breda",
+   "street": "Gaffelstraat",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "Fork or gaff",
+   "entity_description": "A tool or spar called gaffel",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins farm tools or boat types. The Wikidata match on a person named Gaffel does not fit."
   },
   {
    "gemeente": "Breda",
@@ -99,6 +147,30 @@
   },
   {
    "gemeente": "Breda",
+   "street": "Laurentiusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Lawrence",
+   "entity_description": "Deacon and martyr (3rd century)",
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the usual saint of the name. The Wikidata match on a person named Laurentius does not fit."
+  },
+  {
+   "gemeente": "Breda",
+   "street": "Margarethastraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The Wikidata match on a person named Margaretha does not fit. A person may be meant; which one is not established"
+  },
+  {
+   "gemeente": "Breda",
    "street": "Monseigneur Frenckenstraat",
    "category": "person",
    "subcategory": "religious",
@@ -159,6 +231,18 @@
   },
   {
    "gemeente": "Breda",
+   "street": "Reinierstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The Wikidata match on a person named Reinier does not fit. A person may be meant; which one is not established"
+  },
+  {
+   "gemeente": "Breda",
    "street": "Roelandshof",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -183,6 +267,42 @@
   },
   {
    "gemeente": "Breda",
+   "street": "Sabastraat",
+   "category": "place",
+   "subcategory": "region",
+   "entity_label": "Saba (Caribbean island)",
+   "entity_description": "Caribbean island of the Netherlands",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins Antillean island streets. The Wikidata match on a person named Saba does not fit."
+  },
+  {
+   "gemeente": "Breda",
+   "street": "Schuilenburg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The Wikidata match on a person named Schuilenburg does not fit. The word reads as a local name with no namesake"
+  },
+  {
+   "gemeente": "Breda",
+   "street": "Smaragdstraat",
+   "category": "thing",
+   "subcategory": "mineral",
+   "entity_label": "Emerald",
+   "entity_description": "Green gemstone",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; mineral and gem streets. The Wikidata match on a person named Smaragd does not fit."
+  },
+  {
+   "gemeente": "Breda",
    "street": "Steijnlaan",
    "category": "person",
    "subcategory": "boer_war_figure",
@@ -192,6 +312,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+  },
+  {
+   "gemeente": "Breda",
+   "street": "Vivianehof",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The Wikidata match on a person named Viviane does not fit. A person may be meant; which one is not established"
   },
   {
    "gemeente": "Breda",

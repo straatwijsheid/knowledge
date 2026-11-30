@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Roosendaal",
+   "street": "Fatimalaan",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Our Lady of Fátima",
+   "entity_description": "The Virgin Mary as venerated at Fátima in Portugal",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the usual meaning in Catholic Brabant. The Wikidata match on a person named Fatima does not fit."
+  },
+  {
+   "gemeente": "Roosendaal",
    "street": "Jan van Eijckplein",
    "category": "person",
    "subcategory": "artist_visual",
@@ -84,6 +96,54 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: Wikidata matched a German municipality"
+  },
+  {
+   "gemeente": "Roosendaal",
+   "street": "Smaragddijk",
+   "category": "thing",
+   "subcategory": "mineral",
+   "entity_label": "Emerald",
+   "entity_description": "Green gemstone",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; mineral and gem streets. The Wikidata match on a person named Smaragd does not fit."
+  },
+  {
+   "gemeente": "Roosendaal",
+   "street": "Telegraafstraat",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "Telegraph",
+   "entity_description": "Device for sending messages over wire",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins Telefoon, Televisie. The Wikidata match on a person named Telegraaf does not fit."
+  },
+  {
+   "gemeente": "Roosendaal",
+   "street": "Turfkade",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Peat",
+   "entity_description": "Peat, cut from the bog for fuel",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the Dutch word; rural peat roads. The Wikidata match on a person named Turf does not fit."
+  },
+  {
+   "gemeente": "Roosendaal",
+   "street": "Turfpad",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Peat",
+   "entity_description": "Peat, cut from the bog for fuel",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the Dutch word; rural peat roads. The Wikidata match on a person named Turf does not fit."
   },
   {
    "gemeente": "Roosendaal",
