@@ -28,7 +28,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | van den Hummelstraat | other | 3 |  | |
 
 ### De Oude Omdraaier (Loon op Zand)
-*8 straten (streets). Buurtthema (Buurt theme):* Mostly local people
+*9 straten (streets). Buurtthema (Buurt theme):* Mostly local people
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -37,6 +37,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Burgemeester Verheijenlaan | other | 3 |  | |
 | Burgemeester van Besouwlaan | other | 3 |  | |
 | Burgemeester van Dortmondlaan | other | 3 |  | |
+| Burgemeester van Erplaan | mayor local | 3 |  | |
 | Burgemeester van der Heijdenlaan | other | 3 |  | |
 | Pastoor de Klijnlaan | other | 3 |  | |
 | van Heeswijkstraat | other | 4 |  | |

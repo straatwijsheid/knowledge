@@ -115,13 +115,14 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Roelvinklaan | unspecified individual | 3 |  | |
 
 ### Handel (Gemert-Bakel)
-*8 straten (streets). Buurtthema (Buurt theme):* saints and clergy, local field, farm and road names and local landmarks and institutions
+*9 straten (streets). Buurtthema (Buurt theme):* saints and clergy, local field, farm and road names and local landmarks and institutions
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Broeder Hogardusstraat | religious | 3 |  | |
 | Johannes Keijzershof | other | 3 |  | |
 | Pastoor Castelijnsstraat | religious | 3 |  | |
+| Pater Petrusstraat | religious | 3 |  | |
 | Rector Aldenhuysenstraat | religious | 3 |  | |
 | Rector Coppensstraat | religious | 3 |  | |
 | Rector Luytenstraat | religious | 3 |  | |

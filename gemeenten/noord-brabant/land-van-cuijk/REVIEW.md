@@ -80,7 +80,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Zittertstraat | other | 3 |  | |
 
 ### Cuijk kern (Land van Cuijk)
-*11 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
+*12 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -91,6 +91,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Doctor van de Broekstraat | other | 3 |  | |
 | Elisabethstraat | other | 3 |  | |
 | Florisstraat | other | 3 |  | |
+| Graaf Hermanstraat | monarch statesman | 3 |  | |
 | Helwigstraat | other | 3 |  | |
 | Hertog Karellaan | other | 3 |  | |
 | Idastraat | other | 3 |  | |
@@ -319,6 +320,15 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Hoeijmakerstraat | unspecified individual | 4 |  | |
 | Voortweg | unspecified individual | 4 |  | |
 
+### Holthees Centrum (Land van Cuijk)
+*3 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local field, farm and road names and local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Meester Theo Plein | unspecified individual | 3 |  | |
+| Peelweg | unspecified individual | 3 |  | |
+| Rodermansstraat | other | 3 |  | |
+
 ### Overloon buitengebied (Land van Cuijk)
 *3 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, roads named after nearby places and unspecified_individual
 
@@ -378,14 +388,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Majoor de Grosstraat | other | 3 |  | |
 | Maximiliaan de Manstraat | other | 3 |  | |
-
-### Holthees Centrum (Land van Cuijk)
-*2 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local field, farm and road names and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Peelweg | unspecified individual | 3 |  | |
-| Rodermansstraat | other | 3 |  | |
 
 ### Mill-Zuid (Land van Cuijk)
 *2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, countries and regions and unspecified_individual

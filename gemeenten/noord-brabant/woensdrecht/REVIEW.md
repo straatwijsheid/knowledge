@@ -9,7 +9,7 @@ Welkom! Dit blad vraagt om uw lokale kennis. Waar we een straatnaam niet kunnen 
 Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was weten we niet. Per buurt: het naamgevingsthema dat we zagen. *We read these as a kind of person but have not identified who; per buurt, the naming theme we detected.*
 
 ### Hoogerheide (Woensdrecht)
-*19 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local people and local field, farm and road names
+*20 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local people and local field, farm and road names
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Griblingstraat | other | 3 |  | |
 | Jef Adriaansenstraat | other | 3 |  | |
 | Monseigneur Ariensstraat | unspecified individual | 3 |  | |
+| Monseigneur Frenckenstraat | religious | 3 |  | |
 | Monseigneur Nolensstraat | unspecified individual | 3 |  | |
 | Monseigneur Poelsstraat | unspecified individual | 3 |  | |
 | Pastoor van Roesselstraat | unspecified individual | 3 |  | |

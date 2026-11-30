@@ -9,12 +9,13 @@ Welkom! Dit blad vraagt om uw lokale kennis. Waar we een straatnaam niet kunnen 
 Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was weten we niet. Per buurt: het naamgevingsthema dat we zagen. *We read these as a kind of person but have not identified who; per buurt, the naming theme we detected.*
 
 ### Burgemeestersbuurt (Tilburg)
-*17 straten (streets). Buurtthema (Buurt theme):* Mostly local people
+*18 straten (streets). Buurtthema (Buurt theme):* Mostly local people
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Burgemeester Beckersstraat | other | 3 |  | |
 | Burgemeester Damsstraat | other | 3 |  | |
+| Burgemeester Jansenstraat | mayor local | 3 |  | |
 | Burgemeester Mutsaersstraat | other | 3 |  | |
 | Burgemeester Rauppstraat | other | 3 |  | |
 | Burgemeester Suijsstraat | other | 3 |  | |

@@ -9,7 +9,7 @@ Welkom! Dit blad vraagt om uw lokale kennis. Waar we een straatnaam niet kunnen 
 Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was weten we niet. Per buurt: het naamgevingsthema dat we zagen. *We read these as a kind of person but have not identified who; per buurt, the naming theme we detected.*
 
 ### Heuvel (Breda)
-*31 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local people and local field, farm and road names
+*32 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local people and local field, farm and road names
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -33,6 +33,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Le Mairestraat | politician statesman | 4 |  | |
 | Maria Montessoristraat | other | 3 |  | |
 | Meester Stormstraat | unspecified individual | 3 |  | |
+| Monseigneur Frenckenstraat | religious | 3 |  | |
 | Monseigneur Nolensplein | unspecified individual | 3 |  | |
 | Monseigneur Zwijsenstraat | unspecified individual | 3 |  | |
 | Pastoor Dekkersstraat | unspecified individual | 3 |  | |
@@ -46,7 +47,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | van der Duyn van Maasdamstraat | other | 3 |  | |
 
 ### Ginneken (Breda)
-*17 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and unspecified_individual
+*18 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and unspecified_individual
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -59,6 +60,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Fortuynhof | unspecified individual | 3 |  | |
 | Jacqueline de Grezlaan | other | 3 |  | |
 | Postlaan | unspecified individual | 3 |  | |
+| Prins Alexanderlaan | other | 3 |  | |
 | Prins Frederiklaan | other | 3 |  | |
 | Teijchinélaan | other | 3 |  | |
 | Willem III laan | other | 3 |  | |

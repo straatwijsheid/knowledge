@@ -73,12 +73,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Zilverpark | other | 4 |  | |
 
 ### Hondsberg ('s-Hertogenbosch)
-*20 straten (streets). Buurtthema (Buurt theme):* Greek myth heroes, plus mayors, priests and doctors
+*21 straten (streets). Buurtthema (Buurt theme):* Greek myth heroes, plus mayors, priests and doctors
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Bruggen | other | 4 |  | |
 | Bruggensestraat | other | 4 |  | |
+| Burgemeester van Erpstraat | mayor local | 3 |  | |
 | Deken Fritsenstraat | mythological figure | 3 |  | |
 | Dokter Andereggstraat | mythological figure | 3 |  | |
 | Dokter Hanegraaffhofke | mythological figure | 3 |  | |
