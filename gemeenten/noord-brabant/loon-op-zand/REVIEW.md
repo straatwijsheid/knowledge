@@ -118,13 +118,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Monseigneur Völkerstraat | monarch statesman | 3 |  | |
 
-### Schrijversbuurt (Loon op Zand)
-*1 straat (streets). Buurtthema (Buurt theme):* Mostly writers and poets
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Huygenstraat | writer poet | 4 |  | |
-
 ### Staatsliedenbuurt (Loon op Zand)
 *1 straat (streets). Buurtthema (Buurt theme):* royals and nobility, roads named after nearby places and scientists
 

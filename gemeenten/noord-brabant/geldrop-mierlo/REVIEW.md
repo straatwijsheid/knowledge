@@ -36,7 +36,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Zomerland | monarch statesman | 4 |  | |
 
 ### Coevering (Geldrop-Mierlo)
-*15 straten (streets). Buurtthema (Buurt theme):* Explorers and navigators, plus Four Sons of Aymon / Arthurian characters and local aldermen
+*14 straten (streets). Buurtthema (Buurt theme):* Explorers and navigators, plus Four Sons of Aymon / Arthurian characters and local aldermen
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -44,7 +44,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Herdersveld | explorer | 4 |  | |
 | Raamveld | explorer | 4 |  | |
 | Strabrechtseheideweg | explorer | 4 |  | |
-| Vespuccistraat | explorer | 4 |  | |
 | Wethouder Beijnsbergerhof | explorer | 3 |  | |
 | Wethouder Bergmanshof | explorer | 3 |  | |
 | Wethouder Jeuckenstraat | explorer | 3 |  | |

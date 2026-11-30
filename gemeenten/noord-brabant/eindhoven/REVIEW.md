@@ -323,17 +323,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Florastate | scientist physician | 4 |  | |
 | Van der Beken Pasteelweg | scientist physician | 4 |  | |
 
-### Lakerlopen (Eindhoven)
-*5 straten (streets). Buurtthema (Buurt theme):* Dutch & Flemish Golden Age painters
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Familie de Goeijpad | artist visual | 4 |  | |
-| Klein Tongelrepad | artist visual | 4 |  | |
-| Klein Tongelreplein | artist visual | 4 |  | |
-| Picushof | artist visual | 4 |  | |
-| Terwestenstraat | artist visual | 4 |  | |
-
 ### Philipsdorp (Eindhoven)
 *5 straten (streets). Buurtthema (Buurt theme):* The Philips family (workers' garden village built by Philips), plus trees and saints
 
@@ -382,6 +371,15 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Ministerlaan | politician statesman | 4 |  | |
 | Oude Muschbergweg | politician statesman | 4 |  | |
 | Wasvenpad | politician statesman | 4 |  | |
+
+### Lakerlopen (Eindhoven)
+*3 straten (streets). Buurtthema (Buurt theme):* Dutch & Flemish Golden Age painters
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Familie de Goeijpad | artist visual | 4 |  | |
+| Picushof | artist visual | 4 |  | |
+| Terwestenstraat | artist visual | 4 |  | |
 
 ### Schrijversbuurt (Eindhoven)
 *3 straten (streets). Buurtthema (Buurt theme):* Dutch & Flemish writers
