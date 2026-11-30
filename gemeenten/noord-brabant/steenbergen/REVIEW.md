@@ -169,3 +169,27 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Princeweg | unspecified individual | 3 |  | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Dalem | Steenbergen-Zuid | place: village (Dalem) | |
+| Floris V-pad | Verspreide huizen in het Westen | person: other (Floris V) | |
+| Grimbergen | Steenbergen-Zuid | place: village (Grimbergen) | |
+| Liedekerke | Steenbergen-Zuid | place: village (Liedekerke) | |
+| Ligneweg | Westelijke polders | place: river (Ligne) | |
+| Nazarethstraat | Nieuw-Vossemeer | place: city (Nazareth) | |
+| Papiermolen | Dinteloord | place: human settlement (Papiermolen) | |
+| Paulus Baxstraat | Steenbergen-Centrum | person: military (Paulus Bax) | |
+| Piet Stoffelenstraat | Steenbergen-Noord | person: other (Piet Stoffelen) | |
+| Reginahof | Steenbergen-Centrum | place: city (Regina) | |
+| Renessestraat | Steenbergen-Centrum | place: human settlement (Renesse) | |
+| Stoofdijk | Verspreide huizen in het Westen | place: human settlement (Stoof) | |
+| Stoofweg | Kruislandse polders | place: human settlement (Stoof) | |
+| Van der Hulststraat | Dinteloord | person: other (Van der Hulst) | |
+| Vianden | Steenbergen-Zuid | place: city (Vianden) | |
+| West-Havendijk | Steenbergen-Centrum | place: human settlement (West Haven) | |
+| Willem de Rooverstraat | Steenbergen-Centrum | person: other (Willem De Roover) | |
+

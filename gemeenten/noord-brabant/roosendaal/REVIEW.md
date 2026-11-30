@@ -316,6 +316,33 @@ Hier noemt de kaart een naamgever die we alleen hebben afgeleid, bijvoorbeeld ui
 |---|---|---|---|
 | Boomdijk |  | thing: (Boom) | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Accacialaan | Keijenburg | person: writer poet (Accacia Svahn) | |
+| Bokberg | Minnebeek-Watermolen | place: mountain (Bokberg) | |
+| Deurnelaan | Landerije | place: town (Deurne) | |
+| Doeldreef | Wouw | place: village (Doel) | |
+| Doelstraat | Borteldonk | place: village (Doel) | |
+| Dussenlaan | Landerije | place: village (Dussen) | |
+| Grobbendonk | Wouw | place: village (Grobbendonk) | |
+| Heerma van Vossstraat | Weihoek-Oost | person: other (Heerma van Voss) | |
+| Lavapad | Kortendijk L | place: river (Lava) | |
+| Neerakker | Wouw | place: village (Neer) | |
+| Potendreef | Vroenhout | place: mountain (Poten) | |
+| Ridderstraat | Wouw | place: city (Ridder) | |
+| Valkenburgstraat | Sint Josephbuurt | place: town (Valkenburg) | |
+| Van Alphenlaan | Kroeven-Zuidwest | person: other (van Alphen) | |
+| Veenhof | Scherpdeel | place: village (Veen) | |
+| Veenpad | Scherpdeel | place: village (Veen) | |
+| Vughtstraat | Stationsbuurt | place: village (Vught) | |
+| Wildert | Wouw | place: village (Wildert) | |
+| Zeggeveld | Majoppeveld-Noord | place: village (Zegge) | |
+| Zwanenburgstraat | Verspreide huizen Nispen | place: village (Zwanenburg) | |
+
 ## Gelezen via het buurtthema (Read from the buurt's theme only)
 
 Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de naam zelf. Klopt het? *The kind here follows from the buurt's theme alone, not from the name itself. Is it right?*

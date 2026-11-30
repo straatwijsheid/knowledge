@@ -142,6 +142,34 @@ Hier noemt de kaart een naamgever die we alleen hebben afgeleid, bijvoorbeeld ui
 |---|---|---|---|
 | Huygenstraat | Schrijversbuurt | person: writer poet (Constantijn Huygens) | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Adriaan Brouwerstraat | Pannenhoef (oost) | person: other (Adriaan Brouwer) | |
+| Beek | Draaiboom | place: village (Beek) | |
+| Bisarsteeg | De Moer | place: mountain (Bisar) | |
+| Crispijnstraat | Vossenberg (oost) | person: other (Crispin) | |
+| Frankrijkstraat | De Kets (industrieterrein) | place: village (Frankrijk) | |
+| Heikant | Prinsessenbuurt | place: human settlement (Heikant) | |
+| Horst | Prinsessenbuurt | place: village (Horst) | |
+| Jan de Rooijstraat | De Kets (industrieterrein) | person: other (Jan de Rooij) | |
+| Keteldiep | Hil (zuid) | place: river (Keteldiep) | |
+| Maarten van Leeuwenstraat | Oud-Loon | person: politician statesman (Maarten van Leeuwen) | |
+| Mastgat | Hil (zuid) | place: river (Keeten-Mastgat) | |
+| Neer | Draaiboom | place: village (Neer) | |
+| Paalbaan | Bergeind | place: village (Paal) | |
+| Paalstraat | De Moer | place: village (Paal) | |
+| Ton van de Venplein | De Klinkenpolder | person: other (Ton van de Ven) | |
+| Van Eschstraat | Oud-Loon | person: other (Milou van Esch) | |
+| Venakker | Heikant | place: city (Venice) | |
+| Weteringplein | Molenwijk (noord) | place: village (Wetering) | |
+| Weteringstraat | Mussenhoek | place: village (Wetering) | |
+| Zijpe | Hil (zuid) | place: human settlement (Zijpe) | |
+| van Lierstraat | Oud-Loon | person: other (Van Lier) | |
+
 ## Gelezen via het buurtthema (Read from the buurt's theme only)
 
 Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de naam zelf. Klopt het? *The kind here follows from the buurt's theme alone, not from the name itself. Is it right?*

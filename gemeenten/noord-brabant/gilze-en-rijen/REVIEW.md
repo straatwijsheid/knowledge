@@ -176,3 +176,18 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Pastoor van Boxelhof | other | 3 |  | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Evergembaan | Bedrijventerrein Haansberg | place: village (Evergem) | |
+| Gilzeweg | Buitengebied Gilze | place: village (Gilze) | |
+| Horst | Buitengebied Gilze | place: village (Horst) | |
+| Hubertusveld | Steenakkers | person: other (Hubertus) | |
+| Kampstraat | Buitengebied Zuid Rijen | place: river (Kamp) | |
+| Ridderstraat | Buitengebied Gilze | place: city (Ridder) | |
+| Willem Versteeghstraat | Rijen Zuid | person: other (Willem Versteegh) | |
+| van Brederodestraat | Strijpakkers-Laars | person: other (Zr. van Brederode) | |
+

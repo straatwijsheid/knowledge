@@ -118,3 +118,18 @@ Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend
 |---|---|---|---|---|
 | Bredestraat | place: village (Brede) | place: local landscape feature | Ordinary Dutch word / field name; Wikidata matched an unrelated place of the same name | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Doelstraat | Hoogerheide-Noord | place: village (Doel) | |
+| Galgenbergweg | Verspreide huizen Putte | place: mountain (Galgenberg) | |
+| Gert Mullerplein | Ossendrecht | person: other (Gert Muller) | |
+| Hamiltonlaan | Verspreide huizen ten oosten van Ossendrecht | place: city (Hamilton) | |
+| Matthias Wolffstraat | Hoogerheide | person: scientist (Matthias Wolff) | |
+| Philomenahof | Hoogerheide | person: other (Philomena) | |
+| Philomenaplein | Hoogerheide | person: other (Philomena) | |
+| Reimerswaalweg | Verspreide huizen Woensdrecht | place: city (Reimerswaal) | |
+

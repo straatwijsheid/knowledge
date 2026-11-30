@@ -482,6 +482,122 @@ Hier noemt de kaart een naamgever die we alleen hebben afgeleid, bijvoorbeeld ui
 |---|---|---|---|
 | Trekpad |  | thing: (Trek) | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Aalststraat | Biesdonk | place: village (Aalst) | |
+| Adriaan van Bergenstraat | Schorsmolen | person: other (Adriaen van Bergen) | |
+| Antwerpenstraat | Biesdonk | place: city (Antwerp) | |
+| Asterddijk | Heksenwiel | place: lake (Asterdplas) | |
+| Baarschot | Hoogeind | place: village (Baarschot) | |
+| Balk | Princenhage | place: village (Balk) | |
+| Blankenbergestraat | Biesdonk | place: town (Blankenberge) | |
+| Bonairestraat | Heuvel | place: human settlement (Bonaire) | |
+| Bornemstraat | Wisselaar | place: village (Bornem) | |
+| Broekakker | Princenhage | place: village (Broek) | |
+| Bruno Renardstraat | Geeren-noord | person: other (Bruno Renard) | |
+| Charles Petitweg | Geeren-zuid | person: politician statesman (Charles Petit) | |
+| Clemensberg | Muizenberg | place: mountain (Clemensberg) | |
+| Cornelis Florisstraat | Geeren-noord | person: other (Cornelis Floris I) | |
+| Crispijnhof | Overakker | person: other (Crispin) | |
+| Deinzestraat | Wisselaar | place: town (Deinze) | |
+| Dendermondestraat | Biesdonk | place: town (Dendermonde) | |
+| Diepenbeekstraat | Wisselaar | place: village (Diepenbeek) | |
+| Dieststraat | Schorsmolen | place: town (Diest) | |
+| Diksmuidestraat | Wisselaar | place: town (Diksmuide) | |
+| Dinantstraat | Biesdonk | place: town (Dinant) | |
+| Doelsteeg | Chassé | place: village (Doel) | |
+| Donatello | Heuvel | person: artist visual (Donatello) | |
+| Eeklostraat | Biesdonk | place: town (Eeklo) | |
+| Eleonorastraat | Ginneken | person: other (Eleonora d'Aragona) | |
+| Eupenstraat | Biesdonk | place: human settlement (Eupen) | |
+| Geraardsbergenstraat | Wisselaar | place: city (Geraardsbergen) | |
+| Gilzeweg | Buitengebied Bavel | place: village (Gilze) | |
+| Goordreef | Mastbos | place: human settlement (Goor) | |
+| Haamstedestraat | Ypelaar | place: human settlement (Haamstede) | |
+| Harelbekestraat | Wisselaar | place: town (Harelbeke) | |
+| Herentalsstraat | Biesdonk | place: town (Herentals) | |
+| Hobokenstraat | Wisselaar | place: village (Hoboken) | |
+| Hubertuslaan | Overakker | person: other (Hubertus) | |
+| Izegemstraat | Wisselaar | place: town (Izegem) | |
+| Jabbekeplantsoen | Wisselaar | place: village (Jabbeke) | |
+| Jacob Franckaertstraat | Geeren-noord | person: artist visual (Jacob Franckaert (I)) | |
+| Kaatsbaan | City | place: village (Kaatsheuvel) | |
+| Kaprijkestraat | Wisselaar | place: village (Kaprijke) | |
+| Kasterleestraat | Wisselaar | place: village (Kasterlee) | |
+| Knesselarestraat | Wisselaar | place: village (Knesselare) | |
+| Koekelarestraat | Wisselaar | place: village (Koekelare) | |
+| Koperstraat | Muizenberg | place: city (Koper) | |
+| Kortrijkstraat | Biesdonk | place: town (Kortrijk) | |
+| Laarakker | Teteringen | place: village (Laar) | |
+| Leeuwenhof | Brabantpark | place: village (Leeuwen) | |
+| Lichterveldestraat | Wisselaar | place: village (Lichtervelde) | |
+| Lieferingestraat | Wisselaar | place: river (Lieferingebeek) | |
+| Loo-akker | Bavel | place: village (Loo) | |
+| Maarten de Vriesstraat | Heuvel | person: other (Maarten de Vries) | |
+| Maaseikstraat | Biesdonk | place: town (Maaseik) | |
+| Maldegemstraat | Wisselaar | place: village (Maldegem) | |
+| Malmedystraat | Biesdonk | place: town (Malmedy) | |
+| Meerhoutstraat | Wisselaar | place: village (Meerhout) | |
+| Menenstraat | Wisselaar | place: town (Menen) | |
+| Meulebekestraat | Wisselaar | place: village (Meulebeke) | |
+| Middelkerkestraat | Wisselaar | place: village (Middelkerke) | |
+| Moerbekestraat | Wisselaar | place: village (Moerbeke) | |
+| Moeskroenstraat | Wisselaar | place: town (Mouscron) | |
+| Muitenpad | Gageldonk | person: other (Muiteng Chua) | |
+| Namenstraat | Biesdonk | place: city (Namur) | |
+| Neerhof | Teteringen | place: village (Neer) | |
+| Nieuwpoortstraat | Biesdonk | place: town (Nieuwpoort) | |
+| Nijvelstraat | Prinsenbeek | place: town (Nivelles) | |
+| Ninovestraat | Wisselaar | place: town (Ninove) | |
+| Odilia van Salmstraat | Fellenoord | person: other (Odilia van Salm-Ravenstein) | |
+| Oostendestraat | Biesdonk | place: town (Ostend) | |
+| Oosterzelestraat | Wisselaar | place: village (Oosterzele) | |
+| Overpeltstraat | Wisselaar | place: village (Overpelt) | |
+| Paul Windhausenweg | Sportpark | person: artist visual (Paul Windhausen) | |
+| Peter Paulplein | Buitengebied Teteringen | person: other (Peter Paul) | |
+| Poperingestraat | Wisselaar | place: town (Poperinge) | |
+| Princenhagelaan | Princenhage | place: human settlement (Princenhage) | |
+| Rakehof | Prinsenbeek | place: human settlement (Rake) | |
+| Ridderstraat | City | place: city (Ridder) | |
+| Roland Holststraat | Boeimeer | person: other (Roland Holst) | |
+| Rombout Keldermansstraat | Geeren-zuid | person: other (Rombout I Keldermans) | |
+| Rottumstraat | Brabantpark | place: village (Rottum) | |
+| Rouppe van der Voortlaan | Buitengebied Ulvenhout | person: politician statesman (Ludovicus Henricus Rouppe van der Voort) | |
+| Ruiseledestraat | Wisselaar | place: village (Ruiselede) | |
+| Schaarbeekstraat | Biesdonk | place: human settlement (Schaerbeek - Schaarbeek) | |
+| Schijfstraat | Teteringen | place: village (Schijf) | |
+| Schotenhof | Prinsenbeek | place: village (Schoten) | |
+| Slotenakker | Gageldonk | place: village (Sloten) | |
+| Stabroekstraat | Wisselaar | place: village (Stabroek) | |
+| Stoutenburgstraat | Ypelaar | place: village (Stoutenburg) | |
+| Temsestraat | Wisselaar | place: village (Temse) | |
+| Tervurenstraat | Biesdonk | place: village (Tervuren) | |
+| Thornstraat | Prinsenbeek | place: village (Thorn) | |
+| Turnhoutstraat | Biesdonk | place: town (Turnhout) | |
+| Verlaatstraat | Haagpoort | place: village (Verlaat) | |
+| Verviersstraat | Biesdonk | place: city (Verviers) | |
+| Veurnestraat | Wisselaar | place: town (Veurne) | |
+| Viandenlaan | Ginneken | place: city (Vianden) | |
+| Vliegerpad | Zandberg | person: artist visual (Simon de Vlieger) | |
+| Waregemstraat | Wisselaar | place: town (Waregem) | |
+| Westbroek | Kesteren | place: village (Westbroek) | |
+| Westmallestraat | Biesdonk | place: village (Westmalle) | |
+| Weteringstraat | Zandberg | place: village (Wetering) | |
+| Willebroekstraat | Wisselaar | place: village (Willebroek) | |
+| Willem de Bruynstraat | Geeren-noord | person: writer poet (Willem de Bruyn) | |
+| Wommelgemhof | Wisselaar | place: village (Wommelgem) | |
+| Wuustwezelstraat | Wisselaar | place: village (Wuustwezel) | |
+| Zandhovenstraat | Wisselaar | place: village (Zandhoven) | |
+| Zaventemstraat | Geeren-noord | place: village (Zaventem) | |
+| Zelzatestraat | Wisselaar | place: village (Zelzate) | |
+| Zijlstraat | Fellenoord | place: river (Zijl) | |
+| Zomergemstraat | Wisselaar | place: human settlement (Zomergem) | |
+| Zonnebekestraat | Wisselaar | place: village (Zonnebeke) | |
+
 ## Gelezen via het buurtthema (Read from the buurt's theme only)
 
 Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de naam zelf. Klopt het? *The kind here follows from the buurt's theme alone, not from the name itself. Is it right?*

@@ -146,3 +146,27 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Willeke Joostenstraat | other | 3 |  | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Bolbaan | Verspreide huizen Oud Gastel | place: city (Bol) | |
+| Boutersempark | Hoeven | place: village (Boutersem) | |
+| Breugelhof | Bosschenhoofd | place: village (Breugel) | |
+| Constantijn Huygensplein | Hoeven | person: writer poet (Constantijn Huygens) | |
+| Dennis Leestraat | Stampersgat | person: writer poet (Dennis Lee) | |
+| Doelpad | Oudenbosch-Centrum | place: village (Doel) | |
+| Hemiksemstraat | Oudenbosch-Centrum | place: village (Hemiksem) | |
+| Jan Gielenplein | Oudenbosch-Centrum | person: other (Jan Gielens) | |
+| Jan Teunisstraat | Verspreide huizen ten zuiden van Oudenbosch | person: other (Jan Teunissen) | |
+| Johannapark | Hoeven | person: other (Johanna (?)) | |
+| Kandijstraat | Stampersgat | place: village (Kandijan) | |
+| Kralen | Verspreide huizen Oud Gastel | place: town (Kralendijk) | |
+| Neerstraat | Oud Gastel | place: village (Neer) | |
+| Saint Louisplein | Oudenbosch-Centrum | place: city (Saint-Louis) | |
+| Stoofstraat | Stoof | place: human settlement (Stoof) | |
+| Wildertstraat | Verspreide huizen Kuivezand en omgeving | place: village (Wildert) | |
+| Zeggeweg | Verspreide huizen ten zuiden van Oudenbosch | place: village (Zegge) | |
+

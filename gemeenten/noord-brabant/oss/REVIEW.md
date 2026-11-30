@@ -462,6 +462,34 @@ Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend
 |---|---|---|---|---|
 | Lindenpad | place: town (Linden) | place: foreign town (Linden) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Bram van den Berghstraat | Berghemseweg-Zuid | person: other (Bram Van den Bergh) | |
+| De Meesterstraat | Staatsliedenbuurt | person: other (de Meester) | |
+| Hendrik van Cuijkstraat | Herpen | person: other (Hendrik van Cuijk) | |
+| Isabella van Portugalstraat | Hertogenbuurt | person: politician statesman (Isabella of Portugal) | |
+| Jan Thijssenstraat | Verzetsheldenbuurt I | person: other (Jan Thijssen) | |
+| Jan de Rooijstraat | Verzetsheldenbuurt I | person: other (Jan de Rooij) | |
+| Jan van Ingenstraat | Buitengebied Lith | person: other (Jan van Ingen) | |
+| Johannes Poststraat | Verzetsheldenbuurt II | person: politician statesman (Johannes Post) | |
+| John F Kennedybaan | Loovelt | person: scientist (John F Kennedy) | |
+| Kantsingel | Moleneind | place: human settlement (Kant) | |
+| Katwijkstraat | Centrum-West | place: village (Katwijk) | |
+| M. Collinsstraat | Berghem-Noord | person: scientist (Martin A. Collins) | |
+| Monsterstraat | Centrum-Zuid | place: village (Monster) | |
+| Papiermolen | Buitengebied ten oosten van Geffen | place: human settlement (Papiermolen) | |
+| Ridderhof | Centrum-Zuid | place: city (Ridder) | |
+| Simon van den Berghstraat | Geffen | person: other (Simon van den Bergh) | |
+| Tossepad | De Tillaard en De Elzen | place: mountain (Tosse) | |
+| Van Deventerstraat | Van Hogendorplaan-West | person: artist visual (Jan Frederik van Deventer) | |
+| Van Tienhovenstraat | Staatsliedenbuurt | person: other (Van Tienhoven) | |
+| Wildsedijk | Buitengebied het Laag Heemaal | place: lake (Wildsee) | |
+| Wildseweg | Buitengebied het Laag Heemaal | place: lake (Wildsee) | |
+
 ## Gelezen via het buurtthema (Read from the buurt's theme only)
 
 Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de naam zelf. Klopt het? *The kind here follows from the buurt's theme alone, not from the name itself. Is it right?*

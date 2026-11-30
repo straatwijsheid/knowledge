@@ -579,6 +579,47 @@ Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend
 |---|---|---|---|---|
 | Vredeweg | place: town (Vrede) | place: foreign town (Vrede) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Alexandriëstraat | Sint Anthonis | place: city (Alexandria) | |
+| Berg en Dalweg | Escharen buitengebied West incl. Raam | place: village (Berg en Dal) | |
+| Bethaniëstraat | Stevensbeek | place: village (Bethanie) | |
+| Brakelstraat | Oeffelt Centrum | place: village (Brakel) | |
+| Broek | Ledeacker buitengebied | place: village (Broek) | |
+| Cornelis Buysstraat | Bakelgeert-Noord | person: artist visual (Cornelis Buys) | |
+| Daniël Mijtensstraat | Bakelgeert-Noord | person: artist visual (Daniël Mijtens) | |
+| Dellenweg | Langenboom buitengebied | place: village (Dellen) | |
+| Elstweg | Beers buitengebied | place: village (Elst) | |
+| Haarlemmermeerlaan | Overloon Centrum | place: lake (Haarlemmermeer) | |
+| Heeswijk | Cuijk industriegebied | place: human settlement (Heeswijk) | |
+| Heikant | Stevensbeek buitengebied | place: human settlement (Heikant) | |
+| Heikantweg | Stevensbeek | place: human settlement (Heikant) | |
+| Jacob Corneliszstraat | Bakelgeert-Noord | person: physician medical (Jacob Cornelisz) | |
+| Jan Bosboomstraat | Bakelgeert-Noord | person: other (Jan Bosboom) | |
+| Jan Hendrickxstraat | Overloon Centrum | person: religious (Jan Hendrickx) | |
+| Jan Petersstraat | Boxmeer Centrum | person: scientist (Jan Peters) | |
+| Jan de Rooijstraat | Overloon Centrum | person: other (Jan de Rooij) | |
+| Jan van Cuijkstraat | Cuijk Padbroek | person: other (Jan van Cuijk) | |
+| Jan van Daalstraat | Beers kern | person: other (Jan van Daal) | |
+| John F Kennedystraat | Sambeek Centrum | person: scientist (John F Kennedy) | |
+| Kruishout | Cuijk kern | place: village (Kruishoutem) | |
+| Louis Jansenplein | Cuijk kern | person: politician statesman (Louis Jansen) | |
+| Maurikstraat | Langenboom buitengebied | place: village (Maurik) | |
+| Molenveldweg | Sint Anthonis buitengebied | place: human settlement (Molenveld) | |
+| Oostermeerweg | Linden buitengebied | place: lake (Oostermeer) | |
+| Parkietstraat | Mill-West | place: village (Parkietenbos) | |
+| Rodenweg | Achterdijk-Roijendijk buitengebied | place: village (Roden) | |
+| Roelof Meijerplein | Oploo | person: politician statesman (Roelof Meijer) | |
+| Stoofweg | De Stoof | place: human settlement (Stoof) | |
+| Uithoornlaan | Overloon Centrum | place: village (Uithoorn) | |
+| Vliegerhof | Landhorst | person: artist visual (Simon de Vlieger) | |
+| Wildsestraat | Haps buitengebied | place: lake (Wildsee) | |
+| Willem van de Veldestraat | Bakelgeert-Noord | person: other (Willem van de Velde) | |
+
 ## Gelezen via het buurtthema (Read from the buurt's theme only)
 
 Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de naam zelf. Klopt het? *The kind here follows from the buurt's theme alone, not from the name itself. Is it right?*

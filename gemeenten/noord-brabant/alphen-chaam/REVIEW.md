@@ -54,3 +54,22 @@ Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend
 |---|---|---|---|---|
 | Leerdreef | place: city (Leer) | place: foreign town (Leer) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Beekweg | Strijbeek | place: village (Beek) | |
+| Belsebaan | Bedrijventerrein Alphen | place: village (Belsele) | |
+| Brakel | Buitengebied Alphen | place: village (Brakel) | |
+| Broekdreef | Ulvenhout AC | place: village (Broek) | |
+| Engelbertstraat | Zuidoost Alphen | place: village (Engelbert) | |
+| Gilzeweg | Buitengebied Chaam | place: village (Gilze) | |
+| Goorstraat | Buitengebied Alphen | place: human settlement (Goor) | |
+| Heikant | Ulvenhout AC | place: human settlement (Heikant) | |
+| Hofstade | Zuidwest Alphen | place: village (Hofstade) | |
+| Horst | Roode Beek | place: village (Horst) | |
+| Liedekerkestraat | Zuidoost Alphen | place: village (Liedekerke) | |
+| Wildertstraat | Buitengebied Chaam | place: village (Wildert) | |
+

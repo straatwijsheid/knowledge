@@ -154,6 +154,25 @@ Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend
 |---|---|---|---|---|
 | Bredeweg | place: village (Brede) | place: local landscape feature | Ordinary Dutch word / field name; Wikidata matched an unrelated place of the same name | |
 
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Arembergstraat | Torenveld | place: mountain (Aremberg) | |
+| Deventerstraat | Heijningen | place: city (Deventer) | |
+| Doelstraat | Centrum | place: village (Doel) | |
+| Gaasbeek | Krooswijk | place: village (Gaasbeek) | |
+| Keteldiep | Industrieterrein Moerdijk | place: river (Keteldiep) | |
+| Neerhof | Kloosterblokje | place: village (Neer) | |
+| Noordhoek | Noordhoek | place: village (Noordhoek) | |
+| Perwijs | Lindonk | place: village (Perwez) | |
+| Sabinaweg | Verspreide huizen Heijningen | person: other (Saint Sabina) | |
+| Stoofdijk | Verspreide huizen Klundert | place: human settlement (Stoof) | |
+| Stoofstraat | Torenveld | place: human settlement (Stoof) | |
+| Verlaatstraat | Klundert | place: village (Verlaat) | |
+
 ## Gelezen via het buurtthema (Read from the buurt's theme only)
 
 Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de naam zelf. Klopt het? *The kind here follows from the buurt's theme alone, not from the name itself. Is it right?*
