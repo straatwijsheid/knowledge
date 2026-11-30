@@ -60,6 +60,36 @@
    "entity_description": null,
    "confidence": 0.6,
    "reason": "Wikidata matched the mother of the emperor Hadrian; which Pauline is meant is not established"
+  },
+  {
+   "gemeente": "'s-Hertogenbosch",
+   "street": "Den Hof",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "reason": "The Wikidata match on a person named Den does not fit. The word reads as a local name with no namesake"
+  },
+  {
+   "gemeente": "'s-Hertogenbosch",
+   "street": "Indigoweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Indigo (colour)",
+   "entity_description": "Deep blue colour and dye",
+   "confidence": 0.75,
+   "reason": "general knowledge, not checked against a naming record; buurten of colour names. The Wikidata match on a person named Indigo does not fit."
+  },
+  {
+   "gemeente": "'s-Hertogenbosch",
+   "street": "Mathildastraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "reason": "The Wikidata match on a person named Mathilda does not fit. A person may be meant; which one is not established"
   }
  ]
 }

@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Valkenswaard",
+   "street": "Santvliet",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The Wikidata match on a person named Santvliet does not fit. The word reads as a local name with no namesake"
+  },
+  {
+   "gemeente": "Valkenswaard",
    "street": "Sint Janskruid",
    "category": "thing",
    "subcategory": "flora",

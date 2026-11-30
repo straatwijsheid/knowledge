@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Oisterwijk",
+   "street": "Dotterstraat",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Marsh marigold",
+   "entity_description": "Yellow wetland flower (dotterbloem)",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; plant buurt. The Wikidata match on a person named Dotter does not fit."
+  },
+  {
+   "gemeente": "Oisterwijk",
    "street": "Sint Ermelindishof",
    "category": "person",
    "subcategory": "religious",

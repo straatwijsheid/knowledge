@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Geertruidenberg",
+   "street": "Antonetta-Hoeve",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The Wikidata match on a person named Antonetta does not fit. The word reads as a local name with no namesake"
+  },
+  {
+   "gemeente": "Geertruidenberg",
    "street": "Bergenstraat",
    "category": "place",
    "subcategory": "dutch_town",
@@ -24,6 +36,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: the maintainer's note from the accuracy audit (2026-11-30), unverified local knowledge. Replaces a Wikidata match on a painting"
+  },
+  {
+   "gemeente": "Geertruidenberg",
+   "street": "Emiliastraat",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The Wikidata match on a person named Emilia does not fit. What the name refers to is not established"
   },
   {
    "gemeente": "Geertruidenberg",

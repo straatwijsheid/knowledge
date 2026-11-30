@@ -15,6 +15,30 @@
   },
   {
    "gemeente": "Gemert-Bakel",
+   "street": "Grietsteeg",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The Wikidata match on a person named Griet does not fit. A person may be meant; which one is not established"
+  },
+  {
+   "gemeente": "Gemert-Bakel",
+   "street": "Keiweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The Wikidata match on a person named Kei does not fit. The word reads as a local name with no namesake"
+  },
+  {
+   "gemeente": "Gemert-Bakel",
    "street": "Pater Petrusstraat",
    "category": "person",
    "subcategory": "religious",
@@ -36,6 +60,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: general knowledge, not checked against a naming record; the title and name leave no other likely person"
+  },
+  {
+   "gemeente": "Gemert-Bakel",
+   "street": "Schutsveld",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The Wikidata match on a person named Schuts does not fit. The word reads as a local name with no namesake"
   }
  ]
 }

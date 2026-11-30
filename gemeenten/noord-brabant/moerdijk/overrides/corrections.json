@@ -3,6 +3,42 @@
  "overrides": [
   {
    "gemeente": "Moerdijk",
+   "street": "Aleidstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The Wikidata match on a person named Aleid does not fit. A person may be meant; which one is not established"
+  },
+  {
+   "gemeente": "Moerdijk",
+   "street": "Beatrijsweg",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The Wikidata match on a person named Beatrijs does not fit. A person may be meant; which one is not established"
+  },
+  {
+   "gemeente": "Moerdijk",
+   "street": "Dynamoweg",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "Dynamo",
+   "entity_description": "Electrical generator",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; industrial estate. The Wikidata match on a person named Dynamo does not fit."
+  },
+  {
+   "gemeente": "Moerdijk",
    "street": "Koning Haakonstraat",
    "category": "person",
    "subcategory": "monarch_statesman",

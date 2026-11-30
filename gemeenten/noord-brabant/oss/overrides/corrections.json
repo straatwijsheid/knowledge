@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Oss",
+   "street": "Benedictuslaan",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Benedict",
+   "entity_description": "Founder of Western monasticism (about 480-547)",
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; one among founders of religious orders. The Wikidata match on a person named Benedictus does not fit."
+  },
+  {
+   "gemeente": "Oss",
    "street": "Burgemeester van Erpstraat",
    "category": "person",
    "subcategory": "mayor_local",
@@ -39,6 +51,18 @@
   },
   {
    "gemeente": "Oss",
+   "street": "Kamille",
+   "category": "thing",
+   "subcategory": "flora_herb",
+   "entity_label": "Chamomile",
+   "entity_description": "Flowering herb",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; herb, flower and fruit buurten. The Wikidata match on a person named Kamille does not fit."
+  },
+  {
+   "gemeente": "Oss",
    "street": "Mackaystraat",
    "category": "person",
    "subcategory": "politician_statesman",
@@ -60,6 +84,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: the title says a priest; which one is not established"
+  },
+  {
+   "gemeente": "Oss",
+   "street": "Rutgerstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The Wikidata match on a person named Rutger does not fit. A person may be meant; which one is not established"
   },
   {
    "gemeente": "Oss",

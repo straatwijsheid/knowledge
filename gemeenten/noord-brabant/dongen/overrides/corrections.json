@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Dongen",
+   "street": "Bloemaertstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Abraham Bloemaert",
+   "entity_description": "Dutch painter (1566-1651)",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins painter streets. The Wikidata match on a person named Bloemaert does not fit."
+  },
+  {
+   "gemeente": "Dongen",
    "street": "Cousinsstraat",
    "category": "person",
    "subcategory": "military",
@@ -12,6 +24,42 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: buurt Hoge Akker names WWII Allied commanders; the name is not a writer's, individual not identified"
+  },
+  {
+   "gemeente": "Dongen",
+   "street": "Gaudistraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Antoni Gaudí",
+   "entity_description": "Catalan architect (1852-1926)",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins and shares a buurt with architects. The Wikidata match on a person named Gaudi does not fit."
+  },
+  {
+   "gemeente": "Dongen",
+   "street": "Hyacinthstraat",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Hyacinth",
+   "entity_description": "Spring flower",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins flower streets. The Wikidata match on a person named Hyacinth does not fit."
+  },
+  {
+   "gemeente": "Dongen",
+   "street": "Kamilletuin",
+   "category": "thing",
+   "subcategory": "flora_herb",
+   "entity_label": "Chamomile",
+   "entity_description": "Flowering herb",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: general knowledge, not checked against a naming record; herb, flower and fruit buurten. The Wikidata match on a person named Kamille does not fit."
   },
   {
    "gemeente": "Dongen",
@@ -48,6 +96,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: general knowledge, not checked against a naming record; the title and name leave no other likely person"
+  },
+  {
+   "gemeente": "Dongen",
+   "street": "Reparatusstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The Wikidata match on a person named Reparatus does not fit. A person may be meant; which one is not established"
   },
   {
    "gemeente": "Dongen",
