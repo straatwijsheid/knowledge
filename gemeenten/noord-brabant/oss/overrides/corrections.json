@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Oss",
+   "street": "Beemdstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Beemd",
+   "entity_description": "Dutch field-name word for grassland in a stream valley, used in Brabant, Limburg and Belgium",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": "https://nl.wikipedia.org/wiki/Beemd",
+   "notes": "Reviewed correction: same plain name as Eindhoven's Beemdstraat (form submission, #33). The linked page supports what the word means; no source states that this street is named for it; that rests on reading the name. The surroundings are mostly meadow, grass and farmland (no river, stream, brook or canal found within 300 m). Water and land use as mapped in OpenStreetMap today."
+  },
+  {
+   "gemeente": "Oss",
    "street": "Benedictuslaan",
    "category": "person",
    "subcategory": "religious",
