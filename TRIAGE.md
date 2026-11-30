@@ -43,6 +43,20 @@ Either way:
 
 For a report that the map or the site is broken rather than a naming answer, open an issue in the right repository, link it, and close this one.
 
+## 4. Record the analysis on the issue
+
+Every submission that stays public gets a comment with the reasoning, whether it is accepted or not, so the decision stays with the submission.
+(One deleted under "First look" gets none.) Post it once the outcome is known:
+
+- **Outcome:** accepted (with the tier and the pull request), not applied, or waiting, and why.
+- **A table, `Claim | What we found`:** one row for each thing the submission says, including what the source supports and what it does not.
+- **The answer before, and the correction** applied or proposed.
+- **Notes:** limits of the evidence, how many streets change, anything a later reader should know.
+
+The comment is public: write about "the contributor", not "you"; summarise sources in your own words; never include the contact address or other
+personal data. If an AI assistant drafted it, the comment says so. It is posted from the maintainer's account until it has its own GitHub App
+([#35](https://github.com/straatwijsheid/knowledge/issues/35)). [#33](https://github.com/straatwijsheid/knowledge/issues/33) is an example.
+
 ## Contact on file
 
 An issue that says "contact on file" has an email address in Cloudflare Workers KV, under `email:<issue number>`. It is deleted automatically 90 days
