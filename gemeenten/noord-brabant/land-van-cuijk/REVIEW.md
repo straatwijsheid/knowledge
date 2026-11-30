@@ -381,6 +381,14 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Burgemeester Verdijkplein | unspecified individual | 3 |  | |
 | Carolusstraat | other | 3 |  | |
 
+### Cuijk industriegebied (Land van Cuijk)
+*2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, human settlement and unspecified_individual
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Simon Homburgstraat | other | 3 |  | |
+| Van Galenweg | unspecified individual | 3 |  | |
+
 ### Gen. De Bonskazerne (Land van Cuijk)
 *2 straten (streets). Buurtthema (Buurt theme):* Mostly local people
 
@@ -435,13 +443,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Doctor Moonsweg | monarch statesman | 3 |  | |
-
-### Cuijk industriegebied (Land van Cuijk)
-*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, human settlement and unspecified_individual
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Simon Homburgstraat | other | 3 |  | |
 
 ### Escharen buitengebied-Oost (Land van Cuijk)
 *1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and birds

@@ -532,6 +532,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Burgemeester Teunissenstraat | other | 3 |  | |
 | Marie Trompstraat | other | 3 |  | |
 
+### A2 zone Rosmalen noord ('s-Hertogenbosch)
+*1 straat (streets). Buurtthema (Buurt theme):* Too small, rural or generic to classify
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Paulinapad | unspecified individual | 3 |  | |
+
 ### Bedrijventerrein Nuland ('s-Hertogenbosch)
 *1 straat (streets). Buurtthema (Buurt theme):* Too small, rural or generic to classify
 

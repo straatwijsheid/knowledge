@@ -183,9 +183,9 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Adriaen Poirtersstraat | other | 3 |  | |
 | Doctor Ringersstraat | writer poet | 3 |  | |
-| Gen de la Reystraat | other | 3 |  | |
-| Generaal Cronjéstraat | writer poet | 3 |  | |
-| Generaal Joubertstraat | writer poet | 3 |  | |
+| Gen de la Reystraat | boer war figure | 3 |  | |
+| Generaal Cronjéstraat | boer war figure | 3 |  | |
+| Generaal Joubertstraat | boer war figure | 3 |  | |
 | Orffstraat | unspecified individual | 3 |  | |
 | Pastoor Kuypersstraat | writer poet | 3 |  | |
 | Wethouder Smoldersstraat | writer poet | 3 |  | |

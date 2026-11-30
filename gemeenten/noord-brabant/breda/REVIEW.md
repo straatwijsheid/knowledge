@@ -119,15 +119,15 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Cavaleriestraat | mythological figure | 4 |  | |
 | Eggestraat | mythological figure | 4 |  | |
-| Hertzogstraat | mythological figure | 4 |  | |
+| Hertzogstraat | boer war figure | 3 |  | |
 | Jel van der Sandelaan | other | 3 |  | |
 | Piet Avontuurstraat | other | 3 |  | |
 | Spadestraat | mythological figure | 4 |  | |
-| Steijnlaan | mythological figure | 4 |  | |
+| Steijnlaan | boer war figure | 3 |  | |
 | Wagemakerspark | mythological figure | 4 |  | |
 | Zeisstraat | unspecified individual | 3 |  | |
-| de Wetstraat | mythological figure | 4 |  | |
-| de la Reijweg | other | 3 |  | |
+| de Wetstraat | boer war figure | 3 |  | |
+| de la Reijweg | boer war figure | 3 |  | |
 
 ### City (Breda)
 *10 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and saints and clergy
@@ -279,6 +279,19 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Monseigneur van Hooydonkstraat | unspecified individual | 3 |  | |
 | Pels Rijckenpark | other | 3 |  | |
 
+### Zandberg (Breda)
+*7 straten (streets). Buurtthema (Buurt theme):* flowers, local field, farm and road names and village
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Helenastraat | other | 3 |  | |
+| Johan Willem Frisolaan | other | 3 |  | |
+| Marijke Meustraat | other | 3 |  | |
+| Minister Nelissenstraat | other | 3 |  | |
+| Paulinastraat | unspecified individual | 3 |  | |
+| Wethouder Romboutsstraat | other | 3 |  | |
+| de Roy van Zuidewijnlaan | other | 3 |  | |
+
 ### Bavel (Breda)
 *6 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
 
@@ -302,18 +315,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Stallingstraat | unspecified individual | 3 |  | |
 | van Coothplein | other | 3 |  | |
 | van Goorstraat | unspecified individual | 3 |  | |
-
-### Zandberg (Breda)
-*6 straten (streets). Buurtthema (Buurt theme):* flowers, local field, farm and road names and village
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Helenastraat | other | 3 |  | |
-| Johan Willem Frisolaan | other | 3 |  | |
-| Marijke Meustraat | other | 3 |  | |
-| Minister Nelissenstraat | other | 3 |  | |
-| Wethouder Romboutsstraat | other | 3 |  | |
-| de Roy van Zuidewijnlaan | other | 3 |  | |
 
 ### Blauwe Kei (Breda)
 *5 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
