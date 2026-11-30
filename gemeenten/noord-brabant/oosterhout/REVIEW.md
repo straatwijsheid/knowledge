@@ -9,7 +9,7 @@ Welkom! Dit blad vraagt om uw lokale kennis. Waar we een straatnaam niet kunnen 
 Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was weten we niet. Per buurt: het naamgevingsthema dat we zagen. *We read these as a kind of person but have not identified who; per buurt, the naming theme we detected.*
 
 ### Slotjes-Midden (Oosterhout)
-*15 straten (streets). Buurtthema (Buurt theme):* local people, unspecified_individual and saints and clergy
+*16 straten (streets). Buurtthema (Buurt theme):* local people, unspecified_individual and saints and clergy
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Goselingstraat | other | 3 |  | |
 | Graaf Engelbrechtstraat | other | 3 |  | |
 | Heinsiusstraat | religious | 4 |  | |
+| Monseigneur Frenckenstraat | religious | 3 |  | |
 | Spijtenburgstraat | other | 3 |  | |
 | Van Boischotlaan | other | 3 |  | |
 | Van Hogendorpstraat | other | 3 |  | |

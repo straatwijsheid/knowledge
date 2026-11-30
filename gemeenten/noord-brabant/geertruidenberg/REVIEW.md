@@ -46,6 +46,22 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | van Bergenstraat | unspecified individual | 3 |  | |
 | van der Duynstraat | unspecified individual | 3 |  | |
 
+### Geertruidenberg-West (Geertruidenberg)
+*10 straten (streets). Buurtthema (Buurt theme):* local people, unspecified_individual and local field, farm and road names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Boucquetstraat | monarch statesman | 4 |  | |
+| Burgemeester Bianchiweg | other | 3 |  | |
+| Graaf Janstraat | other | 3 |  | |
+| Ingenieur de Voogtstraat | other | 3 |  | |
+| Noordenbos | monarch statesman | 4 |  | |
+| Schonckplein | unspecified individual | 3 |  | |
+| Vollevensstraat | monarch statesman | 4 |  | |
+| de Lannoystraat | other | 3 |  | |
+| van Beverenlaan | monarch statesman | 4 |  | |
+| van der Waalstraat | unspecified individual | 3 |  | |
+
 ### Raamsdonksveer (Geertruidenberg)
 *10 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, painters and composers
 
@@ -61,21 +77,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pijperhof | artist visual | 4 |  | |
 | van Wijngaardenstraat | artist visual | 4 |  | |
 | van de Poelstraat | artist visual | 4 |  | |
-
-### Geertruidenberg-West (Geertruidenberg)
-*9 straten (streets). Buurtthema (Buurt theme):* local people, unspecified_individual and local field, farm and road names
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Boucquetstraat | monarch statesman | 4 |  | |
-| Burgemeester Bianchiweg | other | 3 |  | |
-| Ingenieur de Voogtstraat | other | 3 |  | |
-| Noordenbos | monarch statesman | 4 |  | |
-| Schonckplein | unspecified individual | 3 |  | |
-| Vollevensstraat | monarch statesman | 4 |  | |
-| de Lannoystraat | other | 3 |  | |
-| van Beverenlaan | monarch statesman | 4 |  | |
-| van der Waalstraat | unspecified individual | 3 |  | |
 
 ### Hooipolder en De Hoeven (Geertruidenberg)
 *6 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, writers and poets and local people

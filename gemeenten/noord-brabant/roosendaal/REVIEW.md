@@ -31,7 +31,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Vierhoevenpad | other | 4 |  | |
 
 ### Fatima-villapark (Roosendaal)
-*14 straten (streets). Buurtthema (Buurt theme):* composers, local people and unspecified_individual
+*15 straten (streets). Buurtthema (Buurt theme):* composers, local people and unspecified_individual
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -43,6 +43,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Doctor Schaepmanlaan | musician composer | 3 |  | |
 | Kapellerlaan | musician composer | 4 |  | |
 | Knipplein | musician composer | 4 |  | |
+| Monseigneur Frenckenstraat | religious | 3 |  | |
 | Monseigneur Hopmansstraat | musician composer | 3 |  | |
 | Monseigneur Mutsaersstraat | musician composer | 3 |  | |
 | Monseigneur Zwijsenstraat | musician composer | 3 |  | |

@@ -161,11 +161,12 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Professor van der Waalsweg | other | 3 |  | |
 
 ### Sprang (Waalwijk)
-*9 straten (streets). Buurtthema (Buurt theme):* local people, painters and trees and plants
+*10 straten (streets). Buurtthema (Buurt theme):* local people, painters and trees and plants
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Burgemeester Meijerstraat | other | 3 |  | |
+| Burgemeester Smitstraat | mayor local | 3 |  | |
 | Burgemeester van Dijkstraat | other | 3 |  | |
 | Dick Flemmingstraat | other | 3 |  | |
 | Jan Jannenstraat | other | 3 |  | |

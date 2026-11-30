@@ -31,11 +31,12 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Walravenstraat | other | 3 |  | |
 
 ### Berghem-Noord (Oss)
-*14 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and royals and nobility
+*15 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and royals and nobility
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Broersstraat | other | 3 |  | |
+| Burgemeester van Erpstraat | mayor local | 3 |  | |
 | Doctor Ariënsstraat | other | 3 |  | |
 | Doctor W Dreesstraat | other | 3 |  | |
 | Dokter Baptiststraat | other | 3 |  | |
@@ -111,6 +112,19 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Thijmstraat | other | 3 |  | |
 | Van Coothstraat | other | 3 |  | |
 
+### Herpen (Oss)
+*7 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Alard van Herpenplein | other | 3 |  | |
+| Aldesteijnstraat | other | 3 |  | |
+| Burgemeester van der Sijpstraat | other | 3 |  | |
+| Hein de Leeuw | other | 3 |  | |
+| Pastoor Bartenstraat | religious | 3 |  | |
+| Pastoor Strijboschstraat | other | 3 |  | |
+| Teekenhof | other | 3 |  | |
+
 ### Macharen (Oss)
 *7 straten (streets). Buurtthema (Buurt theme):* Mostly local people
 
@@ -136,18 +150,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Smits van Oijenweg | other | 3 |  | |
 | Wethouder Smitsstraat | other | 3 |  | |
 | Zuster Mechelinastraat | religious | 3 |  | |
-
-### Herpen (Oss)
-*6 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Alard van Herpenplein | other | 3 |  | |
-| Aldesteijnstraat | other | 3 |  | |
-| Burgemeester van der Sijpstraat | other | 3 |  | |
-| Hein de Leeuw | other | 3 |  | |
-| Pastoor Strijboschstraat | other | 3 |  | |
-| Teekenhof | other | 3 |  | |
 
 ### Verzetsheldenbuurt II (Oss)
 *6 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and writers and poets

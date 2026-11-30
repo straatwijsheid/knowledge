@@ -34,7 +34,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Wethouder Pijnenborgstraat | other | 3 |  | |
 
 ### Omg. Levenskerk/Boomgaard (Oisterwijk)
-*16 straten (streets). Buurtthema (Buurt theme):* Local people, royals and nobility and saints and clergy
+*17 straten (streets). Buurtthema (Buurt theme):* Local people, royals and nobility and saints and clergy
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -46,6 +46,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Doctor Bolsiuslaan | other | 3 |  | |
 | Doctor Desainlaan | other | 3 |  | |
 | Doctor Schräderlaan | other | 3 |  | |
+| Hertog Janlaan | other | 3 |  | |
 | Hertoginnelaan | monarch statesman | 3 |  | |
 | Le Sage ten Broekstraat | other | 3 |  | |
 | Meester van Sonstraat | other | 3 |  | |

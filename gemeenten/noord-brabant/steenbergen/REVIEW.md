@@ -30,13 +30,14 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Wenerstraat | unspecified individual | 3 |  | |
 
 ### Steenbergen-Centrum (Steenbergen)
-*11 straten (streets). Buurtthema (Buurt theme):* local landmarks and institutions, unspecified_individual and local field, farm and road names
+*12 straten (streets). Buurtthema (Buurt theme):* local landmarks and institutions, unspecified_individual and local field, farm and road names
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Burgemeester van Loonstraat | unspecified individual | 3 |  | |
 | De Ram van Hagedoornstraat | other | 3 |  | |
 | Geert Vinckestraat | other | 3 |  | |
+| Graaf Hendrikstraat | unspecified individual | 3 |  | |
 | Jacob van Grimmesteijnstraat | other | 3 |  | |
 | Jan van Bruhezestraat | other | 3 |  | |
 | Nicolaas Peckstraat | other | 3 |  | |
