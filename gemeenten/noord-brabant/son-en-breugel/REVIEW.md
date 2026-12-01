@@ -42,7 +42,6 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | 17 Septemberplein | Son | thing: flora | Flowers, animals, Dutch writers, painters and composers, plus House of Orange | |
 | Arafura | De Gentiaan | place: dutch region | Dutch and world geography: rivers, regions, islands, mountain ranges | |
 | Bijenlaan | Verspreide huizen Son | thing: fauna | Dragonflies and beetles | |
-| Bokt | Verspreide huizen Son | thing: fauna | Dragonflies and beetles | |
 | Bosrand | Son | thing: flora | Flowers, animals, Dutch writers, painters and composers, plus House of Orange | |
 | Bronlibel | Verspreide huizen Son | thing: fauna | Dragonflies and beetles | |
 | Dommelpas | Son | thing: flora | Flowers, animals, Dutch writers, painters and composers, plus House of Orange | |

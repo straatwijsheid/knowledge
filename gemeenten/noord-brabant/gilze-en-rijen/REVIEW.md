@@ -184,7 +184,6 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 |---|---|---|---|
 | Evergembaan | Bedrijventerrein Haansberg | place: village (Evergem) | |
 | Gilzeweg | Buitengebied Gilze | place: village (Gilze) | |
-| Horst | Buitengebied Gilze | place: village (Horst) | |
 | Hubertusveld | Steenakkers | person: other (Hubertus) | |
 | Kampstraat | Buitengebied Zuid Rijen | place: river (Kamp) | |
 | Ridderstraat | Buitengebied Gilze | place: city (Ridder) | |

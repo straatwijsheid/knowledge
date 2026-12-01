@@ -130,6 +130,5 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
 |---|---|---|---|
 | Eerselstraat | De Donksbergen | place: village (Eersel) | |
-| Heikant | Verspreide huizen Duizel | place: human settlement (Heikant) | |
 | Puttendijk | Verspreide huizen Eersel | place: village (Putten) | |
 

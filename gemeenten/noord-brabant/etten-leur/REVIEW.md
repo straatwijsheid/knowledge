@@ -158,7 +158,6 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Chris Mollaan | Banakkers 4 | person: politician statesman (Chris Mol) | |
 | Deurnestraat | Noord landelijk gebied 4 | place: town (Deurne) | |
 | Elshoutweg | Noord landelijk gebied 4 | place: village (Elshout) | |
-| Goorstraat | Noord landelijk gebied 1 | place: human settlement (Goor) | |
 | Hamiltonstraat | Baai 2 | place: city (Hamilton) | |
 | Heerma van Vossstraat | Noord 2 | person: other (Heerma van Voss) | |
 | Hellegatweg | Zuid landelijk gebied 4 | place: human settlement (Hellegat, Niel) | |

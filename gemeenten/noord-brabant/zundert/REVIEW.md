@@ -134,7 +134,6 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Goorbaan | Verspreide huizen Zundert | place: human settlement (Goor) | |
 | Grote Heistraat | Verspreide huizen Wernhout | place: human settlement (Grote Heide) | |
 | Heerdhof | Zundert | place: village (Heerde) | |
-| Hellegatweg | Verspreide huizen in het Westen | place: human settlement (Hellegat, Niel) | |
 | Kogveld | Klein-Zundert | place: human settlement (Kog) | |
 | Laarpark | Zundert | place: village (Laar) | |
 | Minoorstraat | Verspreide huizen Wernhout | person: other (Minoor Lamyian) | |

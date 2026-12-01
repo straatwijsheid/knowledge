@@ -172,11 +172,9 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Straat (Street) | Buurt | Wij lezen het als (We read it as) | Buurtthema (Buurt theme) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Akert | Akert | thing: flora | Fruit and other trees ('-laar' and '-hof' names) | |
-| Bekelaar | Neerakkers | thing: flora | Owls, grains, trees and wild plants, plus local mayors and lords | |
 | De Zegge | Akert | thing: flora | Fruit and other trees ('-laar' and '-hof' names) | |
 | Druivelaar | Akert | thing: flora | Fruit and other trees ('-laar' and '-hof' names) | |
 | Kuifmees | Luchen | thing: fauna | Butterflies, birds and other insects | |
-| Loeswijk | Neerakkers | thing: flora | Owls, grains, trees and wild plants, plus local mayors and lords | |
 | Queensvenpad | Akert | thing: flora | Fruit and other trees ('-laar' and '-hof' names) | |
 | Santheuvel Oost | Neerakkers | thing: flora | Owls, grains, trees and wild plants, plus local mayors and lords | |
 

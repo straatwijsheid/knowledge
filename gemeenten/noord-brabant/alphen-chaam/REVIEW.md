@@ -62,7 +62,6 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 |---|---|---|---|
 | Beekweg | Strijbeek | place: village (Beek) | |
 | Belsebaan | Bedrijventerrein Alphen | place: village (Belsele) | |
-| Brakel | Buitengebied Alphen | place: village (Brakel) | |
 | Broekdreef | Ulvenhout AC | place: village (Broek) | |
 | Engelbertstraat | Zuidoost Alphen | place: village (Engelbert) | |
 | Gilzeweg | Buitengebied Chaam | place: village (Gilze) | |

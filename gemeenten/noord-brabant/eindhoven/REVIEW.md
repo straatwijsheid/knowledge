@@ -658,7 +658,6 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Privaspad | Achtse Barrier-Spaaihoef | person: other (Privas Tchikpe) | |
 | Rauwveld | Muschberg, Geestenberg | place: human settlement (Rauw) | |
 | Retiestraat | Tempel | place: village (Retie) | |
-| Riel | Riel | place: village (Riel) | |
 | Rijkevorselstraat | Tempel | place: village (Rijkevorsel) | |
 | Ronsepad | Tempel | place: town (Ronse) | |
 | Rozebekepad | Tempel | place: village (Westrozebeke) | |
