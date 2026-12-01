@@ -49,7 +49,7 @@ gemeenten/<province>/<gemeente>/
   REVIEW.md                              the review sheet (generated; answers go here); REVIEWING.md at the top: how to fill one in
   corrections.json                       reviewed street-level decisions, each with a reason; the last and strongest layer
   review_notes.json                      notes shown in the review sheet
-  overrides/<layer>.json                 the street-level classification layers, one file per rule (legacy_hand = the frozen first-wave hand classifications)
+  overrides/<layer>.json                 the street-level classification layers, one file per rule, plus two frozen hand layers: legacy_hand (first-wave classifications) and legacy_replaced (ones early rule runs had replaced, recovered 2026-12-01)
 ```
 
 A street is identified by `(gemeente code, street)`: the CBS gemeentecode (GM####, see `global/gemeenten_index.json`), never the name, because two gemeenten can share a name (Bergen in Noord-Holland and in Limburg). The `gemeente` field inside entries is the display name; the shard directory (province, then name) is what ties an entry to its gemeente. The same street name can mean different people in different places, so the buurt decides, never the name alone.
