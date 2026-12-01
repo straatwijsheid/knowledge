@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Cranendonck",
+   "street": "Midbuulweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Midbuul",
+   "entity_description": "buurtschap (hamlet) just south of Budel, in the gemeente Cranendonck",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": "https://nl.wikipedia.org/wiki/Midbuul",
+   "notes": "Reviewed correction: From form submission, #40: Marius Strom reports that Midbuul is a buurtschap in Cranendonck and that Midbuulweg runs through it. The Dutch Wikipedia article supports that the buurtschap exists; it does not mention the street. Wikidata's point for Midbuul (Q13856308) is about 50 m from the road, OpenStreetMap's hamlet marker about 300 m west of it, and neither shows how far the buurtschap extends. No source states that the street is named for it; that rests on the shared name and the closeness."
+  },
+  {
+   "gemeente": "Cranendonck",
    "street": "Oranje Nassaulaan",
    "category": "person",
    "subcategory": "monarch_statesman",
