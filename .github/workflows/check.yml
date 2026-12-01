@@ -24,7 +24,7 @@ jobs:
           path: knowledge
       - uses: actions/checkout@v7
         with:
-          repository: straatwijsheid/straatwijsheid
+          repository: straatwijsheid/core
           path: core
       - uses: actions/setup-python@v7
         with:

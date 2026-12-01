@@ -13,7 +13,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "Release of straatwijsheid/straatwijsheid with review-inputs.json.gz (empty: the latest)"
+        description: "Release of straatwijsheid/core with review-inputs.json.gz (empty: the latest)"
         required: false
         default: ""
 
@@ -39,7 +39,7 @@ jobs:
           token: ${{ steps.app.outputs.token }}        # so the push below is made by the App
       - uses: actions/checkout@v7
         with:
-          repository: straatwijsheid/straatwijsheid
+          repository: straatwijsheid/core
           path: core
       - uses: actions/setup-python@v7
         with:
@@ -48,7 +48,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ inputs.tag }}
-        run: gh release download ${TAG:+"$TAG"} --repo straatwijsheid/straatwijsheid --pattern review-inputs.json.gz --dir "$RUNNER_TEMP"
+        run: gh release download ${TAG:+"$TAG"} --repo straatwijsheid/core --pattern review-inputs.json.gz --dir "$RUNNER_TEMP"
       - name: Regenerate the sheets
         env:
           STREETS_KNOWLEDGE_DIR: ${{ github.workspace }}/knowledge

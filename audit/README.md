@@ -23,7 +23,7 @@ need to be finished to be useful, though the overall figure appears only once ev
 
 ## Reading the result
 
-From a checkout of the [code repository](https://github.com/straatwijsheid/straatwijsheid) with a build:
+From a checkout of the [code repository](https://github.com/straatwijsheid/core) with a build:
 
     .venv/bin/python src/audit.py score --list
 
