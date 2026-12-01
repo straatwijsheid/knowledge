@@ -29,6 +29,8 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.14"
+      - name: Test the triage analysis posting script
+        run: python knowledge/.github/scripts/test_post_triage_analysis.py
       - name: Check the changed sheets and corrections
         env:
           STREETS_KNOWLEDGE_DIR: ${{ github.workspace }}/knowledge

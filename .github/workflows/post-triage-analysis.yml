@@ -1,0 +1,49 @@
+name: post triage analysis
+
+# Posts the analysis of a website form submission as a comment on its issue (TRIAGE.md, "Record the analysis on the issue"). Run by hand:
+#
+#   gh workflow run "post triage analysis" --repo straatwijsheid/knowledge -f issue=33 -F analysis=@analysis.md
+#
+# (The Actions tab's form takes one line only, so use the command.) The comment is posted by the GitHub App "Straatwijsheid Triage Analysis". The App
+# exists only for this workflow (Issues: read and write, installed on this repository only), so the comment does not appear under a person's account.
+# Configuration in this repository: variable TRIAGE_ANALYSIS_APP_CLIENT_ID and secret TRIAGE_ANALYSIS_APP_PRIVATE_KEY.
+# The analysis is public as soon as the run starts (run inputs and the comment), so nothing private may go in it, not even for a dry run.
+
+on:
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: "Number of the from-form issue"
+        required: true
+      analysis:
+        description: "The analysis (Markdown). Public: no contact addresses or personal data"
+        required: true
+      dry_run:
+        description: "Check everything, including the App's access to the issue, but post nothing"
+        type: boolean
+        default: false
+
+# The workflow's own token only reads the code; reading the issue and commenting use the App's token.
+permissions:
+  contents: read
+
+jobs:
+  post:
+    if: ${{ github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1   # v7, pinned: this job handles the App's private key
+        with:
+          persist-credentials: false
+      - name: Get a token for the Triage Analysis App
+        id: app
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc   # v3.4.0, pinned: it handles the App's private key
+        with:
+          client-id: ${{ vars.TRIAGE_ANALYSIS_APP_CLIENT_ID }}
+          private-key: ${{ secrets.TRIAGE_ANALYSIS_APP_PRIVATE_KEY }}
+          permission-issues: write
+      # The script reads the inputs from the event file: they are never part of a shell command, and the log does not repeat them.
+      - name: Check and post the analysis
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+        run: python3 .github/scripts/post_triage_analysis.py
