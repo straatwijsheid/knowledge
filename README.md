@@ -31,6 +31,9 @@ The full guide (setup, tests, adding a rule) is [CONTRIBUTING.md](https://github
 - **`regenerate sheets`** (run by hand from the Actions tab after a release) re-renders every sheet from the build's published inputs and opens a pull request; answers are kept.
 
   It opens that pull request as the GitHub App **Straatwijsheid Sheet Regeneration**, because the required check never runs on pull requests made with a workflow's own token. The App belongs to the organisation, has *Contents* and *Pull requests: read and write* and nothing else, has no webhook, is installed on this repository only, and is used only by `.github/workflows/regenerate-sheets.yml`. This repository holds its client ID (Actions variable `SHEET_REGENERATION_APP_CLIENT_ID`) and private key (Actions secret `SHEET_REGENERATION_APP_PRIVATE_KEY`). To replace the key, generate a new one on the App's page, update the secret, then delete the old key. `check.yml` skips pull requests by the App's bot account, so renaming the App means changing that line too. (The website form has its own separate App.)
+- **`post triage analysis`** (run by hand, see [TRIAGE.md](TRIAGE.md)) posts a maintainer's analysis of a website form submission on its issue.
+
+  It posts as the GitHub App **Straatwijsheid Triage Analysis**. The App belongs to the organisation, has *Issues: read and write* (and the mandatory *Metadata: read-only*) and nothing else, has no webhook, is installed on this repository only, and is used only by `.github/workflows/post-triage-analysis.yml`. This repository holds its client ID (Actions variable `TRIAGE_ANALYSIS_APP_CLIENT_ID`) and private key (Actions secret `TRIAGE_ANALYSIS_APP_PRIVATE_KEY`). Replace the key as for the App above.
 
 ## Layout
 

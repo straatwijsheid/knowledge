@@ -72,8 +72,22 @@ Every submission that stays public gets a comment with the reasoning, whether it
 - **Notes:** limits of the evidence, how many streets change, anything a later reader should know.
 
 The comment is public: write about "the contributor", not "you"; summarise sources in your own words; never include the contact address or other
-personal data. If an AI assistant drafted it, the comment says so. It is posted from the maintainer's account until it has its own GitHub App
-([#35](https://github.com/straatwijsheid/knowledge/issues/35)). [#33](https://github.com/straatwijsheid/knowledge/issues/33) is an example.
+personal data. [#33](https://github.com/straatwijsheid/knowledge/issues/33) is an example (posted from the maintainer's account, before the app existed).
+
+**Posting it.** Write the analysis in a file and run the `post triage analysis` workflow, which posts it as the GitHub App
+**Straatwijsheid Triage Analysis**:
+
+```bash
+gh workflow run "post triage analysis" --repo straatwijsheid/knowledge -f issue=33 -F analysis=@analysis.md
+```
+
+- Read the text first: it is public as soon as the run starts, in the run's inputs as well as the comment. The same goes for a dry run
+  (`-F dry_run=true`), which checks everything and posts nothing.
+- The workflow adds a footer saying that an AI assistant drafted it and who ran the workflow, so leave that out of the file. It is made for
+  AI-drafted analyses; post one you wrote yourself from your own account.
+- It posts only on issues labelled `from-form`, and refuses text with an email address or an `@name` outside backticks. These checks catch slips;
+  they do not find other personal data.
+- Each run adds a new comment. To fix one, edit it on GitHub. Check the result with `gh run watch --repo straatwijsheid/knowledge`.
 
 ## Contact on file
 
