@@ -56,4 +56,4 @@ Do not paste text from websites or books: cite and summarise in your own words. 
 
 **What happens next?** A maintainer reads your pull request, turns the answers into corrections (`corrections.json`, with your reason and source), regenerates the overrides and the map, and merges. The street then shows your namesake on the map. Answers we cannot apply (too vague, contradictory) get a question back in the pull request. The sheet is regenerated later; your answers are kept when that happens.
 
-What the tiers mean: [method](https://github.com/straatwijsheid/straatwijsheid/blob/main/docs/method.md). Setup and the other ways to contribute: [CONTRIBUTING](https://github.com/straatwijsheid/straatwijsheid/blob/main/CONTRIBUTING.md).
+What the tiers mean: [method](https://github.com/straatwijsheid/core/blob/main/docs/method.md). Setup and the other ways to contribute: [CONTRIBUTING](https://github.com/straatwijsheid/core/blob/main/CONTRIBUTING.md).

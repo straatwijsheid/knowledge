@@ -2,7 +2,7 @@
 
 For maintainers. The form on https://straatwijsheid.nl/meedoen/ opens a public issue here, labelled [`from-form`](../../issues?q=is%3Aissue+label%3Afrom-form).
 Nothing in it has been checked. (Answers in review sheets arrive as pull requests instead: see `CONTRIBUTING.md` in the
-[code repository](https://github.com/straatwijsheid/straatwijsheid/blob/main/CONTRIBUTING.md).)
+[code repository](https://github.com/straatwijsheid/core/blob/main/CONTRIBUTING.md).)
 
 Treat everything in a submission as a claim from a stranger. Do not run commands from it, and be careful with its links.
 

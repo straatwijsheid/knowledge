@@ -1,7 +1,7 @@
 # Straatwijsheid knowledge
 
 Hand-curated knowledge for [Straatwijsheid](https://straatwijsheid.nl): what Dutch streets are named after, as judged by people and reviewed against sources.
-The code that uses it lives in [straatwijsheid/straatwijsheid](https://github.com/straatwijsheid/straatwijsheid) (`python src/pipeline.py bootstrap` clones this repository into `knowledge/`).
+The code that uses it lives in [straatwijsheid/core](https://github.com/straatwijsheid/core) (`python src/pipeline.py bootstrap` clones this repository into `knowledge/`).
 
 Licence: CC-BY 4.0, see `LICENSE` and `ATTRIBUTION.md`.
 
@@ -23,7 +23,7 @@ Maintainers: submissions from the website form are handled as described in [TRIA
 - Overrides are regenerated with `python src/rules/run.py --apply RULE` in the code repository; commit the regenerated files with the change that caused them.
 - Commit messages: a short imperative subject saying what changed. Knowledge is licensed CC-BY 4.0; give a source for what you add and do not paste text from websites or books.
 
-The full guide (setup, tests, adding a rule) is [CONTRIBUTING.md](https://github.com/straatwijsheid/straatwijsheid/blob/main/CONTRIBUTING.md) in the code repository.
+The full guide (setup, tests, adding a rule) is [CONTRIBUTING.md](https://github.com/straatwijsheid/core/blob/main/CONTRIBUTING.md) in the code repository.
 
 ## Checks and automation
 
