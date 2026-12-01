@@ -1,0 +1,29 @@
+{
+ "layer": "hamlet_names",
+ "overrides": [
+  {
+   "gemeente": "Dongen",
+   "street": "Laagstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Laagstraat",
+   "entity_description": "buurtschap (hamlet) at or near this street (OpenStreetMap place=hamlet)",
+   "confidence": 0.75,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6270154955",
+   "notes": "Same-named OpenStreetMap hamlet 'Laagstraat' 6 m from the street; read as named after it. Dutch Wikipedia's general article on the buurtschap (https://nl.wikipedia.org/wiki/Buurtschap, section Adres) says that many a buurtschap shares its name with its (only) street; it cites no source for that and says nothing about this one. The hamlet's name itself ends in a road word, so it may take its name from a road. No source checked states that this street is named for Laagstraat, and which of the two was named first is not known."
+  },
+  {
+   "gemeente": "Dongen",
+   "street": "Vaartweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Vaart",
+   "entity_description": "buurtschap (hamlet) at or near this street (OpenStreetMap place=hamlet)",
+   "confidence": 0.75,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/43354351",
+   "notes": "Same-named OpenStreetMap hamlet 'Vaart' 6 m from the street; read as named after it. Dutch Wikipedia's general article on the buurtschap (https://nl.wikipedia.org/wiki/Buurtschap, section Adres) says that many a buurtschap shares its name with its (only) street; it cites no source for that and says nothing about this one. No source checked states that this street is named for Vaart, and which of the two was named first is not known."
+  }
+ ]
+}
