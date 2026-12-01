@@ -43,7 +43,24 @@ Either way:
 
 For a report that the map or the site is broken rather than a naming answer, open an issue in the right repository, link it, and close this one.
 
-## 4. Record the analysis on the issue
+## 4. Check the same name elsewhere
+
+Always look for other streets with the submitted name, in every gemeente: the same logic may apply to them. Checking is the default; **applying is not**.
+
+1. **Find the matches** and list each one's current answer, including any that conflict with the submitted one.
+2. **Check each locally:** neighbouring street names, the buurt's name, OpenStreetMap etymology tags and, where it matters, the setting (water, land use).
+   Mark each as *fits*, *doubtful* or *different*. Today's map says little about the past: it can support a reading, rarely rule it out.
+3. **Weigh the kind of name.** A descriptive landscape word (*beemd*, *akker*) often carries over, though a street may still be named after a local farm,
+   field or neighbourhood. The same person's name can honour different people, and several places can share a name, so these carry over less safely.
+   What a contributor knows about one spot applies to that street only.
+4. **Settle the submitted street first.** Change other streets only after the maintainer approves them as a group, in their own pull request. Each
+   `reason` gives that street's own local indications and says what no source states. Mind the wording: a note containing "inferred from" makes
+   the street tier 4.
+5. **Record the comparison** in the analysis comment (below).
+
+**New gemeenten:** an answer reviewed elsewhere is only a suggestion there until it has been checked locally. Words and their meanings differ by region.
+
+## 5. Record the analysis on the issue
 
 Every submission that stays public gets a comment with the reasoning, whether it is accepted or not, so the decision stays with the submission.
 (One deleted under "First look" gets none.) Post it once the outcome is known:
@@ -51,6 +68,7 @@ Every submission that stays public gets a comment with the reasoning, whether it
 - **Outcome:** accepted (with the tier and the pull request), not applied, or waiting, and why.
 - **A table, `Claim | What we found`:** one row for each thing the submission says, including what the source supports and what it does not.
 - **The answer before, and the correction** applied or proposed.
+- **Same-named streets:** how many there are and what the comparison found; if it is done or changed later, add a follow-up comment.
 - **Notes:** limits of the evidence, how many streets change, anything a later reader should know.
 
 The comment is public: write about "the contributor", not "you"; summarise sources in your own words; never include the contact address or other
