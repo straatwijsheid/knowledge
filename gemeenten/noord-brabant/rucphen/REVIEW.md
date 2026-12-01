@@ -107,6 +107,5 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Duivenstraat | Sint Willebrord | place: human settlement (Duiven) | |
 | Kerkakkerspad | Rucphen | place: human settlement (Kerkakkers) | |
 | Neerhof | Sprundel | place: village (Neer) | |
-| Noordhoekstraat | Verspreide huizen Zegge | place: village (Noordhoek) | |
 | Repestraat | Verspreide huizen Zegge | place: river (Repe) | |
 

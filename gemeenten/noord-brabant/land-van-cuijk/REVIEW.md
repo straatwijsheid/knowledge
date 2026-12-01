@@ -595,9 +595,6 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Dellenweg | Langenboom buitengebied | place: village (Dellen) | |
 | Elstweg | Beers buitengebied | place: village (Elst) | |
 | Haarlemmermeerlaan | Overloon Centrum | place: lake (Haarlemmermeer) | |
-| Heeswijk | Cuijk industriegebied | place: human settlement (Heeswijk) | |
-| Heikant | Stevensbeek buitengebied | place: human settlement (Heikant) | |
-| Heikantweg | Stevensbeek | place: human settlement (Heikant) | |
 | Jacob Corneliszstraat | Bakelgeert-Noord | person: physician medical (Jacob Cornelisz) | |
 | Jan Bosboomstraat | Bakelgeert-Noord | person: other (Jan Bosboom) | |
 | Jan Hendrickxstraat | Overloon Centrum | person: religious (Jan Hendrickx) | |

@@ -166,7 +166,6 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Kralen | Verspreide huizen Oud Gastel | place: town (Kralendijk) | |
 | Neerstraat | Oud Gastel | place: village (Neer) | |
 | Saint Louisplein | Oudenbosch-Centrum | place: city (Saint-Louis) | |
-| Stoofstraat | Stoof | place: human settlement (Stoof) | |
 | Wildertstraat | Verspreide huizen Kuivezand en omgeving | place: village (Wildert) | |
 | Zeggeweg | Verspreide huizen ten zuiden van Oudenbosch | place: village (Zegge) | |
 

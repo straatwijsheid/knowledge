@@ -359,7 +359,6 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Kotterlaan | Akkers | thing: fauna fish | Fish and sea mammals, plus medieval noblewomen and manors | |
 | Kraaiheidepad | Brouwhuis-Dorp | thing: fauna mammal | Heather varieties and wild game/antelopes, plus local field names | |
 | Kruidhofweide | Kern Dierdonk | place: castle estate | Dutch country estates, plus wildflowers and water plants | |
-| Kruisschot | Kern Dierdonk | place: castle estate | Dutch country estates, plus wildflowers and water plants | |
 | Lambertushof | Centrum | place: local landmark | Canal, harbour and castle terms, plus a few local notables | |
 | Markt | Centrum | place: local landmark | Canal, harbour and castle terms, plus a few local notables | |
 | Marktstraat | Centrum | place: local landmark | Canal, harbour and castle terms, plus a few local notables | |

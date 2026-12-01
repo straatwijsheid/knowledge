@@ -60,9 +60,7 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
 |---|---|---|---|
 | Goorweg | Buitengebied Baarle-Nassau | place: human settlement (Goor) | |
-| Heikant | Buitengebied Baarle-Nassau | place: human settlement (Heikant) | |
 | Koloniebaan | Buitengebied Baarle-Nassau | place: human settlement (Kolonie) | |
-| Loveren | Buitengebied Baarle-Nassau | place: human settlement (Loveren) | |
 | Maria Reginastraat | Centrumgebied Baarle-Nassau | person: other (Maria Regina) | |
 | Maria Verhoevenstraat |  | person: other (Maria Verhoeven) | |
 | Noordwoldepad | Buitengebied Baarle-Nassau | place: village (Noordwolde) | |

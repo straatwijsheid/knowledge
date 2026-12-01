@@ -374,7 +374,6 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Polstraat | Aalburg | place: country (Poland) | |
 | Ridderhof | Giessen | place: city (Ridder) | |
 | Ruttensteeg | Buitengebied Dussen noord | place: village (Rutten) | |
-| Spijk | Spijk | place: village (Spijk) | |
 | Waardhuizen | Waardhuizen | place: village (Waardhuizen) | |
 | Zevenhuizen | Centrum Werkendam | place: village (Zevenhuizen) | |
 | de Graaff | Vervoornepolder zuid | person: other (De Graaff) | |

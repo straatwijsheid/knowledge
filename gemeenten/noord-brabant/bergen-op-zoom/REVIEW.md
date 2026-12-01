@@ -302,7 +302,6 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Marathonstraat | Warande-Oost | place: town (Marathon) | |
 | Markiezaatskade | Buitengebied-West | place: lake (Markiezaatsmeer) | |
 | Markiezaatsweg | De Markiezaten | place: lake (Markiezaatsmeer) | |
-| Nieuwe Molenweg | Jankenberg | place: human settlement (Nieuwemolen) | |
 | Oosterland | Bergse Plaat | place: human settlement (Oosterland) | |
 | Paulus Buyslaan | Zeekant | person: politician statesman (Paulus Buys) | |
 | Rijkebuurtstraat | Havenkwartier | place: human settlement (Rijkebuurt) | |
