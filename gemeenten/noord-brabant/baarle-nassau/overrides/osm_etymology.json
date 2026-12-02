@@ -3,6 +3,30 @@
  "overrides": [
   {
    "gemeente": "Baarle-Nassau",
+   "street": "Alphenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Alphen",
+   "entity_description": "village in Alphen-Chaam, the Netherlands",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q2190389",
+   "notes": "OpenStreetMap wikidata P138: Q2190389"
+  },
+  {
+   "gemeente": "Baarle-Nassau",
+   "street": "Bredaseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Breda",
+   "entity_description": "city in the province of North Brabant, Netherlands",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q40844",
+   "notes": "OpenStreetMap wikidata P138: Q40844"
+  },
+  {
+   "gemeente": "Baarle-Nassau",
    "street": "Emmastraat",
    "category": "person",
    "subcategory": "monarch_statesman",
@@ -84,6 +108,18 @@
    "source": "osm_etymology",
    "source_url": "https://www.wikidata.org/wiki/Q164294",
    "notes": "OpenStreetMap wikidata P138: Q164294"
+  },
+  {
+   "gemeente": "Baarle-Nassau",
+   "street": "Turnhoutseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Turnhout",
+   "entity_description": "municipality in Antwerp, Belgium",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q271783",
+   "notes": "OpenStreetMap wikidata P138: Q271783"
   },
   {
    "gemeente": "Baarle-Nassau",

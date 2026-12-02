@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Land van Cuijk",
+   "street": "Leuvensestraat",
+   "category": "place",
+   "subcategory": "foreign_town",
+   "entity_label": "Leuven",
+   "entity_description": "capital city of Flemish Brabant, Belgium",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q118958",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q118958"
+  },
+  {
+   "gemeente": "Land van Cuijk",
    "street": "Willem Alexanderplantsoen",
    "category": "person",
    "subcategory": "monarch_statesman",

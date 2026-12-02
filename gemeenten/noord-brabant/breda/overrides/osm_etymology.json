@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Breda",
+   "street": "Dieststraat",
+   "category": "place",
+   "subcategory": "town",
+   "entity_label": "Diest",
+   "entity_description": "municipality in Flemish Brabant, Belgium",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q743236",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q743236"
+  },
+  {
+   "gemeente": "Breda",
    "street": "Willem-Alexanderplein",
    "category": "person",
    "subcategory": "monarch_statesman",

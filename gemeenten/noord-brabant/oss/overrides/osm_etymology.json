@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Oss",
+   "street": "Hertogin Johannasingel",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Joanna, Duchess of Brabant",
+   "entity_description": "Duchess of Brabant (1322-1406)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q271908",
+   "notes": "OpenStreetMap wikidata P138: Q271908"
+  },
+  {
+   "gemeente": "Oss",
    "street": "Jeneverbes",
    "category": "thing",
    "subcategory": "flora_food",

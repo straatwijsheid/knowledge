@@ -1,0 +1,53 @@
+{
+ "layer": "osm_etymology",
+ "overrides": [
+  {
+   "gemeente": "Deurne",
+   "street": "Edisonstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Thomas Edison",
+   "entity_description": "American inventor and businessman (1847–1931)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q8743",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q8743"
+  },
+  {
+   "gemeente": "Deurne",
+   "street": "Einsteinstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Albert Einstein",
+   "entity_description": "German-born theoretical physicist (1879–1955)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q937",
+   "notes": "OpenStreetMap wikidata P138: Q937"
+  },
+  {
+   "gemeente": "Deurne",
+   "street": "Galileïstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Galileo Galilei",
+   "entity_description": "Italian polymath (1564–1642)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q307",
+   "notes": "OpenStreetMap wikidata P138: Q307"
+  },
+  {
+   "gemeente": "Deurne",
+   "street": "Lorentzstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Hendrik Lorentz",
+   "entity_description": "Dutch physicist (1853–1928)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q41688",
+   "notes": "OpenStreetMap wikidata P138: Q41688"
+  }
+ ]
+}
