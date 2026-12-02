@@ -123,6 +123,18 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Genderstraatje",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Gender",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1496718700",
+   "notes": "Same-named OpenStreetMap feature 'Gender' (waterway=stream) 548 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Hemelrijken",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -161,7 +173,7 @@
    "gemeente": "Eindhoven",
    "street": "Marktstraat",
    "category": "place",
-   "subcategory": "local_landscape_feature",
+   "subcategory": "local_landmark",
    "entity_label": "Markt",
    "entity_description": "square (OpenStreetMap place=square); the street is named after this local place",
    "confidence": 0.55,
