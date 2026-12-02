@@ -3,18 +3,6 @@
  "overrides": [
   {
    "gemeente": "'s-Hertogenbosch",
-   "street": "Annapark",
-   "category": "place",
-   "subcategory": "local_landscape_feature",
-   "entity_label": "Annapark",
-   "entity_description": "park (OpenStreetMap leisure=park); the street is named after this local place",
-   "confidence": 0.55,
-   "source": "osm_place",
-   "source_url": "https://www.openstreetmap.org/way/234116699",
-   "notes": "Same-named OpenStreetMap feature 'Annapark' (leisure=park) 108 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
-  },
-  {
-   "gemeente": "'s-Hertogenbosch",
    "street": "Binckhorstpad",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -183,6 +171,18 @@
   },
   {
    "gemeente": "'s-Hertogenbosch",
+   "street": "Hovenpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Hoven",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6625073361",
+   "notes": "Same-named OpenStreetMap feature 'Hoven' (place=neighbourhood) 171 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "'s-Hertogenbosch",
    "street": "Kaathoven",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -204,18 +204,6 @@
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/6625081863",
    "notes": "Same-named OpenStreetMap feature 'Kattenbosch' (place=neighbourhood) 14 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
-  },
-  {
-   "gemeente": "'s-Hertogenbosch",
-   "street": "Leliënhuyze",
-   "category": "place",
-   "subcategory": "local_landscape_feature",
-   "entity_label": "Leliënhuyze",
-   "entity_description": "square (OpenStreetMap place=square); the street is named after this local place",
-   "confidence": 0.55,
-   "source": "osm_place",
-   "source_url": "https://www.openstreetmap.org/relation/14112516",
-   "notes": "Same-named OpenStreetMap feature 'Leliënhuyze' (place=square) 76 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
   },
   {
    "gemeente": "'s-Hertogenbosch",
@@ -291,18 +279,6 @@
   },
   {
    "gemeente": "'s-Hertogenbosch",
-   "street": "Rompert Park",
-   "category": "place",
-   "subcategory": "local_landscape_feature",
-   "entity_label": "Rompertpark",
-   "entity_description": "park (OpenStreetMap leisure=park); the street is named after this local place",
-   "confidence": 0.55,
-   "source": "osm_place",
-   "source_url": "https://www.openstreetmap.org/way/48817838",
-   "notes": "Same-named OpenStreetMap feature 'Rompertpark' (leisure=park) 216 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
-  },
-  {
-   "gemeente": "'s-Hertogenbosch",
    "street": "Schotsheuvel",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -336,18 +312,6 @@
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/6625081870",
    "notes": "Same-named OpenStreetMap feature 'Sparrenburg' (place=neighbourhood) 12 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
-  },
-  {
-   "gemeente": "'s-Hertogenbosch",
-   "street": "Velderwoude",
-   "category": "place",
-   "subcategory": "local_landscape_feature",
-   "entity_label": "Velderwoude",
-   "entity_description": "square (OpenStreetMap place=square); the street is named after this local place",
-   "confidence": 0.55,
-   "source": "osm_place",
-   "source_url": "https://www.openstreetmap.org/way/545606099",
-   "notes": "Same-named OpenStreetMap feature 'Velderwoude' (place=square) 36 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
   },
   {
    "gemeente": "'s-Hertogenbosch",
