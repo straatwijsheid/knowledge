@@ -3,6 +3,54 @@
  "overrides": [
   {
    "gemeente": "Eindhoven",
+   "street": "2e Lieven de Keylaan",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Lieven de Key",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'architect_or_historian' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.748, margin 0.748)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Aalbersepad",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Petrus Aalberse",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 4 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.72, margin 0.496)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Alard du Hamelplaats",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Alaert du Hamel",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'artist_visual' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.662, margin 0.359)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Alard du Hamelstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Alaert du Hamel",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'artist_visual' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.662, margin 0.359)"
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Aldendriel",
    "category": "place",
    "subcategory": "castle_estate",
@@ -24,6 +72,54 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'astronomy' backed by 3 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.904, margin 0.407)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Anna Paulownastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Anna Paulowna",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'monarch_statesman' backed by 7 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.603, margin 0.339)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Antony Moddermanstraat",
+   "category": "person",
+   "subcategory": "legal_scholar",
+   "entity_label": "Anthony Modderman",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'legal_scholar' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.572, margin 0.261)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Argostraat",
+   "category": "person",
+   "subcategory": "mythological_figure",
+   "entity_label": "Argo",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mythological_figure' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.776, margin 0.679)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Auberstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Daniel François Esprit Auber",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.801, margin 0.467)"
   },
   {
    "gemeente": "Eindhoven",
@@ -51,6 +147,18 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Bellefroidlaan",
+   "category": "person",
+   "subcategory": "legal_scholar",
+   "entity_label": "Joannes Henricus Paulus Bellefroid",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'legal_scholar' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.697, margin 0.388)"
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Bellinistraat",
    "category": "person",
    "subcategory": "musician_composer",
@@ -60,6 +168,78 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'musician_composer' backed by 3 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.91, margin 0.661)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Bernhardplaats",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Prince Bernhard",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'monarch_statesman' backed by 27 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.688, margin 0.411)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Bosschastraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Johannes Bosscha",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.7, margin 0.392)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Buizerdhof",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Common buzzard",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 14 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.875, margin 0.462)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Bussemakerweg",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Carel Hendrik Theodoor Bussemaker",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'architect_or_historian' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.613, margin 0.312)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Celsiusstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Anders Celsius",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 3 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.783, margin 0.567)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Christina Bakker-van Bossestraat",
+   "category": "person",
+   "subcategory": "legal_scholar",
+   "entity_label": "Christine Bakker-van Bosse",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'legal_scholar' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.578, margin 0.283)"
   },
   {
    "gemeente": "Eindhoven",
@@ -111,6 +291,42 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Drijffhoutstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Bartholomeus Drijfhout",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'artist_visual' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.618, margin 0.226)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Dukasweg",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Paul Dukas",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.801, margin 0.467)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Egelstraat",
+   "category": "thing",
+   "subcategory": "fauna_mammal",
+   "entity_label": "Hedgehog",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna_mammal' backed by 7 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.487, margin 0.224)"
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Eikberg",
    "category": "thing",
    "subcategory": null,
@@ -135,6 +351,66 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Elgarstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Edward Elgar",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.832, margin 0.51)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Esdoornlaan",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Maple",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 45 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.636, margin 0.44)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Gagelstraat",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Bog myrtle",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora_flower' backed by 27 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.493, margin 0.281)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Galvanistraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Luigi Galvani",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 4 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.767, margin 0.529)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Gemmastraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Gemma Frisius",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.7, margin 0.392)"
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Gerretsonplein",
    "category": "person",
    "subcategory": "writer_poet",
@@ -147,6 +423,18 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Gossespad",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Izaäk Hendrik Gosses",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'architect_or_historian' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.658, margin 0.339)"
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Groenstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -156,6 +444,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.475, margin 0.313)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Handelstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "George Frideric Handel",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 2 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.688, margin 0.537)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Hoog Gagel",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Myrica gale",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.542, margin 0.301)"
   },
   {
    "gemeente": "Eindhoven",
@@ -180,6 +492,54 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.49, margin 0.313)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Hulstlaan",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Holly",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 10 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.58, margin 0.367)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Iepenlaan",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Elm",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 17 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.633, margin 0.432)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Juliusstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Willem Julius",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.689, margin 0.355)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Kapteynstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Jacobus Kapteyn",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.7, margin 0.392)"
   },
   {
    "gemeente": "Eindhoven",
@@ -219,6 +579,30 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Laurierplein",
+   "category": "thing",
+   "subcategory": "flora_herb",
+   "entity_label": "Laurel",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora_herb' backed by 15 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.737, margin 0.318)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Lindenlaan",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Lime (linden)",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 35 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.537, margin 0.436)"
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Lisztstraat",
    "category": "person",
    "subcategory": "musician_composer",
@@ -231,6 +615,18 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Louis Buelenspad",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Louis Buelens",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.459, margin 0.227)"
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Maasstraat",
    "category": "place",
    "subcategory": "river",
@@ -240,6 +636,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'river' backed by 16 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.702, margin 0.493)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Marktstraat",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 31 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.477, margin 0.332)"
   },
   {
    "gemeente": "Eindhoven",
@@ -291,6 +699,18 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Meidoornplein",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Hawthorn",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 45 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.524, margin 0.353)"
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Mesdagstraat",
    "category": "person",
    "subcategory": "artist_visual",
@@ -300,6 +720,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'artist_visual' backed by 6 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.864, margin 0.669)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Mullerweg",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Pieter Lodewijk Muller",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'architect_or_historian' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.629, margin 0.322)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Neherlaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Lambertus Neher",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.743, margin 0.442)"
   },
   {
    "gemeente": "Eindhoven",
@@ -315,6 +759,42 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Nigellapad",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Nigella",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.554, margin 0.238)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Olivierlaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Nicolaas Olivier",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.743, margin 0.442)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Olmenlaan",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Elm",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 13 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.566, margin 0.473)"
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Oude Spoorhof",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -324,6 +804,54 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.592, margin 0.592)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Peter Noorwitspad",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Pieter Noorwits",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'architect_or_historian' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.792, margin 0.792)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Philips van Leijdenstraat",
+   "category": "person",
+   "subcategory": "legal_scholar",
+   "entity_label": "Filips van Leiden",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'legal_scholar' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.715, margin 0.715)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Posthumuspad",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Nicolaas Wilhelmus Posthumus",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'architect_or_historian' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.658, margin 0.339)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Ravelstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Maurice Ravel",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 9 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.857, margin 0.645)"
   },
   {
    "gemeente": "Eindhoven",
@@ -339,6 +867,18 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Rosspad",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "James Clark Ross",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'explorer' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.76, margin 0.428)"
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "S",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -348,6 +888,42 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.594, margin 0.594)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Snelliushof",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Willebrord Snellius",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 5 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.805, margin 0.603)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Sniphof",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Common snipe",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 2 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.809, margin 0.378)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Sophia van Wurtemberglaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Sophie of Württemberg",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'monarch_statesman' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.783, margin 0.783)"
   },
   {
    "gemeente": "Eindhoven",
@@ -363,6 +939,30 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Springerstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Jan Springer",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'architect_or_historian' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.649, margin 0.33)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Struyckenstraat",
+   "category": "person",
+   "subcategory": "legal_scholar",
+   "entity_label": "Teun Struycken",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'legal_scholar' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.572, margin 0.297)"
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Tamboerijnpad",
    "category": "thing",
    "subcategory": "instrument",
@@ -372,6 +972,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'instrument' backed by 6 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.841, margin 0.427)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Tettje Jollesstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Tettje Clay-Jolles",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.756, margin 0.476)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Tonnaerstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Jos Tonnaer",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'architect_or_historian' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.649, margin 0.33)"
   },
   {
    "gemeente": "Eindhoven",
@@ -387,6 +1011,30 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Venkelhof",
+   "category": "thing",
+   "subcategory": "flora_herb",
+   "entity_label": "Fennel",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora_herb' backed by 9 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.702, margin 0.288)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Vinkenhofje",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Finch",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 24 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.864, margin 0.81)"
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Volkerak",
    "category": "place",
    "subcategory": "river",
@@ -399,6 +1047,18 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Voltastraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Alessandro Volta",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 3 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.57, margin 0.287)"
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Vuurdoornstraat",
    "category": "thing",
    "subcategory": "flora",
@@ -408,6 +1068,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'flora' backed by 10 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.541, margin 0.339)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Wagnerstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Richard Wagner",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 9 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.933, margin 0.725)"
   },
   {
    "gemeente": "Eindhoven",
@@ -459,6 +1131,30 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "de Blécourtstraat",
+   "category": "person",
+   "subcategory": "legal_scholar",
+   "entity_label": "Anne Siberdinus de Blécourt",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'legal_scholar' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.715, margin 0.715)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "de Montestraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Philippe de Monte",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.809, margin 0.478)"
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "van Dijckstraat",
    "category": "person",
    "subcategory": "artist_visual",
@@ -468,6 +1164,78 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'artist_visual' backed by 2 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.705, margin 0.38)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "van Marumstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Martinus van Marum",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.7, margin 0.392)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "van Norenburchstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Coenraat Norenburch",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'architect_or_historian' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.792, margin 0.792)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "van Zinnicqstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Gilbertus van Zinnik",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'architect_or_historian' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.801, margin 0.801)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "van der Hartstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Abraham van der Hart",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'architect_or_historian' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.649, margin 0.33)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "van der Helmstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Willem van der Helm",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'architect_or_historian' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.649, margin 0.33)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "van der Muydenstraat",
+   "category": "person",
+   "subcategory": "legal_scholar",
+   "entity_label": "Gabriël Mudaeus",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'legal_scholar' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.839, margin 0.839)"
   }
  ]
 }

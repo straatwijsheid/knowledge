@@ -219,6 +219,30 @@
   },
   {
    "gemeente": "Heeze-Leende",
+   "street": "Fuut",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Great crested grebe",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 8 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.475, margin 0.245)"
+  },
+  {
+   "gemeente": "Heeze-Leende",
+   "street": "Gildebroeder",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.504, margin 0.216)"
+  },
+  {
+   "gemeente": "Heeze-Leende",
    "street": "Hoofdman",
    "category": "thing",
    "subcategory": "occupation_guild",
@@ -360,6 +384,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'fauna' backed by 12 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.505, margin 0.208)"
+  },
+  {
+   "gemeente": "Heeze-Leende",
+   "street": "Tamboerijn",
+   "category": "thing",
+   "subcategory": "instrument",
+   "entity_label": "Tamboerijn",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'instrument' backed by 6 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.51, margin 0.274)"
   },
   {
    "gemeente": "Heeze-Leende",

@@ -183,6 +183,18 @@
   },
   {
    "gemeente": "Gemert-Bakel",
+   "street": "Industrieweg",
+   "category": "thing",
+   "subcategory": "development_concept",
+   "entity_label": "Industry",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'development_concept' backed by 34 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.452, margin 0.252)"
+  },
+  {
+   "gemeente": "Gemert-Bakel",
    "street": "Kerkstraat",
    "category": "place",
    "subcategory": "local_landmark",

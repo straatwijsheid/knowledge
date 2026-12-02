@@ -63,6 +63,18 @@
   },
   {
    "gemeente": "Asten",
+   "street": "Marktstraat",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 31 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.508, margin 0.369)"
+  },
+  {
+   "gemeente": "Asten",
    "street": "Mirabel",
    "category": "thing",
    "subcategory": "flora",

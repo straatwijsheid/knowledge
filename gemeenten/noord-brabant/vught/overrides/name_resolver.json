@@ -123,6 +123,18 @@
   },
   {
    "gemeente": "Vught",
+   "street": "Eikendonck",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "notable oak tree",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.525, margin 0.525)"
+  },
+  {
+   "gemeente": "Vught",
    "street": "Klein Laar",
    "category": "place",
    "subcategory": "local_landscape_feature",

@@ -39,6 +39,30 @@
   },
   {
    "gemeente": "'s-Hertogenbosch",
+   "street": "Ambachtsstraat",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": "craft",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 3 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.518, margin 0.248)"
+  },
+  {
+   "gemeente": "'s-Hertogenbosch",
+   "street": "Arnoud van Gelderstraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Arnold, Duke of Guelders",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'monarch_statesman' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.621, margin 0.201)"
+  },
+  {
+   "gemeente": "'s-Hertogenbosch",
    "street": "Berkenpad",
    "category": "thing",
    "subcategory": "flora",
@@ -231,6 +255,18 @@
   },
   {
    "gemeente": "'s-Hertogenbosch",
+   "street": "Eikenhof",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Oak",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 47 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.581, margin 0.392)"
+  },
+  {
+   "gemeente": "'s-Hertogenbosch",
    "street": "Eindstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -252,6 +288,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'flora' backed by 31 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.623, margin 0.281)"
+  },
+  {
+   "gemeente": "'s-Hertogenbosch",
+   "street": "Enckevoirtstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Willem van Enckevoirt",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'religious' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.612, margin 0.445)"
   },
   {
    "gemeente": "'s-Hertogenbosch",
@@ -384,6 +432,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'flora' backed by 11 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.482, margin 0.308)"
+  },
+  {
+   "gemeente": "'s-Hertogenbosch",
+   "street": "Händelstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "George Frideric Handel",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 11 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.769, margin 0.575)"
   },
   {
    "gemeente": "'s-Hertogenbosch",
@@ -555,6 +615,18 @@
   },
   {
    "gemeente": "'s-Hertogenbosch",
+   "street": "Marktstraat",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 31 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.468, margin 0.293)"
+  },
+  {
+   "gemeente": "'s-Hertogenbosch",
    "street": "Meerheuvelpad",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -675,6 +747,18 @@
   },
   {
    "gemeente": "'s-Hertogenbosch",
+   "street": "Oosterpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.542, margin 0.205)"
+  },
+  {
+   "gemeente": "'s-Hertogenbosch",
    "street": "Patrijspad",
    "category": "thing",
    "subcategory": "fauna",
@@ -696,6 +780,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.613, margin 0.298)"
+  },
+  {
+   "gemeente": "'s-Hertogenbosch",
+   "street": "Poeldonk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.619, margin 0.237)"
   },
   {
    "gemeente": "'s-Hertogenbosch",
@@ -756,6 +852,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.652, margin 0.652)"
+  },
+  {
+   "gemeente": "'s-Hertogenbosch",
+   "street": "Singelgrachtweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.589, margin 0.293)"
   },
   {
    "gemeente": "'s-Hertogenbosch",

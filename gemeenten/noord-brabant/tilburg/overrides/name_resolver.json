@@ -315,6 +315,18 @@
   },
   {
    "gemeente": "Tilburg",
+   "street": "Hoogeindpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.467, margin 0.239)"
+  },
+  {
+   "gemeente": "Tilburg",
    "street": "Hultensepad",
    "category": "place",
    "subcategory": "dutch_town",

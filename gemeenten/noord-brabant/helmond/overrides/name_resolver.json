@@ -123,6 +123,18 @@
   },
   {
    "gemeente": "Helmond",
+   "street": "Eikenwal",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Oak",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 47 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.591, margin 0.315)"
+  },
+  {
+   "gemeente": "Helmond",
    "street": "Frieslandpad",
    "category": "place",
    "subcategory": "dutch_region",
@@ -372,6 +384,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'instrument' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.754, margin 0.311)"
+  },
+  {
+   "gemeente": "Helmond",
+   "street": "Vletstraat",
+   "category": "thing",
+   "subcategory": "vessel_type",
+   "entity_label": "punt",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'vessel_type' backed by 2 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.509, margin 0.208)"
   },
   {
    "gemeente": "Helmond",
