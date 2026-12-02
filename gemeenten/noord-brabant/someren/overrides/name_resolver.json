@@ -207,6 +207,18 @@
   },
   {
    "gemeente": "Someren",
+   "street": "Industrielaan",
+   "category": "thing",
+   "subcategory": "development_concept",
+   "entity_label": "Industry",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'development_concept' backed by 34 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.486, margin 0.219)"
+  },
+  {
+   "gemeente": "Someren",
    "street": "Kuiper",
    "category": "thing",
    "subcategory": "occupation_guild",

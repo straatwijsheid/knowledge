@@ -111,6 +111,18 @@
   },
   {
    "gemeente": "Roosendaal",
+   "street": "Marktstede",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 31 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.502, margin 0.382)"
+  },
+  {
+   "gemeente": "Roosendaal",
    "street": "Mauvestraat",
    "category": "person",
    "subcategory": "artist_visual",

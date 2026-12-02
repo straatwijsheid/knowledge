@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Heusden",
+   "street": "Aalbersestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Petrus Aalberse",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 4 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.477, margin 0.219)"
+  },
+  {
+   "gemeente": "Heusden",
    "street": "Abdijlaan",
    "category": "place",
    "subcategory": "local_landmark",

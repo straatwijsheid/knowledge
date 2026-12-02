@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Woensdrecht",
+   "street": "Aalbersestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Petrus Aalberse",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 4 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.475, margin 0.243)"
+  },
+  {
+   "gemeente": "Woensdrecht",
    "street": "Bevrijdingslaan",
    "category": "thing",
    "subcategory": "military",
@@ -132,6 +144,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.679, margin 0.679)"
+  },
+  {
+   "gemeente": "Woensdrecht",
+   "street": "Kraaienbergpad",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Crow",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.692, margin 0.692)"
   },
   {
    "gemeente": "Woensdrecht",
