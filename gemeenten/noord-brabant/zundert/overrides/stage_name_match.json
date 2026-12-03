@@ -1,0 +1,53 @@
+{
+ "layer": "stage_name_match",
+ "overrides": [
+  {
+   "gemeente": "Zundert",
+   "street": "Amanduspad",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": "A person's name; which person is not established",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Wikidata matched 'Amandus' (rebel against Roman emperor Diocletian in 285 AD; 7 sitelinks, no Dutch Wikipedia article) on the one-word name alone; the name is read as a person's name without identifying them"
+  },
+  {
+   "gemeente": "Zundert",
+   "street": "Frederikstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": "A person's name; which person is not established",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Wikidata matched 'Frederik' (Finnish singer; 5 sitelinks, no Dutch Wikipedia article) on the one-word name alone; the name is read as a person's name without identifying them"
+  },
+  {
+   "gemeente": "Zundert",
+   "street": "Mathildalaan",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": "A person's name; which person is not established",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Wikidata matched 'Mathilda' (French pornographic actress; 1 sitelinks, no Dutch Wikipedia article) on the one-word name alone; the name is read as a person's name without identifying them"
+  },
+  {
+   "gemeente": "Zundert",
+   "street": "Turfpad",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": "A person's name; which person is not established",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Wikidata matched 'Turf' (French comics artist; 2 sitelinks, no Dutch Wikipedia article) on the one-word name alone; the name is read as a person's name without identifying them"
+  }
+ ]
+}

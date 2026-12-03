@@ -1,0 +1,17 @@
+{
+ "layer": "stage_name_match",
+ "overrides": [
+  {
+   "gemeente": "Bladel",
+   "street": "Valensplein",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": "A person's name; which person is not established",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Wikidata matched 'Valens' (3rd-century Roman usurper; 6 sitelinks, no Dutch Wikipedia article) on the one-word name alone; the name is read as a person's name without identifying them"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "layer": "stage_name_match",
+ "overrides": [
+  {
+   "gemeente": "Oirschot",
+   "street": "Egidiusstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": "A person's name; which person is not established",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Wikidata matched 'Egidius' (Frankish Roman Catholic bishop of Reims; 3 sitelinks, no Dutch Wikipedia article) on the one-word name alone; the name is read as a person's name without identifying them"
+  },
+  {
+   "gemeente": "Oirschot",
+   "street": "Tankbaan",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": "A person's name; which person is not established",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Wikidata matched 'Tank' (American R&B singer and record producer; 16 sitelinks, no Dutch Wikipedia article) on the one-word name alone; the name is read as a person's name without identifying them"
+  }
+ ]
+}
