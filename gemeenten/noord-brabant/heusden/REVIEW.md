@@ -148,17 +148,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Dokter Akkermansstraat | other | 3 |  | |
 | Rooijackerserf | other | 3 |  | |
 
-### Centrum Drunen (Heusden)
-*5 straten (streets). Buurtthema (Buurt theme):* local people, local landmarks and institutions and local field, farm and road names
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Aalbersestraat | other | 3 |  | |
-| Jacobus van de Meijdenstraat | other | 3 |  | |
-| Lapper | unspecified individual | 3 |  | |
-| Van Hogendorpstraat | other | 3 |  | |
-| Zwikker | unspecified individual | 3 |  | |
-
 ### Nieuwkuijk (Heusden)
 *5 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, trades, guilds and offices and trees and plants
 
@@ -169,6 +158,16 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Govaertsstraat | other | 3 |  | |
 | Pastoor Becxstraat | monarch statesman | 3 |  | |
 | Van Schuppenstraat | other | 3 |  | |
+
+### Centrum Drunen (Heusden)
+*4 straten (streets). Buurtthema (Buurt theme):* local people, local landmarks and institutions and local field, farm and road names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Jacobus van de Meijdenstraat | other | 3 |  | |
+| Lapper | unspecified individual | 3 |  | |
+| Van Hogendorpstraat | other | 3 |  | |
+| Zwikker | unspecified individual | 3 |  | |
 
 ### Herpt (Heusden)
 *3 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local landmarks and institutions

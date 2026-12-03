@@ -29,7 +29,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Wouter Berthoutlaan | other | 3 |  | |
 
 ### Centrum Oost 1 (Etten-Leur)
-*8 straten (streets). Buurtthema (Buurt theme):* local people, unspecified_individual and local field, farm and road names
+*9 straten (streets). Buurtthema (Buurt theme):* local people, unspecified_individual and local field, farm and road names
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -39,6 +39,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | J. P. Leijtenstraat | other | 3 |  | |
 | Nuytsstraat | monarch statesman | 4 |  | |
 | Oderkerkpad | unspecified individual | 3 |  | |
+| Oderkerkpark | monarch statesman | 4 |  | |
 | Poelsstraat | monarch statesman | 4 |  | |
 | Schonckweg | monarch statesman | 4 |  | |
 

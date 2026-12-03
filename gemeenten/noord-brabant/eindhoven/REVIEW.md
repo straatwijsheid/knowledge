@@ -580,7 +580,6 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 
 | Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
 |---|---|---|---|
-| Aarlenlaan | Tempel | place: city (Arlon) | |
 | Aarschotlaan | Tempel | place: town (Aarschot) | |
 | Alblasstraat | Kerkdorp Acht | place: river (Alblas) | |
 | Alzira | Blixembosch-Oost | place: human settlement (Alzira) | |
@@ -595,7 +594,6 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Boxhornpad | Muschberg, Geestenberg | place: village (Boxhorn) | |
 | De Pannelaan | Tempel | place: village (De Panne) | |
 | Diekirchlaan | Winkelcentrum | place: city (Diekirch) | |
-| Diestlaan | Tempel | place: town (Diest) | |
 | Diksmuidepad | Tempel | place: town (Diksmuide) | |
 | Dinantlaan | Tempel | place: town (Dinant) | |
 | Don Carlos | Blixembosch-Oost | person: musician composer (Don Carlos) | |
@@ -676,7 +674,6 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Waverstraat | Kerkdorp Acht | place: river (Waver) | |
 | Westerlostraat | Tempel | place: village (Westerlo) | |
 | Westmallestraat | Tempel | place: village (Westmalle) | |
-| Willem Schorerstraat | Lievendaal | person: other (Willem Schorer) | |
 | Willem van Hornestraat | Rochusbuurt | person: other (Willem van Hornes) | |
 | Willem van de Veldestraat | Doornakkers-West | person: other (Willem van de Velde) | |
 | Winselerhof | 't Hool | place: village (Winseler) | |

@@ -670,7 +670,6 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Kortenbergstraat | De Kruiskamp | place: village (Kortenberg) | |
 | Lucas Gasselstraat | Hintham zuid | person: artist visual (Lucas Gassel) | |
 | Mariënburg | Orthen | place: village (Mariënburg) | |
-| Otto Copesstraat | Aawijk noord | person: other (Otto Copes) | |
 | Oude Dieze | Binnenstad oost | place: river (Oude Dieze) | |
 | Pedro Cabralstraat | De Schutskamp | person: other (Pedro Cabral) | |
 | Piet Slagerstraat | Aawijk noord | person: artist visual (Piet Slager) | |
@@ -752,7 +751,6 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Mariniersstraat | De Kruiskamp | place: dutch town | Dutch/Belgian cities, admirals, aviation pioneers, commissioners and mayors | |
 | Mariënkroon | Abdijenbuurt | place: local landmark | Abbeys and monastic places | |
 | Noorderkwartier | Maasdal | place: castle estate | Dutch castles and country houses | |
-| Oosterpad | De Herven | thing: flora herb | Herbs and wild plants, plus numbered 'Herven' fields | |
 | Overkwartier | Maasdal | place: castle estate | Dutch castles and country houses | |
 | Overschie | Empel oost | thing: flora | Wild herbs and water plants, old farm tools, a few animals | |
 | Prikpolder | Maasstroom | place: dutch region | Dutch polders and regions (-polder, -land) | |
