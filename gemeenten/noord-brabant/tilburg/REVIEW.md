@@ -219,6 +219,20 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van Delfthof | other | 3 |  | |
 | Willem II-straat | other | 3 |  | |
 
+### Broekhoven I (Tilburg)
+*8 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| D'Hamalestraat | other | 3 |  | |
+| Heikestraat | unspecified individual | 3 |  | |
+| Merodeplein | unspecified individual | 3 |  | |
+| Merodestraat | unspecified individual | 3 |  | |
+| St. Sebastiaanstraat | religious | 3 |  | |
+| Van Grobbendonckstraat | other | 3 |  | |
+| Van Hessen-Kasselstraat | other | 3 |  | |
+| Van Vessemstraat | unspecified individual | 3 |  | |
+
 ### Kasteel Oost (Tilburg)
 *8 straten (streets). Buurtthema (Buurt theme):* Mostly local people
 
@@ -260,19 +274,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Fokkerpad | unspecified individual | 3 |  | |
 | Stratinghpad | scientist | 4 |  | |
 | Van Coehoornhof | other | 3 |  | |
-
-### Broekhoven I (Tilburg)
-*7 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| D'Hamalestraat | other | 3 |  | |
-| Heikestraat | unspecified individual | 3 |  | |
-| Merodestraat | unspecified individual | 3 |  | |
-| St. Sebastiaanstraat | religious | 3 |  | |
-| Van Grobbendonckstraat | other | 3 |  | |
-| Van Hessen-Kasselstraat | other | 3 |  | |
-| Van Vessemstraat | unspecified individual | 3 |  | |
 
 ### Enschot Oost (Tilburg)
 *7 straten (streets). Buurtthema (Buurt theme):* local people, composers and local field, farm and road names
@@ -1258,7 +1259,6 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Rhoonstraat | Dalem Noord II | place: village (Rhoon) | |
 | Ridderstraat | Fatima West | place: city (Ridder) | |
 | Rijsbergenstraat | Dalem Noord II | place: village (Rijsbergen) | |
-| Roland Holsthof | Auteursbuurt | person: other (Roland Holst) | |
 | Rolducstraat | Dalem Noord II | place: human settlement (Rolducerveld) | |
 | Roosterenstraat | Dalem Noord II | place: village (Roosteren) | |
 | Ruwerstraat | Textielbuurt West | place: river (Ruwer) | |

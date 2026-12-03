@@ -506,7 +506,6 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Deinzestraat | Wisselaar | place: town (Deinze) | |
 | Dendermondestraat | Biesdonk | place: town (Dendermonde) | |
 | Diepenbeekstraat | Wisselaar | place: village (Diepenbeek) | |
-| Dieststraat | Schorsmolen | place: town (Diest) | |
 | Diksmuidestraat | Wisselaar | place: town (Diksmuide) | |
 | Dinantstraat | Biesdonk | place: town (Dinant) | |
 | Doelsteeg | Chassé | place: village (Doel) | |
