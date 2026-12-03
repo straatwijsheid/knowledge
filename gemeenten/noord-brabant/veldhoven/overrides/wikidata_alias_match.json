@@ -1,0 +1,17 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Veldhoven",
+   "street": "Caeciliapad",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Saint Cecilia",
+   "entity_description": "Roman Catholic saint, martyr and patron saint of music (ca. 180 - ca. 200)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q80513",
+   "notes": "Wikidata matched 'Caecilia' (0 sitelinks); 'Saint Cecilia' (60 sitelinks) is also called 'Caecilia' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

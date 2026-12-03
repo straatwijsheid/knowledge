@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Oss",
+   "street": "Beatrixhof",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Beatrix of the Netherlands",
+   "entity_description": "Queen of the Netherlands from 1980 to 2013 (born 1938)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q29574",
+   "notes": "Wikidata matched 'Beatrix' (0 sitelinks); 'Beatrix of the Netherlands' (102 sitelinks) is also called 'Beatrix' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Oss",
+   "street": "Benedictuslaan",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Benedict of Nursia",
+   "entity_description": "founder of Christian monasticism, founder of the Benedictine order (480–547)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q44265",
+   "notes": "Wikidata matched 'Benedictus' (0 sitelinks); 'Benedict of Nursia' (92 sitelinks) is also called 'Benedictus' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Oss",
+   "street": "John F Kennedybaan",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "John F. Kennedy",
+   "entity_description": "president of the United States from 1961 to 1963 (1917–1963)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q9696",
+   "notes": "Wikidata matched 'John F Kennedy' (0 sitelinks); 'John F. Kennedy' (252 sitelinks) is also called 'John F Kennedy' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Steenbergen",
+   "street": "Floris V-pad",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Floris V, Count of Holland",
+   "entity_description": "Count of Holland from 1256 to 1296",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q77245",
+   "notes": "Wikidata matched 'Floris V' (1 sitelinks); 'Floris V, Count of Holland' (27 sitelinks) is also called 'Floris V' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

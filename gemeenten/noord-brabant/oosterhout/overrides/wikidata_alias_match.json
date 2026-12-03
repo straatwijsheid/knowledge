@@ -1,0 +1,65 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Oosterhout",
+   "street": "Adriaan Brouwerlaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Adriaen Brouwer",
+   "entity_description": "Flemish painter (1605–1638)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q364139",
+   "notes": "Wikidata matched 'Adriaan Brouwer' (0 sitelinks); 'Adriaen Brouwer' (40 sitelinks) is also called 'Adriaan Brouwer' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Oosterhout",
+   "street": "Carel van Manderdreef",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Karel van Mander the Elder",
+   "entity_description": "Flemish painter, poet and art historian (1548–1606)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q206173",
+   "notes": "Wikidata matched 'Karel van Mander' (0 sitelinks); 'Karel van Mander the Elder' (38 sitelinks) is also called 'Carel van Mander' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Oosterhout",
+   "street": "Hadewychstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Hadewijch",
+   "entity_description": "13th-century Dutch poet and mystic",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q466290",
+   "notes": "Wikidata matched 'Hadewych' (1 sitelinks); 'Hadewijch' (25 sitelinks) is also called 'Hadewych' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Oosterhout",
+   "street": "Jan van Eijckhof",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan van Eyck",
+   "entity_description": "Flemish painter (c.1390–1441)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q102272",
+   "notes": "Wikidata matched 'Jan van Eijck' (1 sitelinks); 'Jan van Eyck' (87 sitelinks) is also called 'Jan van Eijck' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Oosterhout",
+   "street": "Lodewijk Napoleonlaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Louis Bonaparte",
+   "entity_description": "king of Holland, brother of Napoleon Bonaparte, member of the House of Buonaparte (1778-1846)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q7729",
+   "notes": "Wikidata matched 'Lodewijk Napoleon de la Croix' (1 sitelinks); 'Louis Bonaparte' (61 sitelinks) is also called 'Lodewijk Napoleon' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}
