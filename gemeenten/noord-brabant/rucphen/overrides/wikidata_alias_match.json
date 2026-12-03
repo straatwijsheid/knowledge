@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Rucphen",
+   "street": "Aleidisstraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Adeliza of Louvain",
+   "entity_description": "Queen of England from 1121 to 1135",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q236994",
+   "notes": "Wikidata matched 'Aleidis' (0 sitelinks); 'Adeliza of Louvain' (35 sitelinks) is also called 'Aleidis' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Rucphen",
+   "street": "Benedictastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Benedicta Ebbesdotter of Hvide",
+   "entity_description": "Queen of Sweden from 1196 to 1199",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q2183430",
+   "notes": "Wikidata matched 'Benedicta' (0 sitelinks); 'Benedicta Ebbesdotter of Hvide' (16 sitelinks) is also called 'Benedicta' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Rucphen",
+   "street": "Jan Vermeerstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Johannes Vermeer",
+   "entity_description": "Dutch painter (1632–1675)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q41264",
+   "notes": "Wikidata matched 'Jan Vermeer' (0 sitelinks); 'Johannes Vermeer' (117 sitelinks) is also called 'Jan Vermeer' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

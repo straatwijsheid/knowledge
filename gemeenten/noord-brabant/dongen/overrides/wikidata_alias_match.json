@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Dongen",
+   "street": "Bloemaertstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Abraham Bloemaert",
+   "entity_description": "Dutch painter (1566–1651)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q329811",
+   "notes": "Wikidata matched 'Bloemaert' (0 sitelinks); 'Abraham Bloemaert' (31 sitelinks) is also called 'Bloemaert' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Dongen",
+   "street": "E. du Perronstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Edgar du Perron",
+   "entity_description": "Dutch writer (1899-1940)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q1284250",
+   "notes": "Wikidata matched 'C.E. du Perron' (2 sitelinks); 'Edgar du Perron' (12 sitelinks) is also called 'E. du Perron' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Dongen",
+   "street": "Gaudistraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Antoni Gaudí",
+   "entity_description": "Catalan architect (1852–1926)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q25328",
+   "notes": "Wikidata matched 'Gaudi' (5 sitelinks); 'Antoni Gaudí' (131 sitelinks) is also called 'Gaudi' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

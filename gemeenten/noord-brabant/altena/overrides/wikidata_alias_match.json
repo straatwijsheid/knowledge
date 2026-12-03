@@ -1,0 +1,53 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Altena",
+   "street": "Beatrixplantsoen",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Beatrix of the Netherlands",
+   "entity_description": "Queen of the Netherlands from 1980 to 2013 (born 1938)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q29574",
+   "notes": "Wikidata matched 'Beatrix' (0 sitelinks); 'Beatrix of the Netherlands' (102 sitelinks) is also called 'Beatrix' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Altena",
+   "street": "Hugo de Grootstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Hugo Grotius",
+   "entity_description": "Dutch jurist and scholar (1583-1645)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q154959",
+   "notes": "Wikidata matched 'Hugo de Groot' (3 sitelinks); 'Hugo Grotius' (94 sitelinks) is also called 'Hugo de Groot' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Altena",
+   "street": "Hugo de Grootweg",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Hugo Grotius",
+   "entity_description": "Dutch jurist and scholar (1583-1645)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q154959",
+   "notes": "Wikidata matched 'Hugo de Groot' (3 sitelinks); 'Hugo Grotius' (94 sitelinks) is also called 'Hugo de Groot' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Altena",
+   "street": "Jan van Arkelstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "John of Arkel",
+   "entity_description": "Bishop of Utrecht and Liège (1314-1378)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q776595",
+   "notes": "Wikidata matched 'Jan van Arkel' (0 sitelinks); 'John of Arkel' (12 sitelinks) is also called 'Jan van Arkel' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

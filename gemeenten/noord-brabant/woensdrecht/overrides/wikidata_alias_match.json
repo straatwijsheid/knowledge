@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Woensdrecht",
+   "street": "Hugo de Grootstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Hugo Grotius",
+   "entity_description": "Dutch jurist and scholar (1583-1645)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q154959",
+   "notes": "Wikidata matched 'Hugo de Groot' (3 sitelinks); 'Hugo Grotius' (94 sitelinks) is also called 'Hugo de Groot' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Woensdrecht",
+   "street": "Jan van der Heijdenstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan van der Heyden",
+   "entity_description": "Dutch painter, glass painter, draughtsman, printmaker and inventor (1637–1712)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q370567",
+   "notes": "Wikidata matched 'Jan van der Heijden' (0 sitelinks); 'Jan van der Heyden' (26 sitelinks) is also called 'Jan van der Heijden' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Woensdrecht",
+   "street": "Matthias Wolffstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Joseph Wolf",
+   "entity_description": "German artist (1820-1899)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q1708274",
+   "notes": "Wikidata matched 'Matthias Wolff' (1 sitelinks); 'Joseph Wolf' (12 sitelinks) is also called 'Matthias Wolff' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Schijndel",
+   "street": "Ben Peterspad",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Bonaventura Peeters the Elder",
+   "entity_description": "Flemish painter (1614-1652)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q605860",
+   "notes": "Wikidata matched 'Ben Peters' (5 sitelinks); 'Bonaventura Peeters the Elder' (13 sitelinks) is also called 'Ben Peters' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

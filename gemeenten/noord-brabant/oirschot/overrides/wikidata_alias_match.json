@@ -1,0 +1,29 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Oirschot",
+   "street": "Agnes van Kleefstraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Agnes of Cleves",
+   "entity_description": "Navarrese royal consort, Princess consort of Viana",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q738949",
+   "notes": "Wikidata matched 'Agnes von Kleve' (1 sitelinks); 'Agnes of Cleves' (19 sitelinks) is also called 'Agnes van Kleef' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Oirschot",
+   "street": "Egidiusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Giles",
+   "entity_description": "7th-century Greek hermit and abbot, Catholic saint, one of the Fourteen Holy Helpers",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q149727",
+   "notes": "Wikidata matched 'Egidius' (3 sitelinks); 'Saint Giles' (34 sitelinks) is also called 'Egidius' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

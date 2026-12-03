@@ -1,0 +1,65 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Bergen op Zoom",
+   "street": "Adriaan Brouwerstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Adriaen Brouwer",
+   "entity_description": "Flemish painter (1605–1638)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q364139",
+   "notes": "Wikidata matched 'Adriaan Brouwer' (0 sitelinks); 'Adriaen Brouwer' (40 sitelinks) is also called 'Adriaan Brouwer' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Bergen op Zoom",
+   "street": "Beatrixpad",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Beatrix of the Netherlands",
+   "entity_description": "Queen of the Netherlands from 1980 to 2013 (born 1938)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q29574",
+   "notes": "Wikidata matched 'Beatrix' (0 sitelinks); 'Beatrix of the Netherlands' (102 sitelinks) is also called 'Beatrix' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Bergen op Zoom",
+   "street": "Hadrianushof",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Hadrian",
+   "entity_description": "14th Roman Emperor (117–138)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q1427",
+   "notes": "Wikidata matched 'Hadrianus' (3 sitelinks); 'Hadrian' (113 sitelinks) is also called 'Hadrianus' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Bergen op Zoom",
+   "street": "Jan Vermeerstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Johannes Vermeer",
+   "entity_description": "Dutch painter (1632–1675)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q41264",
+   "notes": "Wikidata matched 'Jan Vermeer' (0 sitelinks); 'Johannes Vermeer' (117 sitelinks) is also called 'Jan Vermeer' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Bergen op Zoom",
+   "street": "Jan de Wittstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Johan de Witt",
+   "entity_description": "Grand Pensionary of Holland (1625–1672)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q318362",
+   "notes": "Wikidata matched 'Jan de Witt' (0 sitelinks); 'Johan de Witt' (43 sitelinks) is also called 'Jan de Witt' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

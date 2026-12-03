@@ -1,0 +1,77 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Roosendaal",
+   "street": "David Teniersplein",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "David Teniers the Younger",
+   "entity_description": "Flemish Baroque painter (1610–1690)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q335022",
+   "notes": "Wikidata matched 'David Teniers III' (9 sitelinks); 'David Teniers the Younger' (31 sitelinks) is also called 'David Teniers' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Roosendaal",
+   "street": "Hadewychlaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Hadewijch",
+   "entity_description": "13th-century Dutch poet and mystic",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q466290",
+   "notes": "Wikidata matched 'Hadewych' (1 sitelinks); 'Hadewijch' (25 sitelinks) is also called 'Hadewych' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Roosendaal",
+   "street": "Jan Vermeerlaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Johannes Vermeer",
+   "entity_description": "Dutch painter (1632–1675)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q41264",
+   "notes": "Wikidata matched 'Jan Vermeer' (0 sitelinks); 'Johannes Vermeer' (117 sitelinks) is also called 'Jan Vermeer' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Roosendaal",
+   "street": "Jan van Eijckplein",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan van Eyck",
+   "entity_description": "Flemish painter (c.1390–1441)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q102272",
+   "notes": "Wikidata matched 'Jan van Eijck' (1 sitelinks); 'Jan van Eyck' (87 sitelinks) is also called 'Jan van Eijck' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Roosendaal",
+   "street": "Pieter Brueghelstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Pieter Bruegel the Elder",
+   "entity_description": "Flemish painter (1526–1569)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q43270",
+   "notes": "Wikidata matched 'Pieter III. Brueghel' (5 sitelinks); 'Pieter Bruegel the Elder' (92 sitelinks) is also called 'Pieter Brueghel' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Roosendaal",
+   "street": "Van Alphenlaan",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Hieronymus van Alphen",
+   "entity_description": "Dutch poet and writer (1746–1803)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q2570642",
+   "notes": "Wikidata matched 'van Alphen' (0 sitelinks); 'Hieronymus van Alphen' (16 sitelinks) is also called 'Van Alphen' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

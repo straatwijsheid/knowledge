@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Zundert",
+   "street": "Amanduspad",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Amandus",
+   "entity_description": "7th-century high ranked Roman-Catholic functionary, saint after his death",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q453698",
+   "notes": "Wikidata matched 'Amandus' (7 sitelinks); 'Saint Amandus' (21 sitelinks) is also called 'Amandus' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Zundert",
+   "street": "Frederikstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Prince Frederik of the Netherlands",
+   "entity_description": "Dutch Royal (1797–1881)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q213708",
+   "notes": "Wikidata matched 'Frederik' (5 sitelinks); 'Prince Frederik of the Netherlands' (28 sitelinks) is also called 'Frederik' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Zundert",
+   "street": "H. Roland Holstlaan",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Henriette Roland Holst",
+   "entity_description": "Dutch politician, editor (1869-1952)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q441439",
+   "notes": "Wikidata matched 'H. Roland Holst' (0 sitelinks); 'Henriette Roland Holst' (24 sitelinks) is also called 'H. Roland Holst' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Helmond",
+   "street": "David Teniersstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "David Teniers the Younger",
+   "entity_description": "Flemish Baroque painter (1610–1690)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q335022",
+   "notes": "Wikidata matched 'David Teniers III' (9 sitelinks); 'David Teniers the Younger' (31 sitelinks) is also called 'David Teniers' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Helmond",
+   "street": "Pieter Brueghelstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Pieter Bruegel the Elder",
+   "entity_description": "Flemish painter (1526–1569)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q43270",
+   "notes": "Wikidata matched 'Pieter III. Brueghel' (5 sitelinks); 'Pieter Bruegel the Elder' (92 sitelinks) is also called 'Pieter Brueghel' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

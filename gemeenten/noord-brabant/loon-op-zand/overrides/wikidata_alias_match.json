@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Loon op Zand",
+   "street": "Adriaan Brouwerstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Adriaen Brouwer",
+   "entity_description": "Flemish painter (1605–1638)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q364139",
+   "notes": "Wikidata matched 'Adriaan Brouwer' (0 sitelinks); 'Adriaen Brouwer' (40 sitelinks) is also called 'Adriaan Brouwer' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Loon op Zand",
+   "street": "Jan Vermeerstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Johannes Vermeer",
+   "entity_description": "Dutch painter (1632–1675)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q41264",
+   "notes": "Wikidata matched 'Jan Vermeer' (0 sitelinks); 'Johannes Vermeer' (117 sitelinks) is also called 'Jan Vermeer' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Loon op Zand",
+   "street": "Van Eschstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jacob van Es",
+   "entity_description": "Flemish painter (1596–1666)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q705902",
+   "notes": "Wikidata matched 'Milou van Esch' (0 sitelinks); 'Jacob van Es' (11 sitelinks) is also called 'Van Esch' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

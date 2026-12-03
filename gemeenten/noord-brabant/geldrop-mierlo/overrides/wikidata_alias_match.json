@@ -1,0 +1,29 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Geldrop-Mierlo",
+   "street": "Jan van Galenstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Johan van Galen",
+   "entity_description": "Dutch admiral",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q71734",
+   "notes": "Wikidata matched 'Jan van Galen' (1 sitelinks); 'Johan van Galen' (11 sitelinks) is also called 'Jan van Galen' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Geldrop-Mierlo",
+   "street": "Josephinehof",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Joséphine de Beauharnais",
+   "entity_description": "Empress consort of the French from 1804 to 1814 (1763-1814)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q171480",
+   "notes": "Wikidata matched 'Josephine' (7 sitelinks); 'Joséphine de Beauharnais' (76 sitelinks) is also called 'Josephine' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}
