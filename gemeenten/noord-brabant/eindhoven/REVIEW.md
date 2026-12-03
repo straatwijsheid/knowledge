@@ -455,6 +455,14 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Anna Walravenpad | activist | 4 |  | |
 | Kabelstraat | activist | 4 |  | |
 
+### Oude Gracht-West (Eindhoven)
+*2 straten (streets). Buurtthema (Buurt theme):* Greek mythology (matches Oude Gracht-Oost)
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Adonispad | unspecified individual | 3 |  | |
+| Melpomenestraat | mythological figure | 4 |  | |
+
 ### Oude Toren (Eindhoven)
 *2 straten (streets). Buurtthema (Buurt theme):* Polar and maritime explorers
 
@@ -520,13 +528,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Hofdijkstraat | unspecified individual | 3 |  | |
-
-### Oude Gracht-West (Eindhoven)
-*1 straat (streets). Buurtthema (Buurt theme):* Greek mythology (matches Oude Gracht-Oost)
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Melpomenestraat | mythological figure | 4 |  | |
 
 ### Sintenbuurt (Eindhoven)
 *1 straat (streets). Buurtthema (Buurt theme):* Catholic saints and clergy

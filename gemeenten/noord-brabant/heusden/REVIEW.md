@@ -111,7 +111,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Willy van den Berkstraat | other | 3 |  | |
 
 ### Venne-Oost (Heusden)
-*8 straten (streets). Buurtthema (Buurt theme):* composers, painters and admirals and naval heroes
+*10 straten (streets). Buurtthema (Buurt theme):* composers, painters and admirals and naval heroes
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -120,6 +120,8 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Heinsiuspad | unspecified individual | 3 |  | |
 | Houtmanplantsoen | unspecified individual | 3 |  | |
 | Klinkert | musician composer | 4 |  | |
+| Margriet | unspecified individual | 3 |  | |
+| Margrietweg | unspecified individual | 3 |  | |
 | Steegerf | unspecified individual | 3 |  | |
 | Van Nesstraat | other | 3 |  | |
 | Van Ruijsdaelstraat | other | 3 |  | |

@@ -92,6 +92,23 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Smidspad | other | 4 |  | |
 | Superior de Beerstraat | other | 3 |  | |
 
+### Berkel Noord (Tilburg)
+*11 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, technology and tools and local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Blomhof | unspecified individual | 3 |  | |
+| Burgemeester Brendersstraat | unspecified individual | 3 |  | |
+| Busselakker | unspecified individual | 3 |  | |
+| Dom S. Dubuissonstraat | other | 3 |  | |
+| Donatusstraat | unspecified individual | 3 |  | |
+| Elvira | unspecified individual | 3 |  | |
+| Gerardusplein | unspecified individual | 3 |  | |
+| Gerardusstraat | unspecified individual | 3 |  | |
+| Kransakker | unspecified individual | 3 |  | |
+| Pastoor Goossensstraat | unspecified individual | 3 |  | |
+| Pastoor van Tilborgstraat | unspecified individual | 3 |  | |
+
 ### Hoefstraat Noord (Tilburg)
 *11 straten (streets). Buurtthema (Buurt theme):* Mostly local people
 
@@ -125,22 +142,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van Bylandtpad | unspecified individual | 3 |  | |
 | Van Bylandtstraat | unspecified individual | 3 |  | |
 | Willem de Rijkestraat | other | 3 |  | |
-
-### Berkel Noord (Tilburg)
-*10 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, technology and tools and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Blomhof | unspecified individual | 3 |  | |
-| Burgemeester Brendersstraat | unspecified individual | 3 |  | |
-| Busselakker | unspecified individual | 3 |  | |
-| Dom S. Dubuissonstraat | other | 3 |  | |
-| Elvira | unspecified individual | 3 |  | |
-| Gerardusplein | unspecified individual | 3 |  | |
-| Gerardusstraat | unspecified individual | 3 |  | |
-| Kransakker | unspecified individual | 3 |  | |
-| Pastoor Goossensstraat | unspecified individual | 3 |  | |
-| Pastoor van Tilborgstraat | unspecified individual | 3 |  | |
 
 ### Quirijnstok West (Tilburg)
 *10 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, composers and local people

@@ -56,6 +56,14 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Harrie Weijershof | other | 3 |  | |
 | Willem van Kuijkstraat | other | 3 |  | |
 
+### Verspreide huizen Heeze (Heeze-Leende)
+*2 straten (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Hendric Everslaan | other | 3 |  | |
+| Margriet | unspecified individual | 3 |  | |
+
 ### Verspreide huizen ten oosten van Sterksel (Heeze-Leende)
 *2 straten (streets). Buurtthema (Buurt theme):* birds, trees and plants and local field, farm and road names
 
@@ -77,13 +85,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Petrus van Eijnattenlaan | other | 3 |  | |
-
-### Verspreide huizen Heeze (Heeze-Leende)
-*1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Hendric Everslaan | other | 3 |  | |
 
 ### Verspreide huizen Zevenhuizense Heide (Heeze-Leende)
 *1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names

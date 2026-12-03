@@ -78,6 +78,14 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pater Arnold Damenstraat | other | 3 |  | |
 | Van der Poest Clementstraat | other | 3 |  | |
 
+### Banakkers 3 (Etten-Leur)
+*2 straten (streets). Buurtthema (Buurt theme):* writers and poets, local landmarks and institutions and unspecified_individual
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Valeriusstraat | unspecified individual | 3 |  | |
+| Van Schendelstraat | writer poet | 4 |  | |
+
 ### Banakkers 4 (Etten-Leur)
 *2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, technology and tools and local people
 
@@ -85,13 +93,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Wethouder Feskensstraat | other | 3 |  | |
 | Wethouder Pijsstraat | other | 3 |  | |
-
-### Banakkers 3 (Etten-Leur)
-*1 straat (streets). Buurtthema (Buurt theme):* writers and poets, local landmarks and institutions and unspecified_individual
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Van Schendelstraat | writer poet | 4 |  | |
 
 ### Centrum West 1 (Etten-Leur)
 *1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, local landmarks and institutions and unspecified_individual

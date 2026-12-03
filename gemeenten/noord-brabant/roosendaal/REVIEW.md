@@ -112,6 +112,18 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Moureauveld | unspecified individual | 3 |  | |
 | Van Roomenstraat | other | 3 |  | |
 
+### Kroeven-Noordoost (Roosendaal)
+*6 straten (streets). Buurtthema (Buurt theme):* writers and poets, unspecified_individual and local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Dorlandweg | writer poet | 4 |  | |
+| Dullaertlaan | writer poet | 4 |  | |
+| Luykenlaan | writer poet | 4 |  | |
+| Valeriuslaan | unspecified individual | 3 |  | |
+| Van Maerlantlaan | other | 3 |  | |
+| Van der Nootlaan | other | 3 |  | |
+
 ### Kroeven-Zuidoost (Roosendaal)
 *6 straten (streets). Buurtthema (Buurt theme):* Mostly writers and poets
 
@@ -146,17 +158,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Gertrudisstede | religious | 3 |  | |
 | Kuiperstraat | unspecified individual | 3 |  | |
 | Van Oranje Nassauhof | unspecified individual | 3 |  | |
-
-### Kroeven-Noordoost (Roosendaal)
-*5 straten (streets). Buurtthema (Buurt theme):* writers and poets, unspecified_individual and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Dorlandweg | writer poet | 4 |  | |
-| Dullaertlaan | writer poet | 4 |  | |
-| Luykenlaan | writer poet | 4 |  | |
-| Van Maerlantlaan | other | 3 |  | |
-| Van der Nootlaan | other | 3 |  | |
 
 ### Kroeven-Noordwest (Roosendaal)
 *5 straten (streets). Buurtthema (Buurt theme):* writers and poets, unspecified_individual and flowers

@@ -166,6 +166,17 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Tinelstraat | musician composer | 4 |  | |
 | Van der Glasstraat | other | 3 |  | |
 
+### Warande-West (Bergen op Zoom)
+*5 straten (streets). Buurtthema (Buurt theme):* writers and poets, local people and countries and regions
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Burgemeester Blomlaan | writer poet | 3 |  | |
+| Generaal Simondsstraat | writer poet | 3 |  | |
+| Generaal Spoorstraat | writer poet | 3 |  | |
+| Pastoor Jutenlaan | writer poet | 3 |  | |
+| Valeriusstraat | unspecified individual | 3 |  | |
+
 ### Gageldonk-Oost (Bergen op Zoom)
 *4 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and trees and plants
 
@@ -175,16 +186,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Mechelinenblok | other | 3 |  | |
 | Talmastraat | politician statesman | 3 |  | |
 | Van Houtenstraat | other | 3 |  | |
-
-### Warande-West (Bergen op Zoom)
-*4 straten (streets). Buurtthema (Buurt theme):* writers and poets, local people and countries and regions
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Burgemeester Blomlaan | writer poet | 3 |  | |
-| Generaal Simondsstraat | writer poet | 3 |  | |
-| Generaal Spoorstraat | writer poet | 3 |  | |
-| Pastoor Jutenlaan | writer poet | 3 |  | |
 
 ### Lepelstraat (Bergen op Zoom)
 *3 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual

@@ -224,6 +224,21 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Nicoline Swijgmanstraat | other | 3 |  | |
 | Pieternel Koomansstraat | other | 3 |  | |
 
+### Ruitersbos (Breda)
+*9 straten (streets). Buurtthema (Buurt theme):* composers, local people and unspecified_individual
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Bourbonhof | musician composer | 4 |  | |
+| Burgemeester Guljélaan | musician composer | 3 |  | |
+| Burgemeester Kerstenslaan | musician composer | 3 |  | |
+| Doctor Batenburglaan | musician composer | 3 |  | |
+| Doctor Schaepmanlaan | musician composer | 3 |  | |
+| Graaf Engelbertlaan | musician composer | 3 |  | |
+| Schipperspad | unspecified individual | 3 |  | |
+| Schrauwenhof | musician composer | 4 |  | |
+| Valeriusstraat | unspecified individual | 3 |  | |
+
 ### Ulvenhout (Breda)
 *9 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and trees and plants
 
@@ -252,20 +267,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Florisstraat | writer poet | 4 |  | |
 | Generaal van der Plaatstraat | writer poet | 3 |  | |
 | van Gentlaan | writer poet | 4 |  | |
-
-### Ruitersbos (Breda)
-*8 straten (streets). Buurtthema (Buurt theme):* composers, local people and unspecified_individual
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Bourbonhof | musician composer | 4 |  | |
-| Burgemeester Guljélaan | musician composer | 3 |  | |
-| Burgemeester Kerstenslaan | musician composer | 3 |  | |
-| Doctor Batenburglaan | musician composer | 3 |  | |
-| Doctor Schaepmanlaan | musician composer | 3 |  | |
-| Graaf Engelbertlaan | musician composer | 3 |  | |
-| Schipperspad | unspecified individual | 3 |  | |
-| Schrauwenhof | musician composer | 4 |  | |
 
 ### Bavel (Breda)
 *7 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
