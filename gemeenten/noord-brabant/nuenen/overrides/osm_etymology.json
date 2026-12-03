@@ -3,9 +3,21 @@
  "overrides": [
   {
    "gemeente": "Nuenen",
+   "street": "Europalaan",
+   "category": "place",
+   "subcategory": "country",
+   "entity_label": "Europe",
+   "entity_description": "terrestrial continent located in north-western Eurasia",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q46",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q46"
+  },
+  {
+   "gemeente": "Nuenen",
    "street": "Vaarle",
    "category": "place",
-   "subcategory": "dutch_town",
+   "subcategory": "local_landscape_feature",
    "entity_label": "Vaarle",
    "entity_description": "former hamlet in Nuenen, Gerwen en Nederwetten, the Netherlands",
    "confidence": 0.85,

@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Boxtel",
+   "street": "Europalaan",
+   "category": "place",
+   "subcategory": "country",
+   "entity_label": "Europe",
+   "entity_description": "terrestrial continent located in north-western Eurasia",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q46",
+   "notes": "OpenStreetMap wikidata P138: Q46"
+  },
+  {
+   "gemeente": "Boxtel",
    "street": "Gestelseweg",
    "category": "place",
    "subcategory": "dutch_town",
@@ -12,6 +24,18 @@
    "source": "osm_etymology",
    "source_url": "https://www.wikidata.org/wiki/Q12013374",
    "notes": "OpenStreetMap wikidata P138: Q12013374"
+  },
+  {
+   "gemeente": "Boxtel",
+   "street": "Populierenlaan",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Poplar",
+   "entity_description": "Populus; Dutch name 'populieren'",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q30456678",
+   "notes": "OpenStreetMap wikidata P138: Q30456678"
   },
   {
    "gemeente": "Boxtel",
