@@ -9,6 +9,16 @@
    "entity_description": null,
    "confidence": 0.4,
    "reason": "The Wikidata match on a person named Alida does not fit. What the name refers to is not established"
+  },
+  {
+   "gemeente": "Hilvarenbeek",
+   "street": "Schutsboom",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": "Trade, guild or militia term",
+   "confidence": 0.4,
+   "reason": "schutsboom is a guild/militia term here (another gemeente's Schutsboom is a hamlet, so the name alone is not enough); set by hand"
   }
  ]
 }

@@ -451,6 +451,26 @@
    "entity_description": null,
    "confidence": 0.4,
    "reason": "The Wikidata match on a person named Wolterbeek does not fit. A person may be meant; which one is not established"
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "Ambachtsweg",
+   "category": "thing",
+   "subcategory": "development_concept",
+   "entity_label": null,
+   "entity_description": "Trade, industry or profession term",
+   "confidence": 0.4,
+   "reason": "an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "Alpenpas",
+   "category": "place",
+   "subcategory": "alpine_geography",
+   "entity_label": null,
+   "entity_description": "Mountain pass in the Alps",
+   "confidence": 0.6,
+   "reason": "the buurt is named after Alpine places and a pas is a mountain pass; set by hand instead of an unnamed local feature"
   }
  ]
 }
