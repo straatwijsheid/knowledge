@@ -1,0 +1,29 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Sint-Michielsgestel",
+   "street": "Adrianusplein",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Adrianus of Tyre",
+   "entity_description": "sophist during the reigns of Marcus Aurelius and Commodus",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'other') read from the person's occupations and description: sophist during the reigns of Marcus Aurelius and Commodus"
+  },
+  {
+   "gemeente": "Sint-Michielsgestel",
+   "street": "Paulinapad",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Domitia Paulina",
+   "entity_description": "mother of emperor Hadrian",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: mother of emperor Hadrian"
+  }
+ ]
+}

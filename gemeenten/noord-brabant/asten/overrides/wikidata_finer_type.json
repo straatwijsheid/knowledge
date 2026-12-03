@@ -1,0 +1,29 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Asten",
+   "street": "Jan Smitslaan",
+   "category": "person",
+   "subcategory": "legal_scholar",
+   "entity_label": "Jan Smits",
+   "entity_description": "Dutch legal scholar",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'legal_scholar' (was 'scientist') read from the person's occupations and description: Dutch legal scholar"
+  },
+  {
+   "gemeente": "Asten",
+   "street": "Klokgieterspad",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Erica Smeets-Klokgieters",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'other') read from the person's occupations and description: "
+  }
+ ]
+}

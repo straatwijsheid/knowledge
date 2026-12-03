@@ -1,0 +1,65 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Vught",
+   "street": "Eelkje Timmengastraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Eelkje Timmenga-Hiemstra",
+   "entity_description": "Dutch resistance fighter",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'other') read from the person's occupations and description: Dutch resistance fighter"
+  },
+  {
+   "gemeente": "Vught",
+   "street": "Sint Jorisstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint George",
+   "entity_description": "Christian saint and martyr (died 303)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Christian saint and martyr (died 303)"
+  },
+  {
+   "gemeente": "Vught",
+   "street": "Sint Nikolaasstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Nicholas",
+   "entity_description": "4th-century Christian bishop and saint",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: 4th-century Christian bishop and saint"
+  },
+  {
+   "gemeente": "Vught",
+   "street": "Titus Brandsmalaan",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Titus Brandsma",
+   "entity_description": "Dutch Carmelite friar, Catholic priest, professor of philosophy and saint (1881–1942)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'scientist') read from the person's occupations and description: Dutch Carmelite friar, Catholic priest, professor of philosophy and sa"
+  },
+  {
+   "gemeente": "Vught",
+   "street": "Van Lanschotlaan",
+   "category": "person",
+   "subcategory": "legal_scholar",
+   "entity_label": "Frans Johan van Lanschot",
+   "entity_description": "Dutch lawyer and politician (1875-1949)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'legal_scholar' (was 'politician_statesman') read from the person's occupations and description: Dutch lawyer and politician (1875-1949)"
+  }
+ ]
+}

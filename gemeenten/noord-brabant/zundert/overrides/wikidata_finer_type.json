@@ -1,0 +1,29 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Zundert",
+   "street": "Piet Mertenshof",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Piet Mertens",
+   "entity_description": null,
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'other') read from the person's occupations and description: "
+  },
+  {
+   "gemeente": "Zundert",
+   "street": "van Lanschotstraat",
+   "category": "person",
+   "subcategory": "legal_scholar",
+   "entity_label": "Frans Johan van Lanschot",
+   "entity_description": "Dutch lawyer and politician (1875-1949)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'legal_scholar' (was 'politician_statesman') read from the person's occupations and description: Dutch lawyer and politician (1875-1949)"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Woensdrecht",
+   "street": "Don Boscostraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "John Bosco",
+   "entity_description": "Italian Roman Catholic priest, educator, writer (1815–1888)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Italian Roman Catholic priest, educator, writer (1815–1888)"
+  },
+  {
+   "gemeente": "Woensdrecht",
+   "street": "Edward Jennerstraat",
+   "category": "person",
+   "subcategory": "scientist_physician",
+   "entity_label": "Edward Jenner",
+   "entity_description": "English physician, scientist and pioneer of vaccination (1749–1823)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist_physician' (was 'scientist') read from the person's occupations and description: English physician, scientist and pioneer of vaccination (1749–1823)"
+  },
+  {
+   "gemeente": "Woensdrecht",
+   "street": "Emmahoeve",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Woensdrecht",
+   "street": "Philomenahof",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Philomena",
+   "entity_description": "Christian saint, martyr and wonderworker",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Christian saint, martyr and wonderworker"
+  },
+  {
+   "gemeente": "Woensdrecht",
+   "street": "Philomenaplein",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Philomena",
+   "entity_description": "Christian saint, martyr and wonderworker",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Christian saint, martyr and wonderworker"
+  }
+ ]
+}

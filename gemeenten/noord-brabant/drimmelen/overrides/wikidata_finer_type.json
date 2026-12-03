@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Drimmelen",
+   "street": "Abraham Kuijperstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Abraham Kuyper",
+   "entity_description": "Prime Minister of the Netherlands (1837-1920)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'scientist') read from the person's occupations and description: Prime Minister of the Netherlands (1837-1920)"
+  },
+  {
+   "gemeente": "Drimmelen",
+   "street": "Groen van Prinstererstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Guillaume Groen van Prinsterer",
+   "entity_description": "Dutch politician and historian (1801–1876)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'writer_poet') read from the person's occupations and description: Dutch politician and historian (1801–1876)"
+  },
+  {
+   "gemeente": "Drimmelen",
+   "street": "Willibrordushof",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Willibrord",
+   "entity_description": "7th–8th-century Anglo-Saxon missionary bishop, Catholic saint, Apostle of the Frisians and first bishop of Utrecht",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: 7th–8th-century Anglo-Saxon missionary bishop, Catholic saint, Apostle"
+  }
+ ]
+}

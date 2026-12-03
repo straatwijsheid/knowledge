@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Gemert-Bakel",
+   "street": "Pater van den Elsenstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Gerlacus van den Elsen",
+   "entity_description": "Dutch priest (1853–1925)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Dutch priest (1853–1925)"
+  },
+  {
+   "gemeente": "Gemert-Bakel",
+   "street": "Sint-Christoffelplein",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Christopher",
+   "entity_description": "saint in the Catholic and Orthodox church",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: saint in the Catholic and Orthodox church"
+  },
+  {
+   "gemeente": "Gemert-Bakel",
+   "street": "Wim Vloetpad",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Wim Vloet",
+   "entity_description": "Dutch entrepreneur",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'explorer' (was 'other') read from the person's occupations and description: Dutch entrepreneur"
+  }
+ ]
+}

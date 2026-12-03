@@ -1,0 +1,29 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Baarle-Nassau",
+   "street": "Aloysiusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Aloysius Gonzaga",
+   "entity_description": "Italian aristocrat and Jesuit seminarian and saint",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Italian aristocrat and Jesuit seminarian and saint"
+  },
+  {
+   "gemeente": "Baarle-Nassau",
+   "street": "Titus Brandsmastraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Titus Brandsma",
+   "entity_description": "Dutch Carmelite friar, Catholic priest, professor of philosophy and saint (1881–1942)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'scientist') read from the person's occupations and description: Dutch Carmelite friar, Catholic priest, professor of philosophy and sa"
+  }
+ ]
+}
