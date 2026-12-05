@@ -183,6 +183,30 @@
   },
   {
    "gemeente": "Tilburg",
+   "street": "Fokkerhof",
+   "category": "person",
+   "subcategory": "aviation_pioneer",
+   "entity_label": "Anthony Fokker",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'aviation_pioneer' backed by 3 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.562, margin 0.222)"
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "Fokkerpad",
+   "category": "person",
+   "subcategory": "aviation_pioneer",
+   "entity_label": "Anthony Fokker",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'aviation_pioneer' backed by 3 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.562, margin 0.222)"
+  },
+  {
+   "gemeente": "Tilburg",
    "street": "Galeipad",
    "category": "thing",
    "subcategory": "vessel_type",
