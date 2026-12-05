@@ -65,7 +65,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Le Sage ten Broekstraat | other | 3 |  | |
 | Meester van Sonstraat | other | 3 |  | |
 | Monseigneur Poelsstraat | other | 3 |  | |
-| Pater Rijkenstraat | other | 3 |  | |
+| Pater Rijkenstraat | religious | 3 |  | |
 
 ### Geenhoven (Valkenswaard)
 *8 straten (streets). Buurtthema (Buurt theme):* Local field, farm and road names, royals and nobility and unspecified_individual

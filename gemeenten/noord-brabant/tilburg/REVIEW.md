@@ -320,7 +320,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Ambrosiusstraat | scientist | 4 |  | |
+| Ambrosiusstraat | religious | 3 |  | |
 | Augustinusstraat | scientist | 4 |  | |
 | Basiliusstraat | scientist | 4 |  | |
 | Bellarminostraat | scientist | 4 |  | |
@@ -1200,6 +1200,7 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Hoevelakenstraat | Heerevelden West | place: village (Hoevelaken) | |
 | Hooglandstraat | Heerevelden Oost | place: village (Hoogland) | |
 | Hubertushof | Zeshoeven | person: other (Hubertus) | |
+| Jacques Oppenheimstraat | Westermarkt | person: legal scholar (Jacques Oppenheim) | |
 | Jan Backstraat | Fatima West | person: other (Jan O Back) | |
 | Jan Truijenerf | Ezelvense Akkers | person: politician statesman (Jan Truijen) | |
 | Jan Wierhof | Tivoli | person: scientist (Jan Wiersig) | |

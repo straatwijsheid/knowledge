@@ -13,7 +13,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Amundsenweg | unspecified individual | 3 |  | |
+| Amundsenweg | explorer | 3 |  | |
 | Architect Peutzweg | other | 3 |  | |
 | Bernini | unspecified individual | 3 |  | |
 | Burgerhof | politician statesman | 4 |  | |
