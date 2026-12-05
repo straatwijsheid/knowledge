@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Bergeijk",
+   "street": "Borkelsedijk",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Borkel",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q4019646",
+   "notes": "Verified: 'Borkel' (village in Valkenswaard, the Netherlands; 4 sitelinks) is the only place on Wikidata called 'Borkel'; the answer is unchanged"
+  },
+  {
+   "gemeente": "Bergeijk",
    "street": "Koningin Julianastraat",
    "category": "person",
    "subcategory": "monarch_statesman",

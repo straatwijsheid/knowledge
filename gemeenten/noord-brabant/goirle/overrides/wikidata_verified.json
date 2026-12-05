@@ -3,6 +3,30 @@
  "overrides": [
   {
    "gemeente": "Goirle",
+   "street": "Abcovensedijk",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Abcoven",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q2714771",
+   "notes": "Verified: 'Abcoven' (neighborhood in Goirle, the Netherlands; 2 sitelinks) is the only place on Wikidata called 'Abcoven'; the answer is unchanged"
+  },
+  {
+   "gemeente": "Goirle",
+   "street": "Abcovenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Abcoven",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q2714771",
+   "notes": "Verified: 'Abcoven' (neighborhood in Goirle, the Netherlands; 2 sitelinks) is the only place on Wikidata called 'Abcoven'; the answer is unchanged"
+  },
+  {
+   "gemeente": "Goirle",
    "street": "Beatrixstraat",
    "category": "person",
    "subcategory": "monarch_statesman",
@@ -12,6 +36,66 @@
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q29574",
    "notes": "Verified: 'Beatrix of the Netherlands' (Queen of the Netherlands from 1980 to 2013 (born 1938); 102 sitelinks) is the only person on Wikidata called 'Queen Beatrix'; the answer is unchanged"
+  },
+  {
+   "gemeente": "Goirle",
+   "street": "De Dieze",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Dieze",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q1224319",
+   "notes": "Verified: 'Dieze' (river in the Netherlands; 14 sitelinks) is the only place on Wikidata called 'Dieze'; the answer is unchanged"
+  },
+  {
+   "gemeente": "Goirle",
+   "street": "De Dommel",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Dommel",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q1238549",
+   "notes": "Verified: 'Dommel' (small river in Belgium and the Netherlands; 24 sitelinks) is the only place on Wikidata called 'Dommel'; the answer is unchanged"
+  },
+  {
+   "gemeente": "Goirle",
+   "street": "De Hilver",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Hilver",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q133900462",
+   "notes": "Verified: 'De Hilver' (stream in Hilvarenbeek, the Netherlands; 0 sitelinks) is the only place on Wikidata called 'Hilver'; the answer is unchanged"
+  },
+  {
+   "gemeente": "Goirle",
+   "street": "De Reusel",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Reusel",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q2445295",
+   "notes": "Verified: 'Reusel' (stream in North Brabant, the Netherlands; 3 sitelinks) is the only place on Wikidata called 'Reusel'; the answer is unchanged"
+  },
+  {
+   "gemeente": "Goirle",
+   "street": "De Tongelreep",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Tongelreep",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q2231770",
+   "notes": "Verified: 'Tongelreep' (tributary of the Dommel that flows through Belgium and the N; 6 sitelinks) is the only place on Wikidata called 'Tongelreep'; the answer is unchanged"
   },
   {
    "gemeente": "Goirle",
@@ -75,6 +159,30 @@
   },
   {
    "gemeente": "Goirle",
+   "street": "Kempenland",
+   "category": "place",
+   "subcategory": "dutch_region",
+   "entity_label": "Kempenland",
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q2359705",
+   "notes": "Verified: 'Kempenland' (historical administration within the bailiwick of 's-Hertoge; 1 sitelinks) is the only place on Wikidata called 'Kempenland'; the answer is unchanged"
+  },
+  {
+   "gemeente": "Goirle",
+   "street": "Liefkenshoek",
+   "category": "place",
+   "subcategory": "foreign_town",
+   "entity_label": "Liefkenshoek",
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q2788721",
+   "notes": "Verified: 'Liefkenshoek' (hamlet in Baarle-Nassau, the Netherlands; 2 sitelinks) is the only place on Wikidata called 'Liefkenshoek'; the answer is unchanged"
+  },
+  {
+   "gemeente": "Goirle",
    "street": "Nobelstraat",
    "category": "person",
    "subcategory": "scientist",
@@ -84,6 +192,18 @@
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q23810",
    "notes": "Verified: 'Alfred Nobel' (Swedish chemist and inventor (1833–1896); 193 sitelinks) is the only person on Wikidata called 'Alfred Nobel'; the answer is unchanged"
+  },
+  {
+   "gemeente": "Goirle",
+   "street": "Peelland",
+   "category": "place",
+   "subcategory": "dutch_region",
+   "entity_label": "Peelland",
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q1946152",
+   "notes": "Verified: 'Peelland' (area in the Netherlands; 1 sitelinks) is the only place on Wikidata called 'Peelland'; the answer is unchanged"
   }
  ]
 }
