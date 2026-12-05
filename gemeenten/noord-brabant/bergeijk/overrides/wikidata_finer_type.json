@@ -1,0 +1,29 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Bergeijk",
+   "street": "Peter Peterslaan",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Peter Peters",
+   "entity_description": "German journalist",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'other') read from the person's occupations and description: German journalist"
+  },
+  {
+   "gemeente": "Bergeijk",
+   "street": "Willibrordusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Willibrord",
+   "entity_description": "7th–8th-century Anglo-Saxon missionary bishop, Catholic saint, Apostle of the Frisians and first bishop of Utrecht",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: 7th–8th-century Anglo-Saxon missionary bishop, Catholic saint, Apostle"
+  }
+ ]
+}

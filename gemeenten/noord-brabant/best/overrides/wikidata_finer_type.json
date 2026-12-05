@@ -1,0 +1,53 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Best",
+   "street": "Gerrit van der Veenstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Gerrit van der Veen",
+   "entity_description": "Dutch sculptor and resistance fighter (1902-1944)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: Dutch sculptor and resistance fighter (1902-1944)"
+  },
+  {
+   "gemeente": "Best",
+   "street": "Hannie Schaftplein",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Hannie Schaft",
+   "entity_description": "Dutch communist resistance fighter and martyr (1920–1945)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'other') read from the person's occupations and description: Dutch communist resistance fighter and martyr (1920–1945)"
+  },
+  {
+   "gemeente": "Best",
+   "street": "John F. Kennedylaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "John F. Kennedy",
+   "entity_description": "president of the United States from 1961 to 1963 (1917–1963)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'writer_poet') read from the person's occupations and description: president of the United States from 1961 to 1963 (1917–1963)"
+  },
+  {
+   "gemeente": "Best",
+   "street": "Lidwinahof",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Lidwina",
+   "entity_description": "Dutch Catholic saint",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Dutch Catholic saint"
+  }
+ ]
+}

@@ -15,6 +15,18 @@
   },
   {
    "gemeente": "Tilburg",
+   "street": "Ambrosiusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'religious' backed by 3 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.527, margin 0.208)"
+  },
+  {
+   "gemeente": "Tilburg",
    "street": "Antoniusstraat",
    "category": "person",
    "subcategory": "religious",

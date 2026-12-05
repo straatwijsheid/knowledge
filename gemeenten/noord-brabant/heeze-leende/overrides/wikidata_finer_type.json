@@ -1,0 +1,53 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Heeze-Leende",
+   "street": "Jan Deckersstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Jan Deckers",
+   "entity_description": "Belgian philosopher",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'other') read from the person's occupations and description: Belgian philosopher"
+  },
+  {
+   "gemeente": "Heeze-Leende",
+   "street": "Sint Benedictuslaan",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Benedict of Nursia",
+   "entity_description": "founder of Christian monasticism, founder of the Benedictine order (480–547)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'writer_poet') read from the person's occupations and description: founder of Christian monasticism, founder of the Benedictine order (48"
+  },
+  {
+   "gemeente": "Heeze-Leende",
+   "street": "Sint Jorispad",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint George",
+   "entity_description": "Christian saint and martyr (died 303)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Christian saint and martyr (died 303)"
+  },
+  {
+   "gemeente": "Heeze-Leende",
+   "street": "Voordenweg",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Bert van Voorden",
+   "entity_description": "Dutch photographer",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: Dutch photographer"
+  }
+ ]
+}

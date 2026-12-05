@@ -1,0 +1,29 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Boekel",
+   "street": "Daniël de Brouwerstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Daniël de Brouwer",
+   "entity_description": "Dutch priest",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Dutch priest"
+  },
+  {
+   "gemeente": "Boekel",
+   "street": "De Raadstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "De Raad",
+   "entity_description": "photographer",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: photographer"
+  }
+ ]
+}

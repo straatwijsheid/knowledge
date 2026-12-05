@@ -1,0 +1,65 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Deurne",
+   "street": "Anna Terruweplein",
+   "category": "person",
+   "subcategory": "scientist_physician",
+   "entity_label": "Anna Terruwe",
+   "entity_description": "Dutch psychiatrist",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist_physician' (was 'other') read from the person's occupations and description: Dutch psychiatrist"
+  },
+  {
+   "gemeente": "Deurne",
+   "street": "Jan Deckersstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Jan Deckers",
+   "entity_description": "Belgian philosopher",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'other') read from the person's occupations and description: Belgian philosopher"
+  },
+  {
+   "gemeente": "Deurne",
+   "street": "Jules de Cortestraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Jules de Corte",
+   "entity_description": "Dutch singer-songwriter (1924-1996)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'writer_poet') read from the person's occupations and description: Dutch singer-songwriter (1924-1996)"
+  },
+  {
+   "gemeente": "Deurne",
+   "street": "Peter Vinkpad",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Peter Vink",
+   "entity_description": "Dutch industrial design engineer (born 1957)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist' (was 'other') read from the person's occupations and description: Dutch industrial design engineer (born 1957)"
+  },
+  {
+   "gemeente": "Deurne",
+   "street": "Theo van Doesburgstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Theo van Doesburg",
+   "entity_description": "Dutch architect, painter, draughtsman and writer (1883–1931)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'artist_visual') read from the person's occupations and description: Dutch architect, painter, draughtsman and writer (1883–1931)"
+  }
+ ]
+}

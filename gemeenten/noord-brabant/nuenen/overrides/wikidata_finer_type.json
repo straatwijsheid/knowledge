@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Nuenen",
+   "street": "Aloysiushof",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Aloysius Gonzaga",
+   "entity_description": "Italian aristocrat and Jesuit seminarian and saint",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Italian aristocrat and Jesuit seminarian and saint"
+  },
+  {
+   "gemeente": "Nuenen",
+   "street": "Bart de Ligtstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Bart de Ligt",
+   "entity_description": "Dutch politician (1883–1938)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'writer_poet') read from the person's occupations and description: Dutch politician (1883–1938)"
+  },
+  {
+   "gemeente": "Nuenen",
+   "street": "Erasmusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Erasmus",
+   "entity_description": "Dutch Renaissance humanist, Catholic priest, and theologian (1466-1536)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'scientist') read from the person's occupations and description: Dutch Renaissance humanist, Catholic priest, and theologian (1466-1536"
+  }
+ ]
+}

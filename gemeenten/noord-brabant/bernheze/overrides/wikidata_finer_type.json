@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Bernheze",
+   "street": "Adrianus VI straat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Adrian VI",
+   "entity_description": "pope of the Catholic Church from 1522 to 1523 (1459–1523)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'scientist') read from the person's occupations and description: pope of the Catholic Church from 1522 to 1523 (1459–1523)"
+  },
+  {
+   "gemeente": "Bernheze",
+   "street": "Herman Broodstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Herman Brood",
+   "entity_description": "Dutch musician, painter, actor, poet and media personality (1946-2001)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'artist_visual') read from the person's occupations and description: Dutch musician, painter, actor, poet and media personality (1946-2001)"
+  },
+  {
+   "gemeente": "Bernheze",
+   "street": "Pater van den Elsenstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Gerlacus van den Elsen",
+   "entity_description": "Dutch priest (1853–1925)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Dutch priest (1853–1925)"
+  }
+ ]
+}

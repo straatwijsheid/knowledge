@@ -1,0 +1,65 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Oisterwijk",
+   "street": "Dotterstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Dotter",
+   "entity_description": "Swedish singer and songwriter",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'other') read from the person's occupations and description: Swedish singer and songwriter"
+  },
+  {
+   "gemeente": "Oisterwijk",
+   "street": "Frans Kuijpersstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Frans Kuijpers",
+   "entity_description": "Dutch sculptor (1828–1910)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: Dutch sculptor (1828–1910)"
+  },
+  {
+   "gemeente": "Oisterwijk",
+   "street": "Jacob van Ruisdaelpad",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jacob van Ruisdael",
+   "entity_description": "Dutch painter and engraver (1628-1682)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'physician_medical') read from the person's occupations and description: Dutch painter and engraver (1628-1682)"
+  },
+  {
+   "gemeente": "Oisterwijk",
+   "street": "Jan van Scorelpad",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan van Scorel",
+   "entity_description": "painter from the Northern Netherlands (1495–1562)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'engineer') read from the person's occupations and description: painter from the Northern Netherlands (1495–1562)"
+  },
+  {
+   "gemeente": "Oisterwijk",
+   "street": "Pater van den Elsenstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Gerlacus van den Elsen",
+   "entity_description": "Dutch priest (1853–1925)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Dutch priest (1853–1925)"
+  }
+ ]
+}

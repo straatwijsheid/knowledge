@@ -1,0 +1,29 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Rucphen",
+   "street": "Aloysiushof",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Aloysius Gonzaga",
+   "entity_description": "Italian aristocrat and Jesuit seminarian and saint",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Italian aristocrat and Jesuit seminarian and saint"
+  },
+  {
+   "gemeente": "Rucphen",
+   "street": "Frederik van Eedenstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Frederik van Eeden",
+   "entity_description": "Dutch writer and psychiatrist (1860-1932)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'physician_medical') read from the person's occupations and description: Dutch writer and psychiatrist (1860-1932)"
+  }
+ ]
+}

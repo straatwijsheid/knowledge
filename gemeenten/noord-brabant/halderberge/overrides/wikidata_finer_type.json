@@ -1,0 +1,53 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Halderberge",
+   "street": "Aloysiushof",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Aloysius Gonzaga",
+   "entity_description": "Italian aristocrat and Jesuit seminarian and saint",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Italian aristocrat and Jesuit seminarian and saint"
+  },
+  {
+   "gemeente": "Halderberge",
+   "street": "Jochem Hendrikstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Jochem Hendrickszoon Swartenhont",
+   "entity_description": "Dutch naval commander",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'military' (was 'other') read from the person's occupations and description: Dutch naval commander"
+  },
+  {
+   "gemeente": "Halderberge",
+   "street": "Linnaeuslaan",
+   "category": "person",
+   "subcategory": "scientist_physician",
+   "entity_label": "Carl Linnaeus",
+   "entity_description": "Swedish botanist, physician, and zoologist (1707–1778); developed the foundations of modern taxonomy",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist_physician' (was 'scientist') read from the person's occupations and description: Swedish botanist, physician, and zoologist (1707–1778); developed the "
+  },
+  {
+   "gemeente": "Halderberge",
+   "street": "Reinaartlaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Reinaart Vanhoe",
+   "entity_description": "Belgian-Dutch visual artist (born 1972)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: Belgian-Dutch visual artist (born 1972)"
+  }
+ ]
+}

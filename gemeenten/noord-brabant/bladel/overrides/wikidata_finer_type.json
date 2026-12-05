@@ -1,0 +1,53 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Bladel",
+   "street": "Carolus Simplexplein",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Charles the Simple",
+   "entity_description": "King of West Francia",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: King of West Francia"
+  },
+  {
+   "gemeente": "Bladel",
+   "street": "Gerard Bruninglaan",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Gerard Bruning",
+   "entity_description": "Dutch writer, painter and photographer (1930–1987)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'artist_visual') read from the person's occupations and description: Dutch writer, painter and photographer (1930–1987)"
+  },
+  {
+   "gemeente": "Bladel",
+   "street": "Victor de Bucklaan",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Victor De Buck",
+   "entity_description": "Jesuit theologian, Bollandist hagiographer (1817–1876)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'writer_poet') read from the person's occupations and description: Jesuit theologian, Bollandist hagiographer (1817–1876)"
+  },
+  {
+   "gemeente": "Bladel",
+   "street": "Willibrordusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Willibrord",
+   "entity_description": "7th–8th-century Anglo-Saxon missionary bishop, Catholic saint, Apostle of the Frisians and first bishop of Utrecht",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: 7th–8th-century Anglo-Saxon missionary bishop, Catholic saint, Apostle"
+  }
+ ]
+}
