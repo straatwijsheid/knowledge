@@ -291,6 +291,18 @@
   },
   {
    "gemeente": "Oss",
+   "street": "Wagenaarstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.536, margin 0.206)"
+  },
+  {
+   "gemeente": "Oss",
    "street": "Zandkampstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
