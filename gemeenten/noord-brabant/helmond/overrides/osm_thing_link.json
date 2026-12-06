@@ -1,0 +1,77 @@
+{
+ "layer": "osm_thing_link",
+ "overrides": [
+  {
+   "gemeente": "Helmond",
+   "street": "Jadestraat",
+   "category": "thing",
+   "subcategory": "mineral",
+   "entity_label": "Jade",
+   "entity_description": null,
+   "confidence": 0.65,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q175089",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q175089 ('jade'); the answer is unchanged"
+  },
+  {
+   "gemeente": "Helmond",
+   "street": "Mahoniehoutstraat",
+   "category": "thing",
+   "subcategory": "wood_type",
+   "entity_label": "Mahogany",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q239788",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q239788 ('mahogany wood'); the answer is unchanged"
+  },
+  {
+   "gemeente": "Helmond",
+   "street": "Opaalstraat",
+   "category": "thing",
+   "subcategory": "mineral",
+   "entity_label": "Opal",
+   "entity_description": null,
+   "confidence": 0.65,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q171058",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q171058 ('opal'); the answer is unchanged"
+  },
+  {
+   "gemeente": "Helmond",
+   "street": "Paltrokmolen",
+   "category": "thing",
+   "subcategory": "architecture_term",
+   "entity_label": "Paltrok mill",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q1416745",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q1416745 ('paltrock windmill'); the answer is unchanged"
+  },
+  {
+   "gemeente": "Helmond",
+   "street": "Walvisstraat",
+   "category": "thing",
+   "subcategory": "fauna_fish",
+   "entity_label": "Whale",
+   "entity_description": "Cetacea; Dutch name 'walvis'",
+   "confidence": 0.6,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q1865281",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q1865281 ('whale'); the answer is unchanged"
+  },
+  {
+   "gemeente": "Helmond",
+   "street": "Windmolenstraat",
+   "category": "thing",
+   "subcategory": "architecture_term",
+   "entity_label": "Windmill",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q38720",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q38720 ('windmill'); the answer is unchanged"
+  }
+ ]
+}
