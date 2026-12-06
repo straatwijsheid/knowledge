@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Baarle-Nassau",
+   "street": "Chaamseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Chaam",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q2369076",
+   "notes": "Verified: 'Chaam' (village in Alphen-Chaam, the Netherlands; 13 sitelinks) is the only place on Wikidata called 'Chaam'; the answer is unchanged"
+  },
+  {
+   "gemeente": "Baarle-Nassau",
    "street": "Emmastraat",
    "category": "person",
    "subcategory": "monarch_statesman",
@@ -15,6 +27,18 @@
   },
   {
    "gemeente": "Baarle-Nassau",
+   "street": "Hertogenstraat",
+   "category": "place",
+   "subcategory": "dutch_region",
+   "entity_label": "Hertogen",
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q166886",
+   "notes": "Verified: 'duke' (noble or royal title in some European countries and their co; 78 sitelinks) is the only place on Wikidata called 'Hertogen'; the answer is unchanged"
+  },
+  {
+   "gemeente": "Baarle-Nassau",
    "street": "Julianahof",
    "category": "person",
    "subcategory": "monarch_statesman",
@@ -24,6 +48,30 @@
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q154946",
    "notes": "Verified: 'Juliana of the Netherlands' (Queen of the Netherlands from 1948 to 1980 (1909-2004); 68 sitelinks) is the only person on Wikidata called 'Queen Juliana'; the answer is unchanged"
+  },
+  {
+   "gemeente": "Baarle-Nassau",
+   "street": "Meerleseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Meerle",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.5,
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q2784719",
+   "notes": "Verified: 'Meerle' (section of Hoogstraten, Belgium; 6 sitelinks) is the only place on Wikidata called 'Meerle'; the answer is unchanged"
+  },
+  {
+   "gemeente": "Baarle-Nassau",
+   "street": "Meierijstraat",
+   "category": "place",
+   "subcategory": "dutch_region",
+   "entity_label": "Meierij",
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q113468220",
+   "notes": "Verified: 'Meierij' (; 1 sitelinks) is the only place on Wikidata called 'Meierij'; the answer is unchanged"
   },
   {
    "gemeente": "Baarle-Nassau",
