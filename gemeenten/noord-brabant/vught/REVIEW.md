@@ -168,6 +168,7 @@ Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend
 
 | Straat (Street) | Nu (Now) | Voorstel (Proposal) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
+| Dillenburglaan | place: castle estate (Dillenburg) | place: foreign town (Dillenburg) | Named place identified from the street name; Wikidata's namesake was a different, obscure place | |
 | Melkpad | place: river (Melk) | place: local landscape feature | Ordinary Dutch word / field name; Wikidata matched an unrelated place of the same name | |
 
 ## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)

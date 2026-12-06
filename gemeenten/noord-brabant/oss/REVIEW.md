@@ -326,7 +326,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Van Anrooijstraat | other | 3 |  | |
-| Wagenaarstraat | other | 3 |  | |
+| Wagenaarstraat | musician composer | 3 |  | |
 
 ### Beethovengaarde en Lisztgaarde (Oss)
 *1 straat (streets). Buurtthema (Buurt theme):* technology and tools, composers and local people

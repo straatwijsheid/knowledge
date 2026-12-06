@@ -262,20 +262,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Bisschop van Zoesstraat | religious | 3 |  | |
 | St. Bartholomeusstraat | religious | 4 |  | |
 
-### Uitvindersbuurt (Tilburg)
-*8 straten (streets). Buurtthema (Buurt theme):* local people, unspecified_individual and scientists
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Calandhof | scientist | 4 |  | |
-| Conradhof | scientist | 4 |  | |
-| Cornelis van Uitgeeststraat | other | 3 |  | |
-| Eisingahof | scientist | 4 |  | |
-| Fokkerhof | unspecified individual | 3 |  | |
-| Fokkerpad | unspecified individual | 3 |  | |
-| Stratinghpad | scientist | 4 |  | |
-| Van Coehoornhof | other | 3 |  | |
-
 ### Enschot Oost (Tilburg)
 *7 straten (streets). Buurtthema (Buurt theme):* local people, composers and local field, farm and road names
 
@@ -375,6 +361,18 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | P.F. Bergmansstraat | other | 3 |  | |
 | Professor Dondersstraat | scientist | 3 |  | |
 | Salkplantsoen | scientist | 4 |  | |
+
+### Uitvindersbuurt (Tilburg)
+*6 straten (streets). Buurtthema (Buurt theme):* local people, unspecified_individual and scientists
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Calandhof | scientist | 4 |  | |
+| Conradhof | scientist | 4 |  | |
+| Cornelis van Uitgeeststraat | other | 3 |  | |
+| Eisingahof | scientist | 4 |  | |
+| Stratinghpad | scientist | 4 |  | |
+| Van Coehoornhof | other | 3 |  | |
 
 ### Bedrijventerrein Het Laar (Tilburg)
 *5 straten (streets). Buurtthema (Buurt theme):* Mostly local people
