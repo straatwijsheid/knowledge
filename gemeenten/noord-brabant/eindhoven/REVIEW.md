@@ -570,9 +570,15 @@ Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend
 
 | Straat (Street) | Nu (Now) | Voorstel (Proposal) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
+| Furkapas | place: alpine geography (Furka Pass) | place: foreign town (Furka Pass) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
+| Gotthardpas | place: alpine geography (Gotthard Pass) | place: foreign town (Gotthard Pass) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
+| Grimselpas | place: alpine geography (Grimsel Pass) | place: foreign town (Grimsel Pass) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
+| Julierpas | place: alpine geography (Julier Pass) | place: foreign town (Julier Pass) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
 | Lindenpad | place: town (Linden) | place: foreign town (Linden) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
 | Monte Rosa | place: human settlement (Monte Rosa) | place: foreign town (Monte Rosa) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
 | Overakker | place: village (Over) | place: local landscape feature | Ordinary Dutch word / field name; Wikidata matched an unrelated place of the same name | |
+| Simplonpas | place: alpine geography (Simplon Pass) | place: foreign town (Simplon Pass) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
+| Sustenpas | place: alpine geography (Susten Pass) | place: foreign town (Susten Pass) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
 | Veronapad | place: city (Verona) | place: foreign town (Verona) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
 
 ## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
