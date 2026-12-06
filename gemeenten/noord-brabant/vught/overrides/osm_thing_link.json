@@ -1,0 +1,17 @@
+{
+ "layer": "osm_thing_link",
+ "overrides": [
+  {
+   "gemeente": "Vught",
+   "street": "Madeliefstraat",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Daisy",
+   "entity_description": "Bellis perennis; Dutch name 'madelief'",
+   "confidence": 0.55,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q10605441",
+   "notes": "OpenStreetMap wikidata P138: Q10605441 ('daisy'); the answer is unchanged"
+  }
+ ]
+}

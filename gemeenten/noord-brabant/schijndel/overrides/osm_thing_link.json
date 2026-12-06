@@ -1,0 +1,29 @@
+{
+ "layer": "osm_thing_link",
+ "overrides": [
+  {
+   "gemeente": "Schijndel",
+   "street": "Saturnus",
+   "category": "thing",
+   "subcategory": "astronomy",
+   "entity_label": "Saturnus",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q193",
+   "notes": "OpenStreetMap wikidata P138: Q193 ('Saturn'); the answer is unchanged"
+  },
+  {
+   "gemeente": "Schijndel",
+   "street": "Uranus",
+   "category": "thing",
+   "subcategory": "astronomy",
+   "entity_label": "Uranus",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q324",
+   "notes": "OpenStreetMap wikidata P138: Q324 ('Uranus'); the answer is unchanged"
+  }
+ ]
+}
