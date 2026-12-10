@@ -1,0 +1,53 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Schouwen-Duiveland",
+   "street": "Burghseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Burgh",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Schouwen-Duiveland",
+   "street": "Dreischorsedijk",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Dreischor",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Schouwen-Duiveland",
+   "street": "Steenovenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Steenoven",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Schouwen-Duiveland",
+   "street": "Westenschouwenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Westenschouwen",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

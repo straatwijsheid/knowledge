@@ -1,0 +1,173 @@
+{
+ "layer": "name_resolver",
+ "overrides": [
+  {
+   "gemeente": "Kapelle",
+   "street": "Achterweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.49, margin 0.368)"
+  },
+  {
+   "gemeente": "Kapelle",
+   "street": "De Gagelaar",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Bog myrtle",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.814, margin 0.814)"
+  },
+  {
+   "gemeente": "Kapelle",
+   "street": "Fluitekruid",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Cow parsley",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.814, margin 0.814)"
+  },
+  {
+   "gemeente": "Kapelle",
+   "street": "Fruithof",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Fruit",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.657, margin 0.386)"
+  },
+  {
+   "gemeente": "Kapelle",
+   "street": "Goudreinettestraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Golden reinette apple",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.679, margin 0.386)"
+  },
+  {
+   "gemeente": "Kapelle",
+   "street": "Havendijkje",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.528, margin 0.528)"
+  },
+  {
+   "gemeente": "Kapelle",
+   "street": "Hogepad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.467, margin 0.228)"
+  },
+  {
+   "gemeente": "Kapelle",
+   "street": "Kloosterpoort",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.528, margin 0.528)"
+  },
+  {
+   "gemeente": "Kapelle",
+   "street": "Korte Eeweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.578, margin 0.578)"
+  },
+  {
+   "gemeente": "Kapelle",
+   "street": "Molenwater",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.528, margin 0.528)"
+  },
+  {
+   "gemeente": "Kapelle",
+   "street": "Ottertjes",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Otter",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.814, margin 0.814)"
+  },
+  {
+   "gemeente": "Kapelle",
+   "street": "Oude Bosstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.528, margin 0.528)"
+  },
+  {
+   "gemeente": "Kapelle",
+   "street": "Pad achter de Veerweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.528, margin 0.528)"
+  },
+  {
+   "gemeente": "Kapelle",
+   "street": "Pastinaak",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Parsnip",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.586, margin 0.291)"
+  }
+ ]
+}
