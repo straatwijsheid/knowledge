@@ -1,0 +1,65 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Middelburg (Z.)",
+   "street": "Domburgsepad",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Domburg",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Middelburg (Z.)",
+   "street": "Nieuwlandsedreef",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Nieuwland",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Middelburg (Z.)",
+   "street": "Nieuwlandseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Nieuwland",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Middelburg (Z.)",
+   "street": "Oranjepolderseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Oranjepolder",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Middelburg (Z.)",
+   "street": "Pronkenburgseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Pronkenburg",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}
