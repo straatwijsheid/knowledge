@@ -1,6 +1,18 @@
 {
  "_comment": "Gemeente identity. The key is the CBS gemeentecode (GM####): override layers, snapshots, review notes and the street data are keyed by it, the name is for display. 'historic' marks gemeenten that no longer exist (merged since); their street data is cut from the current gemeente's buurten by buurt prefix (see gemeenten.json 'merged'), so their code cannot come from PDOK. Codes from the CBS/PDOK gemeente list (2024), historic ones from Wikidata property P382. acquire.py adds new gemeenten.",
  "gemeenten": {
+  "GM0687": {
+   "name": "Middelburg (Z.)",
+   "province": "Zeeland"
+  },
+  "GM0715": {
+   "name": "Terneuzen",
+   "province": "Zeeland"
+  },
+  "GM0717": {
+   "name": "Veere",
+   "province": "Zeeland"
+  },
   "GM0743": {
    "name": "Asten",
    "province": "Noord-Brabant"

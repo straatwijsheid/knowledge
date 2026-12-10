@@ -1,0 +1,41 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Terneuzen",
+   "street": "Groenewoudsedijk",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Groenewoud",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Terneuzen",
+   "street": "Nieuwlandseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Nieuwland",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Terneuzen",
+   "street": "Terneuzensestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Terneuzen",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}
