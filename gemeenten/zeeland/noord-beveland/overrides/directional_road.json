@@ -1,0 +1,41 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Noord-Beveland",
+   "street": "Colijnsplaatseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Colijnsplaat",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Noord-Beveland",
+   "street": "Geersdijkseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Geersdijk",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Noord-Beveland",
+   "street": "Vrouwenpolderseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Vrouwenpolder",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

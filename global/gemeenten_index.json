@@ -1,16 +1,44 @@
 {
  "_comment": "Gemeente identity. The key is the CBS gemeentecode (GM####): override layers, snapshots, review notes and the street data are keyed by it, the name is for display. 'historic' marks gemeenten that no longer exist (merged since); their street data is cut from the current gemeente's buurten by buurt prefix (see gemeenten.json 'merged'), so their code cannot come from PDOK. Codes from the CBS/PDOK gemeente list (2024), historic ones from Wikidata property P382. acquire.py adds new gemeenten.",
  "gemeenten": {
+  "GM0654": {
+   "name": "Borsele",
+   "province": "Zeeland"
+  },
+  "GM0664": {
+   "name": "Goes",
+   "province": "Zeeland"
+  },
+  "GM0677": {
+   "name": "Hulst",
+   "province": "Zeeland"
+  },
+  "GM0678": {
+   "name": "Kapelle",
+   "province": "Zeeland"
+  },
   "GM0687": {
    "name": "Middelburg (Z.)",
+   "province": "Zeeland"
+  },
+  "GM0703": {
+   "name": "Reimerswaal",
    "province": "Zeeland"
   },
   "GM0715": {
    "name": "Terneuzen",
    "province": "Zeeland"
   },
+  "GM0716": {
+   "name": "Tholen",
+   "province": "Zeeland"
+  },
   "GM0717": {
    "name": "Veere",
+   "province": "Zeeland"
+  },
+  "GM0718": {
+   "name": "Vlissingen",
    "province": "Zeeland"
   },
   "GM0743": {
@@ -209,10 +237,18 @@
    "name": "Roosendaal",
    "province": "Noord-Brabant"
   },
+  "GM1676": {
+   "name": "Schouwen-Duiveland",
+   "province": "Zeeland"
+  },
   "GM1685": {
    "name": "Landerd",
    "province": "Noord-Brabant",
    "historic": true
+  },
+  "GM1695": {
+   "name": "Noord-Beveland",
+   "province": "Zeeland"
   },
   "GM1706": {
    "name": "Cranendonck",
@@ -221,6 +257,10 @@
   "GM1709": {
    "name": "Moerdijk",
    "province": "Noord-Brabant"
+  },
+  "GM1714": {
+   "name": "Sluis",
+   "province": "Zeeland"
   },
   "GM1719": {
    "name": "Drimmelen",
