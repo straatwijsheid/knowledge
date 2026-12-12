@@ -1,0 +1,17 @@
+{
+ "layer": "corrections",
+ "overrides": [
+  {
+   "gemeente": "Heerlen",
+   "street": "Oranje Nassaustraat",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": "Oranje-Nassau mines",
+   "entity_description": "Private coal mines around Heerlen (company founded 1893, closed 1974), itself named after the royal house",
+   "confidence": 0.65,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: Laid out between 1900 and 1918 towards the station, together with streets for the mine founders Honigmann and Sarolea (Heerlen monument survey, https://020apps.nl/mip/beschrijvingen/Heerlen.pdf): taken to name the Oranje-Nassau mines. Not confirmed by a naming record"
+  }
+ ]
+}
