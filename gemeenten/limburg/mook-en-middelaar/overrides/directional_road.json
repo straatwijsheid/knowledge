@@ -1,0 +1,29 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Mook en Middelaar",
+   "street": "Cuijksesteeg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Cuijk",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Mook en Middelaar",
+   "street": "Heikantseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Heikant",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Bergen (L.)",
+   "street": "Hengeland",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Hengeland",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/7072044791",
+   "notes": "Same-named OpenStreetMap feature 'Hengeland' (place=hamlet) 224 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Bergen (L.)",
+   "street": "Heukelom",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Heukelom",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/5679046437",
+   "notes": "Same-named OpenStreetMap feature 'Heukelom' (place=hamlet) 307 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Bergen (L.)",
+   "street": "Rimpelt",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Rimpelt",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/7072044789",
+   "notes": "Same-named OpenStreetMap feature 'Rimpelt' (place=hamlet) 208 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

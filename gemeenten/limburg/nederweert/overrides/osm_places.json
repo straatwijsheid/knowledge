@@ -1,0 +1,17 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Nederweert",
+   "street": "Weerterbosdijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Weerterbos",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/6321810",
+   "notes": "Same-named OpenStreetMap feature 'Weerterbos' (leisure=nature_reserve) 823 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

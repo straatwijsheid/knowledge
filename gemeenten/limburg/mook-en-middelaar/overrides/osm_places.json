@@ -1,0 +1,17 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Mook en Middelaar",
+   "street": "Maasdijk",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Maas",
+   "entity_description": "river (OpenStreetMap waterway=river); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/647867451",
+   "notes": "Same-named OpenStreetMap feature 'Maas' (waterway=river) 231 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}
