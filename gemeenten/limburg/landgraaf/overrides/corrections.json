@@ -1,0 +1,29 @@
+{
+ "layer": "corrections",
+ "overrides": [
+  {
+   "gemeente": "Landgraaf",
+   "street": "Mauritslaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Maurice of Orange",
+   "entity_description": "Stadtholder and army commander (1567-1625)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: In a group of names from Dutch history (Ernst Casimirstraat, Willem van Oranjestraat, Juliana van Stolbergstraat, Johan van Oldenbarneveldtstraat): the prince, not the mine in Geleen"
+  },
+  {
+   "gemeente": "Landgraaf",
+   "street": "Oranje Nassaustraat",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": "Oranje-Nassau mines",
+   "entity_description": "Private coal mines around Heerlen (company founded 1893, closed 1974), itself named after the royal house",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: In the Mijnbuurt among mining names (Aan de Schacht, Koempel, Mijnlamp, Pijler, Honigmannstraat): the Oranje-Nassau mines"
+  }
+ ]
+}
