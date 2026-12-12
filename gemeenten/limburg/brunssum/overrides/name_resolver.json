@@ -1,0 +1,125 @@
+{
+ "layer": "name_resolver",
+ "overrides": [
+  {
+   "gemeente": "Brunssum",
+   "street": "Appelvink",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Hawfinch",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.688, margin 0.236)"
+  },
+  {
+   "gemeente": "Brunssum",
+   "street": "Ganzevoet",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Goosefoot",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.455, margin 0.214)"
+  },
+  {
+   "gemeente": "Brunssum",
+   "street": "Hoogenboschweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.864, margin 0.864)"
+  },
+  {
+   "gemeente": "Brunssum",
+   "street": "Koolmeesjespad",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Great tit",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.854, margin 0.854)"
+  },
+  {
+   "gemeente": "Brunssum",
+   "street": "Molenvaart",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.835, margin 0.835)"
+  },
+  {
+   "gemeente": "Brunssum",
+   "street": "Roekenveldweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Rook",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.854, margin 0.854)"
+  },
+  {
+   "gemeente": "Brunssum",
+   "street": "Spoordwarsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.528, margin 0.528)"
+  },
+  {
+   "gemeente": "Brunssum",
+   "street": "Sterrenstraat",
+   "category": "thing",
+   "subcategory": "astronomy",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'astronomy' backed by 6 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.593, margin 0.553)"
+  },
+  {
+   "gemeente": "Brunssum",
+   "street": "Wagenmaker",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.573, margin 0.222)"
+  },
+  {
+   "gemeente": "Brunssum",
+   "street": "Watermolen",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.487, margin 0.262)"
+  }
+ ]
+}

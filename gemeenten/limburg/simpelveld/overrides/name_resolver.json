@@ -1,0 +1,41 @@
+{
+ "layer": "name_resolver",
+ "overrides": [
+  {
+   "gemeente": "Simpelveld",
+   "street": "Kievitveldweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Northern lapwing",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.701, margin 0.701)"
+  },
+  {
+   "gemeente": "Simpelveld",
+   "street": "Norbertijnenstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'religious' backed by 3 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.661, margin 0.661)"
+  },
+  {
+   "gemeente": "Simpelveld",
+   "street": "Zijstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.582, margin 0.222)"
+  }
+ ]
+}

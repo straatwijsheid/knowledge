@@ -1,0 +1,161 @@
+{
+ "layer": "name_resolver",
+ "overrides": [
+  {
+   "gemeente": "Kerkrade",
+   "street": "Akkerheide",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.547, margin 0.547)"
+  },
+  {
+   "gemeente": "Kerkrade",
+   "street": "Anjelierstraat",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Carnation",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora_flower' backed by 9 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.608, margin 0.246)"
+  },
+  {
+   "gemeente": "Kerkrade",
+   "street": "Beukenbosweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Beech",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.566, margin 0.517)"
+  },
+  {
+   "gemeente": "Kerkrade",
+   "street": "Boomgaardskuilweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.527, margin 0.527)"
+  },
+  {
+   "gemeente": "Kerkrade",
+   "street": "Grachterstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.514, margin 0.514)"
+  },
+  {
+   "gemeente": "Kerkrade",
+   "street": "Kapelaan Friedrichsstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'religious' backed by 0 classified streets elsewhere, rules ['title_pattern']; neighbours in the buurt/wijk fit it (score 0.671, margin 0.671)"
+  },
+  {
+   "gemeente": "Kerkrade",
+   "street": "Kapelaan Lochtmanstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'religious' backed by 0 classified streets elsewhere, rules ['title_pattern']; neighbours in the buurt/wijk fit it (score 0.598, margin 0.598)"
+  },
+  {
+   "gemeente": "Kerkrade",
+   "street": "Koninginnestraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'monarch_statesman' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.546, margin 0.453)"
+  },
+  {
+   "gemeente": "Kerkrade",
+   "street": "Nieuwstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.598, margin 0.313)"
+  },
+  {
+   "gemeente": "Kerkrade",
+   "street": "Oleanderhof",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Oleander",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.515, margin 0.364)"
+  },
+  {
+   "gemeente": "Kerkrade",
+   "street": "Putgang",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.54, margin 0.54)"
+  },
+  {
+   "gemeente": "Kerkrade",
+   "street": "Urnenlaan",
+   "category": "thing",
+   "subcategory": "archaeology_term",
+   "entity_label": "Urnfield",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'archaeology_term' backed by 3 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.486, margin 0.42)"
+  },
+  {
+   "gemeente": "Kerkrade",
+   "street": "Veldkuilstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.512, margin 0.512)"
+  }
+ ]
+}
