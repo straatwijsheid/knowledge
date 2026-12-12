@@ -1,6 +1,26 @@
 {
  "_comment": "Gemeente identity. The key is the CBS gemeentecode (GM####): override layers, snapshots, review notes and the street data are keyed by it, the name is for display. 'historic' marks gemeenten that no longer exist (merged since); their street data is cut from the current gemeente's buurten by buurt prefix (see gemeenten.json 'merged'), so their code cannot come from PDOK. Codes from the CBS/PDOK gemeente list (2024), historic ones from Wikidata property P382. acquire.py adds new gemeenten.",
  "gemeenten": {
+  "GM0214": {
+   "name": "Buren",
+   "province": "Gelderland"
+  },
+  "GM0216": {
+   "name": "Culemborg",
+   "province": "Gelderland"
+  },
+  "GM0263": {
+   "name": "Maasdriel",
+   "province": "Gelderland"
+  },
+  "GM0281": {
+   "name": "Tiel",
+   "province": "Gelderland"
+  },
+  "GM0297": {
+   "name": "Zaltbommel",
+   "province": "Gelderland"
+  },
   "GM0654": {
    "name": "Borsele",
    "province": "Zeeland"
@@ -8,6 +28,10 @@
   "GM0664": {
    "name": "Goes",
    "province": "Zeeland"
+  },
+  "GM0668": {
+   "name": "West Maas en Waal",
+   "province": "Gelderland"
   },
   "GM0677": {
    "name": "Hulst",
@@ -338,6 +362,10 @@
    "name": "Bladel",
    "province": "Noord-Brabant"
   },
+  "GM1740": {
+   "name": "Neder-Betuwe",
+   "province": "Gelderland"
+  },
   "GM1771": {
    "name": "Geldrop-Mierlo",
    "province": "Noord-Brabant"
@@ -349,6 +377,10 @@
   "GM1959": {
    "name": "Altena",
    "province": "Noord-Brabant"
+  },
+  "GM1960": {
+   "name": "West Betuwe",
+   "province": "Gelderland"
   },
   "GM1982": {
    "name": "Land van Cuijk",

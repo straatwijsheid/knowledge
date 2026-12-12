@@ -1,0 +1,41 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "West Maas en Waal",
+   "street": "Blauwe Sluis",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Blauwesluis",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/8181284374",
+   "notes": "Same-named OpenStreetMap feature 'Blauwesluis' (place=hamlet) 320 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "West Maas en Waal",
+   "street": "De Tuut",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "De Tuut",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/1941126548",
+   "notes": "Same-named OpenStreetMap feature 'De Tuut' (place=hamlet) 334 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "West Maas en Waal",
+   "street": "Moordhuizen",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Moordhuizen",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/8181302998",
+   "notes": "Same-named OpenStreetMap feature 'Moordhuizen' (place=hamlet) 372 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}
