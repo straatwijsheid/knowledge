@@ -1,0 +1,29 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Gennep",
+   "street": "Maasstraat",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Maas",
+   "entity_description": "river (OpenStreetMap waterway=river); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/924503584",
+   "notes": "Same-named OpenStreetMap feature 'Maas' (waterway=river) 770 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Gennep",
+   "street": "Maasweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Maas",
+   "entity_description": "river (OpenStreetMap waterway=river); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/924503584",
+   "notes": "Same-named OpenStreetMap feature 'Maas' (waterway=river) 595 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

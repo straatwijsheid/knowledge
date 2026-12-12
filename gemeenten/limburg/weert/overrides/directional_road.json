@@ -1,0 +1,53 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Weert",
+   "street": "Eindhovenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Eindhoven",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Weert",
+   "street": "Helmondseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Helmond",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Weert",
+   "street": "Leveroysedijk",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Leveroy",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Weert",
+   "street": "Roermondseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Roermond",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

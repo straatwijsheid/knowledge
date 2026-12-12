@@ -1,0 +1,125 @@
+{
+ "layer": "name_resolver",
+ "overrides": [
+  {
+   "gemeente": "Mook en Middelaar",
+   "street": "Cuijksesteeg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Cuijk",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 2 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.506, margin 0.506)"
+  },
+  {
+   "gemeente": "Mook en Middelaar",
+   "street": "Driesbergstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.506, margin 0.506)"
+  },
+  {
+   "gemeente": "Mook en Middelaar",
+   "street": "Heikantseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Heikant",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 12 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.555, margin 0.357)"
+  },
+  {
+   "gemeente": "Mook en Middelaar",
+   "street": "Hoge Vlakpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.532, margin 0.532)"
+  },
+  {
+   "gemeente": "Mook en Middelaar",
+   "street": "Kuilseweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.453, margin 0.294)"
+  },
+  {
+   "gemeente": "Mook en Middelaar",
+   "street": "Lindeboom",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Lime (linden)",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.609, margin 0.609)"
+  },
+  {
+   "gemeente": "Mook en Middelaar",
+   "street": "Rabarber",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Rhubarb",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.534, margin 0.305)"
+  },
+  {
+   "gemeente": "Mook en Middelaar",
+   "street": "Radijs",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Radish",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.534, margin 0.305)"
+  },
+  {
+   "gemeente": "Mook en Middelaar",
+   "street": "Veldwegpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.506, margin 0.506)"
+  },
+  {
+   "gemeente": "Mook en Middelaar",
+   "street": "Verbindingsweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.455, margin 0.361)"
+  }
+ ]
+}

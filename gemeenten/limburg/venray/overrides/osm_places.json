@@ -1,0 +1,53 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Venray",
+   "street": "Daland",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Daland",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/42947392",
+   "notes": "Same-named OpenStreetMap feature 'Daland' (place=hamlet) 25 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Venray",
+   "street": "Endepoel",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Endepoel",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/42973309",
+   "notes": "Same-named OpenStreetMap feature 'Endepoel' (place=hamlet) 74 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Venray",
+   "street": "Kleindorp",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kleindorp",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/42946106",
+   "notes": "Same-named OpenStreetMap feature 'Kleindorp' (place=hamlet) 10 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Venray",
+   "street": "Meerselsepeel",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Meerselsepeel",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/437166569",
+   "notes": "Same-named OpenStreetMap feature 'Meerselsepeel' (leisure=nature_reserve) 386 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

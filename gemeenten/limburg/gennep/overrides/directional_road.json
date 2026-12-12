@@ -1,0 +1,65 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Gennep",
+   "street": "Boxmeerseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Boxmeer",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Gennep",
+   "street": "Heijenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Heijen",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Gennep",
+   "street": "Kleefseweg",
+   "category": "place",
+   "subcategory": "foreign_town",
+   "entity_label": "Kleef (Cleves)",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Gennep",
+   "street": "Ottersumseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Ottersum",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Gennep",
+   "street": "Siebengewaldseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Siebengewald",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

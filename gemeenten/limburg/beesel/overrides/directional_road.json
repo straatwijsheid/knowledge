@@ -1,0 +1,41 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Beesel",
+   "street": "Beeselseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Beesel",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Beesel",
+   "street": "Bussereindseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Bussereind",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Beesel",
+   "street": "Kesselseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Kessel",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

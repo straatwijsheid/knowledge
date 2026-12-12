@@ -1,0 +1,65 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Roermond",
+   "street": "Asseltsestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Asselt",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Roermond",
+   "street": "Beeselseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Beesel",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Roermond",
+   "street": "Kleefsestraat",
+   "category": "place",
+   "subcategory": "foreign_town",
+   "entity_label": "Kleef (Cleves)",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Roermond",
+   "street": "Roermondsestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Roermond",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Roermond",
+   "street": "Venloseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Venlo",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}
