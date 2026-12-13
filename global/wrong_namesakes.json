@@ -1,0 +1,327 @@
+{
+ "_comment": "Automatic Wikidata matches known to name the wrong person for a street name. Key: the street name without its road word. 'wrong' lists the matched labels to replace; a hand answer or an OpenStreetMap tag is never touched. Without 'label' the street is a person who is not identified.",
+ "Emma": {
+  "wrong": [
+   "Hemma"
+  ],
+  "subcategory": "monarch_statesman",
+  "label": "Queen Emma",
+  "description": "Queen consort of the Netherlands, later regent",
+  "reason": "the search does not return Queen Emma; the Frankish queen Hemma is also called Emma"
+ },
+ "Irene": {
+  "wrong": [
+   "Irene"
+  ],
+  "subcategory": "monarch_statesman",
+  "label": "Princess Irene",
+  "description": "Dutch princess, born 1939",
+  "reason": "the match is a South Korean singer"
+ },
+ "Marijke": {
+  "wrong": [
+   "Marijke"
+  ],
+  "subcategory": "monarch_statesman",
+  "label": "Princess Christina (Marijke)",
+  "description": "Dutch princess, 1947-2019",
+  "reason": "the match is a German musician"
+ },
+ "Van Galen": {
+  "wrong": [
+   "Alexander van Gaelen"
+  ],
+  "subcategory": "military",
+  "label": "Johan van Galen",
+  "description": "Dutch naval commander, 1604-1653",
+  "reason": "these streets lie among naval heroes; the match is a painter"
+ },
+ "Sophia": {
+  "wrong": [
+   "Sophia"
+  ],
+  "reason": "the match is a Byzantine empress; a queen, a princess or a polder of that name is meant"
+ },
+ "Sophie": {
+  "wrong": [
+   "Sophie"
+  ],
+  "reason": "the match is a British singer"
+ },
+ "Louise": {
+  "wrong": [
+   "Louise"
+  ],
+  "reason": "the match is a British singer"
+ },
+ "Paulina": {
+  "wrong": [
+   "Domitia Paulina"
+  ],
+  "reason": "the match is the mother of the emperor Hadrian"
+ },
+ "Godfried": {
+  "wrong": [
+   "Godfried Danneels"
+  ],
+  "reason": "the match is a Belgian cardinal picked on the first name alone"
+ },
+ "Barbara": {
+  "wrong": [
+   "Barbara"
+  ],
+  "category": "person",
+  "subcategory": "religious",
+  "label": "Saint Barbara",
+  "reason": "the match is a French singer; the saint is patron of miners"
+ },
+ "Cecilia": {
+  "wrong": [
+   "Cecilia"
+  ],
+  "category": "person",
+  "subcategory": "religious",
+  "label": "Saint Cecilia",
+  "reason": "the match is a Spanish singer"
+ },
+ "Alexia": {
+  "wrong": [
+   "Alexia"
+  ],
+  "category": "person",
+  "subcategory": "monarch_statesman",
+  "label": "Princess Alexia",
+  "reason": "the match is an Italian singer"
+ },
+ "Bernadette": {
+  "wrong": [
+   "Bernadette"
+  ],
+  "category": "person",
+  "subcategory": "religious",
+  "label": "Saint Bernadette",
+  "reason": "the match is a Dutch singer"
+ },
+ "Zola": {
+  "wrong": [
+   "Zola"
+  ],
+  "category": "person",
+  "subcategory": "writer_poet",
+  "label": "Émile Zola",
+  "reason": "the match is a French rapper; the neighbours are French writers"
+ },
+ "Corneille": {
+  "wrong": [
+   "Corneille"
+  ],
+  "category": "person",
+  "subcategory": "writer_poet",
+  "label": "Pierre Corneille",
+  "reason": "the match is a Canadian singer; the neighbours are playwrights"
+ },
+ "Axel": {
+  "wrong": [
+   "Axel"
+  ],
+  "category": "place",
+  "subcategory": "dutch_town",
+  "label": "Axel",
+  "reason": "the match is a singer; Axel is a town here"
+ },
+ "Philippine": {
+  "wrong": [
+   "Philippine"
+  ],
+  "category": "place",
+  "subcategory": "village",
+  "label": "Philippine",
+  "reason": "the match is a French singer; Philippine is a village here"
+ },
+ "Champignon": {
+  "wrong": [
+   "Champignon"
+  ],
+  "category": "thing",
+  "subcategory": "fungus",
+  "label": "Champignon",
+  "reason": "the match is a Brazilian musician"
+ },
+ "Tomate": {
+  "wrong": [
+   "Tomate"
+  ],
+  "category": "thing",
+  "subcategory": "flora_food",
+  "label": "Tomato",
+  "reason": "the match is a Brazilian singer"
+ },
+ "Mango": {
+  "wrong": [
+   "Mango"
+  ],
+  "category": "thing",
+  "subcategory": "flora_food",
+  "label": "Mango",
+  "reason": "the match is an Italian singer"
+ },
+ "Jazz": {
+  "wrong": [
+   "Jazz"
+  ],
+  "category": "thing",
+  "subcategory": "other",
+  "label": "Jazz",
+  "reason": "the match is a wrestler"
+ },
+ "Dido": {
+  "wrong": [
+   "Dido"
+  ],
+  "category": "person",
+  "subcategory": "mythological_figure",
+  "label": "Dido",
+  "reason": "the match is a singer; the neighbours are from Roman myth"
+ },
+ "Luna": {
+  "wrong": [
+   "Luna"
+  ],
+  "category": "person",
+  "subcategory": "mythological_figure",
+  "label": "Luna",
+  "reason": "the match is a singer; the neighbours are planets and their gods"
+ },
+ "Willem-Alexander": {
+  "wrong": [
+   "Willem-Alexander"
+  ],
+  "category": "person",
+  "subcategory": "monarch_statesman",
+  "label": "King Willem-Alexander",
+  "reason": "the match is a little-known captain"
+ },
+ "Hortensia": {
+  "wrong": [
+   "Hortensia"
+  ],
+  "category": "thing",
+  "subcategory": "flora_flower",
+  "label": "Hydrangea",
+  "reason": "the match is a Roman orator; the neighbours are flowering shrubs"
+ },
+ "Hyacinth": {
+  "wrong": [
+   "Hyacinth"
+  ],
+  "category": "thing",
+  "subcategory": "flora_flower",
+  "label": "Hyacinth",
+  "reason": "the match is a Russian missionary; the neighbours are flowers"
+ },
+ "Laurentius": {
+  "wrong": [
+   "Laurentius"
+  ],
+  "category": "person",
+  "subcategory": "religious",
+  "label": "Saint Lawrence",
+  "reason": "the match is an antipope"
+ },
+ "Urbanus": {
+  "wrong": [
+   "Urbanus"
+  ],
+  "category": "person",
+  "subcategory": "religious",
+  "label": "Saint Urban",
+  "reason": "the match is a Belgian comedian"
+ },
+ "Stephanus": {
+  "wrong": [
+   "Stephanus"
+  ],
+  "category": "person",
+  "subcategory": "religious",
+  "label": "Saint Stephen",
+  "reason": "the match is an Athenian poet"
+ },
+ "Sebastianus": {
+  "wrong": [
+   "Sebastianus"
+  ],
+  "category": "person",
+  "subcategory": "religious",
+  "label": "Saint Sebastian",
+  "reason": "the match is a Roman usurper"
+ },
+ "Asser": {
+  "wrong": [
+   "Asser"
+  ],
+  "category": "person",
+  "subcategory": "legal_scholar",
+  "label": "Tobias Asser",
+  "reason": "the match is a Welsh bishop; the neighbours are statesmen of the peace movement"
+ },
+ "Sirius": {
+  "wrong": [
+   "Sirius"
+  ],
+  "category": "thing",
+  "subcategory": "astronomy",
+  "label": "Sirius",
+  "reason": "the match is a comic artist; the neighbours are stars and planets"
+ },
+ "Dynamo": {
+  "wrong": [
+   "Dynamo"
+  ],
+  "category": "thing",
+  "subcategory": "technology_term",
+  "label": "Dynamo",
+  "reason": "the match is an illusionist; the neighbours are about electricity"
+ },
+ "Mytilus": {
+  "wrong": [
+   "Mytilus"
+  ],
+  "category": "thing",
+  "subcategory": "fauna",
+  "label": "Mussel",
+  "reason": "the match is a legendary king; the neighbours are sea animals"
+ },
+ "Console": {
+  "wrong": [
+   "Console"
+  ],
+  "category": "thing",
+  "subcategory": "architecture_term",
+  "label": "Console",
+  "reason": "the match is a musician; the neighbours are architecture terms"
+ },
+ "Radium": {
+  "wrong": [
+   "Radium"
+  ],
+  "category": "thing",
+  "subcategory": "other",
+  "label": "Radium",
+  "reason": "the match is a photographer"
+ },
+ "Fatima": {
+  "wrong": [
+   "Fatima"
+  ],
+  "category": "person",
+  "subcategory": "religious",
+  "label": "Our Lady of Fátima",
+  "reason": "the match is the daughter of Muhammad; Dutch Fatima streets are Marian"
+ },
+ "Peter Paul": {
+  "wrong": [
+   "Peter Paul"
+  ],
+  "reason": "the match is an American bodybuilder"
+ }
+}

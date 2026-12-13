@@ -1,0 +1,77 @@
+{
+ "layer": "wrong_namesake",
+ "overrides": [
+  {
+   "gemeente": "Maastricht",
+   "street": "Didohof",
+   "category": "person",
+   "subcategory": "mythological_figure",
+   "entity_label": "Dido",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Dido' rejected: the match is a singer; the neighbours are from Roman myth"
+  },
+  {
+   "gemeente": "Maastricht",
+   "street": "Fatimaplein",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Our Lady of Fátima",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Fatima' rejected: the match is the daughter of Muhammad; Dutch Fatima streets are Marian"
+  },
+  {
+   "gemeente": "Maastricht",
+   "street": "Ireneweg",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Princess Irene",
+   "entity_description": "Dutch princess, born 1939",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Irene' rejected: the match is a South Korean singer"
+  },
+  {
+   "gemeente": "Maastricht",
+   "street": "Louisestraat",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Louise' rejected: the match is a British singer"
+  },
+  {
+   "gemeente": "Maastricht",
+   "street": "Lunahof",
+   "category": "person",
+   "subcategory": "mythological_figure",
+   "entity_label": "Luna",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Luna' rejected: the match is a singer; the neighbours are planets and their gods"
+  },
+  {
+   "gemeente": "Maastricht",
+   "street": "Radiumplein",
+   "category": "thing",
+   "subcategory": "other",
+   "entity_label": "Radium",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Radium' rejected: the match is a photographer"
+  }
+ ]
+}

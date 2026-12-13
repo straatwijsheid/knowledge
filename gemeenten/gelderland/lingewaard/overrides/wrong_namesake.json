@@ -1,0 +1,53 @@
+{
+ "layer": "wrong_namesake",
+ "overrides": [
+  {
+   "gemeente": "Lingewaard",
+   "street": "Emmastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Queen Emma",
+   "entity_description": "Queen consort of the Netherlands, later regent",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Hemma' rejected: the search does not return Queen Emma; the Frankish queen Hemma is also called Emma"
+  },
+  {
+   "gemeente": "Lingewaard",
+   "street": "Hortensialaan",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Hydrangea",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Hortensia' rejected: the match is a Roman orator; the neighbours are flowering shrubs"
+  },
+  {
+   "gemeente": "Lingewaard",
+   "street": "Irenestraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Princess Irene",
+   "entity_description": "Dutch princess, born 1939",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Irene' rejected: the match is a South Korean singer"
+  },
+  {
+   "gemeente": "Lingewaard",
+   "street": "Laurentiusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Lawrence",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Laurentius' rejected: the match is an antipope"
+  }
+ ]
+}

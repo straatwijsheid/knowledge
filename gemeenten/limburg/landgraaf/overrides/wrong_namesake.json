@@ -1,0 +1,77 @@
+{
+ "layer": "wrong_namesake",
+ "overrides": [
+  {
+   "gemeente": "Landgraaf",
+   "street": "Barbaralaan",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Barbara",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Barbara' rejected: the match is a French singer; the saint is patron of miners"
+  },
+  {
+   "gemeente": "Landgraaf",
+   "street": "Bernadettelaan",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Bernadette",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Bernadette' rejected: the match is a Dutch singer"
+  },
+  {
+   "gemeente": "Landgraaf",
+   "street": "Emmastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Queen Emma",
+   "entity_description": "Queen consort of the Netherlands, later regent",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Hemma' rejected: the search does not return Queen Emma; the Frankish queen Hemma is also called Emma"
+  },
+  {
+   "gemeente": "Landgraaf",
+   "street": "Irenestraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Princess Irene",
+   "entity_description": "Dutch princess, born 1939",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Irene' rejected: the match is a South Korean singer"
+  },
+  {
+   "gemeente": "Landgraaf",
+   "street": "Marijkestraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Princess Christina (Marijke)",
+   "entity_description": "Dutch princess, 1947-2019",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Marijke' rejected: the match is a German musician"
+  },
+  {
+   "gemeente": "Landgraaf",
+   "street": "Sabastraat",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Saba' rejected: a performer or athlete who goes by the street's one word"
+  }
+ ]
+}

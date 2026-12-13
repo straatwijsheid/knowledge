@@ -1,0 +1,17 @@
+{
+ "layer": "wrong_namesake",
+ "overrides": [
+  {
+   "gemeente": "Gilze en Rijen",
+   "street": "Bernadettestraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Bernadette",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Bernadette' rejected: the match is a Dutch singer"
+  }
+ ]
+}

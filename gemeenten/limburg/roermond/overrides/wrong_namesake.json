@@ -1,0 +1,89 @@
+{
+ "layer": "wrong_namesake",
+ "overrides": [
+  {
+   "gemeente": "Roermond",
+   "street": "Emmalaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Queen Emma",
+   "entity_description": "Queen consort of the Netherlands, later regent",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Hemma' rejected: the search does not return Queen Emma; the Frankish queen Hemma is also called Emma"
+  },
+  {
+   "gemeente": "Roermond",
+   "street": "Irenelaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Princess Irene",
+   "entity_description": "Dutch princess, born 1939",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Irene' rejected: the match is a South Korean singer"
+  },
+  {
+   "gemeente": "Roermond",
+   "street": "Laurentiusplein",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Lawrence",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Laurentius' rejected: the match is an antipope"
+  },
+  {
+   "gemeente": "Roermond",
+   "street": "Lunastraat",
+   "category": "person",
+   "subcategory": "mythological_figure",
+   "entity_label": "Luna",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Luna' rejected: the match is a singer; the neighbours are planets and their gods"
+  },
+  {
+   "gemeente": "Roermond",
+   "street": "Marijkelaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Princess Christina (Marijke)",
+   "entity_description": "Dutch princess, 1947-2019",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Marijke' rejected: the match is a German musician"
+  },
+  {
+   "gemeente": "Roermond",
+   "street": "Raaystraat",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Raay' rejected: a performer or athlete who goes by the street's one word"
+  },
+  {
+   "gemeente": "Roermond",
+   "street": "Van Galenstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Johan van Galen",
+   "entity_description": "Dutch naval commander, 1604-1653",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Alexander van Gaelen' rejected: these streets lie among naval heroes; the match is a painter"
+  }
+ ]
+}

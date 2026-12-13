@@ -1,0 +1,17 @@
+{
+ "layer": "wrong_namesake",
+ "overrides": [
+  {
+   "gemeente": "Roosendaal",
+   "street": "Fatimalaan",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Our Lady of Fátima",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Fatima' rejected: the match is the daughter of Muhammad; Dutch Fatima streets are Marian"
+  }
+ ]
+}

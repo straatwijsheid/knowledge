@@ -1,0 +1,41 @@
+{
+ "layer": "wrong_namesake",
+ "overrides": [
+  {
+   "gemeente": "Geertruidenberg",
+   "street": "Emiliastraat",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Emilia' rejected: a performer or athlete who goes by the street's one word"
+  },
+  {
+   "gemeente": "Geertruidenberg",
+   "street": "Willem-Alexanderhof",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "King Willem-Alexander",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Willem-Alexander' rejected: the match is a little-known captain"
+  },
+  {
+   "gemeente": "Geertruidenberg",
+   "street": "van Galenstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Johan van Galen",
+   "entity_description": "Dutch naval commander, 1604-1653",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Alexander van Gaelen' rejected: these streets lie among naval heroes; the match is a painter"
+  }
+ ]
+}

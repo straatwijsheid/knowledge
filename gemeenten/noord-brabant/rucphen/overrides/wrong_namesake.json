@@ -1,0 +1,29 @@
+{
+ "layer": "wrong_namesake",
+ "overrides": [
+  {
+   "gemeente": "Rucphen",
+   "street": "Alexiastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Princess Alexia",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Alexia' rejected: the match is an Italian singer"
+  },
+  {
+   "gemeente": "Rucphen",
+   "street": "Fatimastraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Our Lady of Fátima",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Fatima' rejected: the match is the daughter of Muhammad; Dutch Fatima streets are Marian"
+  }
+ ]
+}

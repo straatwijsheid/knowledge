@@ -1,0 +1,41 @@
+{
+ "layer": "wrong_namesake",
+ "overrides": [
+  {
+   "gemeente": "Leudal",
+   "street": "Cameliastraat",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Camelia' rejected: a performer or athlete who goes by the street's one word"
+  },
+  {
+   "gemeente": "Leudal",
+   "street": "Hyacinthstraat",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Hyacinth",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Hyacinth' rejected: the match is a Russian missionary; the neighbours are flowers"
+  },
+  {
+   "gemeente": "Leudal",
+   "street": "Irenestraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Princess Irene",
+   "entity_description": "Dutch princess, born 1939",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Irene' rejected: the match is a South Korean singer"
+  }
+ ]
+}

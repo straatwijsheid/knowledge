@@ -1,0 +1,53 @@
+{
+ "layer": "wrong_namesake",
+ "overrides": [
+  {
+   "gemeente": "Sluis",
+   "street": "Angelinaweg",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Angelina' rejected: a performer or athlete who goes by the street's one word"
+  },
+  {
+   "gemeente": "Sluis",
+   "street": "Laurinaweg",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Laurina' rejected: a performer or athlete who goes by the street's one word"
+  },
+  {
+   "gemeente": "Sluis",
+   "street": "Sirius",
+   "category": "thing",
+   "subcategory": "astronomy",
+   "entity_label": "Sirius",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Sirius' rejected: the match is a comic artist; the neighbours are stars and planets"
+  },
+  {
+   "gemeente": "Sluis",
+   "street": "Sophiaweg",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Sophia' rejected: the match is a Byzantine empress; a queen, a princess or a polder of that name is meant"
+  }
+ ]
+}
