@@ -1,0 +1,113 @@
+{
+ "layer": "wrong_namesake",
+ "overrides": [
+  {
+   "gemeente": "Heerlen",
+   "street": "Barbarapad",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Barbara",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Barbara' rejected: the match is a French singer; the saint is patron of miners"
+  },
+  {
+   "gemeente": "Heerlen",
+   "street": "Emmaplein",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Queen Emma",
+   "entity_description": "Queen consort of the Netherlands, later regent",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Hemma' rejected: the search does not return Queen Emma; the Frankish queen Hemma is also called Emma"
+  },
+  {
+   "gemeente": "Heerlen",
+   "street": "Emmastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Queen Emma",
+   "entity_description": "Queen consort of the Netherlands, later regent",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Hemma' rejected: the search does not return Queen Emma; the Frankish queen Hemma is also called Emma"
+  },
+  {
+   "gemeente": "Heerlen",
+   "street": "Hyacinthstraat",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Hyacinth",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Hyacinth' rejected: the match is a Russian missionary; the neighbours are flowers"
+  },
+  {
+   "gemeente": "Heerlen",
+   "street": "Laurentiusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Lawrence",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Laurentius' rejected: the match is an antipope"
+  },
+  {
+   "gemeente": "Heerlen",
+   "street": "Mangostraat",
+   "category": "thing",
+   "subcategory": "flora_food",
+   "entity_label": "Mango",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Mango' rejected: the match is an Italian singer"
+  },
+  {
+   "gemeente": "Heerlen",
+   "street": "Sebastianusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Sebastian",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Sebastianus' rejected: the match is a Roman usurper"
+  },
+  {
+   "gemeente": "Heerlen",
+   "street": "Sophiastraat",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Sophia' rejected: the match is a Byzantine empress; a queen, a princess or a polder of that name is meant"
+  },
+  {
+   "gemeente": "Heerlen",
+   "street": "Van Galenstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Johan van Galen",
+   "entity_description": "Dutch naval commander, 1604-1653",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Alexander van Gaelen' rejected: these streets lie among naval heroes; the match is a painter"
+  }
+ ]
+}

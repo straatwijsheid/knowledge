@@ -1,0 +1,41 @@
+{
+ "layer": "wrong_namesake",
+ "overrides": [
+  {
+   "gemeente": "Voerendaal",
+   "street": "Algarve",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Algarve' rejected: a performer or athlete who goes by the street's one word"
+  },
+  {
+   "gemeente": "Voerendaal",
+   "street": "Laurentiusplein",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Lawrence",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Laurentius' rejected: the match is an antipope"
+  },
+  {
+   "gemeente": "Voerendaal",
+   "street": "Sebastianusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Sebastian",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Sebastianus' rejected: the match is a Roman usurper"
+  }
+ ]
+}

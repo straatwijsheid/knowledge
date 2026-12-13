@@ -1,0 +1,77 @@
+{
+ "layer": "wrong_namesake",
+ "overrides": [
+  {
+   "gemeente": "Goes",
+   "street": "Emmastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Queen Emma",
+   "entity_description": "Queen consort of the Netherlands, later regent",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Hemma' rejected: the search does not return Queen Emma; the Frankish queen Hemma is also called Emma"
+  },
+  {
+   "gemeente": "Goes",
+   "street": "Joannaplantsoen",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Joanna' rejected: a performer or athlete who goes by the street's one word"
+  },
+  {
+   "gemeente": "Goes",
+   "street": "Marijkestraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Princess Christina (Marijke)",
+   "entity_description": "Dutch princess, 1947-2019",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Marijke' rejected: the match is a German musician"
+  },
+  {
+   "gemeente": "Goes",
+   "street": "Tomatestraat",
+   "category": "thing",
+   "subcategory": "flora_food",
+   "entity_label": "Tomato",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Tomate' rejected: the match is a Brazilian singer"
+  },
+  {
+   "gemeente": "Goes",
+   "street": "Willem-Alexanderlaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "King Willem-Alexander",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Willem-Alexander' rejected: the match is a little-known captain"
+  },
+  {
+   "gemeente": "Goes",
+   "street": "van Galenstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Johan van Galen",
+   "entity_description": "Dutch naval commander, 1604-1653",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Alexander van Gaelen' rejected: these streets lie among naval heroes; the match is a painter"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "layer": "wrong_namesake",
+ "overrides": [
+  {
+   "gemeente": "Steenbergen",
+   "street": "Emmastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Queen Emma",
+   "entity_description": "Queen consort of the Netherlands, later regent",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Hemma' rejected: the search does not return Queen Emma; the Frankish queen Hemma is also called Emma"
+  },
+  {
+   "gemeente": "Steenbergen",
+   "street": "Hyacinthstraat",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Hyacinth",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Hyacinth' rejected: the match is a Russian missionary; the neighbours are flowers"
+  },
+  {
+   "gemeente": "Steenbergen",
+   "street": "Laurentiusdijk",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Lawrence",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Laurentius' rejected: the match is an antipope"
+  },
+  {
+   "gemeente": "Steenbergen",
+   "street": "Princehof",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Prince' rejected: a performer or athlete who goes by the street's one word"
+  },
+  {
+   "gemeente": "Steenbergen",
+   "street": "Princeweg",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Prince' rejected: a performer or athlete who goes by the street's one word"
+  },
+  {
+   "gemeente": "Steenbergen",
+   "street": "Van Galenstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Johan van Galen",
+   "entity_description": "Dutch naval commander, 1604-1653",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Alexander van Gaelen' rejected: these streets lie among naval heroes; the match is a painter"
+  }
+ ]
+}

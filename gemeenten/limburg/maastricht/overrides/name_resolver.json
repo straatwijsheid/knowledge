@@ -411,6 +411,18 @@
   },
   {
    "gemeente": "Maastricht",
+   "street": "Muzenhof",
+   "category": "person",
+   "subcategory": "mythological_figure",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mythological_figure' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.452, margin 0.26)"
+  },
+  {
+   "gemeente": "Maastricht",
    "street": "Nieuwstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
