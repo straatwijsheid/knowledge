@@ -1,12 +1,28 @@
 {
  "_comment": "Gemeente identity. The key is the CBS gemeentecode (GM####): override layers, snapshots, review notes and the street data are keyed by it, the name is for display. 'historic' marks gemeenten that no longer exist (merged since); their street data is cut from the current gemeente's buurten by buurt prefix (see gemeenten.json 'merged'), so their code cannot come from PDOK. Codes from the CBS/PDOK gemeente list (2024), historic ones from Wikidata property P382. acquire.py adds new gemeenten.",
  "gemeenten": {
+  "GM0209": {
+   "name": "Beuningen",
+   "province": "Gelderland"
+  },
   "GM0214": {
    "name": "Buren",
    "province": "Gelderland"
   },
   "GM0216": {
    "name": "Culemborg",
+   "province": "Gelderland"
+  },
+  "GM0225": {
+   "name": "Druten",
+   "province": "Gelderland"
+  },
+  "GM0226": {
+   "name": "Duiven",
+   "province": "Gelderland"
+  },
+  "GM0252": {
+   "name": "Heumen",
    "province": "Gelderland"
   },
   "GM0263": {
@@ -17,8 +33,20 @@
    "name": "Tiel",
    "province": "Gelderland"
   },
+  "GM0293": {
+   "name": "Westervoort",
+   "province": "Gelderland"
+  },
+  "GM0296": {
+   "name": "Wijchen",
+   "province": "Gelderland"
+  },
   "GM0297": {
    "name": "Zaltbommel",
+   "province": "Gelderland"
+  },
+  "GM0299": {
+   "name": "Zevenaar",
    "province": "Gelderland"
   },
   "GM0654": {
@@ -374,6 +402,10 @@
    "name": "Noord-Beveland",
    "province": "Zeeland"
   },
+  "GM1705": {
+   "name": "Lingewaard",
+   "province": "Gelderland"
+  },
   "GM1706": {
    "name": "Cranendonck",
    "province": "Noord-Brabant"
@@ -414,6 +446,10 @@
    "name": "Gulpen-Wittem",
    "province": "Limburg"
   },
+  "GM1734": {
+   "name": "Overbetuwe",
+   "province": "Gelderland"
+  },
   "GM1740": {
    "name": "Neder-Betuwe",
    "province": "Gelderland"
@@ -433,6 +469,10 @@
   "GM1903": {
    "name": "Eijsden-Margraten",
    "province": "Limburg"
+  },
+  "GM1945": {
+   "name": "Berg en Dal",
+   "province": "Gelderland"
   },
   "GM1954": {
    "name": "Beekdaelen",

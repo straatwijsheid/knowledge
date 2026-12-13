@@ -1,0 +1,41 @@
+{
+ "layer": "name_resolver",
+ "overrides": [
+  {
+   "gemeente": "Westervoort",
+   "street": "'t Hoge Eind",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.54, margin 0.54)"
+  },
+  {
+   "gemeente": "Westervoort",
+   "street": "Beekenoord",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.531, margin 0.531)"
+  },
+  {
+   "gemeente": "Westervoort",
+   "street": "Lathumsedijk",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Lathum",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 0 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.585, margin 0.426)"
+  }
+ ]
+}
