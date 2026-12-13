@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Beuningen",
+   "street": "Augustuslaan",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Augustus",
+   "entity_description": "first emperor of the Roman Empire and founder of the Julio-Claudian dynasty",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'military' (was 'politician_statesman') read from the person's occupations and description: first emperor of the Roman Empire and founder of the Julio-Claudian dy"
+  },
+  {
+   "gemeente": "Beuningen",
    "street": "Emmastraat",
    "category": "person",
    "subcategory": "monarch_statesman",

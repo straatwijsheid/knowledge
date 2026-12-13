@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Middelburg (Z.)",
+   "street": "Anton de Komstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Anton de Kom",
+   "entity_description": "Surinamese resistance fighter and anti-colonialist author (1898-1945)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'writer_poet') read from the person's occupations and description: Surinamese resistance fighter and anti-colonialist author (1898-1945)"
+  },
+  {
+   "gemeente": "Middelburg (Z.)",
    "street": "Erasmuspad",
    "category": "person",
    "subcategory": "religious",

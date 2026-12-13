@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Tholen",
+   "street": "Anna van Bourgondiëstraat",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": "Anne of Burgundy",
+   "entity_description": "Medieval noblewoman",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q536307",
+   "notes": "Wikidata matched 'Anna van Bourgondië' (0 sitelinks); 'Anne of Burgundy' (18 sitelinks) is also called 'Anna van Bourgondië' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Tholen",
    "street": "Beatrixlaan",
    "category": "person",
    "subcategory": "monarch_statesman",

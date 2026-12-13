@@ -207,6 +207,18 @@
   },
   {
    "gemeente": "Roermond",
+   "street": "Hollestraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'unspecified_individual' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.812, margin 0.756)"
+  },
+  {
+   "gemeente": "Roermond",
    "street": "Kanaalweg Oost",
    "category": "place",
    "subcategory": "local_landscape_feature",

@@ -927,6 +927,18 @@
   },
   {
    "gemeente": "Terneuzen",
+   "street": "Reaumurstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.755, margin 0.283)"
+  },
+  {
+   "gemeente": "Terneuzen",
    "street": "Riet",
    "category": "thing",
    "subcategory": null,
@@ -1152,6 +1164,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'politician_statesman' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.563, margin 0.419)"
+  },
+  {
+   "gemeente": "Terneuzen",
+   "street": "van Swindenstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.826, margin 0.826)"
   }
  ]
 }

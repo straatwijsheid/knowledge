@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Kerkrade",
+   "street": "Ailbertuslaan",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Ailbertus of Antoing",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: "
+  },
+  {
+   "gemeente": "Kerkrade",
    "street": "Emmastraat",
    "category": "person",
    "subcategory": "monarch_statesman",

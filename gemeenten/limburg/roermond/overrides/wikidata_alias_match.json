@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Roermond",
+   "street": "Ada Byronweg",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Ada Lovelace",
+   "entity_description": "English mathematician (1815–1852)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q7259",
+   "notes": "Wikidata matched 'Ada Mary Byron' (0 sitelinks); 'Ada Lovelace' (138 sitelinks) is also called 'Ada Byron' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Roermond",
    "street": "Beatrixlaan",
    "category": "person",
    "subcategory": "monarch_statesman",

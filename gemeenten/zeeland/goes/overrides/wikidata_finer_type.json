@@ -51,6 +51,30 @@
   },
   {
    "gemeente": "Goes",
+   "street": "Beethovenlaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Ludwig van Beethoven",
+   "entity_description": "German composer (1770-1827)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'writer_poet') read from the person's occupations and description: German composer (1770-1827)"
+  },
+  {
+   "gemeente": "Goes",
+   "street": "Bleekerstraat",
+   "category": "person",
+   "subcategory": "scientist_physician",
+   "entity_label": "Pieter Bleeker",
+   "entity_description": "Dutch medical doctor, ichthyologist and herpetologist (1819–1878)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist_physician' (was 'scientist') read from the person's occupations and description: Dutch medical doctor, ichthyologist and herpetologist (1819–1878)"
+  },
+  {
+   "gemeente": "Goes",
    "street": "Emmastraat",
    "category": "person",
    "subcategory": "monarch_statesman",

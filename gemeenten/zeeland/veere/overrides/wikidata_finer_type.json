@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Veere",
+   "street": "Abraham Calandplein",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Abraham Caland",
+   "entity_description": "Dutch hydraulic engineer (1789–1869)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist' (was 'other') read from the person's occupations and description: Dutch hydraulic engineer (1789–1869)"
+  },
+  {
+   "gemeente": "Veere",
    "street": "Erasmusstraat",
    "category": "person",
    "subcategory": "religious",

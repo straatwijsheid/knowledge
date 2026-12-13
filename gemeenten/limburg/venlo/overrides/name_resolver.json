@@ -15,6 +15,18 @@
   },
   {
    "gemeente": "Venlo",
+   "street": "Aalbersestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Petrus Aalberse",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 9 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.531, margin 0.237)"
+  },
+  {
+   "gemeente": "Venlo",
    "street": "Achter de Weiden",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -60,6 +72,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'writer_poet' backed by 7 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.793, margin 0.724)"
+  },
+  {
+   "gemeente": "Venlo",
+   "street": "Amundsenweg",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'explorer' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.63, margin 0.239)"
   },
   {
    "gemeente": "Venlo",

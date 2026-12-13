@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Venray",
+   "street": "Claudiahof",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": "Claudia",
+   "entity_description": "1st-century BC Roman woman, briefly wife of Octavian",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q237618",
+   "notes": "Wikidata matched 'Claudia' (9 sitelinks); 'Claudia' (25 sitelinks) is also called 'Claudia' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Venray",
    "street": "Julianahof",
    "category": "person",
    "subcategory": "monarch_statesman",

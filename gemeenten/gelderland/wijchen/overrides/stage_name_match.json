@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Wijchen",
+   "street": "Antonellusstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": "A person's name; which person is not established",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Wikidata matched 'Antonellus' (bishop of the Roman Catholic Church; 0 sitelinks, no Dutch Wikipedia article) on the one-word name alone; the name is read as a person's name without identifying them"
+  },
+  {
+   "gemeente": "Wijchen",
    "street": "Egidiusstraat",
    "category": "person",
    "subcategory": "unspecified_individual",

@@ -3,6 +3,30 @@
  "overrides": [
   {
    "gemeente": "Weert",
+   "street": "Alphons Boostenstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Alphons Boosten",
+   "entity_description": "Dutch architect (1893-1951)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'other') read from the person's occupations and description: Dutch architect (1893-1951)"
+  },
+  {
+   "gemeente": "Weert",
+   "street": "Bertiliastraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Bertilia",
+   "entity_description": "7th-century Frankish saint",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: 7th-century Frankish saint"
+  },
+  {
+   "gemeente": "Weert",
    "street": "Emmasingel",
    "category": "person",
    "subcategory": "monarch_statesman",

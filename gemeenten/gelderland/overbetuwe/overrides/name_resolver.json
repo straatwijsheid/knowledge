@@ -135,6 +135,18 @@
   },
   {
    "gemeente": "Overbetuwe",
+   "street": "De Savornin Lohmanstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 3 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.566, margin 0.349)"
+  },
+  {
+   "gemeente": "Overbetuwe",
    "street": "De Veldse Hofstede",
    "category": "place",
    "subcategory": "local_landscape_feature",

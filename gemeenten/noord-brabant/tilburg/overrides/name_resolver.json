@@ -87,6 +87,18 @@
   },
   {
    "gemeente": "Tilburg",
+   "street": "Daltonerf",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "John Dalton",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 2 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.505, margin 0.207)"
+  },
+  {
+   "gemeente": "Tilburg",
    "street": "De Dissel",
    "category": "thing",
    "subcategory": "technology_term",

@@ -99,6 +99,18 @@
   },
   {
    "gemeente": "Gennep",
+   "street": "Gennep-Autoweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Gennep Autoweg",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.565, margin 0.565)"
+  },
+  {
+   "gemeente": "Gennep",
    "street": "Hamsebrugweg",
    "category": "place",
    "subcategory": "local_landscape_feature",

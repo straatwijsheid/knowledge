@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Venlo",
+   "street": "Abbé Pierrelaan",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Abbé Pierre",
+   "entity_description": "French Catholic priest, founder of the Emmaus movement, subject of sexual abuse scandals",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'politician_statesman') read from the person's occupations and description: French Catholic priest, founder of the Emmaus movement, subject of sex"
+  },
+  {
+   "gemeente": "Venlo",
    "street": "Abraham Kuyperstraat",
    "category": "person",
    "subcategory": "politician_statesman",
@@ -48,6 +60,90 @@
    "source": "wikidata",
    "source_url": null,
    "notes": "Finer type 'scientist' (was 'physician_medical') read from the person's occupations and description: Scottish biologist, pharmacologist, botanist, and Nobel laureate (1881"
+  },
+  {
+   "gemeente": "Venlo",
+   "street": "Arnoldus Janssenstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Arnold Janssen",
+   "entity_description": "German-Dutch Roman Catholic priest and saint",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: German-Dutch Roman Catholic priest and saint"
+  },
+  {
+   "gemeente": "Venlo",
+   "street": "Augustuslaan",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Augustus",
+   "entity_description": "first emperor of the Roman Empire and founder of the Julio-Claudian dynasty",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'military' (was 'politician_statesman') read from the person's occupations and description: first emperor of the Roman Empire and founder of the Julio-Claudian dy"
+  },
+  {
+   "gemeente": "Venlo",
+   "street": "Beethovenstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Ludwig van Beethoven",
+   "entity_description": "German composer (1770-1827)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'writer_poet') read from the person's occupations and description: German composer (1770-1827)"
+  },
+  {
+   "gemeente": "Venlo",
+   "street": "Ben Hendrixstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Ben Hendrix",
+   "entity_description": "Dutch architect",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'other') read from the person's occupations and description: Dutch architect"
+  },
+  {
+   "gemeente": "Venlo",
+   "street": "Caspar Franssenlaan",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Caspar Franssen",
+   "entity_description": "Dutch architect (1860-1932)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'other') read from the person's occupations and description: Dutch architect (1860-1932)"
+  },
+  {
+   "gemeente": "Venlo",
+   "street": "Cicerolaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Cicero",
+   "entity_description": "Roman statesman, lawyer, orator, and philosopher (106–43 BC)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'writer_poet') read from the person's occupations and description: Roman statesman, lawyer, orator, and philosopher (106–43 BC)"
+  },
+  {
+   "gemeente": "Venlo",
+   "street": "Cleopatralaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Cleopatra",
+   "entity_description": "Queen of Ptolemaic Kingdom of Egypt from 51 to 30 BCE",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Queen of Ptolemaic Kingdom of Egypt from 51 to 30 BCE"
   },
   {
    "gemeente": "Venlo",

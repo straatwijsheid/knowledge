@@ -39,6 +39,18 @@
   },
   {
    "gemeente": "Simpelveld",
+   "street": "Kloosterstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'unspecified_individual' backed by 28 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.465, margin 0.233)"
+  },
+  {
+   "gemeente": "Simpelveld",
    "street": "Norbertijnenstraat",
    "category": "person",
    "subcategory": "religious",
