@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Buren",
+   "street": "Achterstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.603, margin 0.44)"
+  },
+  {
+   "gemeente": "Buren",
    "street": "Beemdsestraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -36,6 +48,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.501, margin 0.501)"
+  },
+  {
+   "gemeente": "Buren",
+   "street": "Buitenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.479, margin 0.345)"
   },
   {
    "gemeente": "Buren",
@@ -147,6 +171,18 @@
   },
   {
    "gemeente": "Buren",
+   "street": "Essenbos",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Ash",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.628, margin 0.361)"
+  },
+  {
+   "gemeente": "Buren",
    "street": "Flamingostraat",
    "category": "thing",
    "subcategory": null,
@@ -207,6 +243,18 @@
   },
   {
    "gemeente": "Buren",
+   "street": "Hogebrinksestraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.511, margin 0.511)"
+  },
+  {
+   "gemeente": "Buren",
    "street": "Hogestraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -216,6 +264,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.472, margin 0.302)"
+  },
+  {
+   "gemeente": "Buren",
+   "street": "Hogeweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.464, margin 0.256)"
+  },
+  {
+   "gemeente": "Buren",
+   "street": "Kamphofstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.484, margin 0.221)"
   },
   {
    "gemeente": "Buren",
@@ -267,6 +339,18 @@
   },
   {
    "gemeente": "Buren",
+   "street": "Liendense Singel",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Lienden",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 2 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.513, margin 0.335)"
+  },
+  {
+   "gemeente": "Buren",
    "street": "Mauriksestraat",
    "category": "place",
    "subcategory": "dutch_town",
@@ -279,6 +363,18 @@
   },
   {
    "gemeente": "Buren",
+   "street": "Meerboomweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.554, margin 0.554)"
+  },
+  {
+   "gemeente": "Buren",
    "street": "Nieuwlandsesteeg",
    "category": "place",
    "subcategory": "dutch_town",
@@ -288,6 +384,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'dutch_town' backed by 14 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.565, margin 0.3)"
+  },
+  {
+   "gemeente": "Buren",
+   "street": "Nieuwstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.72, margin 0.584)"
   },
   {
    "gemeente": "Buren",
@@ -399,6 +507,18 @@
   },
   {
    "gemeente": "Buren",
+   "street": "Spiraeastraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Spiraea",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.687, margin 0.245)"
+  },
+  {
+   "gemeente": "Buren",
    "street": "Sportveldstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -408,6 +528,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.527, margin 0.527)"
+  },
+  {
+   "gemeente": "Buren",
+   "street": "Verbindingsweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.554, margin 0.554)"
   },
   {
    "gemeente": "Buren",

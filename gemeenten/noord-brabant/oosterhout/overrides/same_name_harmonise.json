@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Oosterhout",
+   "street": "Energieweg",
+   "category": "thing",
+   "subcategory": "development_concept",
+   "entity_label": null,
+   "entity_description": "Industry / logistics term",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Harmonised with the same-named street elsewhere (13/16 agree on 'thing'); the street's own buurt gave no support for a different reading"
+  },
+  {
+   "gemeente": "Oosterhout",
    "street": "Markt",
    "category": "place",
    "subcategory": "local_landmark",

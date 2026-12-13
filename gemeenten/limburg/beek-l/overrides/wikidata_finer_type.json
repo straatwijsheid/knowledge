@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Beek (L.)",
+   "street": "Emmastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Beek (L.)",
+   "street": "Hubertusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Hubertus",
+   "entity_description": "Christian saint, first bishop of Liège (c.656-727)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Christian saint, first bishop of Liège (c.656-727)"
+  },
+  {
+   "gemeente": "Beek (L.)",
+   "street": "Laurentiusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Laurentius",
+   "entity_description": "archpriest, antipope elected in 498",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: archpriest, antipope elected in 498"
+  }
+ ]
+}

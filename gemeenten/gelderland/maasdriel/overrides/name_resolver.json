@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Maasdriel",
+   "street": "'t Singeltje",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.624, margin 0.624)"
+  },
+  {
+   "gemeente": "Maasdriel",
    "street": "Achterdijk",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -27,6 +39,18 @@
   },
   {
    "gemeente": "Maasdriel",
+   "street": "Akkerseweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.51, margin 0.51)"
+  },
+  {
+   "gemeente": "Maasdriel",
    "street": "Ammerzodenseweg",
    "category": "place",
    "subcategory": "dutch_town",
@@ -48,6 +72,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.529, margin 0.529)"
+  },
+  {
+   "gemeente": "Maasdriel",
+   "street": "Buitenpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.456, margin 0.209)"
   },
   {
    "gemeente": "Maasdriel",
@@ -144,6 +180,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.463, margin 0.316)"
+  },
+  {
+   "gemeente": "Maasdriel",
+   "street": "Geerhofstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.642, margin 0.642)"
   },
   {
    "gemeente": "Maasdriel",
@@ -303,6 +351,18 @@
   },
   {
    "gemeente": "Maasdriel",
+   "street": "Molen Achterdijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.624, margin 0.624)"
+  },
+  {
+   "gemeente": "Maasdriel",
    "street": "Nieuwe Kruisstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -312,6 +372,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.517, margin 0.517)"
+  },
+  {
+   "gemeente": "Maasdriel",
+   "street": "Nieuwstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.653, margin 0.476)"
   },
   {
    "gemeente": "Maasdriel",
@@ -372,6 +444,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.86, margin 0.86)"
+  },
+  {
+   "gemeente": "Maasdriel",
+   "street": "Raadhuis",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": "Rathaus",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 30 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.473, margin 0.431)"
   },
   {
    "gemeente": "Maasdriel",

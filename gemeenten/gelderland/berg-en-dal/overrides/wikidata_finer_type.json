@@ -1,0 +1,77 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Berg en Dal",
+   "street": "Albert Schweitzerstraat",
+   "category": "person",
+   "subcategory": "scientist_physician",
+   "entity_label": "Albert Schweitzer",
+   "entity_description": "French-German physician, theologian, musician, and philosopher (1875-1965)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist_physician' (was 'scientist') read from the person's occupations and description: French-German physician, theologian, musician, and philosopher (1875-1"
+  },
+  {
+   "gemeente": "Berg en Dal",
+   "street": "Emmalaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Berg en Dal",
+   "street": "Hubertushof",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Hubertus",
+   "entity_description": "Christian saint, first bishop of Liège (c.656-727)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Christian saint, first bishop of Liège (c.656-727)"
+  },
+  {
+   "gemeente": "Berg en Dal",
+   "street": "Jacob van Heemskerckstraat",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Jacob van Heemskerck",
+   "entity_description": "Dutch explorer",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'explorer' (was 'other') read from the person's occupations and description: Dutch explorer"
+  },
+  {
+   "gemeente": "Berg en Dal",
+   "street": "Piet Heynstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Piet Heyn",
+   "entity_description": "Dutch architect (1857–1929)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'other') read from the person's occupations and description: Dutch architect (1857–1929)"
+  },
+  {
+   "gemeente": "Berg en Dal",
+   "street": "Sint Hubertusweg",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Hubertus",
+   "entity_description": "Christian saint, first bishop of Liège (c.656-727)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Christian saint, first bishop of Liège (c.656-727)"
+  }
+ ]
+}

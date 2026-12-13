@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Tilburg",
+   "street": "Alpenpas",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Standardised rule: the label 'place/alpine_geography' came from the buurt theme alone and the street name itself does not indicate it; no namesake identified"
+  },
+  {
+   "gemeente": "Tilburg",
    "street": "Brouwershavenstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -36,6 +48,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Standardised rule: the label 'thing/technology_term' came from the buurt theme alone and the street name itself does not indicate it; no namesake identified"
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "Handbooghof",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Standardised rule: the label 'thing/occupation_guild' came from the buurt theme alone and the street name itself does not indicate it; no namesake identified"
   },
   {
    "gemeente": "Tilburg",
@@ -168,6 +192,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Standardised rule: the label 'place/castle_estate' came from the buurt theme alone and the street name itself does not indicate it; no namesake identified"
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "Vogezenweide",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Standardised rule: the label 'place/alpine_geography' came from the buurt theme alone and the street name itself does not indicate it; no namesake identified"
   },
   {
    "gemeente": "Tilburg",

@@ -159,6 +159,18 @@
   },
   {
    "gemeente": "Someren",
+   "street": "Drecht",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Drecht",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'river' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.873, margin 0.873)"
+  },
+  {
+   "gemeente": "Someren",
    "street": "Eem",
    "category": "place",
    "subcategory": "river",

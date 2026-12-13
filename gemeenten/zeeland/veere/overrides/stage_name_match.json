@@ -1,0 +1,53 @@
+{
+ "layer": "stage_name_match",
+ "overrides": [
+  {
+   "gemeente": "Veere",
+   "street": "Beatrixstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": "A person's name; which person is not established",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Wikidata matched 'Beatrix' (countesse of Genève; 0 sitelinks, no Dutch Wikipedia article) on the one-word name alone; the name is read as a person's name without identifying them"
+  },
+  {
+   "gemeente": "Veere",
+   "street": "Keiweg",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": "A person's name; which person is not established",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Wikidata matched 'Kei' (South Korean singer and actress; 17 sitelinks, no Dutch Wikipedia article) on the one-word name alone; the name is read as a person's name without identifying them"
+  },
+  {
+   "gemeente": "Veere",
+   "street": "Margrietstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": "A person's name; which person is not established",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Wikidata matched 'Margriet' (- 21 Jul 1459; 0 sitelinks, no Dutch Wikipedia article) on the one-word name alone; the name is read as a person's name without identifying them"
+  },
+  {
+   "gemeente": "Veere",
+   "street": "Valeriusstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": "A person's name; which person is not established",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Wikidata matched 'Valerius' (Byzantine consul 432 AD; 12 sitelinks, no Dutch Wikipedia article) on the one-word name alone; the name is read as a person's name without identifying them"
+  }
+ ]
+}

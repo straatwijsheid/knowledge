@@ -1,0 +1,53 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Landgraaf",
+   "street": "Beatrixstraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Beatrix of the Netherlands",
+   "entity_description": "Queen of the Netherlands from 1980 to 2013 (born 1938)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q29574",
+   "notes": "Wikidata matched 'Beatrix' (0 sitelinks); 'Beatrix of the Netherlands' (102 sitelinks) is also called 'Beatrix' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Landgraaf",
+   "street": "Caeciliahof",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Saint Cecilia",
+   "entity_description": "Roman Catholic saint, martyr and patron saint of music (ca. 180 - ca. 200)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q80513",
+   "notes": "Wikidata matched 'Caecilia' (0 sitelinks); 'Saint Cecilia' (60 sitelinks) is also called 'Caecilia' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Landgraaf",
+   "street": "Jan van Galenstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Johan van Galen",
+   "entity_description": "Dutch admiral",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q71734",
+   "notes": "Wikidata matched 'Jan van Galen' (1 sitelinks); 'Johan van Galen' (11 sitelinks) is also called 'Jan van Galen' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Landgraaf",
+   "street": "Julianastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Juliana of the Netherlands",
+   "entity_description": "Queen of the Netherlands from 1948 to 1980 (1909-2004)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q154946",
+   "notes": "Wikidata matched 'Juliana' (1 sitelinks); 'Juliana of the Netherlands' (68 sitelinks) is also called 'Juliana' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

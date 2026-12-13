@@ -39,6 +39,30 @@
   },
   {
    "gemeente": "Gemert-Bakel",
+   "street": "Bremweg",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Broom",
+   "entity_description": "Cytisus scoparius; Dutch name 'brem'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Gemert-Bakel",
+   "street": "De Hulst",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Holly",
+   "entity_description": "Ilex aquifolium; Dutch name 'hulst'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Gemert-Bakel",
    "street": "Dennenweg",
    "category": "thing",
    "subcategory": "flora",
@@ -63,6 +87,18 @@
   },
   {
    "gemeente": "Gemert-Bakel",
+   "street": "Fazantweg",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Pheasant",
+   "entity_description": "Phasianus colchicus; Dutch name 'fazant'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Gemert-Bakel",
    "street": "Gagelhof",
    "category": "thing",
    "subcategory": "flora_flower",
@@ -81,6 +117,18 @@
    "entity_label": "Guido Gezelle",
    "entity_description": "Writer or poet",
    "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Gemert-Bakel",
+   "street": "Kievitweg",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Northern lapwing",
+   "entity_description": "Vanellus vanellus; Dutch name 'kievit'",
+   "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
    "notes": null
@@ -308,6 +356,18 @@
    "subcategory": "fauna_mammal",
    "entity_label": "Wolf",
    "entity_description": "Canis lupus; Dutch name 'wolf'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Gemert-Bakel",
+   "street": "Zwanenhof",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Swan",
+   "entity_description": "Cygnus; Dutch name 'zwanen'",
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,

@@ -1,0 +1,17 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Berg en Dal",
+   "street": "Jan van Galenstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Johan van Galen",
+   "entity_description": "Dutch admiral",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q71734",
+   "notes": "Wikidata matched 'Jan van Galen' (1 sitelinks); 'Johan van Galen' (11 sitelinks) is also called 'Jan van Galen' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

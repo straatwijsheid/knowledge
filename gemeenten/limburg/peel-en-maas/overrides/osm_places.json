@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Peel en Maas",
+   "street": "Berg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Berg",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/42425992",
+   "notes": "Same-named OpenStreetMap feature 'Berg' (place=hamlet) 147 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Peel en Maas",
    "street": "Hof",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -84,6 +96,18 @@
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/42441775",
    "notes": "Same-named OpenStreetMap feature 'Vieruitersten' (place=hamlet) 120 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Peel en Maas",
+   "street": "Vossenberg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Vossenberg",
+   "entity_description": "forest (OpenStreetMap landuse=forest); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/111231909",
+   "notes": "Same-named OpenStreetMap feature 'Vossenberg' (landuse=forest) 382 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
   }
  ]
 }

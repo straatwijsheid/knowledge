@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Borsele",
+   "street": "Emmastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Borsele",
+   "street": "Paul Krügerstraat",
+   "category": "person",
+   "subcategory": "legal_scholar",
+   "entity_label": "Paul Krüger",
+   "entity_description": "German jurist (1840–1926)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'legal_scholar' (was 'scientist') read from the person's occupations and description: German jurist (1840–1926)"
+  },
+  {
+   "gemeente": "Borsele",
+   "street": "Willibrordusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Willibrord",
+   "entity_description": "7th–8th-century Anglo-Saxon missionary bishop, Catholic saint, Apostle of the Frisians and first bishop of Utrecht",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: 7th–8th-century Anglo-Saxon missionary bishop, Catholic saint, Apostle"
+  }
+ ]
+}

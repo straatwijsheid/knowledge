@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Landgraaf",
+   "street": "Achter den Put",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.705, margin 0.705)"
+  },
+  {
+   "gemeente": "Landgraaf",
    "street": "Boskriek",
    "category": "thing",
    "subcategory": null,
@@ -51,6 +63,18 @@
   },
   {
    "gemeente": "Landgraaf",
+   "street": "Gropiusstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Walter Gropius",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'architect_or_historian' backed by 1 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.557, margin 0.229)"
+  },
+  {
+   "gemeente": "Landgraaf",
    "street": "Heereveldje",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -75,6 +99,18 @@
   },
   {
    "gemeente": "Landgraaf",
+   "street": "Herderstasje",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Shepherd's purse",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.498, margin 0.236)"
+  },
+  {
+   "gemeente": "Landgraaf",
    "street": "Hovenweiden",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -96,6 +132,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'religious' backed by 0 classified streets elsewhere, rules ['title_pattern']; neighbours in the buurt/wijk fit it (score 0.612, margin 0.612)"
+  },
+  {
+   "gemeente": "Landgraaf",
+   "street": "Kapelweg",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 33 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.547, margin 0.332)"
   },
   {
    "gemeente": "Landgraaf",
@@ -144,6 +192,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'military' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.477, margin 0.258)"
+  },
+  {
+   "gemeente": "Landgraaf",
+   "street": "Moershei",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.534, margin 0.534)"
   },
   {
    "gemeente": "Landgraaf",

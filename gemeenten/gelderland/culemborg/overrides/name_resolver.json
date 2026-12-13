@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Culemborg",
+   "street": "Aalbersestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Petrus Aalberse",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 8 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.583, margin 0.257)"
+  },
+  {
+   "gemeente": "Culemborg",
    "street": "Achterweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -39,6 +51,18 @@
   },
   {
    "gemeente": "Culemborg",
+   "street": "Barbarakruid",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Winter cress",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.655, margin 0.385)"
+  },
+  {
+   "gemeente": "Culemborg",
    "street": "Beesdseweg",
    "category": "place",
    "subcategory": "dutch_town",
@@ -60,6 +84,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'writer_poet' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.524, margin 0.264)"
+  },
+  {
+   "gemeente": "Culemborg",
+   "street": "Bergeend",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Common shelduck",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.59, margin 0.33)"
   },
   {
    "gemeente": "Culemborg",
@@ -123,6 +159,42 @@
   },
   {
    "gemeente": "Culemborg",
+   "street": "Colijnstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.665, margin 0.357)"
+  },
+  {
+   "gemeente": "Culemborg",
+   "street": "Damherthof",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Fallow deer",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.66, margin 0.226)"
+  },
+  {
+   "gemeente": "Culemborg",
+   "street": "Edelherthof",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Red deer",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.675, margin 0.248)"
+  },
+  {
+   "gemeente": "Culemborg",
    "street": "Eikeboom",
    "category": "thing",
    "subcategory": null,
@@ -159,6 +231,18 @@
   },
   {
    "gemeente": "Culemborg",
+   "street": "Goeman Borgesiusstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.724, margin 0.724)"
+  },
+  {
+   "gemeente": "Culemborg",
    "street": "Graanmolenweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -192,6 +276,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.498, margin 0.337)"
+  },
+  {
+   "gemeente": "Culemborg",
+   "street": "Karekietpad",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Reed warbler",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 7 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.696, margin 0.2)"
   },
   {
    "gemeente": "Culemborg",
@@ -267,6 +363,18 @@
   },
   {
    "gemeente": "Culemborg",
+   "street": "Morseweg",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Samuel Morse",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 4 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.468, margin 0.233)"
+  },
+  {
+   "gemeente": "Culemborg",
    "street": "Parallelweg Oost",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -327,6 +435,18 @@
   },
   {
    "gemeente": "Culemborg",
+   "street": "Sneeuwhaasweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Snowshoe hare",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.74, margin 0.272)"
+  },
+  {
+   "gemeente": "Culemborg",
    "street": "Sneeuwklokjespad",
    "category": "thing",
    "subcategory": null,
@@ -375,6 +495,42 @@
   },
   {
    "gemeente": "Culemborg",
+   "street": "Talmastraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 9 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.611, margin 0.272)"
+  },
+  {
+   "gemeente": "Culemborg",
+   "street": "Thorbeckeplaats",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johan Rudolph Thorbecke",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 25 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.612, margin 0.285)"
+  },
+  {
+   "gemeente": "Culemborg",
+   "street": "Thorbeckestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johan Rudolph Thorbecke",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 25 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.612, margin 0.285)"
+  },
+  {
+   "gemeente": "Culemborg",
    "street": "Torenfort",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -399,6 +555,42 @@
   },
   {
    "gemeente": "Culemborg",
+   "street": "Troelstrahof",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Jelles Troelstra",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 11 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.668, margin 0.363)"
+  },
+  {
+   "gemeente": "Culemborg",
+   "street": "Troelstraplaats",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Jelles Troelstra",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 11 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.668, margin 0.363)"
+  },
+  {
+   "gemeente": "Culemborg",
+   "street": "Troelstrastraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Jelles Troelstra",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 11 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.668, margin 0.363)"
+  },
+  {
+   "gemeente": "Culemborg",
    "street": "Vianensestraat",
    "category": "place",
    "subcategory": "dutch_town",
@@ -408,6 +600,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'dutch_town' backed by 0 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.503, margin 0.503)"
+  },
+  {
+   "gemeente": "Culemborg",
+   "street": "Vuurvlinderlaan",
+   "category": "thing",
+   "subcategory": "fauna_butterfly",
+   "entity_label": "Small copper",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna_butterfly' backed by 9 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.583, margin 0.33)"
   },
   {
    "gemeente": "Culemborg",
@@ -432,6 +636,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'flora_flower' backed by 6 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.596, margin 0.214)"
+  },
+  {
+   "gemeente": "Culemborg",
+   "street": "Wolfslandpad",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Wolf",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.898, margin 0.898)"
+  },
+  {
+   "gemeente": "Culemborg",
+   "street": "Zuiderwal",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.477, margin 0.365)"
   }
  ]
 }

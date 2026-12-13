@@ -27,6 +27,18 @@
   },
   {
    "gemeente": "Berg en Dal",
+   "street": "Erlecomsedam",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Erlecom",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 1 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.783, margin 0.783)"
+  },
+  {
+   "gemeente": "Berg en Dal",
    "street": "Heidebloemstraat",
    "category": "thing",
    "subcategory": null,
@@ -87,6 +99,18 @@
   },
   {
    "gemeente": "Berg en Dal",
+   "street": "Kasteelselaan",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.5, margin 0.5)"
+  },
+  {
+   "gemeente": "Berg en Dal",
    "street": "Klaverland",
    "category": "thing",
    "subcategory": null,
@@ -96,6 +120,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.611, margin 0.299)"
+  },
+  {
+   "gemeente": "Berg en Dal",
+   "street": "Klompenmaker",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 7 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.451, margin 0.339)"
   },
   {
    "gemeente": "Berg en Dal",
@@ -207,6 +243,18 @@
   },
   {
    "gemeente": "Berg en Dal",
+   "street": "Thornsestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Thorn",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 1 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.518, margin 0.355)"
+  },
+  {
+   "gemeente": "Berg en Dal",
    "street": "Tooropweg",
    "category": "person",
    "subcategory": "artist_visual",
@@ -228,6 +276,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.513, margin 0.513)"
+  },
+  {
+   "gemeente": "Berg en Dal",
+   "street": "Verbindingsweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.518, margin 0.518)"
+  },
+  {
+   "gemeente": "Berg en Dal",
+   "street": "Vossengraaf",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Fox",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.768, margin 0.768)"
   },
   {
    "gemeente": "Berg en Dal",

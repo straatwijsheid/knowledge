@@ -3,12 +3,72 @@
  "overrides": [
   {
    "gemeente": "Rucphen",
+   "street": "Irishof",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Iris",
+   "entity_description": "Iris; Dutch name 'iris'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Rucphen",
+   "street": "Korhoenpad",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Black grouse",
+   "entity_description": "Tetrao tetrix; Dutch name 'korhoen'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Rucphen",
    "street": "Mahlerstraat",
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Gustav Mahler",
    "entity_description": "Composer",
    "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Rucphen",
+   "street": "Narcishof",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Daffodil",
+   "entity_description": "Narcissus; Dutch name 'narcis'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Rucphen",
+   "street": "Sint Antoniushof",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Anthony",
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Rucphen",
+   "street": "Sint Maartenstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Martin",
+   "entity_description": null,
+   "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
    "notes": null

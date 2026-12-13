@@ -195,6 +195,18 @@
   },
   {
    "gemeente": "Zaltbommel",
+   "street": "Nieuwstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.507, margin 0.261)"
+  },
+  {
+   "gemeente": "Zaltbommel",
    "street": "Oude Weidestraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -204,6 +216,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.547, margin 0.547)"
+  },
+  {
+   "gemeente": "Zaltbommel",
+   "street": "Oudestraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.488, margin 0.338)"
   },
   {
    "gemeente": "Zaltbommel",
@@ -264,6 +288,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.886, margin 0.886)"
+  },
+  {
+   "gemeente": "Zaltbommel",
+   "street": "Waterviolier",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Water violet",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.587, margin 0.261)"
   },
   {
    "gemeente": "Zaltbommel",

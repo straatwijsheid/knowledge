@@ -159,6 +159,18 @@
   },
   {
    "gemeente": "Eijsden-Margraten",
+   "street": "Kersenwei",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Cherry",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.774, margin 0.774)"
+  },
+  {
+   "gemeente": "Eijsden-Margraten",
    "street": "Korenveldje",
    "category": "thing",
    "subcategory": null,
@@ -183,6 +195,18 @@
   },
   {
    "gemeente": "Eijsden-Margraten",
+   "street": "Meikers",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Madder",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.463, margin 0.221)"
+  },
+  {
+   "gemeente": "Eijsden-Margraten",
    "street": "Nieuwe Hofstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -195,6 +219,18 @@
   },
   {
    "gemeente": "Eijsden-Margraten",
+   "street": "Oude Heerweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.751, margin 0.751)"
+  },
+  {
+   "gemeente": "Eijsden-Margraten",
    "street": "Oude Heiweg-pad",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -204,6 +240,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.539, margin 0.539)"
+  },
+  {
+   "gemeente": "Eijsden-Margraten",
+   "street": "Oude Straat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.486, margin 0.336)"
+  },
+  {
+   "gemeente": "Eijsden-Margraten",
+   "street": "Oudeweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.589, margin 0.46)"
   },
   {
    "gemeente": "Eijsden-Margraten",
@@ -252,6 +312,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.535, margin 0.262)"
+  },
+  {
+   "gemeente": "Eijsden-Margraten",
+   "street": "Weg achter Gasthuis",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.751, margin 0.751)"
   }
  ]
 }

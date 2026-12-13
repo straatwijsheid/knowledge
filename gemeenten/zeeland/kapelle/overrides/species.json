@@ -1,0 +1,41 @@
+{
+ "layer": "species",
+ "overrides": [
+  {
+   "gemeente": "Kapelle",
+   "street": "Coxstraat",
+   "category": "thing",
+   "subcategory": "flora_food",
+   "entity_label": "Cox's Orange Pippin apple",
+   "entity_description": "Malus domestica 'Cox's Orange Pippin'; Dutch name 'cox'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "derived by the vocabulary rule, not individually researched"
+  },
+  {
+   "gemeente": "Kapelle",
+   "street": "Elstarstraat",
+   "category": "thing",
+   "subcategory": "flora_food",
+   "entity_label": "Elstar apple",
+   "entity_description": "Malus domestica 'Elstar'; Dutch name 'elstar'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "derived by the vocabulary rule, not individually researched"
+  },
+  {
+   "gemeente": "Kapelle",
+   "street": "Jonagoldstraat",
+   "category": "thing",
+   "subcategory": "flora_food",
+   "entity_label": "Jonagold apple",
+   "entity_description": "Malus domestica 'Jonagold'; Dutch name 'jonagold'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "derived by the vocabulary rule, not individually researched"
+  }
+ ]
+}

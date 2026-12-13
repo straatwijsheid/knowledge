@@ -3,12 +3,48 @@
  "overrides": [
   {
    "gemeente": "Waalwijk",
+   "street": "Eikendijk",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Oak",
+   "entity_description": "Quercus; Dutch name 'eik'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Waalwijk",
+   "street": "Europaplein",
+   "category": "place",
+   "subcategory": "country",
+   "entity_label": "Europe",
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Waalwijk",
    "street": "Frieslandstraat",
    "category": "place",
    "subcategory": "dutch_region",
    "entity_label": "Friesland",
    "entity_description": null,
    "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Waalwijk",
+   "street": "Iepenstraat",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Elm",
+   "entity_description": "Ulmus; Dutch name 'iep'",
+   "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
    "notes": null
@@ -24,6 +60,42 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Named after a person who could not be identified"
+  },
+  {
+   "gemeente": "Waalwijk",
+   "street": "Ockeghempark",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Johannes Ockeghem",
+   "entity_description": "Composer",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Waalwijk",
+   "street": "Sint Antoniuspad",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Anthony",
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Waalwijk",
+   "street": "Telemannstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Georg Philipp Telemann",
+   "entity_description": "Composer",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
   },
   {
    "gemeente": "Waalwijk",
@@ -48,6 +120,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Named after a person who could not be identified"
+  },
+  {
+   "gemeente": "Waalwijk",
+   "street": "Vermeerstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Johannes Vermeer",
+   "entity_description": "Painter",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
   }
  ]
 }

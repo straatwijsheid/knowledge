@@ -219,6 +219,18 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Glaslaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Standardised rule: the label 'thing/industrial_philips_term' came from the buurt theme alone and the street name itself does not indicate it; no namesake identified"
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Graanmaat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -291,6 +303,18 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Hoogebruglaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Standardised rule: the label 'place/estate_feature' came from the buurt theme alone and the street name itself does not indicate it; no namesake identified"
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Houtstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -300,6 +324,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Standardised rule: the label 'person/military_naval_or_politician' came from the buurt theme alone and the street name itself does not indicate it; no namesake identified"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Hovenring",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Standardised rule: the label 'thing/development_concept' came from the buurt theme alone and the street name itself does not indicate it; no namesake identified"
   },
   {
    "gemeente": "Eindhoven",
@@ -372,6 +408,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Standardised rule: the label 'person/artist_visual' came from the buurt theme alone and the street name itself does not indicate it; no namesake identified"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Kees Geenenstraat",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name has a title/first-name pattern, so it is a person; the buurt theme had forced 'thing/fauna_mammal'; individual not identified"
   },
   {
    "gemeente": "Eindhoven",
@@ -480,6 +528,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Standardised rule: the label 'place/foreign_town' came from the buurt theme alone and the street name itself does not indicate it; no namesake identified"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Louis Buelenspad",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name has a title/first-name pattern, so it is a person; the buurt theme had forced 'thing/flora_food'; individual not identified"
   },
   {
    "gemeente": "Eindhoven",

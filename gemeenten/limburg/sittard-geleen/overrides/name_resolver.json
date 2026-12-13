@@ -63,6 +63,18 @@
   },
   {
    "gemeente": "Sittard-Geleen",
+   "street": "Beukenboomsweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Beech",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.522, margin 0.522)"
+  },
+  {
+   "gemeente": "Sittard-Geleen",
    "street": "Bloemendalerhof",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -267,6 +279,18 @@
   },
   {
    "gemeente": "Sittard-Geleen",
+   "street": "Koperslagerstraat",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 5 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.468, margin 0.36)"
+  },
+  {
+   "gemeente": "Sittard-Geleen",
    "street": "Korte Vaart",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -276,6 +300,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.556, margin 0.556)"
+  },
+  {
+   "gemeente": "Sittard-Geleen",
+   "street": "Langs de Beek",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.509, margin 0.509)"
   },
   {
    "gemeente": "Sittard-Geleen",
@@ -372,6 +408,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.546, margin 0.316)"
+  },
+  {
+   "gemeente": "Sittard-Geleen",
+   "street": "Oude Baan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.45, margin 0.382)"
   },
   {
    "gemeente": "Sittard-Geleen",

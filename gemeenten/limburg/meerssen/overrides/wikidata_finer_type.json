@@ -1,0 +1,53 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Meerssen",
+   "street": "Albert Schweitzerstraat",
+   "category": "person",
+   "subcategory": "scientist_physician",
+   "entity_label": "Albert Schweitzer",
+   "entity_description": "French-German physician, theologian, musician, and philosopher (1875-1965)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist_physician' (was 'scientist') read from the person's occupations and description: French-German physician, theologian, musician, and philosopher (1875-1"
+  },
+  {
+   "gemeente": "Meerssen",
+   "street": "Don Boscostraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "John Bosco",
+   "entity_description": "Italian Roman Catholic priest, educator, writer (1815–1888)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Italian Roman Catholic priest, educator, writer (1815–1888)"
+  },
+  {
+   "gemeente": "Meerssen",
+   "street": "Emmaweg",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Meerssen",
+   "street": "Sint Rochusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Roch",
+   "entity_description": "Christian saint (c.1348 - c.1376)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Christian saint (c.1348 - c.1376)"
+  }
+ ]
+}

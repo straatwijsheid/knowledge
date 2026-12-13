@@ -3,12 +3,48 @@
  "overrides": [
   {
    "gemeente": "Goirle",
+   "street": "Berkendreef",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Birch",
+   "entity_description": "Betula; Dutch name 'berk'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Goirle",
+   "street": "Buizerd",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Common buzzard",
+   "entity_description": "Buteo buteo; Dutch name 'buizerd'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Goirle",
    "street": "Koolmees",
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Great tit",
    "entity_description": "Parus major; Dutch name 'koolmees'",
    "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Goirle",
+   "street": "Sint Jacobsbaan",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint James",
+   "entity_description": null,
+   "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
    "notes": null

@@ -1,0 +1,53 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "West Maas en Waal",
+   "street": "De Geer",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Charles De Geer",
+   "entity_description": "Swedish entomologist, industrialist and civil servant (1720-1778)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'explorer' (was 'scientist') read from the person's occupations and description: Swedish entomologist, industrialist and civil servant (1720-1778)"
+  },
+  {
+   "gemeente": "West Maas en Waal",
+   "street": "Emmastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "West Maas en Waal",
+   "street": "Hyacinthstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Hyacinth",
+   "entity_description": "Russian sinologist, historian, and missionary (1777–1853)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'other') read from the person's occupations and description: Russian sinologist, historian, and missionary (1777–1853)"
+  },
+  {
+   "gemeente": "West Maas en Waal",
+   "street": "Willibrordusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Willibrord",
+   "entity_description": "7th–8th-century Anglo-Saxon missionary bishop, Catholic saint, Apostle of the Frisians and first bishop of Utrecht",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: 7th–8th-century Anglo-Saxon missionary bishop, Catholic saint, Apostle"
+  }
+ ]
+}

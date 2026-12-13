@@ -3,6 +3,30 @@
  "overrides": [
   {
    "gemeente": "Roosendaal",
+   "street": "Hazendreef",
+   "category": "thing",
+   "subcategory": "fauna_mammal",
+   "entity_label": "Hare",
+   "entity_description": "Lepus europaeus; Dutch name 'hazen'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Roosendaal",
+   "street": "Klaproosweg",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Corn poppy",
+   "entity_description": "Papaver rhoeas; Dutch name 'klaproos'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Roosendaal",
    "street": "Koekoekpad",
    "category": "thing",
    "subcategory": "fauna",
@@ -20,6 +44,42 @@
    "subcategory": "fauna_mammal",
    "entity_label": "Marten",
    "entity_description": "Martes; Dutch name 'marter'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Roosendaal",
+   "street": "Nachtegaalstraat",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Nightingale",
+   "entity_description": "Luscinia megarhynchos; Dutch name 'nachtegaal'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Roosendaal",
+   "street": "Plataanhof",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Plane tree",
+   "entity_description": "Platanus; Dutch name 'plataan'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Roosendaal",
+   "street": "Rozenpad",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Rose",
+   "entity_description": "Rosa; Dutch name 'rozen'",
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,

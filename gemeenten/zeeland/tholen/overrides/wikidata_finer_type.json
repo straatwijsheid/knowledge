@@ -1,0 +1,89 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Tholen",
+   "street": "Albert Schweitzerstraat",
+   "category": "person",
+   "subcategory": "scientist_physician",
+   "entity_label": "Albert Schweitzer",
+   "entity_description": "French-German physician, theologian, musician, and philosopher (1875-1965)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist_physician' (was 'scientist') read from the person's occupations and description: French-German physician, theologian, musician, and philosopher (1875-1"
+  },
+  {
+   "gemeente": "Tholen",
+   "street": "Emmastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Tholen",
+   "street": "John F. Kennedystraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "John F. Kennedy",
+   "entity_description": "president of the United States from 1961 to 1963 (1917–1963)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'writer_poet') read from the person's occupations and description: president of the United States from 1961 to 1963 (1917–1963)"
+  },
+  {
+   "gemeente": "Tholen",
+   "street": "Martin Luther Kingstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Martin Luther King Jr.",
+   "entity_description": "American Baptist minister and civil rights leader (1929–1968)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'writer_poet') read from the person's occupations and description: American Baptist minister and civil rights leader (1929–1968)"
+  },
+  {
+   "gemeente": "Tholen",
+   "street": "Paulinastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Domitia Paulina",
+   "entity_description": "mother of emperor Hadrian",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: mother of emperor Hadrian"
+  },
+  {
+   "gemeente": "Tholen",
+   "street": "Philips de Goedestraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Philip III the Good",
+   "entity_description": "Duke of Burgundy from 1419 to 1467 (1396-1467)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'military' (was 'politician_statesman') read from the person's occupations and description: Duke of Burgundy from 1419 to 1467 (1396-1467)"
+  },
+  {
+   "gemeente": "Tholen",
+   "street": "Winston Churchillstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Winston Churchill",
+   "entity_description": "British statesman, soldier and writer (1874–1965)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'artist_visual') read from the person's occupations and description: British statesman, soldier and writer (1874–1965)"
+  }
+ ]
+}

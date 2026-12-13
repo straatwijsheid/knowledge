@@ -27,6 +27,54 @@
   },
   {
    "gemeente": "Vlissingen",
+   "street": "De Bataviastraat",
+   "category": "place",
+   "subcategory": "dutch_east_indies",
+   "entity_label": "Batavia",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_east_indies' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.554, margin 0.223)"
+  },
+  {
+   "gemeente": "Vlissingen",
+   "street": "De Insulindestraat",
+   "category": "place",
+   "subcategory": "dutch_east_indies",
+   "entity_label": "Insulinde",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_east_indies' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.678, margin 0.472)"
+  },
+  {
+   "gemeente": "Vlissingen",
+   "street": "De Koperslagerij",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.546, margin 0.244)"
+  },
+  {
+   "gemeente": "Vlissingen",
+   "street": "Donkereweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.59, margin 0.59)"
+  },
+  {
+   "gemeente": "Vlissingen",
    "street": "Flamingoweg",
    "category": "thing",
    "subcategory": null,
@@ -63,6 +111,18 @@
   },
   {
    "gemeente": "Vlissingen",
+   "street": "Helmgras",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Marram grass",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.639, margin 0.376)"
+  },
+  {
+   "gemeente": "Vlissingen",
    "street": "Kleiweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -87,6 +147,18 @@
   },
   {
    "gemeente": "Vlissingen",
+   "street": "Kortenswegje",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.724, margin 0.724)"
+  },
+  {
+   "gemeente": "Vlissingen",
    "street": "Maasstraat",
    "category": "place",
    "subcategory": "river",
@@ -96,6 +168,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'river' backed by 16 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.826, margin 0.605)"
+  },
+  {
+   "gemeente": "Vlissingen",
+   "street": "Marnixlaan",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Philips van Marnix van St. Aldegonde",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 2 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.556, margin 0.255)"
+  },
+  {
+   "gemeente": "Vlissingen",
+   "street": "Marnixplein",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Philips van Marnix van St. Aldegonde",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 2 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.556, margin 0.255)"
   },
   {
    "gemeente": "Vlissingen",
@@ -132,6 +228,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.48, margin 0.397)"
+  },
+  {
+   "gemeente": "Vlissingen",
+   "street": "Noordbeekseweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.547, margin 0.547)"
   },
   {
    "gemeente": "Vlissingen",
@@ -219,6 +327,18 @@
   },
   {
    "gemeente": "Vlissingen",
+   "street": "Talmalaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 9 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.577, margin 0.288)"
+  },
+  {
+   "gemeente": "Vlissingen",
    "street": "Thorbeckelaan",
    "category": "person",
    "subcategory": "politician_statesman",
@@ -300,6 +420,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.731, margin 0.731)"
+  },
+  {
+   "gemeente": "Vlissingen",
+   "street": "Zuiderbaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.502, margin 0.433)"
   }
  ]
 }

@@ -123,6 +123,18 @@
   },
   {
    "gemeente": "Etten-Leur",
+   "street": "Leurse Dijk",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Leur",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 2 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.528, margin 0.415)"
+  },
+  {
+   "gemeente": "Etten-Leur",
    "street": "Orgelhof",
    "category": "thing",
    "subcategory": "instrument",

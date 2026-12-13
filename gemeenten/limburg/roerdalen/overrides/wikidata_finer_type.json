@@ -1,0 +1,65 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Roerdalen",
+   "street": "Emmalaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Roerdalen",
+   "street": "Guldendreef",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Zeeger Gulden",
+   "entity_description": "Dutch architect (1875-1960)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'other') read from the person's occupations and description: Dutch architect (1875-1960)"
+  },
+  {
+   "gemeente": "Roerdalen",
+   "street": "John F. Kennedysingel",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "John F. Kennedy",
+   "entity_description": "president of the United States from 1961 to 1963 (1917–1963)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'writer_poet') read from the person's occupations and description: president of the United States from 1961 to 1963 (1917–1963)"
+  },
+  {
+   "gemeente": "Roerdalen",
+   "street": "Sint Hubertusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Hubertus",
+   "entity_description": "Christian saint, first bishop of Liège (c.656-727)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Christian saint, first bishop of Liège (c.656-727)"
+  },
+  {
+   "gemeente": "Roerdalen",
+   "street": "Sint Servaaslaan",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Servatius",
+   "entity_description": "Armenian saint and bishop of Maastricht (Netherlands)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Armenian saint and bishop of Maastricht (Netherlands)"
+  }
+ ]
+}

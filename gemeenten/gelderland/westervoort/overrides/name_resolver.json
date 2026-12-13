@@ -15,6 +15,30 @@
   },
   {
    "gemeente": "Westervoort",
+   "street": "'t Kleefse",
+   "category": "place",
+   "subcategory": "foreign_town",
+   "entity_label": "Kleef (Cleves)",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'foreign_town' backed by 7 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.805, margin 0.805)"
+  },
+  {
+   "gemeente": "Westervoort",
+   "street": "Achterse Weide",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.805, margin 0.805)"
+  },
+  {
+   "gemeente": "Westervoort",
    "street": "Beekenoord",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -24,6 +48,42 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.531, margin 0.531)"
+  },
+  {
+   "gemeente": "Westervoort",
+   "street": "De Ganzenpoel",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Goose",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.805, margin 0.723)"
+  },
+  {
+   "gemeente": "Westervoort",
+   "street": "De Hoge Hoeve",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.591, margin 0.321)"
+  },
+  {
+   "gemeente": "Westervoort",
+   "street": "Kleine Steenkamp",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.805, margin 0.805)"
   },
   {
    "gemeente": "Westervoort",

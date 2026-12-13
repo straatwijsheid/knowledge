@@ -255,6 +255,18 @@
   },
   {
    "gemeente": "West Maas en Waal",
+   "street": "Nieuwstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.513, margin 0.279)"
+  },
+  {
+   "gemeente": "West Maas en Waal",
    "street": "Noord-Zuid",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -288,6 +300,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.468, margin 0.229)"
+  },
+  {
+   "gemeente": "West Maas en Waal",
+   "street": "Raadhuisdijk",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": "Rathaus",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 30 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.473, margin 0.431)"
   },
   {
    "gemeente": "West Maas en Waal",

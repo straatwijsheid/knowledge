@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Sint-Michielsgestel",
+   "street": "Acaciastraat",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Acacia",
+   "entity_description": "Acacia / Robinia (false acacia); Dutch name 'acacia'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Sint-Michielsgestel",
    "street": "Bevershoeve",
    "category": "thing",
    "subcategory": "fauna_mammal",
@@ -48,6 +60,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Named after a person who could not be identified"
+  },
+  {
+   "gemeente": "Sint-Michielsgestel",
+   "street": "Minervaplaats",
+   "category": "person",
+   "subcategory": "mythological_figure",
+   "entity_label": "Minerva",
+   "entity_description": "Mythological figure or deity",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
   },
   {
    "gemeente": "Sint-Michielsgestel",

@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Oisterwijk",
+   "street": "Bosscheweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "'s-Hertogenbosch",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Oisterwijk",
    "street": "Bossebaan",
    "category": "place",
    "subcategory": "dutch_town",
@@ -19,6 +31,18 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Boxtel",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Oisterwijk",
+   "street": "Eindhovenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Eindhoven",
    "entity_description": "Road named after the place it leads to",
    "confidence": 0.6,
    "source": "claude_knowledge",
@@ -127,6 +151,18 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Kollenburg",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Oisterwijk",
+   "street": "Langendonksedijk",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Langendonk",
    "entity_description": "Road named after the place it leads to",
    "confidence": 0.6,
    "source": "claude_knowledge",

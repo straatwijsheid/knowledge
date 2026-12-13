@@ -99,6 +99,42 @@
   },
   {
    "gemeente": "Heumen",
+   "street": "Kasteelsestraat",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.737, margin 0.737)"
+  },
+  {
+   "gemeente": "Heumen",
+   "street": "Kievitsdijkje",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Lapwing",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.896, margin 0.896)"
+  },
+  {
+   "gemeente": "Heumen",
+   "street": "Kluissestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Kluis",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 0 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.675, margin 0.675)"
+  },
+  {
+   "gemeente": "Heumen",
    "street": "Kuilseweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -144,6 +180,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'dutch_town' backed by 0 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.514, margin 0.514)"
+  },
+  {
+   "gemeente": "Heumen",
+   "street": "Schoonenburgseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Schoonenburg",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 0 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.604, margin 0.604)"
   },
   {
    "gemeente": "Heumen",
