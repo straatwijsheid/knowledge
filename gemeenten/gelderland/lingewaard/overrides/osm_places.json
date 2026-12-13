@@ -1,0 +1,41 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Lingewaard",
+   "street": "Klein Baal",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Klein Baal",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/44257808",
+   "notes": "Same-named OpenStreetMap feature 'Klein Baal' (place=neighbourhood) 117 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Lingewaard",
+   "street": "Zandheuvel",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Zandheuvel",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/9173382914",
+   "notes": "Same-named OpenStreetMap feature 'Zandheuvel' (place=hamlet) 286 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Lingewaard",
+   "street": "de Pas",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "De Pas",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/44218833",
+   "notes": "Same-named OpenStreetMap feature 'De Pas' (place=hamlet) 31 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

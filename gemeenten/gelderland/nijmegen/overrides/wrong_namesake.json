@@ -1,0 +1,101 @@
+{
+ "layer": "wrong_namesake",
+ "overrides": [
+  {
+   "gemeente": "Nijmegen",
+   "street": "Annabellastraat",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Annabella' rejected: a performer or athlete who goes by the street's one word"
+  },
+  {
+   "gemeente": "Nijmegen",
+   "street": "Barbarastraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Barbara",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Barbara' rejected: the match is a French singer; the saint is patron of miners"
+  },
+  {
+   "gemeente": "Nijmegen",
+   "street": "Dalidastraat",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Dalida' rejected: a performer or athlete who goes by the street's one word"
+  },
+  {
+   "gemeente": "Nijmegen",
+   "street": "Emmalaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Queen Emma",
+   "entity_description": "Queen consort of the Netherlands, later regent",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Hemma' rejected: the search does not return Queen Emma; the Frankish queen Hemma is also called Emma"
+  },
+  {
+   "gemeente": "Nijmegen",
+   "street": "Hortensiastraat",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Hydrangea",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Hortensia' rejected: the match is a Roman orator; the neighbours are flowering shrubs"
+  },
+  {
+   "gemeente": "Nijmegen",
+   "street": "Louiseweg",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Louise' rejected: the match is a British singer"
+  },
+  {
+   "gemeente": "Nijmegen",
+   "street": "Sophiaweg",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Sophia' rejected: the match is a Byzantine empress; a queen, a princess or a polder of that name is meant"
+  },
+  {
+   "gemeente": "Nijmegen",
+   "street": "Vanillestraat",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Vanille' rejected: a performer or athlete who goes by the street's one word"
+  }
+ ]
+}

@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Zaltbommel",
+   "street": "Alfred Smithlaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Al Smith",
+   "entity_description": "American statesman and governor (1873–1944)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q430714",
+   "notes": "Wikidata matched 'Alfred Smith' (7 sitelinks); 'Al Smith' (38 sitelinks) is also called 'Alfred Smith' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Zaltbommel",
    "street": "Beatrixstraat",
    "category": "person",
    "subcategory": "monarch_statesman",

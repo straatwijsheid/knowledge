@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Beek (L.)",
+   "street": "Aziëlaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Azie",
+   "entity_description": "Malaysian singer",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'other') read from the person's occupations and description: Malaysian singer"
+  },
+  {
+   "gemeente": "Beek (L.)",
    "street": "Emmastraat",
    "category": "person",
    "subcategory": "monarch_statesman",

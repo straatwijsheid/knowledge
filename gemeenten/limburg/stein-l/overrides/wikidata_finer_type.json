@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Stein (L.)",
+   "street": "Charles de Gavrestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Charles de Gavre",
+   "entity_description": "Belgian diplomat",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'other') read from the person's occupations and description: Belgian diplomat"
+  },
+  {
+   "gemeente": "Stein (L.)",
    "street": "Emmastraat",
    "category": "person",
    "subcategory": "monarch_statesman",

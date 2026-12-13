@@ -1,0 +1,29 @@
+{
+ "layer": "corrections",
+ "overrides": [
+  {
+   "gemeente": "Mook en Middelaar",
+   "street": "Kadeweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: OpenStreetMap way 806930604 carries the Wikidata item of Raadhuisplein; the name itself is a quay road"
+  },
+  {
+   "gemeente": "Mook en Middelaar",
+   "street": "Raadhuisplein",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": "town hall",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the Wikidata street item names the German 'Rathaus' item; the town hall is meant"
+  }
+ ]
+}

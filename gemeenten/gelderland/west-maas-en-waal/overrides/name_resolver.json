@@ -87,6 +87,30 @@
   },
   {
    "gemeente": "West Maas en Waal",
+   "street": "Greffelingsedijk",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Greffeling",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.576, margin 0.576)"
+  },
+  {
+   "gemeente": "West Maas en Waal",
+   "street": "Greffelingsestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Greffeling",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.576, margin 0.576)"
+  },
+  {
+   "gemeente": "West Maas en Waal",
    "street": "Groot Hogeveld",
    "category": "place",
    "subcategory": "local_landscape_feature",

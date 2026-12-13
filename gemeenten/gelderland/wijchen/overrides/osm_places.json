@@ -1,0 +1,29 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Wijchen",
+   "street": "Heiveldweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Heiveld",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/43859309",
+   "notes": "Same-named OpenStreetMap feature 'Heiveld' (place=hamlet) 296 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Wijchen",
+   "street": "Teersdijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Teersdijk",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/43945661",
+   "notes": "Same-named OpenStreetMap feature 'Teersdijk' (place=hamlet) 163 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

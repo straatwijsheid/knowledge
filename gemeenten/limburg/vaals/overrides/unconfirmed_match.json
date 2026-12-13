@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Vaals",
+   "street": "Bronnenstraat",
+   "category": "place",
+   "subcategory": "human settlement",
+   "entity_label": "Bronnen",
+   "entity_description": "neighborhood in Salgen, Germany",
+   "confidence": 0.85,
+   "source": "wikidata_unconfirmed",
+   "source_url": null,
+   "notes": "Automatic Wikidata match, unconfirmed: nothing else supports it over Bronnen (no description, Q112224714); Bronnen (no description, Q116720495); Bronnen (no description, Q137378957); and 1 more"
+  },
+  {
+   "gemeente": "Vaals",
    "street": "Koperstraat",
    "category": "place",
    "subcategory": "city",

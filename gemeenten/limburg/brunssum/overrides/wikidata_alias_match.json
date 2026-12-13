@@ -15,6 +15,18 @@
   },
   {
    "gemeente": "Brunssum",
+   "street": "Aristotelesstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Aristotle",
+   "entity_description": "Greek philosopher",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q868",
+   "notes": "Wikidata matched 'Aristoteles' (8 sitelinks); 'Aristotle' (321 sitelinks) is also called 'Aristoteles' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Brunssum",
    "street": "Hugo de Grootstraat",
    "category": "person",
    "subcategory": "legal_scholar",

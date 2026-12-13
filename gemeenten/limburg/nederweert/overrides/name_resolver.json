@@ -51,6 +51,18 @@
   },
   {
    "gemeente": "Nederweert",
+   "street": "De Riet",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Reed",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.455, margin 0.215)"
+  },
+  {
+   "gemeente": "Nederweert",
    "street": "Graanmolen",
    "category": "place",
    "subcategory": "local_landscape_feature",

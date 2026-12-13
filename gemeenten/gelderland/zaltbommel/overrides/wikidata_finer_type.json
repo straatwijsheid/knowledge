@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Zaltbommel",
+   "street": "A.F. de Savornin Lohmanstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Alexander de Savornin Lohman",
+   "entity_description": "Dutch politician (1837-1924)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'scientist') read from the person's occupations and description: Dutch politician (1837-1924)"
+  },
+  {
+   "gemeente": "Zaltbommel",
    "street": "Abraham Kuijperstraat",
    "category": "person",
    "subcategory": "politician_statesman",
@@ -24,6 +36,18 @@
    "source": "wikidata",
    "source_url": null,
    "notes": "Finer type 'writer_poet' (was 'physician_medical') read from the person's occupations and description: Dutch writer (1911-1995)"
+  },
+  {
+   "gemeente": "Zaltbommel",
+   "street": "Cornelia de Langelaan",
+   "category": "person",
+   "subcategory": "scientist_physician",
+   "entity_label": "Cornelia Catharina de Lange",
+   "entity_description": "Dutch physician (1871–1950)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist_physician' (was 'scientist') read from the person's occupations and description: Dutch physician (1871–1950)"
   },
   {
    "gemeente": "Zaltbommel",

@@ -207,6 +207,18 @@
   },
   {
    "gemeente": "Stein (L.)",
+   "street": "Thorbeckestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johan Rudolph Thorbecke",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 25 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.519, margin 0.213)"
+  },
+  {
+   "gemeente": "Stein (L.)",
    "street": "Weg achter de Weide",
    "category": "place",
    "subcategory": "local_landscape_feature",

@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Kerkrade",
+   "street": "Birgitta-Gracht",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Bridget of Sweden",
+   "entity_description": "Swedish nun, mystic, and saint (c.1303–1373)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q204996",
+   "notes": "Wikidata matched 'Birgitta' (0 sitelinks); 'Bridget of Sweden' (69 sitelinks) is also called 'Birgitta' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Kerkrade",
    "street": "Caecilia-Gracht",
    "category": "person",
    "subcategory": "musician_composer",

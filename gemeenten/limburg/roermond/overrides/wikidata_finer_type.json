@@ -3,6 +3,78 @@
  "overrides": [
   {
    "gemeente": "Roermond",
+   "street": "Alexander Idenburgstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Alexander Willem Frederik Idenburg",
+   "entity_description": "Dutch army officer and politician (1861-1935)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'military' (was 'scientist') read from the person's occupations and description: Dutch army officer and politician (1861-1935)"
+  },
+  {
+   "gemeente": "Roermond",
+   "street": "Alexandrine Tinnestraat",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Alexine Tinne",
+   "entity_description": "Dutch explorer in Africa and photographer (1835-1869)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'explorer' (was 'other') read from the person's occupations and description: Dutch explorer in Africa and photographer (1835-1869)"
+  },
+  {
+   "gemeente": "Roermond",
+   "street": "Beeldsnijdererf",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Gerard Johannes Beeldsnijder",
+   "entity_description": "Dutch landed gentleman, art collector and botanist (1791 - 1853)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist' (was 'other') read from the person's occupations and description: Dutch landed gentleman, art collector and botanist (1791 - 1853)"
+  },
+  {
+   "gemeente": "Roermond",
+   "street": "Beethovenstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Ludwig van Beethoven",
+   "entity_description": "German composer (1770-1827)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'writer_poet') read from the person's occupations and description: German composer (1770-1827)"
+  },
+  {
+   "gemeente": "Roermond",
+   "street": "Charles de Gaullestraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Charles de Gaulle",
+   "entity_description": "French general and statesman (1890–1970)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'military' (was 'politician_statesman') read from the person's occupations and description: French general and statesman (1890–1970)"
+  },
+  {
+   "gemeente": "Roermond",
+   "street": "Cornelis de Houtmanstraat",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Cornelis de Houtman",
+   "entity_description": "Dutch explorer",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'explorer' (was 'other') read from the person's occupations and description: Dutch explorer"
+  },
+  {
+   "gemeente": "Roermond",
    "street": "Dominicushof",
    "category": "person",
    "subcategory": "religious",

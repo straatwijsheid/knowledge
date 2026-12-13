@@ -207,6 +207,18 @@
   },
   {
    "gemeente": "Maasgouw",
+   "street": "Kloosterhof",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'unspecified_individual' backed by 28 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.471, margin 0.261)"
+  },
+  {
+   "gemeente": "Maasgouw",
    "street": "Kruisstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",

@@ -87,6 +87,18 @@
   },
   {
    "gemeente": "Druten",
+   "street": "Hoogveldsestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Hoogveld",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 2 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.468, margin 0.207)"
+  },
+  {
+   "gemeente": "Druten",
    "street": "Houtsestraat",
    "category": "place",
    "subcategory": "local_landscape_feature",

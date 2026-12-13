@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Maasdriel",
+   "street": "Ammerstraat",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Ammer",
+   "entity_description": "river in Germany",
+   "confidence": 0.85,
+   "source": "wikidata_unconfirmed",
+   "source_url": null,
+   "notes": "Automatic Wikidata match, unconfirmed: nothing else supports it over Ammer (river in Bavaria, Germany, Q32223572); Ammer (geographical location in Sweden, Q10408353); Hubert Ammer (botanist, Q36570662); and 1 more"
+  },
+  {
+   "gemeente": "Maasdriel",
    "street": "Dalemstraat",
    "category": "place",
    "subcategory": "village",

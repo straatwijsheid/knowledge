@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Goes",
+   "street": "Ada van Hollandstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Ada, Countess of Holland",
+   "entity_description": "Countess regnant of Holland from 1203 to 1207",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q346380",
+   "notes": "Wikidata matched 'Ada of Holland' (7 sitelinks); 'Ada, Countess of Holland' (22 sitelinks) is also called 'Ada van Holland' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Goes",
    "street": "Beatrixlaan",
    "category": "person",
    "subcategory": "monarch_statesman",

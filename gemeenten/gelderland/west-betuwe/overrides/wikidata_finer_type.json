@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "West Betuwe",
+   "street": "Balderiklaan",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Balderic I",
+   "entity_description": "Belgian bishop",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Belgian bishop"
+  },
+  {
+   "gemeente": "West Betuwe",
    "street": "De Geer",
    "category": "person",
    "subcategory": "explorer",

@@ -183,6 +183,18 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Bleyslaan",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Adrianus Bleijs",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'architect_or_historian' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.693, margin 0.373)"
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Bosschastraat",
    "category": "person",
    "subcategory": "scientist",
@@ -540,6 +552,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'scientist' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.689, margin 0.355)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Kaeriuslaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Pieter van den Keere",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'artist_visual' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.486, margin 0.279)"
   },
   {
    "gemeente": "Eindhoven",
@@ -1116,6 +1140,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'artist_visual' backed by 1 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.732, margin 0.481)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Wielantstraat",
+   "category": "person",
+   "subcategory": "legal_scholar",
+   "entity_label": "Filips Wielant",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'legal_scholar' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.627, margin 0.353)"
   },
   {
    "gemeente": "Eindhoven",

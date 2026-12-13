@@ -3,6 +3,30 @@
  "overrides": [
   {
    "gemeente": "Overbetuwe",
+   "street": "A.H. de Hartogplein",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Nol de Hartog",
+   "entity_description": "Dutch theologian (1869-1938)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'scientist') read from the person's occupations and description: Dutch theologian (1869-1938)"
+  },
+  {
+   "gemeente": "Overbetuwe",
+   "street": "Beethovenstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Ludwig van Beethoven",
+   "entity_description": "German composer (1770-1827)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'writer_poet') read from the person's occupations and description: German composer (1770-1827)"
+  },
+  {
+   "gemeente": "Overbetuwe",
    "street": "Emmastraat",
    "category": "person",
    "subcategory": "monarch_statesman",

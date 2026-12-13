@@ -1,0 +1,65 @@
+{
+ "layer": "person_consensus",
+ "overrides": [
+  {
+   "gemeente": "Nijmegen",
+   "street": "Aalbersestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Petrus Aalberse",
+   "entity_description": "Chosen because the buurt 'Goffert' has 2 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Nijmegen",
+   "street": "Boylestraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Robert Boyle",
+   "entity_description": "Chosen because the buurt 'Grootstal' has 23 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Nijmegen",
+   "street": "Daltonstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "John Dalton",
+   "entity_description": "Chosen because the buurt 'Grootstal' has 23 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Nijmegen",
+   "street": "Galvanistraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Luigi Galvani",
+   "entity_description": "Chosen because the buurt 'Grootstal' has 23 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Nijmegen",
+   "street": "van Musschenbroekstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Pieter van Musschenbroek",
+   "entity_description": "Chosen because the buurt 'Grootstal' has 23 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

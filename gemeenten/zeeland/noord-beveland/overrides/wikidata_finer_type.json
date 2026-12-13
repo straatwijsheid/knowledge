@@ -3,6 +3,30 @@
  "overrides": [
   {
    "gemeente": "Noord-Beveland",
+   "street": "Anna Frisoweg",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Anna Frisone",
+   "entity_description": null,
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'other') read from the person's occupations and description: "
+  },
+  {
+   "gemeente": "Noord-Beveland",
+   "street": "Anton's Boulevard",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Anton S",
+   "entity_description": "Estonian blogger",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'other') read from the person's occupations and description: Estonian blogger"
+  },
+  {
+   "gemeente": "Noord-Beveland",
    "street": "Emmastraat",
    "category": "person",
    "subcategory": "monarch_statesman",

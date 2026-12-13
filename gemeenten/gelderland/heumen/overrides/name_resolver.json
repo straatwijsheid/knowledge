@@ -63,6 +63,18 @@
   },
   {
    "gemeente": "Heumen",
+   "street": "Hollestraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'unspecified_individual' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.638, margin 0.545)"
+  },
+  {
+   "gemeente": "Heumen",
    "street": "Honingklaver",
    "category": "thing",
    "subcategory": null,
@@ -168,6 +180,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.675, margin 0.675)"
+  },
+  {
+   "gemeente": "Heumen",
+   "street": "Oosterkanaaldijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.454, margin 0.206)"
   },
   {
    "gemeente": "Heumen",

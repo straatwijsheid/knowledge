@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Echt-Susteren",
+   "street": "Albericuslaan",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": "A person's name; which person is not established",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Wikidata matched 'Albericus' (French mosaicist, active 12th century; 0 sitelinks, no Dutch Wikipedia article) on the one-word name alone; the name is read as a person's name without identifying them"
+  },
+  {
+   "gemeente": "Echt-Susteren",
    "street": "Beatrixlaan",
    "category": "person",
    "subcategory": "unspecified_individual",
