@@ -531,6 +531,18 @@
   },
   {
    "gemeente": "West Betuwe",
+   "street": "Landréstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Willem Landré",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 1 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.507, margin 0.205)"
+  },
+  {
+   "gemeente": "West Betuwe",
    "street": "Langs het Bosch",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -552,6 +564,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'architecture_term' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.462, margin 0.242)"
+  },
+  {
+   "gemeente": "West Betuwe",
+   "street": "Mussenlaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Sparrow",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.544, margin 0.246)"
   },
   {
    "gemeente": "West Betuwe",

@@ -75,6 +75,18 @@
   },
   {
    "gemeente": "Heerlen",
+   "street": "Diamantstraat",
+   "category": "thing",
+   "subcategory": "mineral",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mineral' backed by 8 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.55, margin 0.257)"
+  },
+  {
+   "gemeente": "Heerlen",
    "street": "Euterpelaan",
    "category": "person",
    "subcategory": "mythological_figure",

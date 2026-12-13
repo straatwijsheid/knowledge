@@ -303,6 +303,18 @@
   },
   {
    "gemeente": "Berg en Dal",
+   "street": "Weverstraat",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": "Wever (weaver)",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 15 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.492, margin 0.224)"
+  },
+  {
+   "gemeente": "Berg en Dal",
    "street": "Zeelandsestraat",
    "category": "place",
    "subcategory": "dutch_town",

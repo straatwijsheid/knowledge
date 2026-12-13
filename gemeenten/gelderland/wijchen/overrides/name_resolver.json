@@ -27,6 +27,18 @@
   },
   {
    "gemeente": "Wijchen",
+   "street": "Brouwer",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": "Brewer",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.641, margin 0.491)"
+  },
+  {
+   "gemeente": "Wijchen",
    "street": "Celsiusstraat",
    "category": "person",
    "subcategory": "scientist",
@@ -243,6 +255,18 @@
   },
   {
    "gemeente": "Wijchen",
+   "street": "Imker",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": "Imker (beekeeper)",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.494, margin 0.214)"
+  },
+  {
+   "gemeente": "Wijchen",
    "street": "Karekietstraat",
    "category": "thing",
    "subcategory": "fauna",
@@ -423,6 +447,18 @@
   },
   {
    "gemeente": "Wijchen",
+   "street": "Rietdekker",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.529, margin 0.219)"
+  },
+  {
+   "gemeente": "Wijchen",
    "street": "Sportlaantje",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -468,6 +504,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.866, margin 0.866)"
+  },
+  {
+   "gemeente": "Wijchen",
+   "street": "Wagenmaker",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.697, margin 0.588)"
   },
   {
    "gemeente": "Wijchen",

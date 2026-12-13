@@ -147,6 +147,18 @@
   },
   {
    "gemeente": "Beuningen",
+   "street": "Imker",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": "Imker (beekeeper)",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.496, margin 0.233)"
+  },
+  {
+   "gemeente": "Beuningen",
    "street": "Karpergracht",
    "category": "thing",
    "subcategory": null,
@@ -267,6 +279,18 @@
   },
   {
    "gemeente": "Beuningen",
+   "street": "Rietdekker",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.529, margin 0.239)"
+  },
+  {
+   "gemeente": "Beuningen",
    "street": "Thorbeckeplein",
    "category": "person",
    "subcategory": "politician_statesman",
@@ -372,6 +396,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.681, margin 0.681)"
+  },
+  {
+   "gemeente": "Beuningen",
+   "street": "Wagenmaker",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.685, margin 0.558)"
   },
   {
    "gemeente": "Beuningen",
