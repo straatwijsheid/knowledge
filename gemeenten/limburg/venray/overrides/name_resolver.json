@@ -63,6 +63,18 @@
   },
   {
    "gemeente": "Venray",
+   "street": "Benoitlaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Peter Benoit",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 2 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.529, margin 0.201)"
+  },
+  {
+   "gemeente": "Venray",
    "street": "Bingelkruid",
    "category": "thing",
    "subcategory": null,

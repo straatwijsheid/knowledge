@@ -27,6 +27,18 @@
   },
   {
    "gemeente": "Zaltbommel",
+   "street": "Beersteeg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Bear",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.638, margin 0.331)"
+  },
+  {
+   "gemeente": "Zaltbommel",
    "street": "Bisschop Ludgerstraat",
    "category": "person",
    "subcategory": "religious",
@@ -108,6 +120,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.503, margin 0.503)"
+  },
+  {
+   "gemeente": "Zaltbommel",
+   "street": "Kapelstraat",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 33 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.455, margin 0.252)"
   },
   {
    "gemeente": "Zaltbommel",

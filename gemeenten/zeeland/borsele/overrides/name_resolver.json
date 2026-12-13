@@ -63,6 +63,18 @@
   },
   {
    "gemeente": "Borsele",
+   "street": "Disselweg",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "Dissel",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'technology_term' backed by 5 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.531, margin 0.215)"
+  },
+  {
+   "gemeente": "Borsele",
    "street": "Donkere Weg",
    "category": "place",
    "subcategory": "local_landscape_feature",

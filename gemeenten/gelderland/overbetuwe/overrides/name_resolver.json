@@ -39,6 +39,18 @@
   },
   {
    "gemeente": "Overbetuwe",
+   "street": "Bakkerstraat",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": "Bakker (baker)",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 5 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.615, margin 0.433)"
+  },
+  {
+   "gemeente": "Overbetuwe",
    "street": "Bemmelseweg",
    "category": "place",
    "subcategory": "dutch_town",
@@ -108,6 +120,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'foreign_town' backed by 7 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.512, margin 0.512)"
+  },
+  {
+   "gemeente": "Overbetuwe",
+   "street": "De Morel",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Morello cherry",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.504, margin 0.235)"
   },
   {
    "gemeente": "Overbetuwe",
@@ -744,6 +768,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 1.0, margin 1.0)"
+  },
+  {
+   "gemeente": "Overbetuwe",
+   "street": "Weverkamp",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": "Wever (weaver)",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 15 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.702, margin 0.576)"
   },
   {
    "gemeente": "Overbetuwe",

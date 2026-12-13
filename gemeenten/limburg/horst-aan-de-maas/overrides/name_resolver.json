@@ -51,6 +51,18 @@
   },
   {
    "gemeente": "Horst aan de Maas",
+   "street": "Brouwerstraat",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": "Brewer",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.498, margin 0.261)"
+  },
+  {
+   "gemeente": "Horst aan de Maas",
    "street": "Deurneseweg",
    "category": "place",
    "subcategory": "dutch_town",
@@ -72,6 +84,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.58, margin 0.58)"
+  },
+  {
+   "gemeente": "Horst aan de Maas",
+   "street": "Disselhof",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "Dissel",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'technology_term' backed by 5 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.542, margin 0.253)"
   },
   {
    "gemeente": "Horst aan de Maas",
@@ -612,6 +636,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'dutch_town' backed by 2 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.58, margin 0.58)"
+  },
+  {
+   "gemeente": "Horst aan de Maas",
+   "street": "Weverstraat",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": "Wever (weaver)",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 15 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.479, margin 0.256)"
   },
   {
    "gemeente": "Horst aan de Maas",
