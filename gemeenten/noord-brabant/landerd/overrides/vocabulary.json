@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Landerd",
+   "street": "Andoorn",
+   "category": "thing",
+   "subcategory": "flora_herb",
+   "entity_label": "White horehound",
+   "entity_description": "Marrubium vulgare; Dutch name 'andoorn'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Landerd",
    "street": "Dassenbaan",
    "category": "thing",
    "subcategory": "fauna_mammal",
@@ -20,6 +32,18 @@
    "subcategory": "flora_flower",
    "entity_label": "Clover",
    "entity_description": "Trifolium; Dutch name 'klaver'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Landerd",
+   "street": "Nachtegaallaan",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Nightingale",
+   "entity_description": "Luscinia megarhynchos; Dutch name 'nachtegaal'",
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,

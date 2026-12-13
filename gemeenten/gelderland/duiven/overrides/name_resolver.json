@@ -111,6 +111,18 @@
   },
   {
    "gemeente": "Duiven",
+   "street": "De Kruisboog",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": "Kruisboog",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 9 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.54, margin 0.25)"
+  },
+  {
+   "gemeente": "Duiven",
    "street": "De Steenheuvel",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -387,6 +399,18 @@
   },
   {
    "gemeente": "Duiven",
+   "street": "Schapenweide",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Sheep",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.819, margin 0.721)"
+  },
+  {
+   "gemeente": "Duiven",
    "street": "Spotvogelstraat",
    "category": "thing",
    "subcategory": null,
@@ -504,6 +528,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'artist_visual' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.634, margin 0.219)"
+  },
+  {
+   "gemeente": "Duiven",
+   "street": "Zadelmakerstraat",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.649, margin 0.649)"
   },
   {
    "gemeente": "Duiven",

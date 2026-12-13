@@ -1,0 +1,53 @@
+{
+ "layer": "vocabulary",
+ "overrides": [
+  {
+   "gemeente": "Geldrop-Mierlo",
+   "street": "IJsvogel",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Kingfisher",
+   "entity_description": "Alcedo atthis; Dutch name 'ijsvogel'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Geldrop-Mierlo",
+   "street": "Pimpelmees",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Blue tit",
+   "entity_description": "Cyanistes caeruleus; Dutch name 'pimpelmees'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Geldrop-Mierlo",
+   "street": "Sint Catharinaweg",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Catherine",
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Geldrop-Mierlo",
+   "street": "Staartmees",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Staartmees",
+   "entity_description": "Bird",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  }
+ ]
+}

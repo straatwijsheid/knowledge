@@ -807,6 +807,18 @@
   },
   {
    "gemeente": "'s-Hertogenbosch",
+   "street": "Rietpad",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Reed",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.592, margin 0.283)"
+  },
+  {
+   "gemeente": "'s-Hertogenbosch",
    "street": "Singel",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -1020,6 +1032,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'flora' backed by 46 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.503, margin 0.347)"
+  },
+  {
+   "gemeente": "'s-Hertogenbosch",
+   "street": "Zicht",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'technology_term' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.476, margin 0.2)"
   },
   {
    "gemeente": "'s-Hertogenbosch",

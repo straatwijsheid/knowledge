@@ -15,6 +15,18 @@
   },
   {
    "gemeente": "Beuningen",
+   "street": "Begijnenstraat",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": "Begijnhof (Beguinage)",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 3 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.5, margin 0.326)"
+  },
+  {
+   "gemeente": "Beuningen",
    "street": "Brasemgracht",
    "category": "thing",
    "subcategory": null,
@@ -48,6 +60,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.589, margin 0.589)"
+  },
+  {
+   "gemeente": "Beuningen",
+   "street": "Distelakkerstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Thistle",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.745, margin 0.745)"
+  },
+  {
+   "gemeente": "Beuningen",
+   "street": "Gitaar",
+   "category": "thing",
+   "subcategory": "instrument",
+   "entity_label": "Gitaar",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'instrument' backed by 3 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.658, margin 0.658)"
   },
   {
    "gemeente": "Beuningen",
@@ -87,6 +123,18 @@
   },
   {
    "gemeente": "Beuningen",
+   "street": "Hoefsmid",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 3 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.512, margin 0.257)"
+  },
+  {
+   "gemeente": "Beuningen",
    "street": "Karpergracht",
    "category": "thing",
    "subcategory": null,
@@ -108,6 +156,42 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.854, margin 0.854)"
+  },
+  {
+   "gemeente": "Beuningen",
+   "street": "Klompenmaker",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 7 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.514, margin 0.311)"
+  },
+  {
+   "gemeente": "Beuningen",
+   "street": "Koperslager",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 5 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.542, margin 0.316)"
+  },
+  {
+   "gemeente": "Beuningen",
+   "street": "Kruisboog",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": "Kruisboog",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 9 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.458, margin 0.265)"
   },
   {
    "gemeente": "Beuningen",
@@ -144,6 +228,54 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.559, margin 0.213)"
+  },
+  {
+   "gemeente": "Beuningen",
+   "street": "Pompenmaker",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": "Pompenmaker (pump maker)",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 3 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.524, margin 0.447)"
+  },
+  {
+   "gemeente": "Beuningen",
+   "street": "Ridderspoor",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Larkspur",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.458, margin 0.221)"
+  },
+  {
+   "gemeente": "Beuningen",
+   "street": "Thorbeckeplein",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johan Rudolph Thorbecke",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 25 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.548, margin 0.264)"
+  },
+  {
+   "gemeente": "Beuningen",
+   "street": "Thorbeckestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johan Rudolph Thorbecke",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 25 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.548, margin 0.264)"
   },
   {
    "gemeente": "Beuningen",
@@ -195,6 +327,18 @@
   },
   {
    "gemeente": "Beuningen",
+   "street": "Verbindingsweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.741, margin 0.741)"
+  },
+  {
+   "gemeente": "Beuningen",
    "street": "Viool",
    "category": "thing",
    "subcategory": "instrument",
@@ -204,6 +348,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'instrument' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.518, margin 0.21)"
+  },
+  {
+   "gemeente": "Beuningen",
+   "street": "Vossenkuil",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Fox",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.681, margin 0.681)"
   },
   {
    "gemeente": "Beuningen",
@@ -228,6 +384,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.625, margin 0.625)"
+  },
+  {
+   "gemeente": "Beuningen",
+   "street": "Zadelmaker",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.595, margin 0.595)"
   },
   {
    "gemeente": "Beuningen",

@@ -1,0 +1,29 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Simpelveld",
+   "street": "Emmastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Simpelveld",
+   "street": "Pater Damiaanstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Father Damien",
+   "entity_description": "19th century Belgian Roman Catholic priest and saint (1840–1889)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: 19th century Belgian Roman Catholic priest and saint (1840–1889)"
+  }
+ ]
+}

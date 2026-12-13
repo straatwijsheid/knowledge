@@ -3,7 +3,31 @@
  "overrides": [
   {
    "gemeente": "Vught",
+   "street": "Bisschop Zwijsenplein",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name has a title/first-name pattern, so it is a person; the buurt theme had forced 'place/dutch_region'; individual not identified"
+  },
+  {
+   "gemeente": "Vught",
    "street": "Jachterf",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Standardised rule: the label 'thing/fauna' came from the buurt theme alone and the street name itself does not indicate it; no namesake identified"
+  },
+  {
+   "gemeente": "Vught",
+   "street": "Jagersboschlaan",
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": null,

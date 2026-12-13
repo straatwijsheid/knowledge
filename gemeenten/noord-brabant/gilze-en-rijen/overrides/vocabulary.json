@@ -1,0 +1,29 @@
+{
+ "layer": "vocabulary",
+ "overrides": [
+  {
+   "gemeente": "Gilze en Rijen",
+   "street": "Dahliaveld",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Dahlia",
+   "entity_description": "Dahlia; Dutch name 'dahlia'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Gilze en Rijen",
+   "street": "Wilhelminaplein",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Queen Wilhelmina",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  }
+ ]
+}

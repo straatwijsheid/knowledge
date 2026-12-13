@@ -1,0 +1,77 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Brunssum",
+   "street": "Albert Schweitzerstraat",
+   "category": "person",
+   "subcategory": "scientist_physician",
+   "entity_label": "Albert Schweitzer",
+   "entity_description": "French-German physician, theologian, musician, and philosopher (1875-1965)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist_physician' (was 'scientist') read from the person's occupations and description: French-German physician, theologian, musician, and philosopher (1875-1"
+  },
+  {
+   "gemeente": "Brunssum",
+   "street": "Emmaweg",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Brunssum",
+   "street": "Hubertusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Hubertus",
+   "entity_description": "Christian saint, first bishop of Liège (c.656-727)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Christian saint, first bishop of Liège (c.656-727)"
+  },
+  {
+   "gemeente": "Brunssum",
+   "street": "Titus Brandsmastraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Titus Brandsma",
+   "entity_description": "Dutch Carmelite friar, Catholic priest, professor of philosophy and saint (1881–1942)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'scientist') read from the person's occupations and description: Dutch Carmelite friar, Catholic priest, professor of philosophy and sa"
+  },
+  {
+   "gemeente": "Brunssum",
+   "street": "Van Ruysdaelstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jacob van Ruisdael",
+   "entity_description": "Dutch painter and engraver (1628-1682)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'physician_medical') read from the person's occupations and description: Dutch painter and engraver (1628-1682)"
+  },
+  {
+   "gemeente": "Brunssum",
+   "street": "Willibrordusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Willibrord",
+   "entity_description": "7th–8th-century Anglo-Saxon missionary bishop, Catholic saint, Apostle of the Frisians and first bishop of Utrecht",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: 7th–8th-century Anglo-Saxon missionary bishop, Catholic saint, Apostle"
+  }
+ ]
+}

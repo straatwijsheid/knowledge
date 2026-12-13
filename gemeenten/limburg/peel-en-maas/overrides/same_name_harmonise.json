@@ -1,0 +1,29 @@
+{
+ "layer": "same_name_harmonise",
+ "overrides": [
+  {
+   "gemeente": "Peel en Maas",
+   "street": "Donk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Harmonised with the same-named street elsewhere (5/6 agree on 'local'); the street's own buurt gave no support for a different reading"
+  },
+  {
+   "gemeente": "Peel en Maas",
+   "street": "Heuvel",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Harmonised with the same-named street elsewhere (19/26 agree on 'local'); the street's own buurt gave no support for a different reading"
+  }
+ ]
+}

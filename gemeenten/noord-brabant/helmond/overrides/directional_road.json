@@ -99,6 +99,18 @@
   },
   {
    "gemeente": "Helmond",
+   "street": "Heikantseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Heikant",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Helmond",
    "street": "Helmondselaan",
    "category": "place",
    "subcategory": "dutch_town",
@@ -175,6 +187,18 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Nuenen",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Helmond",
+   "street": "Schootensepad",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Schooten",
    "entity_description": "Road named after the place it leads to",
    "confidence": 0.6,
    "source": "claude_knowledge",

@@ -1,0 +1,65 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Stein (L.)",
+   "street": "Emmastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Stein (L.)",
+   "street": "Michiel de Ruyterstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Michiel de Ruyter",
+   "entity_description": "Dutch admiral (1607-1676)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'military' (was 'writer_poet') read from the person's occupations and description: Dutch admiral (1607-1676)"
+  },
+  {
+   "gemeente": "Stein (L.)",
+   "street": "Sint Hubertuslaan",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Hubertus",
+   "entity_description": "Christian saint, first bishop of Liège (c.656-727)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Christian saint, first bishop of Liège (c.656-727)"
+  },
+  {
+   "gemeente": "Stein (L.)",
+   "street": "Sint Hubertusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Hubertus",
+   "entity_description": "Christian saint, first bishop of Liège (c.656-727)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Christian saint, first bishop of Liège (c.656-727)"
+  },
+  {
+   "gemeente": "Stein (L.)",
+   "street": "Sint Rochusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Roch",
+   "entity_description": "Christian saint (c.1348 - c.1376)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Christian saint (c.1348 - c.1376)"
+  }
+ ]
+}

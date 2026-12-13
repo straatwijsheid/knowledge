@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Valkenswaard",
+   "street": "Acacialaan",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Acacia",
+   "entity_description": "Acacia / Robinia (false acacia); Dutch name 'acacia'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Valkenswaard",
    "street": "De Vlasakker",
    "category": "thing",
    "subcategory": "flora_food",
@@ -15,12 +27,48 @@
   },
   {
    "gemeente": "Valkenswaard",
+   "street": "Duithof",
+   "category": "thing",
+   "subcategory": "currency",
+   "entity_label": "Duit",
+   "entity_description": "Coin or currency",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Valkenswaard",
+   "street": "Fazantlaan",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Pheasant",
+   "entity_description": "Phasianus colchicus; Dutch name 'fazant'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Valkenswaard",
    "street": "Gerstpad",
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Barley",
    "entity_description": "Hordeum vulgare; Dutch name 'gerst'",
    "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Valkenswaard",
+   "street": "Sint Janskruid",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Janskruid",
+   "entity_description": null,
+   "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
    "notes": null

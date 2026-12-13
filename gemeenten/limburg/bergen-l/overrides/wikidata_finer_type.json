@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Bergen (L.)",
+   "street": "Emmastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Bergen (L.)",
+   "street": "Jacob Ruysdaelstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jacob van Ruisdael",
+   "entity_description": "Dutch painter and engraver (1628-1682)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'physician_medical') read from the person's occupations and description: Dutch painter and engraver (1628-1682)"
+  },
+  {
+   "gemeente": "Bergen (L.)",
+   "street": "Sint Barbarastraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Barbara",
+   "entity_description": "early Christian saint and martyr, from Nicomedia (273-306)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: early Christian saint and martyr, from Nicomedia (273-306)"
+  }
+ ]
+}

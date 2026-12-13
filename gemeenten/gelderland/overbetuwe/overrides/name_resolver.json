@@ -87,6 +87,30 @@
   },
   {
    "gemeente": "Overbetuwe",
+   "street": "De Hoge Wei",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.549, margin 0.549)"
+  },
+  {
+   "gemeente": "Overbetuwe",
+   "street": "De Kleefse Kamp",
+   "category": "place",
+   "subcategory": "foreign_town",
+   "entity_label": "Kleef (Cleves)",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'foreign_town' backed by 7 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.512, margin 0.512)"
+  },
+  {
+   "gemeente": "Overbetuwe",
    "street": "De Veldse Hofstede",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -96,6 +120,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.54, margin 0.54)"
+  },
+  {
+   "gemeente": "Overbetuwe",
+   "street": "De Zandakkers",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.512, margin 0.512)"
   },
   {
    "gemeente": "Overbetuwe",
@@ -123,6 +159,18 @@
   },
   {
    "gemeente": "Overbetuwe",
+   "street": "Dorpswei",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.512, margin 0.512)"
+  },
+  {
+   "gemeente": "Overbetuwe",
    "street": "Eimerensestraat",
    "category": "place",
    "subcategory": "dutch_town",
@@ -147,6 +195,18 @@
   },
   {
    "gemeente": "Overbetuwe",
+   "street": "Fruithof",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Fruit",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.544, margin 0.418)"
+  },
+  {
+   "gemeente": "Overbetuwe",
    "street": "Fruithofstraat",
    "category": "thing",
    "subcategory": null,
@@ -156,6 +216,54 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.583, margin 0.583)"
+  },
+  {
+   "gemeente": "Overbetuwe",
+   "street": "Gele Lis",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Yellow iris",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.775, margin 0.315)"
+  },
+  {
+   "gemeente": "Overbetuwe",
+   "street": "Hagepad Oost",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.719, margin 0.719)"
+  },
+  {
+   "gemeente": "Overbetuwe",
+   "street": "Hagepad West",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.719, margin 0.719)"
+  },
+  {
+   "gemeente": "Overbetuwe",
+   "street": "Hazenakkers",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Hare",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.789, margin 0.734)"
   },
   {
    "gemeente": "Overbetuwe",
@@ -291,6 +399,18 @@
   },
   {
    "gemeente": "Overbetuwe",
+   "street": "Kleipeer",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Clay pear (pear variety)",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.735, margin 0.481)"
+  },
+  {
+   "gemeente": "Overbetuwe",
    "street": "Korte Kerkstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -303,6 +423,18 @@
   },
   {
    "gemeente": "Overbetuwe",
+   "street": "Krabbescheer",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Water soldier",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.775, margin 0.458)"
+  },
+  {
+   "gemeente": "Overbetuwe",
    "street": "Kruisakkers",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -312,6 +444,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.539, margin 0.539)"
+  },
+  {
+   "gemeente": "Overbetuwe",
+   "street": "Kruisbessenstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Gooseberry",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.639, margin 0.639)"
   },
   {
    "gemeente": "Overbetuwe",
@@ -339,6 +483,42 @@
   },
   {
    "gemeente": "Overbetuwe",
+   "street": "Lange Akkers",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.557, margin 0.557)"
+  },
+  {
+   "gemeente": "Overbetuwe",
+   "street": "Ligusterstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Privet",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.798, margin 0.32)"
+  },
+  {
+   "gemeente": "Overbetuwe",
+   "street": "Mermsestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Merm",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 0 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.826, margin 0.826)"
+  },
+  {
+   "gemeente": "Overbetuwe",
    "street": "Molensteen",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -351,6 +531,18 @@
   },
   {
    "gemeente": "Overbetuwe",
+   "street": "Noordhoeksestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Noordhoek",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 4 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.517, margin 0.338)"
+  },
+  {
+   "gemeente": "Overbetuwe",
    "street": "Oosterhoutsestraat",
    "category": "place",
    "subcategory": "dutch_town",
@@ -360,6 +552,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'dutch_town' backed by 4 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.638, margin 0.425)"
+  },
+  {
+   "gemeente": "Overbetuwe",
+   "street": "Oude Groenestraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.512, margin 0.512)"
   },
   {
    "gemeente": "Overbetuwe",
@@ -384,6 +588,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.67, margin 0.479)"
+  },
+  {
+   "gemeente": "Overbetuwe",
+   "street": "Riet",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Reed",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.666, margin 0.343)"
   },
   {
    "gemeente": "Overbetuwe",
@@ -459,6 +675,30 @@
   },
   {
    "gemeente": "Overbetuwe",
+   "street": "Velddwarsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.563, margin 0.563)"
+  },
+  {
+   "gemeente": "Overbetuwe",
+   "street": "Verbindingsweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.539, margin 0.539)"
+  },
+  {
+   "gemeente": "Overbetuwe",
    "street": "Verhulststraat",
    "category": "person",
    "subcategory": "musician_composer",
@@ -492,6 +732,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 1.0, margin 1.0)"
+  },
+  {
+   "gemeente": "Overbetuwe",
+   "street": "Wijnkers",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Wine cherry",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.553, margin 0.268)"
   }
  ]
 }

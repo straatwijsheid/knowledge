@@ -3,6 +3,54 @@
  "overrides": [
   {
    "gemeente": "Echt-Susteren",
+   "street": "1e Heiweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.801, margin 0.801)"
+  },
+  {
+   "gemeente": "Echt-Susteren",
+   "street": "2e Heiweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.801, margin 0.801)"
+  },
+  {
+   "gemeente": "Echt-Susteren",
+   "street": "Bosserheideweg Zijpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.7, margin 0.7)"
+  },
+  {
+   "gemeente": "Echt-Susteren",
+   "street": "Bosserheiweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.535, margin 0.263)"
+  },
+  {
+   "gemeente": "Echt-Susteren",
    "street": "Duindoornstraat",
    "category": "thing",
    "subcategory": null,
@@ -147,6 +195,18 @@
   },
   {
    "gemeente": "Echt-Susteren",
+   "street": "Heiboschweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.769, margin 0.769)"
+  },
+  {
+   "gemeente": "Echt-Susteren",
    "street": "Hofveldweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -168,6 +228,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.725, margin 0.725)"
+  },
+  {
+   "gemeente": "Echt-Susteren",
+   "street": "Houtweg Noord",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.801, margin 0.801)"
   },
   {
    "gemeente": "Echt-Susteren",
@@ -204,6 +276,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landmark' backed by 33 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.642, margin 0.453)"
+  },
+  {
+   "gemeente": "Echt-Susteren",
+   "street": "Keerbosstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.543, margin 0.543)"
   },
   {
    "gemeente": "Echt-Susteren",
@@ -267,6 +351,42 @@
   },
   {
    "gemeente": "Echt-Susteren",
+   "street": "Koperslagerstraat",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 5 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.495, margin 0.319)"
+  },
+  {
+   "gemeente": "Echt-Susteren",
+   "street": "Lange Akkersweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.712, margin 0.712)"
+  },
+  {
+   "gemeente": "Echt-Susteren",
+   "street": "Libellelaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Dragonfly",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.676, margin 0.36)"
+  },
+  {
+   "gemeente": "Echt-Susteren",
    "street": "Ligusterstraat",
    "category": "thing",
    "subcategory": null,
@@ -276,6 +396,42 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.654, margin 0.272)"
+  },
+  {
+   "gemeente": "Echt-Susteren",
+   "street": "Looierstraat",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 9 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.466, margin 0.331)"
+  },
+  {
+   "gemeente": "Echt-Susteren",
+   "street": "Mandenmakerstraat",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": "Basket-maker",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 9 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.549, margin 0.549)"
+  },
+  {
+   "gemeente": "Echt-Susteren",
+   "street": "Middenheideveldweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.593, margin 0.593)"
   },
   {
    "gemeente": "Echt-Susteren",
@@ -291,6 +447,18 @@
   },
   {
    "gemeente": "Echt-Susteren",
+   "street": "Olieslagerstraat",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 3 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.516, margin 0.432)"
+  },
+  {
+   "gemeente": "Echt-Susteren",
    "street": "Oude Grote Baan",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -300,6 +468,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.533, margin 0.533)"
+  },
+  {
+   "gemeente": "Echt-Susteren",
+   "street": "Oude Heiveldweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.526, margin 0.526)"
   },
   {
    "gemeente": "Echt-Susteren",
@@ -363,6 +543,18 @@
   },
   {
    "gemeente": "Echt-Susteren",
+   "street": "Waterbeemdenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.769, margin 0.769)"
+  },
+  {
+   "gemeente": "Echt-Susteren",
    "street": "Wolfswei",
    "category": "thing",
    "subcategory": null,
@@ -372,6 +564,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.666, margin 0.666)"
+  },
+  {
+   "gemeente": "Echt-Susteren",
+   "street": "Zadelmakerstraat",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.549, margin 0.549)"
   },
   {
    "gemeente": "Echt-Susteren",

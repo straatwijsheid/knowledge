@@ -27,6 +27,18 @@
   },
   {
    "gemeente": "Boekel",
+   "street": "Koolzaad",
+   "category": "thing",
+   "subcategory": "flora_food",
+   "entity_label": "Rapeseed",
+   "entity_description": "Brassica napus; Dutch name 'koolzaad'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Boekel",
    "street": "Sint Agathaplein",
    "category": "person",
    "subcategory": "religious",
@@ -43,6 +55,18 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint John",
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Boekel",
+   "street": "Sint Josephplein",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Joseph",
    "entity_description": null,
    "confidence": 0.4,
    "source": "claude_knowledge",

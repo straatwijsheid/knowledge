@@ -111,6 +111,18 @@
   },
   {
    "gemeente": "Sluis",
+   "street": "Duindoornstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Sea buckthorn",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.764, margin 0.451)"
+  },
+  {
+   "gemeente": "Sluis",
    "street": "Duinroos",
    "category": "thing",
    "subcategory": null,
@@ -651,6 +663,30 @@
   },
   {
    "gemeente": "Sluis",
+   "street": "Sterntjeslaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Tern",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.912, margin 0.912)"
+  },
+  {
+   "gemeente": "Sluis",
+   "street": "Sterrekroos",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Starwort",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.745, margin 0.353)"
+  },
+  {
+   "gemeente": "Sluis",
    "street": "Torenweidelaan",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -720,6 +756,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.507, margin 0.507)"
+  },
+  {
+   "gemeente": "Sluis",
+   "street": "Waterranonkel",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Water crowfoot",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.764, margin 0.364)"
   },
   {
    "gemeente": "Sluis",
@@ -816,6 +864,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.524, margin 0.524)"
+  },
+  {
+   "gemeente": "Sluis",
+   "street": "Zwanebloem",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Flowering rush",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.651, margin 0.28)"
   }
  ]
 }

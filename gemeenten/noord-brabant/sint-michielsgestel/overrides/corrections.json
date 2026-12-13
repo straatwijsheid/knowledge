@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Sint-Michielsgestel",
+   "street": "Bedrijvenweg",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": "Trade or craft term",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a business-park word (bedrijven = businesses), a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+  },
+  {
+   "gemeente": "Sint-Michielsgestel",
    "street": "Bierensstraat",
    "category": "person",
    "subcategory": "unspecified_individual",

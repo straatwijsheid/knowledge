@@ -1,0 +1,41 @@
+{
+ "layer": "vocabulary",
+ "overrides": [
+  {
+   "gemeente": "Dongen",
+   "street": "Hazelaarstraat",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Hazel",
+   "entity_description": "Corylus avellana; Dutch name 'hazelaar'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Dongen",
+   "street": "Narcisstraat",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Daffodil",
+   "entity_description": "Narcissus; Dutch name 'narcis'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Dongen",
+   "street": "Wilhelminalaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Queen Wilhelmina",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  }
+ ]
+}

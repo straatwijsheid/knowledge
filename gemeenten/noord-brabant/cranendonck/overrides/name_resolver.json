@@ -15,6 +15,18 @@
   },
   {
    "gemeente": "Cranendonck",
+   "street": "Bergsestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Bergen op Zoom",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 11 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.511, margin 0.204)"
+  },
+  {
+   "gemeente": "Cranendonck",
    "street": "De Spar",
    "category": "thing",
    "subcategory": "flora",

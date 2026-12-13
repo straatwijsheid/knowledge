@@ -3,11 +3,35 @@
  "overrides": [
   {
    "gemeente": "Steenbergen",
+   "street": "Klaproosplein",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Corn poppy",
+   "entity_description": "Papaver rhoeas; Dutch name 'klaproos'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Steenbergen",
    "street": "Klaverstraat",
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Clover",
    "entity_description": "Trifolium; Dutch name 'klaver'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Steenbergen",
+   "street": "Oranjeplein",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "House of Orange",
+   "entity_description": "Name shared by several people; only the kind of namesake is asserted",
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,

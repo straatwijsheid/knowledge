@@ -1,0 +1,17 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Middelburg (Z.)",
+   "street": "Hugo de Grootlaan",
+   "category": "person",
+   "subcategory": "legal_scholar",
+   "entity_label": "Hugo Grotius",
+   "entity_description": "Dutch jurist and scholar (1583-1645)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q154959",
+   "notes": "Wikidata matched 'Hugo de Groot' (3 sitelinks); 'Hugo Grotius' (94 sitelinks) is also called 'Hugo de Groot' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

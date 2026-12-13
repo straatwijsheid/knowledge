@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Heerlen",
+   "street": "Agaatstraat",
+   "category": "thing",
+   "subcategory": "mineral",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mineral' backed by 5 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.588, margin 0.588)"
+  },
+  {
+   "gemeente": "Heerlen",
    "street": "Alberdingk Thijmplein",
    "category": "person",
    "subcategory": "writer_poet",
@@ -99,6 +111,18 @@
   },
   {
    "gemeente": "Heerlen",
+   "street": "Heihoven",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.589, margin 0.262)"
+  },
+  {
+   "gemeente": "Heerlen",
    "street": "Het Bergske",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -108,6 +132,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.528, margin 0.528)"
+  },
+  {
+   "gemeente": "Heerlen",
+   "street": "Kamperheideweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.792, margin 0.792)"
   },
   {
    "gemeente": "Heerlen",
@@ -132,6 +168,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'religious' backed by 0 classified streets elsewhere, rules ['title_pattern']; neighbours in the buurt/wijk fit it (score 0.636, margin 0.636)"
+  },
+  {
+   "gemeente": "Heerlen",
+   "street": "Koperslager",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 5 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.495, margin 0.32)"
   },
   {
    "gemeente": "Heerlen",
@@ -168,6 +216,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.613, margin 0.613)"
+  },
+  {
+   "gemeente": "Heerlen",
+   "street": "Lindberghstraat",
+   "category": "person",
+   "subcategory": "aviation_pioneer",
+   "entity_label": "Charles Lindbergh",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'aviation_pioneer' backed by 3 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.533, margin 0.213)"
+  },
+  {
+   "gemeente": "Heerlen",
+   "street": "Looierstraat",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 9 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.473, margin 0.383)"
   },
   {
    "gemeente": "Heerlen",
@@ -255,6 +327,30 @@
   },
   {
    "gemeente": "Heerlen",
+   "street": "Saffierstraat",
+   "category": "thing",
+   "subcategory": "mineral",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mineral' backed by 7 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.588, margin 0.588)"
+  },
+  {
+   "gemeente": "Heerlen",
+   "street": "Schrijnwerkerstraat",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": "Schrijnwerker",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.526, margin 0.526)"
+  },
+  {
+   "gemeente": "Heerlen",
    "street": "Semmelweisstraat",
    "category": "person",
    "subcategory": "scientist",
@@ -324,6 +420,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.516, margin 0.516)"
+  },
+  {
+   "gemeente": "Heerlen",
+   "street": "Zandkuilenstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.589, margin 0.589)"
   }
  ]
 }

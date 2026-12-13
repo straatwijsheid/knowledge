@@ -1,0 +1,77 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Lingewaard",
+   "street": "De Geerstraat",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Charles De Geer",
+   "entity_description": "Swedish entomologist, industrialist and civil servant (1720-1778)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'explorer' (was 'scientist') read from the person's occupations and description: Swedish entomologist, industrialist and civil servant (1720-1778)"
+  },
+  {
+   "gemeente": "Lingewaard",
+   "street": "Emmastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Lingewaard",
+   "street": "Kardinaal de Jongstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Johannes de Jong",
+   "entity_description": "Catholic cardinal (1885-1955)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'writer_poet') read from the person's occupations and description: Catholic cardinal (1885-1955)"
+  },
+  {
+   "gemeente": "Lingewaard",
+   "street": "Laurentiusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Laurentius",
+   "entity_description": "archpriest, antipope elected in 498",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: archpriest, antipope elected in 498"
+  },
+  {
+   "gemeente": "Lingewaard",
+   "street": "Lidwinastraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Lidwina",
+   "entity_description": "Dutch Catholic saint",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Dutch Catholic saint"
+  },
+  {
+   "gemeente": "Lingewaard",
+   "street": "Veronica",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Veronica",
+   "entity_description": "Christian saint",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Christian saint"
+  }
+ ]
+}

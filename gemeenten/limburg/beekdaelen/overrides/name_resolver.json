@@ -51,6 +51,30 @@
   },
   {
    "gemeente": "Beekdaelen",
+   "street": "Beukenboomsweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Beech",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.654, margin 0.654)"
+  },
+  {
+   "gemeente": "Beekdaelen",
+   "street": "Botermarkt",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.475, margin 0.356)"
+  },
+  {
+   "gemeente": "Beekdaelen",
    "street": "Dorpveldweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -96,6 +120,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.504, margin 0.504)"
+  },
+  {
+   "gemeente": "Beekdaelen",
+   "street": "Groenhaagweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.711, margin 0.711)"
   },
   {
    "gemeente": "Beekdaelen",
@@ -171,6 +207,18 @@
   },
   {
    "gemeente": "Beekdaelen",
+   "street": "Nieuwstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.563, margin 0.355)"
+  },
+  {
+   "gemeente": "Beekdaelen",
    "street": "Nieuwwegske",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -192,6 +240,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.494, margin 0.403)"
+  },
+  {
+   "gemeente": "Beekdaelen",
+   "street": "Oudestraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.487, margin 0.314)"
   },
   {
    "gemeente": "Beekdaelen",

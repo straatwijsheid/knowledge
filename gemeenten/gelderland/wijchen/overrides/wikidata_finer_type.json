@@ -1,0 +1,65 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Wijchen",
+   "street": "De Geer",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Charles De Geer",
+   "entity_description": "Swedish entomologist, industrialist and civil servant (1720-1778)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'explorer' (was 'scientist') read from the person's occupations and description: Swedish entomologist, industrialist and civil servant (1720-1778)"
+  },
+  {
+   "gemeente": "Wijchen",
+   "street": "Dominicusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Dominic",
+   "entity_description": "founder of the Dominican Order (1170–1221)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: founder of the Dominican Order (1170–1221)"
+  },
+  {
+   "gemeente": "Wijchen",
+   "street": "Pius XII straat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Pius XII",
+   "entity_description": "pope of the Catholic Church from 1939 to 1958",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: pope of the Catholic Church from 1939 to 1958"
+  },
+  {
+   "gemeente": "Wijchen",
+   "street": "Sint Jorispad",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint George",
+   "entity_description": "Christian saint and martyr (died 303)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Christian saint and martyr (died 303)"
+  },
+  {
+   "gemeente": "Wijchen",
+   "street": "Willibrordusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Willibrord",
+   "entity_description": "7th–8th-century Anglo-Saxon missionary bishop, Catholic saint, Apostle of the Frisians and first bishop of Utrecht",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: 7th–8th-century Anglo-Saxon missionary bishop, Catholic saint, Apostle"
+  }
+ ]
+}

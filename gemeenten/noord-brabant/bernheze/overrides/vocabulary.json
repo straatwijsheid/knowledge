@@ -3,6 +3,54 @@
  "overrides": [
   {
    "gemeente": "Bernheze",
+   "street": "Acacialaan",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Acacia",
+   "entity_description": "Acacia / Robinia (false acacia); Dutch name 'acacia'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Bernheze",
+   "street": "De Wolfskamp",
+   "category": "thing",
+   "subcategory": "fauna_mammal",
+   "entity_label": "Wolf",
+   "entity_description": "Canis lupus; Dutch name 'wolf'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Bernheze",
+   "street": "Franckstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "César Franck",
+   "entity_description": "Composer",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Bernheze",
+   "street": "Gagelstraat",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Bog myrtle",
+   "entity_description": "Myrica gale; Dutch name 'gagel'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Bernheze",
    "street": "Hazenpad",
    "category": "thing",
    "subcategory": "fauna_mammal",
@@ -69,6 +117,18 @@
    "entity_label": "Fox",
    "entity_description": "Vulpes vulpes; Dutch name 'vos'",
    "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Bernheze",
+   "street": "Wagnerplein",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Richard Wagner",
+   "entity_description": "Composer",
+   "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
    "notes": null

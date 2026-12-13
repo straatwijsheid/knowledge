@@ -123,6 +123,18 @@
   },
   {
    "gemeente": "Wijchen",
+   "street": "Groenewoudseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Groenewoud",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 5 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.797, margin 0.797)"
+  },
+  {
+   "gemeente": "Wijchen",
    "street": "Grootvenseweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -195,6 +207,18 @@
   },
   {
    "gemeente": "Wijchen",
+   "street": "Hoefsmid",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 3 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.493, margin 0.219)"
+  },
+  {
+   "gemeente": "Wijchen",
    "street": "Hogeveld",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -231,6 +255,54 @@
   },
   {
    "gemeente": "Wijchen",
+   "street": "Klompenmaker",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 7 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.495, margin 0.273)"
+  },
+  {
+   "gemeente": "Wijchen",
+   "street": "Koperslager",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 5 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.523, margin 0.278)"
+  },
+  {
+   "gemeente": "Wijchen",
+   "street": "Kruisstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.456, margin 0.335)"
+  },
+  {
+   "gemeente": "Wijchen",
+   "street": "Laaksestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Laak",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 1 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.77, margin 0.77)"
+  },
+  {
+   "gemeente": "Wijchen",
    "street": "Leurseweg",
    "category": "place",
    "subcategory": "dutch_town",
@@ -252,6 +324,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.632, margin 0.307)"
+  },
+  {
+   "gemeente": "Wijchen",
+   "street": "Mandenmaker",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": "Basket-maker",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 9 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.576, margin 0.576)"
   },
   {
    "gemeente": "Wijchen",
@@ -288,6 +372,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'dutch_town' backed by 0 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.866, margin 0.866)"
+  },
+  {
+   "gemeente": "Wijchen",
+   "street": "Oosterweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.506, margin 0.261)"
   },
   {
    "gemeente": "Wijchen",
@@ -339,6 +435,18 @@
   },
   {
    "gemeente": "Wijchen",
+   "street": "Staddijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.552, margin 0.391)"
+  },
+  {
+   "gemeente": "Wijchen",
    "street": "Veldse Hoek",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -360,6 +468,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.866, margin 0.866)"
+  },
+  {
+   "gemeente": "Wijchen",
+   "street": "Wezelseberg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Weasel",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.538, margin 0.538)"
+  },
+  {
+   "gemeente": "Wijchen",
+   "street": "Wezelsebergweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Weasel",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.865, margin 0.865)"
   },
   {
    "gemeente": "Wijchen",

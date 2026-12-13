@@ -27,6 +27,42 @@
   },
   {
    "gemeente": "Laarbeek",
+   "street": "Burgemeester Seelenlaan",
+   "category": "person",
+   "subcategory": "mayor_local",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mayor_local' backed by 0 classified streets elsewhere, rules ['title_pattern']; neighbours in the buurt/wijk fit it (score 0.451, margin 0.22)"
+  },
+  {
+   "gemeente": "Laarbeek",
+   "street": "Burgemeester van den Heuvelstraat",
+   "category": "person",
+   "subcategory": "mayor_local",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mayor_local' backed by 0 classified streets elsewhere, rules ['title_pattern']; neighbours in the buurt/wijk fit it (score 0.478, margin 0.249)"
+  },
+  {
+   "gemeente": "Laarbeek",
+   "street": "Burgemeester van der Weidenlaan",
+   "category": "person",
+   "subcategory": "mayor_local",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mayor_local' backed by 0 classified streets elsewhere, rules ['title_pattern']; neighbours in the buurt/wijk fit it (score 0.451, margin 0.22)"
+  },
+  {
+   "gemeente": "Laarbeek",
    "street": "De Dorsvlegel",
    "category": "thing",
    "subcategory": "technology_term",

@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Nederweert",
+   "street": "Achterhoutvendijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.597, margin 0.597)"
+  },
+  {
+   "gemeente": "Nederweert",
    "street": "Amaliastraat",
    "category": "person",
    "subcategory": "monarch_statesman",
@@ -36,6 +48,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.53, margin 0.53)"
+  },
+  {
+   "gemeente": "Nederweert",
+   "street": "Graanmolen",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.548, margin 0.548)"
   },
   {
    "gemeente": "Nederweert",
@@ -87,6 +111,30 @@
   },
   {
    "gemeente": "Nederweert",
+   "street": "Kruisstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.487, margin 0.219)"
+  },
+  {
+   "gemeente": "Nederweert",
+   "street": "Lage Kuilen",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.603, margin 0.603)"
+  },
+  {
+   "gemeente": "Nederweert",
    "street": "Leveroysedijk",
    "category": "place",
    "subcategory": "dutch_town",
@@ -132,6 +180,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'dutch_town' backed by 0 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.683, margin 0.608)"
+  },
+  {
+   "gemeente": "Nederweert",
+   "street": "Nieuwstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.502, margin 0.243)"
+  },
+  {
+   "gemeente": "Nederweert",
+   "street": "Noordhoeveweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.664, margin 0.664)"
   },
   {
    "gemeente": "Nederweert",
@@ -228,6 +300,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'archaeology_term' backed by 3 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.5, margin 0.404)"
+  },
+  {
+   "gemeente": "Nederweert",
+   "street": "Visdijk",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Fish",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.598, margin 0.446)"
+  },
+  {
+   "gemeente": "Nederweert",
+   "street": "Zuidhoeveweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.47, margin 0.3)"
   },
   {
    "gemeente": "Nederweert",

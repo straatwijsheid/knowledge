@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Moerdijk",
+   "street": "Esdoornpad",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Maple",
+   "entity_description": "Acer; Dutch name 'esdoorn'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Moerdijk",
    "street": "Rozemarijnstraat",
    "category": "thing",
    "subcategory": "flora_herb",
@@ -33,6 +45,18 @@
    "entity_label": "Saint Martin",
    "entity_description": null,
    "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Moerdijk",
+   "street": "Wielewaalweg",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Golden oriole",
+   "entity_description": "Oriolus oriolus; Dutch name 'wielewaal'",
+   "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
    "notes": null

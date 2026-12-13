@@ -435,6 +435,18 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Groenlostraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Groenlo",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.573, margin 0.206)"
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Groenstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",

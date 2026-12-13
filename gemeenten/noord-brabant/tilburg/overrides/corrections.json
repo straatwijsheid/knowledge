@@ -15,6 +15,30 @@
   },
   {
    "gemeente": "Tilburg",
+   "street": "Alpenpas",
+   "category": "place",
+   "subcategory": "alpine_geography",
+   "entity_label": null,
+   "entity_description": "Mountain pass in the Alps",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the buurt is named after Alpine places and a pas is a mountain pass; set by hand instead of an unnamed local feature"
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "Ambachtsweg",
+   "category": "thing",
+   "subcategory": "development_concept",
+   "entity_label": null,
+   "entity_description": "Trade, industry or profession term",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+  },
+  {
+   "gemeente": "Tilburg",
    "street": "Aphroditepad",
    "category": "person",
    "subcategory": "mythological_figure",

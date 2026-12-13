@@ -267,6 +267,18 @@
   },
   {
    "gemeente": "Hulst",
+   "street": "Oostzijde Veerhaven",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.762, margin 0.762)"
+  },
+  {
+   "gemeente": "Hulst",
    "street": "Oude Hogeweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -375,6 +387,18 @@
   },
   {
    "gemeente": "Hulst",
+   "street": "Zeekraal",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Glasswort (samphire)",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.659, margin 0.384)"
+  },
+  {
+   "gemeente": "Hulst",
    "street": "Zeildijk",
    "category": "thing",
    "subcategory": "technology_term",
@@ -384,6 +408,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'technology_term' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.586, margin 0.586)"
+  },
+  {
+   "gemeente": "Hulst",
+   "street": "Zuiderpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.483, margin 0.417)"
+  },
+  {
+   "gemeente": "Hulst",
+   "street": "de Ruyterlaan",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'other' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.663, margin 0.663)"
   }
  ]
 }

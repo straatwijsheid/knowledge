@@ -15,6 +15,42 @@
   },
   {
    "gemeente": "Brunssum",
+   "street": "Boskriek",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Wild cherry",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.644, margin 0.266)"
+  },
+  {
+   "gemeente": "Brunssum",
+   "street": "Drossaard",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 9 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.542, margin 0.305)"
+  },
+  {
+   "gemeente": "Brunssum",
+   "street": "Eglantier",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Sweet briar",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.644, margin 0.263)"
+  },
+  {
+   "gemeente": "Brunssum",
    "street": "Ganzevoet",
    "category": "thing",
    "subcategory": null,
@@ -48,6 +84,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.854, margin 0.854)"
+  },
+  {
+   "gemeente": "Brunssum",
+   "street": "Koperslager",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 5 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.702, margin 0.568)"
+  },
+  {
+   "gemeente": "Brunssum",
+   "street": "Liguster",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Privet",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.696, margin 0.302)"
   },
   {
    "gemeente": "Brunssum",
@@ -99,6 +159,18 @@
   },
   {
    "gemeente": "Brunssum",
+   "street": "Touwslager",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": "Rope-maker",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.647, margin 0.49)"
+  },
+  {
+   "gemeente": "Brunssum",
    "street": "Wagenmaker",
    "category": "thing",
    "subcategory": "occupation_guild",
@@ -120,6 +192,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landmark' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.487, margin 0.262)"
+  },
+  {
+   "gemeente": "Brunssum",
+   "street": "Zadelmaker",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.783, margin 0.783)"
   }
  ]
 }

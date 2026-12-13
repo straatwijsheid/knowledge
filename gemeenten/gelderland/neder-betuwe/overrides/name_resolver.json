@@ -111,6 +111,30 @@
   },
   {
    "gemeente": "Neder-Betuwe",
+   "street": "Hogeveldseweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.809, margin 0.809)"
+  },
+  {
+   "gemeente": "Neder-Betuwe",
+   "street": "Juttepeer",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Jutte pear (pear variety)",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.479, margin 0.246)"
+  },
+  {
+   "gemeente": "Neder-Betuwe",
    "street": "Kerkdwarsstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -180,6 +204,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.465, margin 0.243)"
+  },
+  {
+   "gemeente": "Neder-Betuwe",
+   "street": "Oudesteeg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.71, margin 0.573)"
+  },
+  {
+   "gemeente": "Neder-Betuwe",
+   "street": "Slotstraat",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 8 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.477, margin 0.349)"
   },
   {
    "gemeente": "Neder-Betuwe",

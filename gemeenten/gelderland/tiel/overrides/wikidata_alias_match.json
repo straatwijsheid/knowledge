@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Tiel",
+   "street": "Jan Vermeerstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Johannes Vermeer",
+   "entity_description": "Dutch painter (1632–1675)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q41264",
+   "notes": "Wikidata matched 'Jan Vermeer' (0 sitelinks); 'Johannes Vermeer' (117 sitelinks) is also called 'Jan Vermeer' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Tiel",
+   "street": "Julianalaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Juliana of the Netherlands",
+   "entity_description": "Queen of the Netherlands from 1948 to 1980 (1909-2004)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q154946",
+   "notes": "Wikidata matched 'Juliana' (1 sitelinks); 'Juliana of the Netherlands' (68 sitelinks) is also called 'Juliana' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Tiel",
+   "street": "Pieter Brueghelstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Pieter Bruegel the Elder",
+   "entity_description": "Flemish painter (1526–1569)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q43270",
+   "notes": "Wikidata matched 'Pieter III. Brueghel' (5 sitelinks); 'Pieter Bruegel the Elder' (92 sitelinks) is also called 'Pieter Brueghel' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

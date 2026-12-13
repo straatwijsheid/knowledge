@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Gennep",
+   "street": "Genneperhuisweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Genneperhuis",
+   "entity_description": "historic=ruins (OpenStreetMap historic=ruins); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/240170644",
+   "notes": "Same-named OpenStreetMap feature 'Genneperhuis' (historic=ruins) 803 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Gennep",
    "street": "Maasstraat",
    "category": "place",
    "subcategory": "river",
@@ -24,6 +36,18 @@
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/924503584",
    "notes": "Same-named OpenStreetMap feature 'Maas' (waterway=river) 595 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Gennep",
+   "street": "Paesplasweg",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Paesplas",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/78802955",
+   "notes": "Same-named OpenStreetMap feature 'Paesplas' (natural=water) 687 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
   }
  ]
 }

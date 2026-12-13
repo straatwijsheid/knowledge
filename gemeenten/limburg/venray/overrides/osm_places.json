@@ -39,6 +39,18 @@
   },
   {
    "gemeente": "Venray",
+   "street": "Loobeek",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Loobeek",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/43045140",
+   "notes": "Same-named OpenStreetMap feature 'Loobeek' (place=hamlet) 260 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Venray",
    "street": "Meerselsepeel",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -48,6 +60,18 @@
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/437166569",
    "notes": "Same-named OpenStreetMap feature 'Meerselsepeel' (leisure=nature_reserve) 386 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Venray",
+   "street": "Zwarteklef",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Zwarteklef",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/42967744",
+   "notes": "Same-named OpenStreetMap feature 'Zwarteklef' (place=hamlet) 300 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
   }
  ]
 }

@@ -51,6 +51,18 @@
   },
   {
    "gemeente": "Roermond",
+   "street": "Beltmolen",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'technology_term' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.536, margin 0.536)"
+  },
+  {
+   "gemeente": "Roermond",
    "street": "Bisschop Lindanussingel",
    "category": "person",
    "subcategory": "religious",
@@ -111,6 +123,18 @@
   },
   {
    "gemeente": "Roermond",
+   "street": "Damianuskamp",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'other' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.663, margin 0.599)"
+  },
+  {
+   "gemeente": "Roermond",
    "street": "De Klein Hei",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -132,6 +156,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.713, margin 0.713)"
+  },
+  {
+   "gemeente": "Roermond",
+   "street": "Fokkerstraat",
+   "category": "person",
+   "subcategory": "aviation_pioneer",
+   "entity_label": "Anthony Fokker",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'aviation_pioneer' backed by 3 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.586, margin 0.231)"
   },
   {
    "gemeente": "Roermond",
@@ -207,6 +243,18 @@
   },
   {
    "gemeente": "Roermond",
+   "street": "Koninginnelaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'monarch_statesman' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.705, margin 0.555)"
+  },
+  {
+   "gemeente": "Roermond",
    "street": "Kortenaerstraat",
    "category": "person",
    "subcategory": "military_naval_or_politician",
@@ -228,6 +276,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.51, margin 0.51)"
+  },
+  {
+   "gemeente": "Roermond",
+   "street": "Langs de Beek",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.535, margin 0.535)"
   },
   {
    "gemeente": "Roermond",
@@ -276,6 +336,42 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.537, margin 0.537)"
+  },
+  {
+   "gemeente": "Roermond",
+   "street": "Oude Baan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.477, margin 0.35)"
+  },
+  {
+   "gemeente": "Roermond",
+   "street": "Oudebaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.477, margin 0.35)"
+  },
+  {
+   "gemeente": "Roermond",
+   "street": "Oudeweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.671, margin 0.588)"
   },
   {
    "gemeente": "Roermond",
@@ -372,6 +468,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'politician_statesman' backed by 18 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.622, margin 0.256)"
+  },
+  {
+   "gemeente": "Roermond",
+   "street": "Turfheide",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.773, margin 0.773)"
   },
   {
    "gemeente": "Roermond",

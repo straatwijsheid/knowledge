@@ -147,6 +147,18 @@
   },
   {
    "gemeente": "Valkenburg aan de Geul",
+   "street": "Kruissteenstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.621, margin 0.621)"
+  },
+  {
+   "gemeente": "Valkenburg aan de Geul",
    "street": "Kruisstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -216,6 +228,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.871, margin 0.871)"
+  },
+  {
+   "gemeente": "Valkenburg aan de Geul",
+   "street": "Wolfsdriesweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Wolf",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.777, margin 0.777)"
   }
  ]
 }

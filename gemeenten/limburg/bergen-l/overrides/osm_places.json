@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Bergen (L.)",
+   "street": "'t Leuken",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Leuken",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/1382046080",
+   "notes": "Same-named OpenStreetMap feature 'Leuken' (place=hamlet) 783 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Bergen (L.)",
    "street": "Hengeland",
    "category": "place",
    "subcategory": "local_landscape_feature",

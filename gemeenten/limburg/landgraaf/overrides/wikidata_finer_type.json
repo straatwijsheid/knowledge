@@ -1,0 +1,65 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Landgraaf",
+   "street": "Don Boscolaan",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "John Bosco",
+   "entity_description": "Italian Roman Catholic priest, educator, writer (1815–1888)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Italian Roman Catholic priest, educator, writer (1815–1888)"
+  },
+  {
+   "gemeente": "Landgraaf",
+   "street": "Emmastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Landgraaf",
+   "street": "Juliana van Stolbergstraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Juliana of Stolberg",
+   "entity_description": "German countess (1506–1580)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: German countess (1506–1580)"
+  },
+  {
+   "gemeente": "Landgraaf",
+   "street": "Michiel de Ruyterstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Michiel de Ruyter",
+   "entity_description": "Dutch admiral (1607-1676)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'military' (was 'writer_poet') read from the person's occupations and description: Dutch admiral (1607-1676)"
+  },
+  {
+   "gemeente": "Landgraaf",
+   "street": "Mies van der Rohestraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Ludwig Mies van der Rohe",
+   "entity_description": "German architect (1886–1969)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'other') read from the person's occupations and description: German architect (1886–1969)"
+  }
+ ]
+}

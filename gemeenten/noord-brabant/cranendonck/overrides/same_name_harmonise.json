@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Cranendonck",
+   "street": "Floralaan",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Flora (goddess of flowers)",
+   "entity_description": "Flora; Dutch name 'flora'",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Harmonised with the same-named street elsewhere (7/9 agree on 'thing'); the street's own buurt gave no support for a different reading"
+  },
+  {
+   "gemeente": "Cranendonck",
    "street": "Markt",
    "category": "place",
    "subcategory": "local_landmark",
@@ -12,6 +24,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Harmonised with the same-named street elsewhere (25/33 agree on 'local'); the street's own buurt gave no support for a different reading"
+  },
+  {
+   "gemeente": "Cranendonck",
+   "street": "Marktstraat",
+   "category": "thing",
+   "subcategory": "local_landmark",
+   "entity_label": "Market",
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Harmonised with the same-named street elsewhere (22/31 agree on 'thing'); the street's own buurt gave no support for a different reading"
   }
  ]
 }

@@ -51,6 +51,30 @@
   },
   {
    "gemeente": "Weert",
+   "street": "Beltmolen",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'technology_term' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.76, margin 0.76)"
+  },
+  {
+   "gemeente": "Weert",
+   "street": "Bieskampweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Rush",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.738, margin 0.738)"
+  },
+  {
+   "gemeente": "Weert",
    "street": "Bisschop Moorsstraat",
    "category": "person",
    "subcategory": "religious",
@@ -60,6 +84,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'religious' backed by 0 classified streets elsewhere, rules ['title_pattern']; neighbours in the buurt/wijk fit it (score 0.67, margin 0.67)"
+  },
+  {
+   "gemeente": "Weert",
+   "street": "Bosbeemd",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Forest (woodland)",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.703, margin 0.405)"
   },
   {
    "gemeente": "Weert",
@@ -207,6 +243,18 @@
   },
   {
    "gemeente": "Weert",
+   "street": "Graanmolen",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.682, margin 0.682)"
+  },
+  {
+   "gemeente": "Weert",
    "street": "Haveneind",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -315,6 +363,18 @@
   },
   {
    "gemeente": "Weert",
+   "street": "Karekiethof",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Reed warbler",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 7 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.849, margin 0.242)"
+  },
+  {
+   "gemeente": "Weert",
    "street": "Kelvinstraat",
    "category": "person",
    "subcategory": "scientist",
@@ -324,6 +384,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'scientist' backed by 2 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.684, margin 0.292)"
+  },
+  {
+   "gemeente": "Weert",
+   "street": "Knoopkruid",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Common knapweed",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.456, margin 0.266)"
   },
   {
    "gemeente": "Weert",
@@ -351,6 +423,30 @@
   },
   {
    "gemeente": "Weert",
+   "street": "Kruisdijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.475, margin 0.328)"
+  },
+  {
+   "gemeente": "Weert",
+   "street": "Kruisstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.462, margin 0.331)"
+  },
+  {
+   "gemeente": "Weert",
    "street": "Langpoort",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -375,6 +471,54 @@
   },
   {
    "gemeente": "Weert",
+   "street": "Looier",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 9 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.489, margin 0.359)"
+  },
+  {
+   "gemeente": "Weert",
+   "street": "Moerakkerplein",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.682, margin 0.682)"
+  },
+  {
+   "gemeente": "Weert",
+   "street": "Mussenberg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Sparrow",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 1.0, margin 1.0)"
+  },
+  {
+   "gemeente": "Weert",
+   "street": "Nieuwstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.48, margin 0.247)"
+  },
+  {
+   "gemeente": "Weert",
    "street": "Noorderlaan",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -396,6 +540,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.698, margin 0.309)"
+  },
+  {
+   "gemeente": "Weert",
+   "street": "Oud Boshoven",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.517, margin 0.238)"
   },
   {
    "gemeente": "Weert",
@@ -435,6 +591,30 @@
   },
   {
    "gemeente": "Weert",
+   "street": "Oudesteeg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.592, margin 0.425)"
+  },
+  {
+   "gemeente": "Weert",
+   "street": "Ringbaan Noord",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.682, margin 0.682)"
+  },
+  {
+   "gemeente": "Weert",
    "street": "Ringbaan Oost",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -471,6 +651,30 @@
   },
   {
    "gemeente": "Weert",
+   "street": "Saturnus",
+   "category": "person",
+   "subcategory": "mythological_figure",
+   "entity_label": "Saturn",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mythological_figure' backed by 10 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.467, margin 0.208)"
+  },
+  {
+   "gemeente": "Weert",
+   "street": "Singelvenpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.803, margin 0.803)"
+  },
+  {
+   "gemeente": "Weert",
    "street": "Singelvenweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -492,6 +696,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landmark' backed by 8 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.471, margin 0.349)"
+  },
+  {
+   "gemeente": "Weert",
+   "street": "Stellingmolen",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'technology_term' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.535, margin 0.303)"
+  },
+  {
+   "gemeente": "Weert",
+   "street": "Stormmeeuw",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Common gull",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.864, margin 0.256)"
   },
   {
    "gemeente": "Weert",
@@ -519,6 +747,18 @@
   },
   {
    "gemeente": "Weert",
+   "street": "Veldbeemd",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Field meadow",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.642, margin 0.203)"
+  },
+  {
+   "gemeente": "Weert",
    "street": "Vliesvenweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -540,6 +780,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.483, margin 0.404)"
+  },
+  {
+   "gemeente": "Weert",
+   "street": "Zilvermeeuw",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Herring gull",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 6 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.854, margin 0.234)"
+  },
+  {
+   "gemeente": "Weert",
+   "street": "Zuiderstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.469, margin 0.415)"
   }
  ]
 }

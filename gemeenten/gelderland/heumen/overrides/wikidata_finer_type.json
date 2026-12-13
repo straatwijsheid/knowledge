@@ -1,0 +1,29 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Heumen",
+   "street": "Diederikpad",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Desiderius",
+   "entity_description": "King of the Lombards from 756 to 774",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: King of the Lombards from 756 to 774"
+  },
+  {
+   "gemeente": "Heumen",
+   "street": "Jac Marisstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jac Maris",
+   "entity_description": "Dutch sculptor (1900–1996)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: Dutch sculptor (1900–1996)"
+  }
+ ]
+}

@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Bladel",
+   "street": "Energieweg",
+   "category": "thing",
+   "subcategory": "development_concept",
+   "entity_label": null,
+   "entity_description": "Industry / logistics term",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Harmonised with the same-named street elsewhere (13/16 agree on 'thing'); the street's own buurt gave no support for a different reading"
+  },
+  {
+   "gemeente": "Bladel",
    "street": "Industrieweg",
    "category": "thing",
    "subcategory": "development_concept",
@@ -12,6 +24,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Harmonised with the same-named street elsewhere (17/24 agree on 'thing'); the street's own buurt gave no support for a different reading"
+  },
+  {
+   "gemeente": "Bladel",
+   "street": "Marktstraat",
+   "category": "thing",
+   "subcategory": "local_landmark",
+   "entity_label": "Market",
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Harmonised with the same-named street elsewhere (22/31 agree on 'thing'); the street's own buurt gave no support for a different reading"
   }
  ]
 }

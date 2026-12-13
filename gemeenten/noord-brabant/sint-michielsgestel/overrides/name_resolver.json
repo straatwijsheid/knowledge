@@ -180,6 +180,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'mythological_figure' backed by 0 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.52, margin 0.298)"
+  },
+  {
+   "gemeente": "Sint-Michielsgestel",
+   "street": "Tielse Hoeve",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Tiel",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 4 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.576, margin 0.241)"
   }
  ]
 }

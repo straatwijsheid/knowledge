@@ -3,6 +3,30 @@
  "overrides": [
   {
    "gemeente": "Woensdrecht",
+   "street": "Irisstraat",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Iris",
+   "entity_description": "Iris; Dutch name 'iris'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Woensdrecht",
+   "street": "Kastanjedreef",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Chestnut",
+   "entity_description": "Castanea / Aesculus; Dutch name 'kastanje'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Woensdrecht",
    "street": "Klaverpad",
    "category": "thing",
    "subcategory": "flora_flower",
