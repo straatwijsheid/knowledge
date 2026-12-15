@@ -27,6 +27,18 @@
   },
   {
    "gemeente": "Bergen (L.)",
+   "street": "Nicolaasstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Nicholas",
+   "entity_description": "4th-century Christian bishop and saint",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: 4th-century Christian bishop and saint"
+  },
+  {
+   "gemeente": "Bergen (L.)",
    "street": "Sint Barbarastraat",
    "category": "person",
    "subcategory": "religious",
@@ -36,6 +48,18 @@
    "source": "wikidata",
    "source_url": null,
    "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: early Christian saint and martyr, from Nicomedia (273-306)"
+  },
+  {
+   "gemeente": "Bergen (L.)",
+   "street": "Sint Vitusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Vitus",
+   "entity_description": "3rd or 4th-century Sicilian saint",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: 3rd or 4th-century Sicilian saint"
   }
  ]
 }

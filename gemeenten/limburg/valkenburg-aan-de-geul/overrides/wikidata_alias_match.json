@@ -1,0 +1,17 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Valkenburg aan de Geul",
+   "street": "Maternusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Maternus of Cologne",
+   "entity_description": "Roman-Catholic saint and Bishop and founder of the diocese of Tongeren.",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q511623",
+   "notes": "Wikidata matched 'Maternus' (5 sitelinks); 'Maternus of Cologne' (16 sitelinks) is also called 'Maternus' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

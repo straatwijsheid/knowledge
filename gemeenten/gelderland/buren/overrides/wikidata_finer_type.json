@@ -1,0 +1,17 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Buren",
+   "street": "Speulmanweg",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Speulman & Tillema",
+   "entity_description": "photographer",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: photographer"
+  }
+ ]
+}

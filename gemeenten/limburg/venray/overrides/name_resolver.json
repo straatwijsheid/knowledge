@@ -291,6 +291,18 @@
   },
   {
    "gemeente": "Venray",
+   "street": "Isabellahof",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Isabella",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'monarch_statesman' backed by 10 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.497, margin 0.2)"
+  },
+  {
+   "gemeente": "Venray",
    "street": "Kamgras",
    "category": "thing",
    "subcategory": null,

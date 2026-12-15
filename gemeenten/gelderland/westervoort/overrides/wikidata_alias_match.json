@@ -1,0 +1,17 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Westervoort",
+   "street": "Maria van Nassaustraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Maria of Nassau",
+   "entity_description": "Countess Palatine of Simmern-Kaiserslautern",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q528962",
+   "notes": "Wikidata matched 'Maria van Nassau' (2 sitelinks); 'Maria of Nassau' (14 sitelinks) is also called 'Maria van Nassau' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

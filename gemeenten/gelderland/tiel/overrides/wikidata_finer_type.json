@@ -75,6 +75,78 @@
   },
   {
    "gemeente": "Tiel",
+   "street": "Jacob Cremerstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Jacobus Johannes Cremer",
+   "entity_description": "Dutch writer, elocutionist and painter, owner/creator of the album amicorum of Jacobus Johannes Cremer (1827–1880)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'artist_visual') read from the person's occupations and description: Dutch writer, elocutionist and painter, owner/creator of the album ami"
+  },
+  {
+   "gemeente": "Tiel",
+   "street": "Jacob Ruisdaelstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jacob van Ruisdael",
+   "entity_description": "Dutch painter and engraver (1628-1682)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'physician_medical') read from the person's occupations and description: Dutch painter and engraver (1628-1682)"
+  },
+  {
+   "gemeente": "Tiel",
+   "street": "James Grieve",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "James Grieve",
+   "entity_description": "Scottish translator, writer and physician",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'other') read from the person's occupations and description: Scottish translator, writer and physician"
+  },
+  {
+   "gemeente": "Tiel",
+   "street": "Jan Pieter Heijestraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Jan Pieter Heije",
+   "entity_description": "Dutch poet, physician and writer (1809-1876)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'physician_medical') read from the person's occupations and description: Dutch poet, physician and writer (1809-1876)"
+  },
+  {
+   "gemeente": "Tiel",
+   "street": "Johan Fabriciusstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Johan Fabricius",
+   "entity_description": "(1899-1981) Dutch writer, journalist and adventurer (1899-1981)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'artist_visual') read from the person's occupations and description: (1899-1981) Dutch writer, journalist and adventurer (1899-1981)"
+  },
+  {
+   "gemeente": "Tiel",
+   "street": "John van Burenplein",
+   "category": "person",
+   "subcategory": "legal_scholar",
+   "entity_label": "John Van Buren",
+   "entity_description": "American lawyer and politician",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'legal_scholar' (was 'politician_statesman') read from the person's occupations and description: American lawyer and politician"
+  },
+  {
+   "gemeente": "Tiel",
    "street": "Joke Smitstraat",
    "category": "person",
    "subcategory": "politician_statesman",
@@ -87,6 +159,30 @@
   },
   {
    "gemeente": "Tiel",
+   "street": "Lambert Hendriksstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Lambert Hendriks",
+   "entity_description": null,
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'scientist') read from the person's occupations and description: "
+  },
+  {
+   "gemeente": "Tiel",
+   "street": "Legipont",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Oliver Legipont",
+   "entity_description": "German Benedictine bibliographer",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'physician_medical') read from the person's occupations and description: German Benedictine bibliographer"
+  },
+  {
+   "gemeente": "Tiel",
    "street": "Nicolaas Beetsstraat",
    "category": "person",
    "subcategory": "writer_poet",
@@ -96,6 +192,42 @@
    "source": "wikidata",
    "source_url": null,
    "notes": "Finer type 'writer_poet' (was 'scientist') read from the person's occupations and description: Dutch theologian, professor, writer and poet, also known as Hildebrand"
+  },
+  {
+   "gemeente": "Tiel",
+   "street": "Sint Walburg",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Walpurga",
+   "entity_description": "West Saxon saint",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: West Saxon saint"
+  },
+  {
+   "gemeente": "Tiel",
+   "street": "Sint Walburgstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Walpurga",
+   "entity_description": "West Saxon saint",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: West Saxon saint"
+  },
+  {
+   "gemeente": "Tiel",
+   "street": "Sneep",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Sneepa",
+   "entity_description": "Kenyan rapper, author, and screenplay writer",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'other') read from the person's occupations and description: Kenyan rapper, author, and screenplay writer"
   }
  ]
 }

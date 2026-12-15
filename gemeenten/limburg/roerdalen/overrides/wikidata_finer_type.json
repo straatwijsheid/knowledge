@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Roerdalen",
+   "street": "Edmond Jasparstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Edmond Jaspar",
+   "entity_description": "Dutch diplomat (1906-1955)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'other') read from the person's occupations and description: Dutch diplomat (1906-1955)"
+  },
+  {
+   "gemeente": "Roerdalen",
    "street": "Emmalaan",
    "category": "person",
    "subcategory": "monarch_statesman",
@@ -12,6 +24,18 @@
    "source": "wikidata",
    "source_url": null,
    "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Roerdalen",
+   "street": "Fons Olterdissenstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Alphonse Olterdissen",
+   "entity_description": "Dutch writer (1865–1923)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'artist_visual') read from the person's occupations and description: Dutch writer (1865–1923)"
   },
   {
    "gemeente": "Roerdalen",
@@ -39,6 +63,30 @@
   },
   {
    "gemeente": "Roerdalen",
+   "street": "Pierre Kempstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Pierre Kemp",
+   "entity_description": "Dutch writer and painter (1886-1967)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'artist_visual') read from the person's occupations and description: Dutch writer and painter (1886-1967)"
+  },
+  {
+   "gemeente": "Roerdalen",
+   "street": "Plechelmusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Plechelm",
+   "entity_description": "Irish Benedictine monk, missionary and saint",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Irish Benedictine monk, missionary and saint"
+  },
+  {
+   "gemeente": "Roerdalen",
    "street": "Sint Hubertusstraat",
    "category": "person",
    "subcategory": "religious",
@@ -48,6 +96,18 @@
    "source": "wikidata",
    "source_url": null,
    "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Christian saint, first bishop of Liège (c.656-727)"
+  },
+  {
+   "gemeente": "Roerdalen",
+   "street": "Sint Luciaweg",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Lucy",
+   "entity_description": "saint from Italy",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: saint from Italy"
   },
   {
    "gemeente": "Roerdalen",

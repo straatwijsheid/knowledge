@@ -1,0 +1,89 @@
+{
+ "layer": "osm_etymology",
+ "overrides": [
+  {
+   "gemeente": "Arnhem",
+   "street": "Amsterdamseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Amsterdam",
+   "entity_description": "capital and most populous city of the Netherlands",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q727",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q727"
+  },
+  {
+   "gemeente": "Arnhem",
+   "street": "Apeldoornsestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Apeldoorn",
+   "entity_description": "city in Gelderland, the Netherlands",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q3018561",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q3018561"
+  },
+  {
+   "gemeente": "Arnhem",
+   "street": "Apeldoornseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Apeldoorn",
+   "entity_description": "city in Gelderland, the Netherlands",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q3018561",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q3018561"
+  },
+  {
+   "gemeente": "Arnhem",
+   "street": "Paardebloemstraat",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "common dandelion",
+   "entity_description": "plant species",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q131219",
+   "notes": "OpenStreetMap wikidata P138: Q131219"
+  },
+  {
+   "gemeente": "Arnhem",
+   "street": "Röellstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Antonie Röell",
+   "entity_description": "Dutch politician (1864–1940)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q2532169",
+   "notes": "OpenStreetMap wikidata P138: Q2532169"
+  },
+  {
+   "gemeente": "Arnhem",
+   "street": "Utrechtsestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Utrecht",
+   "entity_description": "municipality in the Netherlands and capital city of the province of Utrecht",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q803",
+   "notes": "OpenStreetMap wikidata P138: Q803"
+  },
+  {
+   "gemeente": "Arnhem",
+   "street": "Willemsplein",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "William I of the Netherlands",
+   "entity_description": "King of the Netherlands and Grand Duke of Luxembourg 1815-1840 (1772-1843)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q2079957",
+   "notes": "OpenStreetMap wikidata P138: Q2079957"
+  }
+ ]
+}

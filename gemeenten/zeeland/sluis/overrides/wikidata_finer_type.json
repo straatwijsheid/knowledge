@@ -15,6 +15,30 @@
   },
   {
    "gemeente": "Sluis",
+   "street": "Hans Wiegelplein",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Hans Wiegel",
+   "entity_description": "Dutch politician (1941–2025)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'writer_poet') read from the person's occupations and description: Dutch politician (1941–2025)"
+  },
+  {
+   "gemeente": "Sluis",
+   "street": "Jacob van Ruysdaelstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jacob van Ruisdael",
+   "entity_description": "Dutch painter and engraver (1628-1682)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'physician_medical') read from the person's occupations and description: Dutch painter and engraver (1628-1682)"
+  },
+  {
+   "gemeente": "Sluis",
    "street": "Margarethaweg",
    "category": "person",
    "subcategory": "military",
@@ -24,6 +48,18 @@
    "source": "wikidata",
    "source_url": null,
    "notes": "Finer type 'military' (was 'other') read from the person's occupations and description: Dutch soldier (in disguise), d. after 1611"
+  },
+  {
+   "gemeente": "Sluis",
+   "street": "Schorpioen",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Scorpion II",
+   "entity_description": "second of two kings of that name during the Protodynastic Period of Upper Egypt",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: second of two kings of that name during the Protodynastic Period of Up"
   },
   {
    "gemeente": "Sluis",
@@ -132,6 +168,18 @@
    "source": "wikidata",
    "source_url": null,
    "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Byzantine empress"
+  },
+  {
+   "gemeente": "Sluis",
+   "street": "Wouter Jansenstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Wouter Jansen",
+   "entity_description": "Dutch photographer",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: Dutch photographer"
   }
  ]
 }

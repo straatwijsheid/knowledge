@@ -1,0 +1,29 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Mook en Middelaar",
+   "street": "Hendrik van Nassaulaan",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Henry of Nassau-Dillenburg",
+   "entity_description": "Dutch noble (1550-1574)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q71441",
+   "notes": "Wikidata matched 'Henry of Nassau' (0 sitelinks); 'Henry of Nassau-Dillenburg' (10 sitelinks) is also called 'Hendrik van Nassau' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Mook en Middelaar",
+   "street": "Johan van Kleefstraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "John of Cleves",
+   "entity_description": "Count of Cleves (1347–1368)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q76233",
+   "notes": "Wikidata matched 'Johann von der Mark-Kleve' (0 sitelinks); 'John of Cleves' (17 sitelinks) is also called 'Johan van Kleef' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

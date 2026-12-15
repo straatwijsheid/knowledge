@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Schouwen-Duiveland",
+   "street": "Emil Sandströmweg",
+   "category": "person",
+   "subcategory": "legal_scholar",
+   "entity_label": "Emil Sandström",
+   "entity_description": "Chairman of the international League of Red Cross and Red Crescent Societies (1886–1962)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'legal_scholar' (was 'other') read from the person's occupations and description: Chairman of the international League of Red Cross and Red Crescent Soc"
+  },
+  {
+   "gemeente": "Schouwen-Duiveland",
    "street": "Emmaweg",
    "category": "person",
    "subcategory": "monarch_statesman",
@@ -12,6 +24,18 @@
    "source": "wikidata",
    "source_url": null,
    "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Schouwen-Duiveland",
+   "street": "Jan Kipstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan Kip",
+   "entity_description": "Dutch sculptor",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: Dutch sculptor"
   },
   {
    "gemeente": "Schouwen-Duiveland",

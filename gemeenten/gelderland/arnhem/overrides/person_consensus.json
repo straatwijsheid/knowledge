@@ -1,0 +1,17 @@
+{
+ "layer": "person_consensus",
+ "overrides": [
+  {
+   "gemeente": "Arnhem",
+   "street": "Mauvestraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Anton Mauve",
+   "entity_description": "Chosen because the buurt 'Hoogkamp' has 8 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

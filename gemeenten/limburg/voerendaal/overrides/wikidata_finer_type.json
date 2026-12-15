@@ -15,6 +15,30 @@
   },
   {
    "gemeente": "Voerendaal",
+   "street": "Leo Dohmenstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Leo Dohmen",
+   "entity_description": "Belgian photographer (1929–1999)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: Belgian photographer (1929–1999)"
+  },
+  {
+   "gemeente": "Voerendaal",
+   "street": "Mathias Kempstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Mathias Kemp",
+   "entity_description": "Dutch poet, writer and journalist (1890–1964)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'artist_visual') read from the person's occupations and description: Dutch poet, writer and journalist (1890–1964)"
+  },
+  {
+   "gemeente": "Voerendaal",
    "street": "Sabinapad",
    "category": "person",
    "subcategory": "religious",
@@ -36,6 +60,18 @@
    "source": "wikidata",
    "source_url": null,
    "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: 5th-century Roman usurper"
+  },
+  {
+   "gemeente": "Voerendaal",
+   "street": "Sint Gillisstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Giles",
+   "entity_description": "7th-century Greek hermit and abbot, Catholic saint, one of the Fourteen Holy Helpers",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: 7th-century Greek hermit and abbot, Catholic saint, one of the Fourtee"
   }
  ]
 }

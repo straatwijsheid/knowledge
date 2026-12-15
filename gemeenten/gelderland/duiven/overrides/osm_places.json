@@ -1,0 +1,65 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Duiven",
+   "street": "Horsterparklaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Horsterpark",
+   "entity_description": "park (OpenStreetMap leisure=park); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/183217232",
+   "notes": "Same-named OpenStreetMap feature 'Horsterpark' (leisure=park) 248 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Duiven",
+   "street": "Looveerweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Looveer",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/44485616",
+   "notes": "Same-named OpenStreetMap feature 'Looveer' (place=hamlet) 599 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Duiven",
+   "street": "Loowaard",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Loowaard",
+   "entity_description": "grassland (OpenStreetMap natural=grassland); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/4686900",
+   "notes": "Same-named OpenStreetMap feature 'Loowaard' (natural=grassland) 412 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Duiven",
+   "street": "Middelwaard",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Middelwaard",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6419667216",
+   "notes": "Same-named OpenStreetMap feature 'Middelwaard' (place=locality) 373 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Duiven",
+   "street": "Nieuwgraaf",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Nieuwgraaf",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/44674080",
+   "notes": "Same-named OpenStreetMap feature 'Nieuwgraaf' (place=hamlet) 959 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

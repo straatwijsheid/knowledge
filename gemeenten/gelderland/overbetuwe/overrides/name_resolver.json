@@ -459,6 +459,18 @@
   },
   {
    "gemeente": "Overbetuwe",
+   "street": "Korenveld",
+   "category": "thing",
+   "subcategory": "flora_food",
+   "entity_label": "Grain",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora_food' backed by 11 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.477, margin 0.237)"
+  },
+  {
+   "gemeente": "Overbetuwe",
    "street": "Korte Kerkstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",

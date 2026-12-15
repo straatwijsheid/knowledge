@@ -15,6 +15,18 @@
   },
   {
    "gemeente": "Lingewaard",
+   "street": "Jan Joostenstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan Joest",
+   "entity_description": "painter",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q1681906",
+   "notes": "Wikidata matched 'Jan Joosten' (4 sitelinks); 'Jan Joest' (15 sitelinks) is also called 'Jan Joosten' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Lingewaard",
    "street": "Julianaplein",
    "category": "person",
    "subcategory": "monarch_statesman",
@@ -36,6 +48,30 @@
    "source": "claude_knowledge",
    "source_url": "https://www.wikidata.org/wiki/Q154946",
    "notes": "Wikidata matched 'Juliana' (1 sitelinks); 'Juliana of the Netherlands' (68 sitelinks) is also called 'Juliana' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Lingewaard",
+   "street": "Willem Alexanderhof",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "William Alexander of the Netherlands",
+   "entity_description": "King of the Netherlands (born 1967)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q154952",
+   "notes": "Wikidata matched 'Willem-Alexander' (1 sitelinks); 'William Alexander of the Netherlands' (109 sitelinks) is also called 'Willem Alexander' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Lingewaard",
+   "street": "Willem Alexanderstraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "William Alexander of the Netherlands",
+   "entity_description": "King of the Netherlands (born 1967)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q154952",
+   "notes": "Wikidata matched 'Willem-Alexander' (1 sitelinks); 'William Alexander of the Netherlands' (109 sitelinks) is also called 'Willem Alexander' and is the better-known person; not confirmed that the street is named after them"
   }
  ]
 }

@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Zevenaar",
+   "street": "Jan van Kleefstraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "John of Cleves",
+   "entity_description": "Count of Cleves (1347–1368)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q76233",
+   "notes": "Wikidata matched 'Jan van Kleef-Ravenstein' (1 sitelinks); 'John of Cleves' (17 sitelinks) is also called 'Jan van Kleef' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Zevenaar",
    "street": "Jeroen Boschstraat",
    "category": "person",
    "subcategory": "artist_visual",
@@ -36,6 +48,18 @@
    "source": "claude_knowledge",
    "source_url": "https://www.wikidata.org/wiki/Q154946",
    "notes": "Wikidata matched 'Juliana' (1 sitelinks); 'Juliana of the Netherlands' (68 sitelinks) is also called 'Juliana' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Zevenaar",
+   "street": "Willem van Gulikstraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "William II, Duke of Jülich",
+   "entity_description": "Duke of Julich (ca. 1327-1393)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q322819",
+   "notes": "Wikidata matched 'Willem van Gulik' (0 sitelinks); 'William II, Duke of Jülich' (14 sitelinks) is also called 'Willem van Gulik' and is the better-known person; not confirmed that the street is named after them"
   }
  ]
 }

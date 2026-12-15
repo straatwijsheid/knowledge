@@ -39,6 +39,42 @@
   },
   {
    "gemeente": "Landgraaf",
+   "street": "F.L. Wrightstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Frank Lloyd Wright",
+   "entity_description": "American architect (1867-1959)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'writer_poet') read from the person's occupations and description: American architect (1867-1959)"
+  },
+  {
+   "gemeente": "Landgraaf",
+   "street": "Henri Hermansstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Henri Hermans",
+   "entity_description": "Dutch conductor (1883–1947)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'other') read from the person's occupations and description: Dutch conductor (1883–1947)"
+  },
+  {
+   "gemeente": "Landgraaf",
+   "street": "Johan Evertsenstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Johan Evertsen",
+   "entity_description": "Dutch admiral (1600-1666)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'military' (was 'other') read from the person's occupations and description: Dutch admiral (1600-1666)"
+  },
+  {
+   "gemeente": "Landgraaf",
    "street": "Juliana van Stolbergstraat",
    "category": "person",
    "subcategory": "monarch_statesman",
@@ -72,6 +108,18 @@
    "source": "wikidata",
    "source_url": null,
    "notes": "Finer type 'architect_or_historian' (was 'other') read from the person's occupations and description: German architect (1886–1969)"
+  },
+  {
+   "gemeente": "Landgraaf",
+   "street": "Van Itersonstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Jan Egens van Iterson",
+   "entity_description": "Reformed preacher (male) in Giethoorn (the Netherlands) during 1863-1870",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Reformed preacher (male) in Giethoorn (the Netherlands) during 1863-18"
   }
  ]
 }

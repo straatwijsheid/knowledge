@@ -15,6 +15,18 @@
   },
   {
    "gemeente": "Simpelveld",
+   "street": "Jan de Bruinpad",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan de Bruin",
+   "entity_description": "Dutch video artist (born 1977)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: Dutch video artist (born 1977)"
+  },
+  {
+   "gemeente": "Simpelveld",
    "street": "Pater Damiaanstraat",
    "category": "person",
    "subcategory": "religious",
@@ -24,6 +36,54 @@
    "source": "wikidata",
    "source_url": null,
    "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: 19th century Belgian Roman Catholic priest and saint (1840–1889)"
+  },
+  {
+   "gemeente": "Simpelveld",
+   "street": "Sint Georgestraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint George",
+   "entity_description": "Christian saint and martyr (died 303)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Christian saint and martyr (died 303)"
+  },
+  {
+   "gemeente": "Simpelveld",
+   "street": "Sint Nicolaasstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Nicholas",
+   "entity_description": "4th-century Christian bishop and saint",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: 4th-century Christian bishop and saint"
+  },
+  {
+   "gemeente": "Simpelveld",
+   "street": "Sint Nicolaasweg",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Nicholas",
+   "entity_description": "4th-century Christian bishop and saint",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: 4th-century Christian bishop and saint"
+  },
+  {
+   "gemeente": "Simpelveld",
+   "street": "Sint Remigiusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Remigius",
+   "entity_description": "French archbishop and saint",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'writer_poet') read from the person's occupations and description: French archbishop and saint"
   }
  ]
 }
