@@ -63,6 +63,18 @@
   },
   {
    "gemeente": "Berg en Dal",
+   "street": "Jan Arntzstraat",
+   "category": "person",
+   "subcategory": "legal_scholar",
+   "entity_label": "Jan Arntzenius",
+   "entity_description": "Dutch jurist",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'legal_scholar' (was 'other') read from the person's occupations and description: Dutch jurist"
+  },
+  {
+   "gemeente": "Berg en Dal",
    "street": "Piet Heynstraat",
    "category": "person",
    "subcategory": "architect_or_historian",
@@ -84,6 +96,30 @@
    "source": "wikidata",
    "source_url": null,
    "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Christian saint, first bishop of Liège (c.656-727)"
+  },
+  {
+   "gemeente": "Berg en Dal",
+   "street": "van Ruysdaelweg",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jacob van Ruisdael",
+   "entity_description": "Dutch painter and engraver (1628-1682)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'physician_medical') read from the person's occupations and description: Dutch painter and engraver (1628-1682)"
+  },
+  {
+   "gemeente": "Berg en Dal",
+   "street": "van de Venstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Van de Ven",
+   "entity_description": "architect",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'other') read from the person's occupations and description: architect"
   }
  ]
 }

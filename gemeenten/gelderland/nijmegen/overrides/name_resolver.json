@@ -567,6 +567,18 @@
   },
   {
    "gemeente": "Nijmegen",
+   "street": "Lindenberg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Lime (linden)",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.488, margin 0.201)"
+  },
+  {
+   "gemeente": "Nijmegen",
    "street": "Lobeliastraat",
    "category": "thing",
    "subcategory": null,

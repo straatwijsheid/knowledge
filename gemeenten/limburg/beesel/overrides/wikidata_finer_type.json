@@ -15,6 +15,18 @@
   },
   {
    "gemeente": "Beesel",
+   "street": "Henri Hermansstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Henri Hermans",
+   "entity_description": "Dutch conductor (1883–1947)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'other') read from the person's occupations and description: Dutch conductor (1883–1947)"
+  },
+  {
+   "gemeente": "Beesel",
    "street": "Sint Barbarastraat",
    "category": "person",
    "subcategory": "religious",
@@ -48,6 +60,18 @@
    "source": "wikidata",
    "source_url": null,
    "notes": "Finer type 'religious' (was 'scientist') read from the person's occupations and description: Dutch Carmelite friar, Catholic priest, professor of philosophy and sa"
+  },
+  {
+   "gemeente": "Beesel",
+   "street": "Willem Vliegenlaan",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Willem Hubert Vliegen",
+   "entity_description": "Dutch journalist and politician (1862-1947)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'politician_statesman') read from the person's occupations and description: Dutch journalist and politician (1862-1947)"
   }
  ]
 }

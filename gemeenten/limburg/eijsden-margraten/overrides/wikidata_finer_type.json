@@ -39,6 +39,18 @@
   },
   {
    "gemeente": "Eijsden-Margraten",
+   "street": "Légipontstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Oliver Legipont",
+   "entity_description": "German Benedictine bibliographer",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'physician_medical') read from the person's occupations and description: German Benedictine bibliographer"
+  },
+  {
+   "gemeente": "Eijsden-Margraten",
    "street": "Pius XII Straat",
    "category": "person",
    "subcategory": "religious",
@@ -60,6 +72,18 @@
    "source": "wikidata",
    "source_url": null,
    "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: pope of the Catholic Church from 1939 to 1958"
+  },
+  {
+   "gemeente": "Eijsden-Margraten",
+   "street": "Sint Nicolaassteeg",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Nicholas",
+   "entity_description": "4th-century Christian bishop and saint",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: 4th-century Christian bishop and saint"
   }
  ]
 }

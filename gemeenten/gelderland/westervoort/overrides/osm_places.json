@@ -1,0 +1,17 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Westervoort",
+   "street": "De Leigraaf",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Leigraaf",
+   "entity_description": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1358626668",
+   "notes": "Same-named OpenStreetMap feature 'Leigraaf' (waterway=ditch) 164 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

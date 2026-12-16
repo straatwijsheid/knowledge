@@ -27,6 +27,18 @@
   },
   {
    "gemeente": "Beekdaelen",
+   "street": "De Ping",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "De Ping Ye",
+   "entity_description": "botanist",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist' (was 'other') read from the person's occupations and description: botanist"
+  },
+  {
+   "gemeente": "Beekdaelen",
    "street": "Emmastraat",
    "category": "person",
    "subcategory": "monarch_statesman",
@@ -36,6 +48,42 @@
    "source": "wikidata",
    "source_url": null,
    "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Beekdaelen",
+   "street": "Henri Hermansstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Henri Hermans",
+   "entity_description": "Dutch conductor (1883–1947)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'other') read from the person's occupations and description: Dutch conductor (1883–1947)"
+  },
+  {
+   "gemeente": "Beekdaelen",
+   "street": "Martin-Luther-Kingstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Martin Luther King Jr.",
+   "entity_description": "American Baptist minister and civil rights leader (1929–1968)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'writer_poet') read from the person's occupations and description: American Baptist minister and civil rights leader (1929–1968)"
+  },
+  {
+   "gemeente": "Beekdaelen",
+   "street": "Sint Remigiusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Remigius",
+   "entity_description": "French archbishop and saint",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'writer_poet') read from the person's occupations and description: French archbishop and saint"
   }
  ]
 }

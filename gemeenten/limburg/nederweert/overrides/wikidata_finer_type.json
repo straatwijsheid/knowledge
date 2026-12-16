@@ -27,6 +27,30 @@
   },
   {
    "gemeente": "Nederweert",
+   "street": "Gebbelsweg",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Joseph Goebbels",
+   "entity_description": "Nazi politician and Propaganda Minister (1897–1945)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'writer_poet') read from the person's occupations and description: Nazi politician and Propaganda Minister (1897–1945)"
+  },
+  {
+   "gemeente": "Nederweert",
+   "street": "Sint Luciastraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Lucy",
+   "entity_description": "saint from Italy",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: saint from Italy"
+  },
+  {
+   "gemeente": "Nederweert",
    "street": "Sint Rochusstraat",
    "category": "person",
    "subcategory": "religious",

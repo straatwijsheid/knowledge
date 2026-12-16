@@ -1,0 +1,29 @@
+{
+ "layer": "hamlet_names",
+ "overrides": [
+  {
+   "gemeente": "Overbetuwe",
+   "street": "Keulse Kamp",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Keulse Kamp",
+   "entity_description": "buurtschap (hamlet) at or near this street (OpenStreetMap place=hamlet)",
+   "confidence": 0.75,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/44566199",
+   "notes": "Same-named OpenStreetMap hamlet 'Keulse Kamp' 233 m from the street; read as named after it. Dutch Wikipedia's general article on the buurtschap (https://nl.wikipedia.org/wiki/Buurtschap, section Adres) says that many a buurtschap shares its name with its (only) street; it cites no source for that and says nothing about this one. No source checked states that this street is named for Keulse Kamp, and which of the two was named first is not known."
+  },
+  {
+   "gemeente": "Overbetuwe",
+   "street": "Leedjes",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Leedjes",
+   "entity_description": "buurtschap (hamlet) at or near this street (OpenStreetMap place=hamlet)",
+   "confidence": 0.75,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/44624993",
+   "notes": "Same-named OpenStreetMap hamlet 'Leedjes' 43 m from the street; read as named after it. Dutch Wikipedia's general article on the buurtschap (https://nl.wikipedia.org/wiki/Buurtschap, section Adres) says that many a buurtschap shares its name with its (only) street; it cites no source for that and says nothing about this one. No source checked states that this street is named for Leedjes, and which of the two was named first is not known."
+  }
+ ]
+}

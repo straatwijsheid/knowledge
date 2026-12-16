@@ -207,6 +207,18 @@
   },
   {
    "gemeente": "Beuningen",
+   "street": "Korenveld",
+   "category": "thing",
+   "subcategory": "flora_food",
+   "entity_label": "Grain",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora_food' backed by 11 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.532, margin 0.321)"
+  },
+  {
+   "gemeente": "Beuningen",
    "street": "Kruisboog",
    "category": "thing",
    "subcategory": "occupation_guild",
