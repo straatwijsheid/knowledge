@@ -207,6 +207,18 @@
   },
   {
    "gemeente": "Lingewaard",
+   "street": "Heuvelsestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Heuvel",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 4 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.51, margin 0.315)"
+  },
+  {
+   "gemeente": "Lingewaard",
    "street": "Hoeksehofstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",

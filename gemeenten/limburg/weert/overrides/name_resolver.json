@@ -603,6 +603,18 @@
   },
   {
    "gemeente": "Weert",
+   "street": "Prinsenhof",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'monarch_statesman' backed by 8 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.527, margin 0.222)"
+  },
+  {
+   "gemeente": "Weert",
    "street": "Ringbaan Noord",
    "category": "place",
    "subcategory": "local_landscape_feature",

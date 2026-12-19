@@ -1,0 +1,41 @@
+{
+ "layer": "name_resolver",
+ "overrides": [
+  {
+   "gemeente": "Rozendaal",
+   "street": "Apeldoornseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Apeldoorn",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.655, margin 0.655)"
+  },
+  {
+   "gemeente": "Rozendaal",
+   "street": "Eerbeekseweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.655, margin 0.655)"
+  },
+  {
+   "gemeente": "Rozendaal",
+   "street": "de Moestuin",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Vegetables",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.62, margin 0.62)"
+  }
+ ]
+}

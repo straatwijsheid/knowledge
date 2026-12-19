@@ -1,0 +1,149 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Wageningen",
+   "street": "Dijkgraaf",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Dijkgraaf",
+   "entity_description": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/809331125",
+   "notes": "Same-named OpenStreetMap feature 'Dijkgraaf' (waterway=ditch) 70 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Wageningen",
+   "street": "Haarweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Haarweg",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/12526249225",
+   "notes": "Same-named OpenStreetMap feature 'Haarweg' (place=neighbourhood) 461 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Wageningen",
+   "street": "Haverlanden",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Haverlanden",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/12526249216",
+   "notes": "Same-named OpenStreetMap feature 'Haverlanden' (place=neighbourhood) 58 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Wageningen",
+   "street": "Hullenbergweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Hullenberg",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6080387490",
+   "notes": "Same-named OpenStreetMap feature 'Hullenberg' (place=locality) 982 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Wageningen",
+   "street": "Jachthaven",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Jachthaven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/847434745",
+   "notes": "Same-named OpenStreetMap feature 'Jachthaven' (waterway=canal) 125 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Wageningen",
+   "street": "Nieuwe Kanaal",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Nieuwe Kanaal",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1024007938",
+   "notes": "Same-named OpenStreetMap feature 'Nieuwe Kanaal' (waterway=canal) 118 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Wageningen",
+   "street": "Nijlantsingel",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Nijlantsingel",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/119389382",
+   "notes": "Same-named OpenStreetMap feature 'Nijlantsingel' (natural=water) 169 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Wageningen",
+   "street": "Pomona",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Pomona",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/12526249215",
+   "notes": "Same-named OpenStreetMap feature 'Pomona' (place=neighbourhood) 32 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Wageningen",
+   "street": "Rijnhaven",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Rijnhaven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/847434746",
+   "notes": "Same-named OpenStreetMap feature 'Rijnhaven' (waterway=canal) 469 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Wageningen",
+   "street": "Roghorst",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Roghorst",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/12526249218",
+   "notes": "Same-named OpenStreetMap feature 'Roghorst' (place=neighbourhood) 29 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Wageningen",
+   "street": "Tarthorst",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Tarthorst",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/12526249219",
+   "notes": "Same-named OpenStreetMap feature 'Tarthorst' (place=neighbourhood) 75 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Wageningen",
+   "street": "Veluviaweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Veluvia",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/12526249210",
+   "notes": "Same-named OpenStreetMap feature 'Veluvia' (place=neighbourhood) 395 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

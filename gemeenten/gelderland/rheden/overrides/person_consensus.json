@@ -1,0 +1,41 @@
+{
+ "layer": "person_consensus",
+ "overrides": [
+  {
+   "gemeente": "Rheden",
+   "street": "Colijnstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Hendrikus Colijn",
+   "entity_description": "Chosen because the buurt 'Velp-Zuid beneden spoorlijn' has 2 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rheden",
+   "street": "Lassuslaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Orlande de Lassus",
+   "entity_description": "Chosen because the buurt 'Dieren-West boven spoorlijn' has 19 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rheden",
+   "street": "Troelstrastraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Jelles Troelstra",
+   "entity_description": "Chosen because the buurt 'Velp-Zuid beneden spoorlijn' has 2 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

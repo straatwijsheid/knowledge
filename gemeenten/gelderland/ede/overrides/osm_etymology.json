@@ -1,0 +1,53 @@
+{
+ "layer": "osm_etymology",
+ "overrides": [
+  {
+   "gemeente": "Ede",
+   "street": "Amsterdamseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Amsterdam",
+   "entity_description": "capital and most populous city of the Netherlands",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q727",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q727"
+  },
+  {
+   "gemeente": "Ede",
+   "street": "Barneveldseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Barneveld",
+   "entity_description": "village in Barneveld, Netherlands",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q2001429",
+   "notes": "OpenStreetMap wikidata P138: Q2001429"
+  },
+  {
+   "gemeente": "Ede",
+   "street": "Martin Luther Kingstate",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Martin Luther King Jr.",
+   "entity_description": "American Baptist minister and civil rights leader (1929–1968)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q8027",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q8027"
+  },
+  {
+   "gemeente": "Ede",
+   "street": "Prins Willem-Alexanderlaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "William Alexander of the Netherlands",
+   "entity_description": "King of the Netherlands (born 1967)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q154952",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q154952"
+  }
+ ]
+}

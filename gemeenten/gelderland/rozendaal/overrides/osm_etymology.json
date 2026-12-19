@@ -1,0 +1,29 @@
+{
+ "layer": "osm_etymology",
+ "overrides": [
+  {
+   "gemeente": "Rozendaal",
+   "street": "Apeldoornseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Apeldoorn",
+   "entity_description": "city in Gelderland, the Netherlands",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q3018561",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q3018561"
+  },
+  {
+   "gemeente": "Rozendaal",
+   "street": "de Genestetlaan",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Petrus Augustus de Genestet",
+   "entity_description": "Dutch writer (1829-1861)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q2356743",
+   "notes": "OpenStreetMap wikidata P138: Q2356743"
+  }
+ ]
+}
