@@ -1,0 +1,65 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Rozendaal",
+   "street": "Arnhemse Allee",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Arnhemse Allee",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6587211612",
+   "notes": "Same-named OpenStreetMap feature 'Arnhemse Allee' (place=neighbourhood) 674 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Rozendaal",
+   "street": "Imbosch",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Imbosch",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6189838519",
+   "notes": "Same-named OpenStreetMap feature 'Imbosch' (place=hamlet) 336 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Rozendaal",
+   "street": "Imboschweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Imbosch",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6189838519",
+   "notes": "Same-named OpenStreetMap feature 'Imbosch' (place=hamlet) 449 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Rozendaal",
+   "street": "Rosendael",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Rosendael",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/10412359",
+   "notes": "Same-named OpenStreetMap feature 'Rosendael' (leisure=nature_reserve) 323 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Rozendaal",
+   "street": "Terlet",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Terlet",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/45063571",
+   "notes": "Same-named OpenStreetMap feature 'Terlet' (place=hamlet) 257 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

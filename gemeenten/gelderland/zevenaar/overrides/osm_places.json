@@ -1,0 +1,41 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Zevenaar",
+   "street": "Huis te Lathumweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Huis te Lathum",
+   "entity_description": "historic=castle (OpenStreetMap historic=castle); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/271235236",
+   "notes": "Same-named OpenStreetMap feature 'Huis te Lathum' (historic=castle) 583 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zevenaar",
+   "street": "Koppenwaard",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Koppenwaard",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6071322106",
+   "notes": "Same-named OpenStreetMap feature 'Koppenwaard' (place=locality) 295 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zevenaar",
+   "street": "Zweekhorstweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Zweekhorst",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/44605029",
+   "notes": "Same-named OpenStreetMap feature 'Zweekhorst' (place=hamlet) 313 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

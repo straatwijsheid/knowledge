@@ -231,6 +231,18 @@
   },
   {
    "gemeente": "Reimerswaal",
+   "street": "Krommeweg",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'unspecified_individual' backed by 3 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.53, margin 0.322)"
+  },
+  {
+   "gemeente": "Reimerswaal",
    "street": "Kruisbessestraat",
    "category": "thing",
    "subcategory": null,
