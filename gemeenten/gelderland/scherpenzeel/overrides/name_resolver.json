@@ -1,0 +1,137 @@
+{
+ "layer": "name_resolver",
+ "overrides": [
+  {
+   "gemeente": "Scherpenzeel",
+   "street": "'t Boschstuk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.535, margin 0.535)"
+  },
+  {
+   "gemeente": "Scherpenzeel",
+   "street": "Berkhorst",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Birch",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.726, margin 0.726)"
+  },
+  {
+   "gemeente": "Scherpenzeel",
+   "street": "Dassenburcht",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Badger",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.476, margin 0.24)"
+  },
+  {
+   "gemeente": "Scherpenzeel",
+   "street": "Eekhoornnest",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Red squirrel",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.726, margin 0.726)"
+  },
+  {
+   "gemeente": "Scherpenzeel",
+   "street": "Fluitekruidlaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Cow parsley",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.726, margin 0.726)"
+  },
+  {
+   "gemeente": "Scherpenzeel",
+   "street": "Hoeveveldje",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.584, margin 0.584)"
+  },
+  {
+   "gemeente": "Scherpenzeel",
+   "street": "Hopeseweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Hop",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.827, margin 0.827)"
+  },
+  {
+   "gemeente": "Scherpenzeel",
+   "street": "Marternest",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Marten",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.726, margin 0.726)"
+  },
+  {
+   "gemeente": "Scherpenzeel",
+   "street": "Nieuwstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.464, margin 0.361)"
+  },
+  {
+   "gemeente": "Scherpenzeel",
+   "street": "Stationsweg Oost",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.535, margin 0.535)"
+  },
+  {
+   "gemeente": "Scherpenzeel",
+   "street": "Vossenburcht",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Fox",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.726, margin 0.726)"
+  }
+ ]
+}

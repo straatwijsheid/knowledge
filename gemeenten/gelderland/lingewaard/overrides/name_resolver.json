@@ -627,6 +627,18 @@
   },
   {
    "gemeente": "Lingewaard",
+   "street": "Vlet",
+   "category": "thing",
+   "subcategory": "vessel_type",
+   "entity_label": "punt",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'vessel_type' backed by 2 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.454, margin 0.346)"
+  },
+  {
+   "gemeente": "Lingewaard",
    "street": "Vossenhol",
    "category": "thing",
    "subcategory": null,

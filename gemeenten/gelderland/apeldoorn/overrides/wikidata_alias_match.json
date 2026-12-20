@@ -1,0 +1,53 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Aristotelesstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Aristotle",
+   "entity_description": "Greek philosopher",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q868",
+   "notes": "Wikidata matched 'Aristoteles' (8 sitelinks); 'Aristotle' (321 sitelinks) is also called 'Aristoteles' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Don Carlosstraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Charles V, Holy Roman Emperor",
+   "entity_description": "Holy Roman Emperor from 1519 to 1556 (1500–1558)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q32500",
+   "notes": "Wikidata matched 'Don Carlos' (15 sitelinks); 'Charles V, Holy Roman Emperor' (128 sitelinks) is also called 'Don Carlos' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Julianalaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Juliana of the Netherlands",
+   "entity_description": "Queen of the Netherlands from 1948 to 1980 (1909-2004)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q154946",
+   "notes": "Wikidata matched 'Juliana' (1 sitelinks); 'Juliana of the Netherlands' (68 sitelinks) is also called 'Juliana' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Ptolemaeusstraat",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": "Ptolemy of Epirus",
+   "entity_description": "ruler of Ancient Epirus",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q2622061",
+   "notes": "Wikidata matched 'Ptolemaeus' (1 sitelinks); 'Ptolemy of Epirus' (16 sitelinks) is also called 'Ptolemaeus' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

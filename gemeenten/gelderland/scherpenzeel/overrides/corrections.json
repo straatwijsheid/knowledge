@@ -1,0 +1,77 @@
+{
+ "layer": "corrections",
+ "overrides": [
+  {
+   "gemeente": "Scherpenzeel",
+   "street": "Beeklaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Scherpenzeel",
+   "street": "Goorsteeg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Scherpenzeel",
+   "street": "Industrielaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "industry",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: an industrial estate; not a place named Industrie"
+  },
+  {
+   "gemeente": "Scherpenzeel",
+   "street": "Lindenlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Scherpenzeel",
+   "street": "Oosthof",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Scherpenzeel",
+   "street": "Plein 1940",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "the Second World War (1940-1945)",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a street named for the war years and the occupation"
+  }
+ ]
+}

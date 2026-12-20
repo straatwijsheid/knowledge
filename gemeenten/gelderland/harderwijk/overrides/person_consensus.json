@@ -1,0 +1,17 @@
+{
+ "layer": "person_consensus",
+ "overrides": [
+  {
+   "gemeente": "Harderwijk",
+   "street": "Marnixstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Philips van Marnix van St. Aldegonde",
+   "entity_description": "Chosen because the buurt 'Stadsdennen Zuidwest' has 6 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

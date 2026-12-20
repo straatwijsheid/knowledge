@@ -1,0 +1,53 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Putten",
+   "street": "Arkemheenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Arkemheen",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Putten",
+   "street": "Drieseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Drie",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Putten",
+   "street": "Garderenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Garderen",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Putten",
+   "street": "Kruishaarseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Kruishaar",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

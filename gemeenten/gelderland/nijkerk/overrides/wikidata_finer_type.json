@@ -1,0 +1,77 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Nijkerk",
+   "street": "Asserhof",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Asser",
+   "entity_description": "Welsh monk who became Bishop of Sherborne in the 890s",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'writer_poet') read from the person's occupations and description: Welsh monk who became Bishop of Sherborne in the 890s"
+  },
+  {
+   "gemeente": "Nijkerk",
+   "street": "Beethovenlaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Ludwig van Beethoven",
+   "entity_description": "German composer (1770-1827)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'writer_poet') read from the person's occupations and description: German composer (1770-1827)"
+  },
+  {
+   "gemeente": "Nijkerk",
+   "street": "Emmalaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Nijkerk",
+   "street": "Henri Nouwenstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Henri Nouwen",
+   "entity_description": "Dutch priest and writer (1932-1996)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'scientist') read from the person's occupations and description: Dutch priest and writer (1932-1996)"
+  },
+  {
+   "gemeente": "Nijkerk",
+   "street": "Isaac Sweersstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Isaac Sweers",
+   "entity_description": "Dutch admiral (1622–1673)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'military' (was 'other') read from the person's occupations and description: Dutch admiral (1622–1673)"
+  },
+  {
+   "gemeente": "Nijkerk",
+   "street": "Zuster Bonaventurahof",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "sister Bonaventura",
+   "entity_description": "Belgian nun (1929-2025)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Belgian nun (1929-2025)"
+  }
+ ]
+}

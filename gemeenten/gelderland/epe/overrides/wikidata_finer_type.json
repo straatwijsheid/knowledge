@@ -1,0 +1,101 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Epe",
+   "street": "Abraham Kuyperstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Abraham Kuyper",
+   "entity_description": "Prime Minister of the Netherlands (1837-1920)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'scientist') read from the person's occupations and description: Prime Minister of the Netherlands (1837-1920)"
+  },
+  {
+   "gemeente": "Epe",
+   "street": "Albert Schweitzerlaan",
+   "category": "person",
+   "subcategory": "scientist_physician",
+   "entity_label": "Albert Schweitzer",
+   "entity_description": "French-German physician, theologian, musician, and philosopher (1875-1965)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist_physician' (was 'scientist') read from the person's occupations and description: French-German physician, theologian, musician, and philosopher (1875-1"
+  },
+  {
+   "gemeente": "Epe",
+   "street": "Allendelaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Salvador Allende",
+   "entity_description": "28th president of Chile (1908–1973)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'physician_medical') read from the person's occupations and description: 28th president of Chile (1908–1973)"
+  },
+  {
+   "gemeente": "Epe",
+   "street": "Emmalaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Epe",
+   "street": "Emmastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Epe",
+   "street": "Martin Luther Kingweg",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Martin Luther King Jr.",
+   "entity_description": "American Baptist minister and civil rights leader (1929–1968)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'writer_poet') read from the person's occupations and description: American Baptist minister and civil rights leader (1929–1968)"
+  },
+  {
+   "gemeente": "Epe",
+   "street": "Sint Jorisweg",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint George",
+   "entity_description": "Christian saint and martyr (died 303)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Christian saint and martyr (died 303)"
+  },
+  {
+   "gemeente": "Epe",
+   "street": "Slathstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Slather",
+   "entity_description": "Colombian singer",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'other') read from the person's occupations and description: Colombian singer"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Oldebroek",
+   "street": "IJsselvliedtlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "IJsselvliedt",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/13252796",
+   "notes": "Same-named OpenStreetMap feature 'IJsselvliedt' (leisure=nature_reserve) 214 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Oldebroek",
+   "street": "Vierschotenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Vierschoten",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/824307715",
+   "notes": "Same-named OpenStreetMap feature 'Vierschoten' (leisure=nature_reserve) 644 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

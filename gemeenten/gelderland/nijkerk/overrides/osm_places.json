@@ -1,0 +1,89 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Nijkerk",
+   "street": "Balkenschoten",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Balkenschoten",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1059044907",
+   "notes": "Same-named OpenStreetMap feature 'Balkenschoten' (leisure=nature_reserve) 156 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Nijkerk",
+   "street": "Bruins Slotlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Bruins Slotlaan",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/14099332907",
+   "notes": "Same-named OpenStreetMap feature 'Bruins Slotlaan' (place=neighbourhood) 120 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Nijkerk",
+   "street": "Corlaerpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Corlaer",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/11425326618",
+   "notes": "Same-named OpenStreetMap feature 'Corlaer' (place=neighbourhood) 598 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Nijkerk",
+   "street": "Corlaerstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Corlaer",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/11425326618",
+   "notes": "Same-named OpenStreetMap feature 'Corlaer' (place=neighbourhood) 444 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Nijkerk",
+   "street": "Het Spaanse Leger",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Het Spaanse Leger",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/12173784597",
+   "notes": "Same-named OpenStreetMap feature 'Het Spaanse Leger' (place=neighbourhood) 259 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Nijkerk",
+   "street": "Laakweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Laak",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/981968930",
+   "notes": "Same-named OpenStreetMap feature 'Laak' (waterway=stream) 93 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Nijkerk",
+   "street": "Schulpkamp",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Schulpkamp",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/14099368931",
+   "notes": "Same-named OpenStreetMap feature 'Schulpkamp' (place=neighbourhood) 139 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Voorst",
+   "street": "Achter 't Holthuis",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Achter 't Holthuis",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/10650067462",
+   "notes": "Same-named OpenStreetMap feature 'Achter 't Holthuis' (place=neighbourhood) 119 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Voorst",
+   "street": "Beekzichtweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Beekzicht",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/14137862",
+   "notes": "Same-named OpenStreetMap feature 'Beekzicht' (leisure=nature_reserve) 637 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Voorst",
+   "street": "De Kar",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "De Kar",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/45655461",
+   "notes": "Same-named OpenStreetMap feature 'De Kar' (place=hamlet) 712 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Voorst",
+   "street": "Dijkhofstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Dijkhof",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/6325998",
+   "notes": "Same-named OpenStreetMap feature 'Dijkhof' (place=locality) 518 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Voorst",
+   "street": "Engelenburgstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Engelenburg",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/9906222589",
+   "notes": "Same-named OpenStreetMap feature 'Engelenburg' (place=neighbourhood) 244 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Voorst",
+   "street": "Fliertweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Fliert",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/658216972",
+   "notes": "Same-named OpenStreetMap feature 'Fliert' (waterway=stream) 84 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Voorst",
+   "street": "Hietweideweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Hietweide",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/10650067465",
+   "notes": "Same-named OpenStreetMap feature 'Hietweide' (place=neighbourhood) 251 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Voorst",
+   "street": "Stroombreeddijk",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Stroombreed",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/901338969",
+   "notes": "Same-named OpenStreetMap feature 'Stroombreed' (waterway=stream) 51 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Voorst",
+   "street": "Zwarte Kolkstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Zwarte Kolk",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1066887255",
+   "notes": "Same-named OpenStreetMap feature 'Zwarte Kolk' (leisure=nature_reserve) 240 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Voorst",
+   "street": "de Halmen",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "De Halmen",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/278003251",
+   "notes": "Same-named OpenStreetMap feature 'De Halmen' (place=hamlet) 87 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Putten",
+   "street": "Groevenbeeklaan",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Groevenbeek",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/539932365",
+   "notes": "Same-named OpenStreetMap feature 'Groevenbeek' (waterway=stream) 648 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Putten",
+   "street": "Huinerbroekweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Huinerbroek",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/5836581133",
+   "notes": "Same-named OpenStreetMap feature 'Huinerbroek' (place=hamlet) 566 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Putten",
+   "street": "Huinerwal",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Huinerwal",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/5836581132",
+   "notes": "Same-named OpenStreetMap feature 'Huinerwal' (place=hamlet) 268 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Putten",
+   "street": "Oud Groevenbeeklaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Oud Groevenbeek",
+   "entity_description": "historic=manor (OpenStreetMap historic=manor); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/285523946",
+   "notes": "Same-named OpenStreetMap feature 'Oud Groevenbeek' (historic=manor) 583 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Putten",
+   "street": "Schoonderbeeklaan",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Schoonderbeek",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/981537507",
+   "notes": "Same-named OpenStreetMap feature 'Schoonderbeek' (waterway=stream) 299 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Putten",
+   "street": "Veenhuizerveldweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Veenhuizerveld",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/45746206",
+   "notes": "Same-named OpenStreetMap feature 'Veenhuizerveld' (place=hamlet) 186 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

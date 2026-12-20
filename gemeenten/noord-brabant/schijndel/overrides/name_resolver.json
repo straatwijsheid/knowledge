@@ -156,6 +156,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'astronomy' backed by 3 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.784, margin 0.381)"
+  },
+  {
+   "gemeente": "Schijndel",
+   "street": "Woudseweg",
+   "category": "place",
+   "subcategory": "village",
+   "entity_label": "Woudsend",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'village' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.599, margin 0.29)"
   }
  ]
 }

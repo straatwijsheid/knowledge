@@ -1,0 +1,53 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Oldebroek",
+   "street": "Abraham Kuyperhof",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Abraham Kuyper",
+   "entity_description": "Prime Minister of the Netherlands (1837-1920)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'scientist') read from the person's occupations and description: Prime Minister of the Netherlands (1837-1920)"
+  },
+  {
+   "gemeente": "Oldebroek",
+   "street": "Elias Beeckmanstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Elias Beeckman",
+   "entity_description": "Dutch military personnel and politician",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'military' (was 'politician_statesman') read from the person's occupations and description: Dutch military personnel and politician"
+  },
+  {
+   "gemeente": "Oldebroek",
+   "street": "Groen van Prinstererlaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Guillaume Groen van Prinsterer",
+   "entity_description": "Dutch politician and historian (1801–1876)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'writer_poet') read from the person's occupations and description: Dutch politician and historian (1801–1876)"
+  },
+  {
+   "gemeente": "Oldebroek",
+   "street": "Sint Nicolaasplein",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Nicholas",
+   "entity_description": "4th-century Christian bishop and saint",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: 4th-century Christian bishop and saint"
+  }
+ ]
+}

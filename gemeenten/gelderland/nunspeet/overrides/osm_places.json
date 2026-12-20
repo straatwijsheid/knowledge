@@ -1,0 +1,77 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Nunspeet",
+   "street": "Killenbeekweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Killenbeek",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/826598568",
+   "notes": "Same-named OpenStreetMap feature 'Killenbeek' (waterway=stream) 316 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Nunspeet",
+   "street": "Kleine Kolonieweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kleine Kolonie",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/46007197",
+   "notes": "Same-named OpenStreetMap feature 'Kleine Kolonie' (place=hamlet) 482 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Nunspeet",
+   "street": "Mythsteelaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Mythstee",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/799418881",
+   "notes": "Same-named OpenStreetMap feature 'Mythstee' (leisure=nature_reserve) 491 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Nunspeet",
+   "street": "Ossenkolkweg",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Ossenkolk",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/1027417",
+   "notes": "Same-named OpenStreetMap feature 'Ossenkolk' (natural=water) 119 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Nunspeet",
+   "street": "Ronde Huisweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Ronde Huis",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/7012287649",
+   "notes": "Same-named OpenStreetMap feature 'Ronde Huis' (place=locality) 611 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Nunspeet",
+   "street": "Schotkampweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Schotkamp",
+   "entity_description": "natural=heath (OpenStreetMap natural=heath); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1005964303",
+   "notes": "Same-named OpenStreetMap feature 'Schotkamp' (natural=heath) 161 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

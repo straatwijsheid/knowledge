@@ -1,0 +1,29 @@
+{
+ "layer": "osm_etymology",
+ "overrides": [
+  {
+   "gemeente": "Harderwijk",
+   "street": "Deventerweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Leuvenum",
+   "entity_description": "hamlet in Ermelo, Netherlands",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q1962202",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q1962202"
+  },
+  {
+   "gemeente": "Harderwijk",
+   "street": "Leuvenumseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Leuvenum",
+   "entity_description": "hamlet in Ermelo, Netherlands",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q1962202",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q1962202"
+  }
+ ]
+}

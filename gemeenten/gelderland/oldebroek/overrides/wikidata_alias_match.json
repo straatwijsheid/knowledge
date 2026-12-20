@@ -1,0 +1,17 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Oldebroek",
+   "street": "Adolf van Nassaustraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Adolf, King of the Romans",
+   "entity_description": "King of Germany (1292-1298), count of Nassau (1276-1298)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q160101",
+   "notes": "Wikidata matched 'Adolf of Nassau' (11 sitelinks); 'Adolf, King of the Romans' (43 sitelinks) is also called 'Adolf van Nassau' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

@@ -147,6 +147,18 @@
   },
   {
    "gemeente": "Woensdrecht",
+   "street": "Krommeweg",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'unspecified_individual' backed by 6 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.462, margin 0.258)"
+  },
+  {
+   "gemeente": "Woensdrecht",
    "street": "Kruisdreef",
    "category": "place",
    "subcategory": "local_landscape_feature",

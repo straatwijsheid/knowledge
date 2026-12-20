@@ -1,0 +1,29 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Harderwijk",
+   "street": "Hierdenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Hierden",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Harderwijk",
+   "street": "Tonselsedreef",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Tonsel",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Ermelo",
+   "street": "De Beek",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "De Beek",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/45906070",
+   "notes": "Same-named OpenStreetMap feature 'De Beek' (place=hamlet) 158 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Ermelo",
+   "street": "Groevenbeekseheidepad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Groevenbeekse Heide",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/444574842",
+   "notes": "Same-named OpenStreetMap feature 'Groevenbeekse Heide' (leisure=nature_reserve) 582 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Ermelo",
+   "street": "Het Roode Koper",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Het Roode Koper",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/830126872",
+   "notes": "Same-named OpenStreetMap feature 'Het Roode Koper' (leisure=nature_reserve) 305 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Ermelo",
+   "street": "Horsterhoeve",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Horsterhoeve",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/13107401014",
+   "notes": "Same-named OpenStreetMap feature 'Horsterhoeve' (place=neighbourhood) 141 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

@@ -240,6 +240,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'occupation_guild' backed by 11 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.459, margin 0.28)"
+  },
+  {
+   "gemeente": "Deurne",
+   "street": "Wielingen",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Wielingen",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'river' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.68, margin 0.422)"
   }
  ]
 }

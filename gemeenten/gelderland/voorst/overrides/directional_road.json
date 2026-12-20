@@ -1,0 +1,65 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Voorst",
+   "street": "Klarenbeekseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Klarenbeek",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Voorst",
+   "street": "Rozendaalseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Rozendaal",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Voorst",
+   "street": "Wijkseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Wijk",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Voorst",
+   "street": "Wilpsedijk",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Wilp",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Voorst",
+   "street": "Zevenhuizenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Zevenhuizen",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

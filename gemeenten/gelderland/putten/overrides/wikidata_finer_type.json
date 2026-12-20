@@ -1,0 +1,65 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Putten",
+   "street": "Emmalaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Putten",
+   "street": "Gervenhof",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "F. van Gerven",
+   "entity_description": "botanist",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist' (was 'other') read from the person's occupations and description: botanist"
+  },
+  {
+   "gemeente": "Putten",
+   "street": "Klaas Frisohof",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Klaas Friso",
+   "entity_description": "Dutch historian (1931-2007)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'other') read from the person's occupations and description: Dutch historian (1931-2007)"
+  },
+  {
+   "gemeente": "Putten",
+   "street": "Meinwerkstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Meinwerk",
+   "entity_description": "Bishop of Paderborn",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Bishop of Paderborn"
+  },
+  {
+   "gemeente": "Putten",
+   "street": "Sophialaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Sophia",
+   "entity_description": "Byzantine empress",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Byzantine empress"
+  }
+ ]
+}

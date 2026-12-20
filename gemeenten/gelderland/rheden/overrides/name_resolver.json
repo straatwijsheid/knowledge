@@ -123,6 +123,18 @@
   },
   {
    "gemeente": "Rheden",
+   "street": "Larixhof",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Larch",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.533, margin 0.226)"
+  },
+  {
+   "gemeente": "Rheden",
    "street": "Looierstraat",
    "category": "thing",
    "subcategory": "occupation_guild",

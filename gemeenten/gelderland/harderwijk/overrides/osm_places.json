@@ -1,0 +1,77 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Harderwijk",
+   "street": "De Sypel",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "De Sypel",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/830001648",
+   "notes": "Same-named OpenStreetMap feature 'De Sypel' (waterway=stream) 277 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Harderwijk",
+   "street": "Friesegracht",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Friese Gracht",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/266453379",
+   "notes": "Same-named OpenStreetMap feature 'Friese Gracht' (waterway=canal) 54 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Harderwijk",
+   "street": "Haspelpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Haspel",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/834826650",
+   "notes": "Same-named OpenStreetMap feature 'Haspel' (leisure=nature_reserve) 293 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Harderwijk",
+   "street": "Jottergracht",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Jottergracht",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1072032655",
+   "notes": "Same-named OpenStreetMap feature 'Jottergracht' (waterway=canal) 27 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Harderwijk",
+   "street": "Triasgracht",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Triasgracht",
+   "entity_description": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/975124569",
+   "notes": "Same-named OpenStreetMap feature 'Triasgracht' (waterway=ditch) 10 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Harderwijk",
+   "street": "Vissershaven",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Vissershaven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/838498878",
+   "notes": "Same-named OpenStreetMap feature 'Vissershaven' (waterway=canal) 90 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

@@ -1,0 +1,734 @@
+{
+ "corrections": [
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Churchillplein",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Winston Churchill",
+   "entity_description": null,
+   "confidence": 0.9,
+   "reason": "the British prime minister in the Second World War"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Verzetsstrijderspark",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Dutch resistance in the Second World War",
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "named after the resistance against the German occupation"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Newtonstraat",
+   "category": "person",
+   "subcategory": null,
+   "entity_label": "Isaac Newton",
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "named after a person; not a place of the same name"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Voltastraat",
+   "category": "person",
+   "subcategory": null,
+   "entity_label": "Alessandro Volta",
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "named after a person; not a place of the same name"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Handelstraat",
+   "category": "person",
+   "subcategory": "musician_compo",
+   "entity_label": "George Frideric Handel",
+   "entity_description": null,
+   "confidence": 0.55,
+   "reason": "named in a neighbourhood of composers"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Nassaulaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "House of Nassau",
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "the Dutch noble house; not the city of Nassau"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Griffiersveld",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "reason": "griffier is an official; not the painter Jan Griffier"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Schorpioenstraat",
+   "category": "thing",
+   "subcategory": "astronomy",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "a sign of the zodiac"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Tweelingenlaan",
+   "category": "thing",
+   "subcategory": "astronomy",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "a sign of the zodiac"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Medeastraat",
+   "category": "person",
+   "subcategory": "mythological_figure",
+   "entity_label": "Medea",
+   "entity_description": null,
+   "confidence": 0.75,
+   "reason": "the figure from Greek mythology"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Rusalkastraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "reason": "a title from opera or music, not a person or place"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Parsivalstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "reason": "a title from opera or music, not a person or place"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Sambastraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "reason": "a title from opera or music, not a person or place"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Ptolemaeusstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Claudius Ptolemy",
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "the Greek astronomer"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Smaragdstraat",
+   "category": "thing",
+   "subcategory": "mineral",
+   "entity_label": "Emerald",
+   "entity_description": null,
+   "confidence": 0.8,
+   "reason": "a gemstone"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Radiumweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "chemical element",
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "named after a chemical element"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Turfpad",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "peat",
+   "entity_description": null,
+   "confidence": 0.6,
+   "reason": "peat; not a person"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Turfweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "peat",
+   "entity_description": null,
+   "confidence": 0.6,
+   "reason": "peat; not a person"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Beekpark",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Beekstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Heideveld",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Heideweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Veendijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Veenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Kampsteeg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Kampweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Loolaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Hoekweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Wagenstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Weteringdijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Doornweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Rodeweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Lindenhof",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Hulleweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Kanaweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.5,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Ericalaan",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Heather",
+   "entity_description": null,
+   "confidence": 0.8,
+   "reason": "Erica is heather; the match with a village is wrong"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Mezenweg",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Tit",
+   "entity_description": null,
+   "confidence": 0.85,
+   "reason": "a bird; the match with a river is wrong"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Industriestraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "industry",
+   "entity_description": null,
+   "confidence": 0.6,
+   "reason": "an industrial estate; not a place named Industrie"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Zonnebloemlaan",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.8,
+   "reason": "a flower"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Perenlaan",
+   "category": "thing",
+   "subcategory": "flora_tree",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "a tree"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Duivenlaan",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "an animal; the match with a place or person is wrong"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Leeuwenlaan",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "an animal; the match with a place or person is wrong"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Spreeuwenlaan",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "an animal; the match with a place or person is wrong"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Spreeuwenweg",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "an animal; the match with a place or person is wrong"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Parkietenlaan",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "an animal; the match with a place or person is wrong"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "forellaan",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "an animal; the match with a place or person is wrong"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Koperweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "copper",
+   "entity_description": null,
+   "confidence": 0.5,
+   "reason": "copper; not a place"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Ridderweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "knight",
+   "entity_description": null,
+   "confidence": 0.55,
+   "reason": "knights; not a place"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Mastgat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "reason": "a landscape word"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Bandalaan",
+   "category": "place",
+   "subcategory": "dutch_east_indies",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.75,
+   "reason": "a region of the former Dutch East Indies"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Borneolaan",
+   "category": "place",
+   "subcategory": "dutch_east_indies",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.75,
+   "reason": "a region of the former Dutch East Indies"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Timorlaan",
+   "category": "place",
+   "subcategory": "dutch_east_indies",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.75,
+   "reason": "a region of the former Dutch East Indies"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Maduralaan",
+   "category": "place",
+   "subcategory": "dutch_east_indies",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.75,
+   "reason": "a region of the former Dutch East Indies"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Balilaan",
+   "category": "place",
+   "subcategory": "dutch_east_indies",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.75,
+   "reason": "a region of the former Dutch East Indies"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Stargardlaan",
+   "category": "place",
+   "subcategory": "city",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "reason": "a Hanseatic city; the streets are named after them"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Rostocklaan",
+   "category": "place",
+   "subcategory": "city",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "reason": "a Hanseatic city; the streets are named after them"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Schwerinlaan",
+   "category": "place",
+   "subcategory": "city",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "reason": "a Hanseatic city; the streets are named after them"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Descartesstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "René Descartes",
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "a philosopher or writer; a neighbourhood of thinkers"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Pascalstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Blaise Pascal",
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "a philosopher or writer; a neighbourhood of thinkers"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Nietzschestraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Friedrich Nietzsche",
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "a philosopher or writer; a neighbourhood of thinkers"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Schopenhauerstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Arthur Schopenhauer",
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "a philosopher or writer; a neighbourhood of thinkers"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Swiftstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Jonathan Swift",
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "a philosopher or writer; a neighbourhood of thinkers"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Kelvinstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Lord Kelvin",
+   "entity_description": null,
+   "confidence": 0.75,
+   "reason": "a scientist or writer"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Dopplerstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Christian Doppler",
+   "entity_description": null,
+   "confidence": 0.75,
+   "reason": "a scientist or writer"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Mercatorplein",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Gerardus Mercator",
+   "entity_description": null,
+   "confidence": 0.75,
+   "reason": "a scientist or writer"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Stephensonstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "George Stephenson",
+   "entity_description": null,
+   "confidence": 0.75,
+   "reason": "a scientist or writer"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Celsiusstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Anders Celsius",
+   "entity_description": null,
+   "confidence": 0.75,
+   "reason": "a scientist or writer"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Schumanpark",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Robert Schuman",
+   "entity_description": null,
+   "confidence": 0.75,
+   "reason": "a statesman"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Nolensstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Willem Nolens",
+   "entity_description": null,
+   "confidence": 0.75,
+   "reason": "a statesman"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Helfrichstraat",
+   "category": "person",
+   "subcategory": "military_naval",
+   "entity_label": "Conrad Helfrich",
+   "entity_description": null,
+   "confidence": 0.75,
+   "reason": "a Dutch naval officer"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Trompstraat",
+   "category": "person",
+   "subcategory": "military_naval",
+   "entity_label": "Maarten Tromp",
+   "entity_description": null,
+   "confidence": 0.75,
+   "reason": "a Dutch naval officer"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Daendelsweg",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Herman Willem Daendels",
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "the Dutch general and governor of the East Indies"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "De Savornin Lohmanstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Alexander de Savornin Lohman",
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "a Dutch writer or politician"
+  }
+ ]
+}

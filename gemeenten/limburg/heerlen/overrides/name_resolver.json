@@ -339,6 +339,18 @@
   },
   {
    "gemeente": "Heerlen",
+   "street": "Prinsenstraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'monarch_statesman' backed by 8 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.546, margin 0.228)"
+  },
+  {
+   "gemeente": "Heerlen",
    "street": "Robijnstraat",
    "category": "thing",
    "subcategory": "mineral",

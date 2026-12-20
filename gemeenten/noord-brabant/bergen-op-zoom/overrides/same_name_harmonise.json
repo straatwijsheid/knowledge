@@ -3,6 +3,30 @@
  "overrides": [
   {
    "gemeente": "Bergen op Zoom",
+   "street": "Ericalaan",
+   "category": "place",
+   "subcategory": "village",
+   "entity_label": "Erica",
+   "entity_description": "village in Emmen, Netherlands",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Harmonised with the same-named street elsewhere (7/10 agree on 'place'); the street's own buurt gave no support for a different reading"
+  },
+  {
+   "gemeente": "Bergen op Zoom",
+   "street": "Fabriekstraat",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": null,
+   "entity_description": "Brickworks or industrial term",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Harmonised with the same-named street elsewhere (5/7 agree on 'thing'); the street's own buurt gave no support for a different reading"
+  },
+  {
+   "gemeente": "Bergen op Zoom",
    "street": "Schuttersveld",
    "category": "place",
    "subcategory": "local_landscape_feature",

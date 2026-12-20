@@ -1,0 +1,29 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Brummen",
+   "street": "H. Kamerlingh Onnesstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Heike Kamerlingh Onnes",
+   "entity_description": "Dutch physicist, Nobel prize winner (1853-1926)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q62891",
+   "notes": "Wikidata matched 'Harm Kamerlingh Onnes' (6 sitelinks); 'Heike Kamerlingh Onnes' (91 sitelinks) is also called 'H. Kamerlingh Onnes' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Brummen",
+   "street": "Julianalaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Juliana of the Netherlands",
+   "entity_description": "Queen of the Netherlands from 1948 to 1980 (1909-2004)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q154946",
+   "notes": "Wikidata matched 'Juliana' (1 sitelinks); 'Juliana of the Netherlands' (68 sitelinks) is also called 'Juliana' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

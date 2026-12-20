@@ -1,0 +1,41 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Barneveld",
+   "street": "Grote Fliertweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Grote Fliert",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/14129307",
+   "notes": "Same-named OpenStreetMap feature 'Grote Fliert' (leisure=nature_reserve) 162 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Barneveld",
+   "street": "Hooiweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Hooiweg",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/759014524",
+   "notes": "Same-named OpenStreetMap feature 'Hooiweg' (leisure=nature_reserve) 560 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Barneveld",
+   "street": "Klein Boeschoten",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Klein Boeschoten",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/10488346",
+   "notes": "Same-named OpenStreetMap feature 'Klein Boeschoten' (leisure=nature_reserve) 404 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

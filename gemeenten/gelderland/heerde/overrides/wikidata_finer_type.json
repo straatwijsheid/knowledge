@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Heerde",
+   "street": "Emmalaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Heerde",
+   "street": "Sophialaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Sophia",
+   "entity_description": "Byzantine empress",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Byzantine empress"
+  },
+  {
+   "gemeente": "Heerde",
+   "street": "W.D. van Dommelenstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "W.D. van Dommelen",
+   "entity_description": "photographer",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: photographer"
+  }
+ ]
+}

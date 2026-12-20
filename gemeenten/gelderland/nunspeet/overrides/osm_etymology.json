@@ -1,0 +1,29 @@
+{
+ "layer": "osm_etymology",
+ "overrides": [
+  {
+   "gemeente": "Nunspeet",
+   "street": "Boudewijnplantsoen",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Baudouin I of Belgium",
+   "entity_description": "fifth king of the Belgians (1930–1993)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q12976",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q12976"
+  },
+  {
+   "gemeente": "Nunspeet",
+   "street": "Fabiolalaan",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Fabiola of Belgium",
+   "entity_description": "queen consort of Belgium (1928-2014)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q231171",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q231171"
+  }
+ ]
+}
