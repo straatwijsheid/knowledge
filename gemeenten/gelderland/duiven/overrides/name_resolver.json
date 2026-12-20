@@ -291,6 +291,18 @@
   },
   {
    "gemeente": "Duiven",
+   "street": "Kosterstraat",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.519, margin 0.352)"
+  },
+  {
+   "gemeente": "Duiven",
    "street": "Lemoenappel",
    "category": "thing",
    "subcategory": null,
@@ -456,6 +468,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.625, margin 0.306)"
+  },
+  {
+   "gemeente": "Duiven",
+   "street": "Talingstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Teal",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.657, margin 0.217)"
   },
   {
    "gemeente": "Duiven",

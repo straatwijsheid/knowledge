@@ -1,0 +1,113 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Epe",
+   "street": "Geerstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Geerstraat",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/46042682",
+   "notes": "Same-named OpenStreetMap feature 'Geerstraat' (place=hamlet) 311 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Epe",
+   "street": "Grote Weteringdijk",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Grote Wetering",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/899395221",
+   "notes": "Same-named OpenStreetMap feature 'Grote Wetering' (waterway=stream) 190 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Epe",
+   "street": "Jonasweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Jonas",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/46019092",
+   "notes": "Same-named OpenStreetMap feature 'Jonas' (place=hamlet) 469 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Epe",
+   "street": "Nijmolensebeekweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Nijmolense beek",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/743799715",
+   "notes": "Same-named OpenStreetMap feature 'Nijmolense beek' (waterway=stream) 232 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Epe",
+   "street": "Paalbeekweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Paalbeek",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/745798142",
+   "notes": "Same-named OpenStreetMap feature 'Paalbeek' (waterway=stream) 169 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Epe",
+   "street": "Pollenseveenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Pollense Veen",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/14218046",
+   "notes": "Same-named OpenStreetMap feature 'Pollense Veen' (leisure=nature_reserve) 800 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Epe",
+   "street": "Renderklippenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Renderklippen",
+   "entity_description": "natural=heath (OpenStreetMap natural=heath); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/4571245",
+   "notes": "Same-named OpenStreetMap feature 'Renderklippen' (natural=heath) 848 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Epe",
+   "street": "Stroombreeddijk",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Stroombreed",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/413079835",
+   "notes": "Same-named OpenStreetMap feature 'Stroombreed' (waterway=stream) 152 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Epe",
+   "street": "Verloren Beekweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Verloren Beek",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/745424011",
+   "notes": "Same-named OpenStreetMap feature 'Verloren Beek' (waterway=stream) 497 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

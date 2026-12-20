@@ -1,12 +1,24 @@
 {
  "_comment": "Gemeente identity. The key is the CBS gemeentecode (GM####): override layers, snapshots, review notes and the street data are keyed by it, the name is for display. 'historic' marks gemeenten that no longer exist (merged since); their street data is cut from the current gemeente's buurten by buurt prefix (see gemeenten.json 'merged'), so their code cannot come from PDOK. Codes from the CBS/PDOK gemeente list (2024), historic ones from Wikidata property P382. acquire.py adds new gemeenten.",
  "gemeenten": {
+  "GM0200": {
+   "name": "Apeldoorn",
+   "province": "Gelderland"
+  },
   "GM0202": {
    "name": "Arnhem",
    "province": "Gelderland"
   },
+  "GM0203": {
+   "name": "Barneveld",
+   "province": "Gelderland"
+  },
   "GM0209": {
    "name": "Beuningen",
+   "province": "Gelderland"
+  },
+  "GM0213": {
+   "name": "Brummen",
    "province": "Gelderland"
   },
   "GM0214": {
@@ -29,6 +41,30 @@
    "name": "Ede",
    "province": "Gelderland"
   },
+  "GM0230": {
+   "name": "Elburg",
+   "province": "Gelderland"
+  },
+  "GM0232": {
+   "name": "Epe",
+   "province": "Gelderland"
+  },
+  "GM0233": {
+   "name": "Ermelo",
+   "province": "Gelderland"
+  },
+  "GM0243": {
+   "name": "Harderwijk",
+   "province": "Gelderland"
+  },
+  "GM0244": {
+   "name": "Hattem",
+   "province": "Gelderland"
+  },
+  "GM0246": {
+   "name": "Heerde",
+   "province": "Gelderland"
+  },
   "GM0252": {
    "name": "Heumen",
    "province": "Gelderland"
@@ -37,8 +73,20 @@
    "name": "Maasdriel",
    "province": "Gelderland"
   },
+  "GM0267": {
+   "name": "Nijkerk",
+   "province": "Gelderland"
+  },
   "GM0268": {
    "name": "Nijmegen",
+   "province": "Gelderland"
+  },
+  "GM0269": {
+   "name": "Oldebroek",
+   "province": "Gelderland"
+  },
+  "GM0273": {
+   "name": "Putten",
    "province": "Gelderland"
   },
   "GM0274": {
@@ -53,8 +101,16 @@
    "name": "Rozendaal",
    "province": "Gelderland"
   },
+  "GM0279": {
+   "name": "Scherpenzeel",
+   "province": "Gelderland"
+  },
   "GM0281": {
    "name": "Tiel",
+   "province": "Gelderland"
+  },
+  "GM0285": {
+   "name": "Voorst",
    "province": "Gelderland"
   },
   "GM0289": {
@@ -75,6 +131,10 @@
   },
   "GM0299": {
    "name": "Zevenaar",
+   "province": "Gelderland"
+  },
+  "GM0302": {
+   "name": "Nunspeet",
    "province": "Gelderland"
   },
   "GM0654": {

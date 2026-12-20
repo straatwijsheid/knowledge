@@ -1,0 +1,29 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Elburg",
+   "street": "Ludgerusweg",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Ludger",
+   "entity_description": "Bishop of Münster in Westfalen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'writer_poet') read from the person's occupations and description: Bishop of Münster in Westfalen"
+  },
+  {
+   "gemeente": "Elburg",
+   "street": "Luttekenstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Laurenz Lütteken",
+   "entity_description": "German musicologist and journalist",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'scientist') read from the person's occupations and description: German musicologist and journalist"
+  }
+ ]
+}

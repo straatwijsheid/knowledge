@@ -1,0 +1,17 @@
+{
+ "layer": "wrong_namesake",
+ "overrides": [
+  {
+   "gemeente": "Hattem",
+   "street": "van Galenstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Johan van Galen",
+   "entity_description": "Dutch naval commander, 1604-1653",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Alexander van Gaelen' rejected: these streets lie among naval heroes; the match is a painter"
+  }
+ ]
+}

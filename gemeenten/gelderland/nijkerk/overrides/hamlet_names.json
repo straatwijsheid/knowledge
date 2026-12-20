@@ -1,0 +1,41 @@
+{
+ "layer": "hamlet_names",
+ "overrides": [
+  {
+   "gemeente": "Nijkerk",
+   "street": "'t Woud",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "'t Woud",
+   "entity_description": "buurtschap (hamlet) at or near this street (OpenStreetMap place=hamlet)",
+   "confidence": 0.75,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/7188664188",
+   "notes": "Same-named OpenStreetMap hamlet ''t Woud' 8 m from the street; read as named after it. Dutch Wikipedia's general article on the buurtschap (https://nl.wikipedia.org/wiki/Buurtschap, section Adres) says that many a buurtschap shares its name with its (only) street; it cites no source for that and says nothing about this one. No source checked states that this street is named for 't Woud, and which of the two was named first is not known. Replaces another reading of the name: place ''t Woudt'."
+  },
+  {
+   "gemeente": "Nijkerk",
+   "street": "Doornsteeg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Doornsteeg",
+   "entity_description": "buurtschap (hamlet) at or near this street (OpenStreetMap place=hamlet)",
+   "confidence": 0.75,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/45808330",
+   "notes": "Same-named OpenStreetMap hamlet 'Doornsteeg' 627 m from the street; read as named after it. Dutch Wikipedia's general article on the buurtschap (https://nl.wikipedia.org/wiki/Buurtschap, section Adres) says that many a buurtschap shares its name with its (only) street; it cites no source for that and says nothing about this one. The hamlet's name itself ends in a road word, so it may take its name from a road. No source checked states that this street is named for Doornsteeg, and which of the two was named first is not known. Replaces another reading of the name: place 'Doorn'."
+  },
+  {
+   "gemeente": "Nijkerk",
+   "street": "Palestinaweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Palestina",
+   "entity_description": "buurtschap (hamlet) at or near this street (OpenStreetMap place=hamlet)",
+   "confidence": 0.75,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/45705579",
+   "notes": "Same-named OpenStreetMap hamlet 'Palestina' 273 m from the street; read as named after it. Dutch Wikipedia's general article on the buurtschap (https://nl.wikipedia.org/wiki/Buurtschap, section Adres) says that many a buurtschap shares its name with its (only) street; it cites no source for that and says nothing about this one. No source checked states that this street is named for Palestina, and which of the two was named first is not known. Replaces another reading of the name: place 'Palestine'."
+  }
+ ]
+}

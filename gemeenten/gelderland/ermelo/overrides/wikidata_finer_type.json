@@ -1,0 +1,29 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Ermelo",
+   "street": "Paulinelaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Pauline",
+   "entity_description": "French singer",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'other') read from the person's occupations and description: French singer"
+  },
+  {
+   "gemeente": "Ermelo",
+   "street": "Sophialaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Sophia",
+   "entity_description": "Byzantine empress",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Byzantine empress"
+  }
+ ]
+}

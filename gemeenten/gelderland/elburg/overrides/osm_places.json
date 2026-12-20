@@ -1,0 +1,41 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Elburg",
+   "street": "Hellenbeekstraat",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Hellenbeek",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1137639939",
+   "notes": "Same-named OpenStreetMap feature 'Hellenbeek' (waterway=stream) 450 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Elburg",
+   "street": "Schouwenburg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Schouwenburg",
+   "entity_description": "historic=manor (OpenStreetMap historic=manor); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/9114062906",
+   "notes": "Same-named OpenStreetMap feature 'Schouwenburg' (historic=manor) 421 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Elburg",
+   "street": "Zwaluwenburg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Zwaluwenburg",
+   "entity_description": "historic=castle (OpenStreetMap historic=castle); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6161569134",
+   "notes": "Same-named OpenStreetMap feature 'Zwaluwenburg' (historic=castle) 137 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

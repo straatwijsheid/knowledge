@@ -1,0 +1,53 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Brummen",
+   "street": "Eerbeekse Hooilanden",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Eerbeekse Hooilanden",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1060082577",
+   "notes": "Same-named OpenStreetMap feature 'Eerbeekse Hooilanden' (leisure=nature_reserve) 757 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Brummen",
+   "street": "Rhienderstein",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Rhienderstein",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1060082545",
+   "notes": "Same-named OpenStreetMap feature 'Rhienderstein' (leisure=nature_reserve) 191 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Brummen",
+   "street": "Soerense Beekhof",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Soerense Beek",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/741640427",
+   "notes": "Same-named OpenStreetMap feature 'Soerense Beek' (waterway=stream) 700 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Brummen",
+   "street": "Sterrebosweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Sterrebos",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/14138398",
+   "notes": "Same-named OpenStreetMap feature 'Sterrebos' (leisure=nature_reserve) 256 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

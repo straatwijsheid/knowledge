@@ -471,6 +471,16 @@
    "entity_description": "Mountain pass in the Alps",
    "confidence": 0.6,
    "reason": "the buurt is named after Alpine places and a pas is a mountain pass; set by hand instead of an unnamed local feature"
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "Conventstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "convent",
+   "entity_description": null,
+   "confidence": 0.7,
+   "reason": "a street by a convent; not a mountain"
   }
  ]
 }

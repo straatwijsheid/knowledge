@@ -1,0 +1,41 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Heerde",
+   "street": "Renderklippenpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Renderklippen",
+   "entity_description": "natural=heath (OpenStreetMap natural=heath); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/4571245",
+   "notes": "Same-named OpenStreetMap feature 'Renderklippen' (natural=heath) 593 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Heerde",
+   "street": "Renderklippenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Renderklippen",
+   "entity_description": "natural=heath (OpenStreetMap natural=heath); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/4571245",
+   "notes": "Same-named OpenStreetMap feature 'Renderklippen' (natural=heath) 581 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Heerde",
+   "street": "Zwartekolk",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Zwarte Kolk",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/63741997",
+   "notes": "Same-named OpenStreetMap feature 'Zwarte Kolk' (natural=water) 874 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Hattem",
+   "street": "Flip Hul",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Flip Hul",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/441849443",
+   "notes": "Same-named OpenStreetMap feature 'Flip Hul' (leisure=nature_reserve) 435 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Hattem",
+   "street": "Leemculeweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Leemcule",
+   "entity_description": "natural=sand (OpenStreetMap natural=sand); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/218896235",
+   "notes": "Same-named OpenStreetMap feature 'Leemcule' (natural=sand) 592 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Hattem",
+   "street": "Molecaten",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Molecaten",
+   "entity_description": "historic=castle (OpenStreetMap historic=castle); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/271560239",
+   "notes": "Same-named OpenStreetMap feature 'Molecaten' (historic=castle) 138 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

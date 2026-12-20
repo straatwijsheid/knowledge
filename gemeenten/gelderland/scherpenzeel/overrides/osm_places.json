@@ -1,0 +1,17 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Scherpenzeel",
+   "street": "Lunterse Beekweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Lunterse Beek",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/285805988",
+   "notes": "Same-named OpenStreetMap feature 'Lunterse Beek' (waterway=stream) 698 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

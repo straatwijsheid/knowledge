@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Nunspeet",
+   "street": "Beethovenlaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Ludwig van Beethoven",
+   "entity_description": "German composer (1770-1827)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'writer_poet') read from the person's occupations and description: German composer (1770-1827)"
+  },
+  {
+   "gemeente": "Nunspeet",
+   "street": "Groen van Prinstererstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Guillaume Groen van Prinsterer",
+   "entity_description": "Dutch politician and historian (1801–1876)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'writer_poet') read from the person's occupations and description: Dutch politician and historian (1801–1876)"
+  },
+  {
+   "gemeente": "Nunspeet",
+   "street": "Meester Meijerplein",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Dirk Meijer",
+   "entity_description": "teacher at the Noorderschool (Giethoorn, the Netherlands) during 1919-1955, writer, painter and photographer",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'other') read from the person's occupations and description: teacher at the Noorderschool (Giethoorn, the Netherlands) during 1919-"
+  }
+ ]
+}

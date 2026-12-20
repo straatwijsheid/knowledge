@@ -435,6 +435,18 @@
   },
   {
    "gemeente": "Vlissingen",
+   "street": "Zeemanweg",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Pieter Zeeman",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 3 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.568, margin 0.231)"
+  },
+  {
+   "gemeente": "Vlissingen",
    "street": "Zernikeweg",
    "category": "person",
    "subcategory": "scientist",

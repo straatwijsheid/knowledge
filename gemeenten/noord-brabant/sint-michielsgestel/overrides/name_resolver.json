@@ -192,6 +192,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'dutch_town' backed by 4 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.576, margin 0.241)"
+  },
+  {
+   "gemeente": "Sint-Michielsgestel",
+   "street": "Woudseweg",
+   "category": "place",
+   "subcategory": "village",
+   "entity_label": "Woudsend",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'village' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.593, margin 0.232)"
   }
  ]
 }
