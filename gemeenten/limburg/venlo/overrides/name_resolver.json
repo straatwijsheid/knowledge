@@ -399,6 +399,18 @@
   },
   {
    "gemeente": "Venlo",
+   "street": "Dwarsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.666, margin 0.45)"
+  },
+  {
+   "gemeente": "Venlo",
    "street": "Eindhovenseweg",
    "category": "place",
    "subcategory": "dutch_town",
@@ -432,6 +444,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.839, margin 0.466)"
+  },
+  {
+   "gemeente": "Venlo",
+   "street": "Frankenstraat",
+   "category": "thing",
+   "subcategory": "currency",
+   "entity_label": "Franken",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'currency' backed by 6 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.588, margin 0.37)"
   },
   {
    "gemeente": "Venlo",

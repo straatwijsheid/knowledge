@@ -1,0 +1,89 @@
+{
+ "layer": "name_resolver",
+ "overrides": [
+  {
+   "gemeente": "Doesburg",
+   "street": "Duindoornstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Sea buckthorn",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.702, margin 0.276)"
+  },
+  {
+   "gemeente": "Doesburg",
+   "street": "Forsythiastraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Forsythia",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.76, margin 0.48)"
+  },
+  {
+   "gemeente": "Doesburg",
+   "street": "Korte Veerpoortstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.533, margin 0.533)"
+  },
+  {
+   "gemeente": "Doesburg",
+   "street": "Looiersweg",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 3 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.557, margin 0.459)"
+  },
+  {
+   "gemeente": "Doesburg",
+   "street": "Molengaarde",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.579, margin 0.579)"
+  },
+  {
+   "gemeente": "Doesburg",
+   "street": "Prunusstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Prunus (cherry/plum)",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.594, margin 0.225)"
+  },
+  {
+   "gemeente": "Doesburg",
+   "street": "Turfhaven",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.533, margin 0.533)"
+  }
+ ]
+}

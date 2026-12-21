@@ -111,6 +111,18 @@
   },
   {
    "gemeente": "Heerlen",
+   "street": "Frankenlaan",
+   "category": "thing",
+   "subcategory": "currency",
+   "entity_label": "Franken",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'currency' backed by 6 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.483, margin 0.269)"
+  },
+  {
+   "gemeente": "Heerlen",
    "street": "Geysendorfferstraat",
    "category": "person",
    "subcategory": "aviation_pioneer",
@@ -156,6 +168,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.528, margin 0.528)"
+  },
+  {
+   "gemeente": "Heerlen",
+   "street": "Heuvelweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.505, margin 0.297)"
   },
   {
    "gemeente": "Heerlen",

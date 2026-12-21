@@ -1,0 +1,89 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Oude IJsselstreek",
+   "street": "Beethovenlaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Ludwig van Beethoven",
+   "entity_description": "German composer (1770-1827)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'writer_poet') read from the person's occupations and description: German composer (1770-1827)"
+  },
+  {
+   "gemeente": "Oude IJsselstreek",
+   "street": "Emmastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Oude IJsselstreek",
+   "street": "Guldenweg",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Zeeger Gulden",
+   "entity_description": "Dutch architect (1875-1960)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'other') read from the person's occupations and description: Dutch architect (1875-1960)"
+  },
+  {
+   "gemeente": "Oude IJsselstreek",
+   "street": "J.F. Kennedyplein",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "John F. Kennedy",
+   "entity_description": "president of the United States from 1961 to 1963 (1917–1963)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'writer_poet') read from the person's occupations and description: president of the United States from 1961 to 1963 (1917–1963)"
+  },
+  {
+   "gemeente": "Oude IJsselstreek",
+   "street": "Juliana van Stolbergstraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Juliana of Stolberg",
+   "entity_description": "German countess (1506–1580)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: German countess (1506–1580)"
+  },
+  {
+   "gemeente": "Oude IJsselstreek",
+   "street": "Sint Jorisplein",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint George",
+   "entity_description": "Christian saint and martyr (died 303)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Christian saint and martyr (died 303)"
+  },
+  {
+   "gemeente": "Oude IJsselstreek",
+   "street": "Sint Jorisstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint George",
+   "entity_description": "Christian saint and martyr (died 303)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Christian saint and martyr (died 303)"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Doesburg",
+   "street": "Emmastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Doesburg",
+   "street": "Hyacinthstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Hyacinth",
+   "entity_description": "Russian sinologist, historian, and missionary (1777–1853)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'other') read from the person's occupations and description: Russian sinologist, historian, and missionary (1777–1853)"
+  },
+  {
+   "gemeente": "Doesburg",
+   "street": "Juliana van Stolberglaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Juliana of Stolberg",
+   "entity_description": "German countess (1506–1580)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: German countess (1506–1580)"
+  }
+ ]
+}

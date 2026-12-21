@@ -195,6 +195,18 @@
   },
   {
    "gemeente": "Weert",
+   "street": "Frankenstraat",
+   "category": "thing",
+   "subcategory": "currency",
+   "entity_label": "Franken",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'currency' backed by 6 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.483, margin 0.213)"
+  },
+  {
+   "gemeente": "Weert",
    "street": "Friezenstraat",
    "category": "thing",
    "subcategory": "archaeology_term",

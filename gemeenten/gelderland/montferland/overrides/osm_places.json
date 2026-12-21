@@ -1,0 +1,101 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Montferland",
+   "street": "De Hoevert",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "De Hoevert",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/21193605",
+   "notes": "Same-named OpenStreetMap feature 'De Hoevert' (place=neighbourhood) 303 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Montferland",
+   "street": "De Kemnade",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "De Kemnade",
+   "entity_description": "historic=castle (OpenStreetMap historic=castle); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/53316084",
+   "notes": "Same-named OpenStreetMap feature 'De Kemnade' (historic=castle) 102 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Montferland",
+   "street": "Frieslandweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Friesland",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/13530242658",
+   "notes": "Same-named OpenStreetMap feature 'Friesland' (place=hamlet) 43 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Montferland",
+   "street": "Het Stroombroek",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Stroombroek",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/59138455",
+   "notes": "Same-named OpenStreetMap feature 'Stroombroek' (natural=water) 340 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Montferland",
+   "street": "Heuvelwijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Heuvelwijk",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/11452043773",
+   "notes": "Same-named OpenStreetMap feature 'Heuvelwijk' (place=hamlet) 54 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Montferland",
+   "street": "Meikamerlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Meikamer",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/13914510241",
+   "notes": "Same-named OpenStreetMap feature 'Meikamer' (place=locality) 458 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Montferland",
+   "street": "Stroombroekweg",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Stroombroek",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/59138455",
+   "notes": "Same-named OpenStreetMap feature 'Stroombroek' (natural=water) 843 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Montferland",
+   "street": "Vinkwijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Vinkwijk",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/44327496",
+   "notes": "Same-named OpenStreetMap feature 'Vinkwijk' (place=hamlet) 75 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

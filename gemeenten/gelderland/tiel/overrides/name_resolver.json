@@ -87,6 +87,18 @@
   },
   {
    "gemeente": "Tiel",
+   "street": "Damstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'unspecified_individual' backed by 7 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.483, margin 0.313)"
+  },
+  {
+   "gemeente": "Tiel",
    "street": "De Spoelerij",
    "category": "place",
    "subcategory": "local_landscape_feature",

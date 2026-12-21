@@ -1,0 +1,53 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Montferland",
+   "street": "Bonifatiushof",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Boniface",
+   "entity_description": "8th‑century Anglo‑Saxon bishop and missionary, Catholic saint and martyr, known as the ‘Apostle to the Germans’",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q160445",
+   "notes": "Wikidata matched 'Bonifatius' (25 sitelinks); 'Saint Boniface' (52 sitelinks) is also called 'Bonifatius' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Montferland",
+   "street": "Julianastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Juliana of the Netherlands",
+   "entity_description": "Queen of the Netherlands from 1948 to 1980 (1909-2004)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q154946",
+   "notes": "Wikidata matched 'Juliana' (1 sitelinks); 'Juliana of the Netherlands' (68 sitelinks) is also called 'Juliana' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Montferland",
+   "street": "Maria van Nassaulaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Maria of Nassau",
+   "entity_description": "Countess Palatine of Simmern-Kaiserslautern",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q528962",
+   "notes": "Wikidata matched 'Maria van Nassau' (2 sitelinks); 'Maria of Nassau' (14 sitelinks) is also called 'Maria van Nassau' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Montferland",
+   "street": "Suitbertusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Suitbert of Kaiserswerdt",
+   "entity_description": "Christian missionary and saint",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q560531",
+   "notes": "Wikidata matched 'Suitbertus Purmerend' (0 sitelinks); 'Suitbert of Kaiserswerdt' (12 sitelinks) is also called 'Suitbertus' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Zutphen",
+   "street": "Bronsbergen",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Bronsbergen",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/5580529570",
+   "notes": "Same-named OpenStreetMap feature 'Bronsbergen' (place=hamlet) 640 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zutphen",
+   "street": "Houthaven",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Houthaven",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/59366503",
+   "notes": "Same-named OpenStreetMap feature 'Houthaven' (natural=water) 139 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zutphen",
+   "street": "Kruittoren",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kruittoren",
+   "entity_description": "historic=ruins (OpenStreetMap historic=ruins); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/50398761",
+   "notes": "Same-named OpenStreetMap feature 'Kruittoren' (historic=ruins) 10 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zutphen",
+   "street": "Kruittorenhoek",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kruittoren",
+   "entity_description": "historic=ruins (OpenStreetMap historic=ruins); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/50398761",
+   "notes": "Same-named OpenStreetMap feature 'Kruittoren' (historic=ruins) 56 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zutphen",
+   "street": "Molengracht",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Molengracht",
+   "entity_description": "river (OpenStreetMap waterway=river); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/195950543",
+   "notes": "Same-named OpenStreetMap feature 'Molengracht' (waterway=river) 135 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zutphen",
+   "street": "Noorderhavenkade",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Noorderhaven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/838319480",
+   "notes": "Same-named OpenStreetMap feature 'Noorderhaven' (waterway=canal) 90 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zutphen",
+   "street": "Noorderhavenstraat",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Noorderhaven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/838319480",
+   "notes": "Same-named OpenStreetMap feature 'Noorderhaven' (waterway=canal) 335 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zutphen",
+   "street": "Veldesebosweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Veldese Bos",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/9790462684",
+   "notes": "Same-named OpenStreetMap feature 'Veldese Bos' (place=locality) 365 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

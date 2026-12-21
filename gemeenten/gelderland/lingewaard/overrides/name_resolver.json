@@ -99,6 +99,18 @@
   },
   {
    "gemeente": "Lingewaard",
+   "street": "Damstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'unspecified_individual' backed by 7 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.458, margin 0.303)"
+  },
+  {
+   "gemeente": "Lingewaard",
    "street": "Dorsvlegel",
    "category": "thing",
    "subcategory": "technology_term",
@@ -123,6 +135,18 @@
   },
   {
    "gemeente": "Lingewaard",
+   "street": "Dwarsdijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.479, margin 0.218)"
+  },
+  {
+   "gemeente": "Lingewaard",
    "street": "Eg",
    "category": "thing",
    "subcategory": "technology_term",
@@ -144,6 +168,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'mythological_figure' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.555, margin 0.235)"
+  },
+  {
+   "gemeente": "Lingewaard",
+   "street": "Frankenstraat",
+   "category": "thing",
+   "subcategory": "currency",
+   "entity_label": "Franken",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'currency' backed by 6 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.505, margin 0.222)"
   },
   {
    "gemeente": "Lingewaard",

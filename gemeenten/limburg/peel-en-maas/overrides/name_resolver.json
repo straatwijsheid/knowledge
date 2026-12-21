@@ -123,6 +123,18 @@
   },
   {
    "gemeente": "Peel en Maas",
+   "street": "Dwarsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.469, margin 0.293)"
+  },
+  {
+   "gemeente": "Peel en Maas",
    "street": "Egchelseweg",
    "category": "place",
    "subcategory": "dutch_town",
@@ -528,6 +540,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.875, margin 0.875)"
+  },
+  {
+   "gemeente": "Peel en Maas",
+   "street": "Rietstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Reed",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.549, margin 0.211)"
   },
   {
    "gemeente": "Peel en Maas",
