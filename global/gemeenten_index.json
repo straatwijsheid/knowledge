@@ -1,6 +1,10 @@
 {
  "_comment": "Gemeente identity. The key is the CBS gemeentecode (GM####): override layers, snapshots, review notes and the street data are keyed by it, the name is for display. 'historic' marks gemeenten that no longer exist (merged since); their street data is cut from the current gemeente's buurten by buurt prefix (see gemeenten.json 'merged'), so their code cannot come from PDOK. Codes from the CBS/PDOK gemeente list (2024), historic ones from Wikidata property P382. acquire.py adds new gemeenten.",
  "gemeenten": {
+  "GM0197": {
+   "name": "Aalten",
+   "province": "Gelderland"
+  },
   "GM0200": {
    "name": "Apeldoorn",
    "province": "Gelderland"
@@ -27,6 +31,14 @@
   },
   "GM0216": {
    "name": "Culemborg",
+   "province": "Gelderland"
+  },
+  "GM0221": {
+   "name": "Doesburg",
+   "province": "Gelderland"
+  },
+  "GM0222": {
+   "name": "Doetinchem",
    "province": "Gelderland"
   },
   "GM0225": {
@@ -67,6 +79,10 @@
   },
   "GM0252": {
    "name": "Heumen",
+   "province": "Gelderland"
+  },
+  "GM0262": {
+   "name": "Lochem",
    "province": "Gelderland"
   },
   "GM0263": {
@@ -121,6 +137,10 @@
    "name": "Westervoort",
    "province": "Gelderland"
   },
+  "GM0294": {
+   "name": "Winterswijk",
+   "province": "Gelderland"
+  },
   "GM0296": {
    "name": "Wijchen",
    "province": "Gelderland"
@@ -131,6 +151,10 @@
   },
   "GM0299": {
    "name": "Zevenaar",
+   "province": "Gelderland"
+  },
+  "GM0301": {
+   "name": "Zutphen",
    "province": "Gelderland"
   },
   "GM0302": {
@@ -441,6 +465,14 @@
    "name": "Horst aan de Maas",
    "province": "Limburg"
   },
+  "GM1509": {
+   "name": "Oude IJsselstreek",
+   "province": "Gelderland"
+  },
+  "GM1586": {
+   "name": "Oost Gelre",
+   "province": "Gelderland"
+  },
   "GM1640": {
    "name": "Leudal",
    "province": "Limburg"
@@ -546,6 +578,14 @@
    "name": "Geldrop-Mierlo",
    "province": "Noord-Brabant"
   },
+  "GM1859": {
+   "name": "Berkelland",
+   "province": "Gelderland"
+  },
+  "GM1876": {
+   "name": "Bronckhorst",
+   "province": "Gelderland"
+  },
   "GM1883": {
    "name": "Sittard-Geleen",
    "province": "Limburg"
@@ -565,6 +605,10 @@
   "GM1954": {
    "name": "Beekdaelen",
    "province": "Limburg"
+  },
+  "GM1955": {
+   "name": "Montferland",
+   "province": "Gelderland"
   },
   "GM1959": {
    "name": "Altena",

@@ -1,0 +1,53 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Winterswijk",
+   "street": "Dottinkrade",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Döttinkrade",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/58241685",
+   "notes": "Same-named OpenStreetMap feature 'Döttinkrade' (leisure=nature_reserve) 385 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Winterswijk",
+   "street": "Geldereschweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Gelderesch",
+   "entity_description": "park (OpenStreetMap leisure=park); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/6315366",
+   "notes": "Same-named OpenStreetMap feature 'Gelderesch' (leisure=park) 367 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Winterswijk",
+   "street": "Haartweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Haart",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/5551500262",
+   "notes": "Same-named OpenStreetMap feature 'Haart' (place=hamlet) 581 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Winterswijk",
+   "street": "Korenburgerveenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Korenburgerveen",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/7290016",
+   "notes": "Same-named OpenStreetMap feature 'Korenburgerveen' (leisure=nature_reserve) 985 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

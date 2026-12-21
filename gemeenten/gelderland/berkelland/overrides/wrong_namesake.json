@@ -1,0 +1,53 @@
+{
+ "layer": "wrong_namesake",
+ "overrides": [
+  {
+   "gemeente": "Berkelland",
+   "street": "Hortensialaan",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Hydrangea",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Hortensia' rejected: the match is a Roman orator; the neighbours are flowering shrubs"
+  },
+  {
+   "gemeente": "Berkelland",
+   "street": "Irenelaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Princess Irene",
+   "entity_description": "Dutch princess, born 1939",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Irene' rejected: the match is a South Korean singer"
+  },
+  {
+   "gemeente": "Berkelland",
+   "street": "Irenestraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Princess Irene",
+   "entity_description": "Dutch princess, born 1939",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Irene' rejected: the match is a South Korean singer"
+  },
+  {
+   "gemeente": "Berkelland",
+   "street": "Sophialaan",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Sophia' rejected: the match is a Byzantine empress; a queen, a princess or a polder of that name is meant"
+  }
+ ]
+}

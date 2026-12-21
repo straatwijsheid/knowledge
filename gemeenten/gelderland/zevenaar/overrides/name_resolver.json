@@ -99,6 +99,18 @@
   },
   {
    "gemeente": "Zevenaar",
+   "street": "Bleekveld",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.501, margin 0.274)"
+  },
+  {
+   "gemeente": "Zevenaar",
    "street": "Brinkenweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -144,6 +156,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'instrument' backed by 3 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.538, margin 0.538)"
+  },
+  {
+   "gemeente": "Zevenaar",
+   "street": "Damstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'unspecified_individual' backed by 7 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.549, margin 0.405)"
   },
   {
    "gemeente": "Zevenaar",

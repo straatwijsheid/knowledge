@@ -27,6 +27,30 @@
   },
   {
    "gemeente": "Renkum",
+   "street": "Bosweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.455, margin 0.258)"
+  },
+  {
+   "gemeente": "Renkum",
+   "street": "De Dam",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'unspecified_individual' backed by 7 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.498, margin 0.331)"
+  },
+  {
+   "gemeente": "Renkum",
    "street": "Kerkdwarslaan",
    "category": "place",
    "subcategory": "local_landscape_feature",

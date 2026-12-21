@@ -1,0 +1,77 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Lochem",
+   "street": "Beekvliet",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Beekvliet",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/21304259",
+   "notes": "Same-named OpenStreetMap feature 'Beekvliet' (leisure=nature_reserve) 399 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Lochem",
+   "street": "De Berkelhof",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Berkel",
+   "entity_description": "river (OpenStreetMap waterway=river); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/791335677",
+   "notes": "Same-named OpenStreetMap feature 'Berkel' (waterway=river) 719 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Lochem",
+   "street": "Het Wansink",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Het Wansink",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/45786631",
+   "notes": "Same-named OpenStreetMap feature 'Het Wansink' (place=neighbourhood) 311 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Lochem",
+   "street": "Quatre Brasweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Quatre Bras",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/45606382",
+   "notes": "Same-named OpenStreetMap feature 'Quatre Bras' (place=hamlet) 698 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Lochem",
+   "street": "Velhorst",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Velhorst",
+   "entity_description": "boundary=protected_area (OpenStreetMap boundary=protected_area); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/14411326",
+   "notes": "Same-named OpenStreetMap feature 'Velhorst' (boundary=protected_area) 213 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Lochem",
+   "street": "Velhorstpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Velhorst",
+   "entity_description": "boundary=protected_area (OpenStreetMap boundary=protected_area); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/14411326",
+   "notes": "Same-named OpenStreetMap feature 'Velhorst' (boundary=protected_area) 629 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

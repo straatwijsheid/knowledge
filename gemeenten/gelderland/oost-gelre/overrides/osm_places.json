@@ -1,0 +1,29 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Oost Gelre",
+   "street": "Groot Hoornwerk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Groot Hoornwerk",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/14208099343",
+   "notes": "Same-named OpenStreetMap feature 'Groot Hoornwerk' (place=locality) 74 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Oost Gelre",
+   "street": "Schansgat",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Schansgat",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/58811206",
+   "notes": "Same-named OpenStreetMap feature 'Schansgat' (natural=water) 65 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

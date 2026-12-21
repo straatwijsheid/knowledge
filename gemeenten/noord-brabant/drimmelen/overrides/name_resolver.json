@@ -51,6 +51,18 @@
   },
   {
    "gemeente": "Drimmelen",
+   "street": "Reedijk",
+   "category": "thing",
+   "subcategory": "fauna_mammal",
+   "entity_label": "Roe deer",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna_mammal' backed by 18 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.46, margin 0.201)"
+  },
+  {
+   "gemeente": "Drimmelen",
    "street": "Thorbeckestraat",
    "category": "person",
    "subcategory": "politician_statesman",

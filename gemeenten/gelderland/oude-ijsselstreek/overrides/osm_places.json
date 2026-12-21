@@ -1,0 +1,77 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Oude IJsselstreek",
+   "street": "Akkermansbeekweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Akkermansbeek",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1265277977",
+   "notes": "Same-named OpenStreetMap feature 'Akkermansbeek' (waterway=stream) 13 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Oude IJsselstreek",
+   "street": "Bonte Brugstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Bontebrug",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/44278112",
+   "notes": "Same-named OpenStreetMap feature 'Bontebrug' (place=hamlet) 396 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Oude IJsselstreek",
+   "street": "Bontebrug",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Bontebrug",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/44278112",
+   "notes": "Same-named OpenStreetMap feature 'Bontebrug' (place=hamlet) 67 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Oude IJsselstreek",
+   "street": "Marktstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Markt",
+   "entity_description": "square (OpenStreetMap place=square); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/12348478995",
+   "notes": "Same-named OpenStreetMap feature 'Markt' (place=square) 200 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Oude IJsselstreek",
+   "street": "Omsteg",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Omsteg",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/911583",
+   "notes": "Same-named OpenStreetMap feature 'Omsteg' (natural=water) 291 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Oude IJsselstreek",
+   "street": "Seesinkbeeklaan",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Seesinkbeek",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1265681555",
+   "notes": "Same-named OpenStreetMap feature 'Seesinkbeek' (waterway=stream) 65 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

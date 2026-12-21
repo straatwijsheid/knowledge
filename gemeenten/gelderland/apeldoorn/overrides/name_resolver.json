@@ -459,6 +459,18 @@
   },
   {
    "gemeente": "Apeldoorn",
+   "street": "Frankenlaan",
+   "category": "thing",
+   "subcategory": "currency",
+   "entity_label": "Franken",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'currency' backed by 6 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.476, margin 0.24)"
+  },
+  {
+   "gemeente": "Apeldoorn",
    "street": "Friezenlaan",
    "category": "thing",
    "subcategory": "archaeology_term",

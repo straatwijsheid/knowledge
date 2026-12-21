@@ -1,0 +1,65 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Aalten",
+   "street": "'t Villeken",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "'t Villeken",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/7188664192",
+   "notes": "Same-named OpenStreetMap feature ''t Villeken' (place=hamlet) 535 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Aalten",
+   "street": "Bastion Welgemoed",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Bastion Welgemoed",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1304150082",
+   "notes": "Same-named OpenStreetMap feature 'Bastion Welgemoed' (place=locality) 54 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Aalten",
+   "street": "Groot Deunkweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Groot Deunk",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/44634210",
+   "notes": "Same-named OpenStreetMap feature 'Groot Deunk' (place=hamlet) 377 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Aalten",
+   "street": "Kleine Gracht",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Kleine Gracht",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/58820861",
+   "notes": "Same-named OpenStreetMap feature 'Kleine Gracht' (natural=water) 39 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Aalten",
+   "street": "Veengootdijk",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Veengoot",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/485679428",
+   "notes": "Same-named OpenStreetMap feature 'Veengoot' (waterway=canal) 246 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}
