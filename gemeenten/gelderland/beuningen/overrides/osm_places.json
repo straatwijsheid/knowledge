@@ -51,6 +51,18 @@
   },
   {
    "gemeente": "Beuningen",
+   "street": "Groene Heuvels",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Groene Heuvels",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/76034454",
+   "notes": "Same-named OpenStreetMap feature 'Groene Heuvels' (natural=water) 264 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Beuningen",
    "street": "Schoenaker",
    "category": "place",
    "subcategory": "local_landscape_feature",

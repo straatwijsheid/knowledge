@@ -387,6 +387,18 @@
   },
   {
    "gemeente": "Epe",
+   "street": "Lutuliweg",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.72, margin 0.72)"
+  },
+  {
+   "gemeente": "Epe",
    "street": "Ravenstraat",
    "category": "thing",
    "subcategory": null,

@@ -1,0 +1,65 @@
+{
+ "layer": "osm_etymology",
+ "overrides": [
+  {
+   "gemeente": "Albrandswaard",
+   "street": "Ambachtsstraat",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": "craft",
+   "entity_description": "field of work that requires particular skills and knowledge of skilled work",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q2207288",
+   "notes": "OpenStreetMap wikidata P138: Q2207288"
+  },
+  {
+   "gemeente": "Albrandswaard",
+   "street": "Bachlaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Johann Sebastian Bach",
+   "entity_description": "German composer (1685–1750)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q1339",
+   "notes": "OpenStreetMap wikidata P138: Q1339"
+  },
+  {
+   "gemeente": "Albrandswaard",
+   "street": "Bernhardstraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Prince Bernhard of Lippe-Biesterfeld",
+   "entity_description": "husband of Queen Juliana of the Netherlands (1911-2004); prince consort of the Netherlands (1911-2004)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q57304",
+   "notes": "OpenStreetMap wikidata P138: Q57304"
+  },
+  {
+   "gemeente": "Albrandswaard",
+   "street": "Beukenlaan",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "individual beech tree",
+   "entity_description": "popular deciduous tree",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q59779138",
+   "notes": "OpenStreetMap wikidata P138: Q59779138"
+  },
+  {
+   "gemeente": "Albrandswaard",
+   "street": "Willem Alexanderlaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "William Alexander of the Netherlands",
+   "entity_description": "King of the Netherlands (born 1967)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q154952",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q154952"
+  }
+ ]
+}

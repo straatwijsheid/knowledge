@@ -1,0 +1,53 @@
+{
+ "layer": "person_consensus",
+ "overrides": [
+  {
+   "gemeente": "Zwijndrecht",
+   "street": "Daltonstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "John Dalton",
+   "entity_description": "Chosen because the buurt 'Bakestein' has 2 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Zwijndrecht",
+   "street": "Marnixstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Philips van Marnix van St. Aldegonde",
+   "entity_description": "Chosen because the buurt 'Meerdervoort' has 3 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Zwijndrecht",
+   "street": "Mauvestraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Anton Mauve",
+   "entity_description": "Chosen because the buurt 'Schildersbuurt' has 17 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Zwijndrecht",
+   "street": "Tooropstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan Toorop",
+   "entity_description": "Chosen because the buurt 'Schildersbuurt' has 17 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Beek (L.)",
+   "street": "Heuvelstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Heuvel",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6124591373",
+   "notes": "Same-named OpenStreetMap feature 'Heuvel' (place=locality) 869 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Beek (L.)",
+   "street": "Kasteel Genbroekstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kasteel Genbroek",
+   "entity_description": "historic=castle (OpenStreetMap historic=castle); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/275345582",
+   "notes": "Same-named OpenStreetMap feature 'Kasteel Genbroek' (historic=castle) 265 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Beek (L.)",
+   "street": "Oude Kerk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Oude Kerk",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/8016958862",
+   "notes": "Same-named OpenStreetMap feature 'Oude Kerk' (place=hamlet) 97 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Beek (L.)",
+   "street": "Streekweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Streek",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6180540771",
+   "notes": "Same-named OpenStreetMap feature 'Streek' (place=locality) 201 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

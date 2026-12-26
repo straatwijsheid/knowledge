@@ -1,0 +1,29 @@
+{
+ "layer": "osm_etymology",
+ "overrides": [
+  {
+   "gemeente": "Veere",
+   "street": "Prins Willem-Alexanderlaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "William Alexander of the Netherlands",
+   "entity_description": "King of the Netherlands (born 1967)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q154952",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q154952"
+  },
+  {
+   "gemeente": "Veere",
+   "street": "Schellachseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Schellach",
+   "entity_description": "hamlet in the municipalities Veere and Middelburg, Netherlands",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q2805155",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q2805155"
+  }
+ ]
+}

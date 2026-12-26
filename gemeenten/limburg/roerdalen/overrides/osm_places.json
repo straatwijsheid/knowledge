@@ -1,0 +1,77 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Roerdalen",
+   "street": "Etsberg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Etsberg",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/42161923",
+   "notes": "Same-named OpenStreetMap feature 'Etsberg' (place=hamlet) 69 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Roerdalen",
+   "street": "Holstweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Holst",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/12860801954",
+   "notes": "Same-named OpenStreetMap feature 'Holst' (place=hamlet) 532 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Roerdalen",
+   "street": "Hoosden",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Hoosden",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/6321491",
+   "notes": "Same-named OpenStreetMap feature 'Hoosden' (leisure=nature_reserve) 735 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Roerdalen",
+   "street": "Paarloweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Paarlo",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/7454969312",
+   "notes": "Same-named OpenStreetMap feature 'Paarlo' (place=hamlet) 727 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Roerdalen",
+   "street": "Reigersbroekweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Reigersbroek",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1103598754",
+   "notes": "Same-named OpenStreetMap feature 'Reigersbroek' (leisure=nature_reserve) 441 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Roerdalen",
+   "street": "Roskam",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Roskam",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/42158738",
+   "notes": "Same-named OpenStreetMap feature 'Roskam' (place=hamlet) 44 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

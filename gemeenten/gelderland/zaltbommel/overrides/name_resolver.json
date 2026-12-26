@@ -207,6 +207,18 @@
   },
   {
    "gemeente": "Zaltbommel",
+   "street": "Leuvensveldseweg",
+   "category": "place",
+   "subcategory": "foreign_town",
+   "entity_label": "Leuven",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'foreign_town' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.577, margin 0.577)"
+  },
+  {
+   "gemeente": "Zaltbommel",
    "street": "Mgr Nolensstraat",
    "category": "person",
    "subcategory": "religious",

@@ -1,0 +1,29 @@
+{
+ "layer": "hamlet_names",
+ "overrides": [
+  {
+   "gemeente": "Neder-Betuwe",
+   "street": "Den Akker",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Den Akker",
+   "entity_description": "buurtschap (hamlet) at or near this street (OpenStreetMap place=hamlet)",
+   "confidence": 0.75,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/44299251",
+   "notes": "Same-named OpenStreetMap hamlet 'Den Akker' 82 m from the street; read as named after it. Dutch Wikipedia's general article on the buurtschap (https://nl.wikipedia.org/wiki/Buurtschap, section Adres) says that many a buurtschap shares its name with its (only) street; it cites no source for that and says nothing about this one. No source checked states that this street is named for Den Akker, and which of the two was named first is not known. Replaces another reading of the name: person 'Den'."
+  },
+  {
+   "gemeente": "Neder-Betuwe",
+   "street": "Het Hoogbroek",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Hoogbroek",
+   "entity_description": "buurtschap (hamlet) at or near this street (OpenStreetMap place=hamlet)",
+   "confidence": 0.75,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/44363146",
+   "notes": "Same-named OpenStreetMap hamlet 'Hoogbroek' 53 m from the street; read as named after it. Dutch Wikipedia's general article on the buurtschap (https://nl.wikipedia.org/wiki/Buurtschap, section Adres) says that many a buurtschap shares its name with its (only) street; it cites no source for that and says nothing about this one. No source checked states that this street is named for Hoogbroek, and which of the two was named first is not known."
+  }
+ ]
+}

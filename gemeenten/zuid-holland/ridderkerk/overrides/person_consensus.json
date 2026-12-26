@@ -1,0 +1,41 @@
+{
+ "layer": "person_consensus",
+ "overrides": [
+  {
+   "gemeente": "Ridderkerk",
+   "street": "Perkstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Jacques Perk",
+   "entity_description": "Chosen because the buurt 'Oost' has 11 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Ridderkerk",
+   "street": "Talmastraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Talma (Dutch politician)",
+   "entity_description": "Chosen because the buurt 'Centrum' has 2 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Ridderkerk",
+   "street": "Van 't Hoffstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Jacobus van 't Hoff",
+   "entity_description": "Chosen because the buurt 'Het Zand' has 6 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

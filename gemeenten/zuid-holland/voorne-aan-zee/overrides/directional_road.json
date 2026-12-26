@@ -1,0 +1,53 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Voorne aan Zee",
+   "street": "Duinoordseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Duinoord",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Voorne aan Zee",
+   "street": "Oosterhoutseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Oosterhout",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Voorne aan Zee",
+   "street": "Oosterlandsedijk",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Oosterland",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Voorne aan Zee",
+   "street": "Oosterlandseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Oosterland",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

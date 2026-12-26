@@ -1,0 +1,53 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Nissewaard",
+   "street": "Hogelandseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Hogeland",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Nissewaard",
+   "street": "Nieuwlandseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Nieuwland",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Nissewaard",
+   "street": "Noordhoekseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Noordhoek",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Nissewaard",
+   "street": "Vrieslandseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Vriesland",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

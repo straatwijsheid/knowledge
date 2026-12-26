@@ -1260,6 +1260,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.682, margin 0.682)"
+  },
+  {
+   "gemeente": "Nijmegen",
+   "street": "van 't Hoffplantsoen",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Jacobus van 't Hoff",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 6 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.577, margin 0.218)"
   }
  ]
 }

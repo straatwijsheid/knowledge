@@ -231,6 +231,18 @@
   },
   {
    "gemeente": "Eijsden-Margraten",
+   "street": "M.L. Kingstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Martin Luther King Jr.",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.648, margin 0.648)"
+  },
+  {
+   "gemeente": "Eijsden-Margraten",
    "street": "Nieuwe Hofstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -288,6 +300,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.589, margin 0.46)"
+  },
+  {
+   "gemeente": "Eijsden-Margraten",
+   "street": "Scheyerstraat naar Ulvend",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Schey",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.545, margin 0.545)"
   },
   {
    "gemeente": "Eijsden-Margraten",

@@ -1,0 +1,125 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Voerendaal",
+   "street": "Akerweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Akerweg",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1420476504",
+   "notes": "Same-named OpenStreetMap feature 'Akerweg' (waterway=stream) 522 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Voerendaal",
+   "street": "Dolberg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Dolberg",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/3208243583",
+   "notes": "Same-named OpenStreetMap feature 'Dolberg' (place=hamlet) 12 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Voerendaal",
+   "street": "Krekelsbos",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Krekelsbos",
+   "entity_description": "forest (OpenStreetMap landuse=forest); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/80815655",
+   "notes": "Same-named OpenStreetMap feature 'Krekelsbos' (landuse=forest) 95 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Voerendaal",
+   "street": "Mingersborg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Mingersborg",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/2685326745",
+   "notes": "Same-named OpenStreetMap feature 'Mingersborg' (place=hamlet) 262 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Voerendaal",
+   "street": "Opscheumer",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Opscheumer",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/3267423615",
+   "notes": "Same-named OpenStreetMap feature 'Opscheumer' (place=hamlet) 185 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Voerendaal",
+   "street": "Overheek",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Overheek",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6480647994",
+   "notes": "Same-named OpenStreetMap feature 'Overheek' (place=hamlet) 292 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Voerendaal",
+   "street": "Termaar",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Termaar",
+   "entity_description": "village (OpenStreetMap place=village); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/1988590960",
+   "notes": "Same-named OpenStreetMap feature 'Termaar' (place=village) 112 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Voerendaal",
+   "street": "Termoors",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Termoors",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6141048001",
+   "notes": "Same-named OpenStreetMap feature 'Termoors' (place=hamlet) 156 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Voerendaal",
+   "street": "Vrouwenheide",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Vrouwenheide",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/3936439361",
+   "notes": "Same-named OpenStreetMap feature 'Vrouwenheide' (place=locality) 237 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Voerendaal",
+   "street": "Winthagen",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Winthagen",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/3336752487",
+   "notes": "Same-named OpenStreetMap feature 'Winthagen' (place=hamlet) 76 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Albrandswaard",
+   "street": "Albrandswaardsedijk",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Albrandswaard",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Albrandswaard",
+   "street": "Albrandswaardseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Albrandswaard",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Albrandswaard",
+   "street": "Ghijselandsepad",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Ghijseland",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Albrandswaard",
+   "street": "Poortugaalseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Poortugaal",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

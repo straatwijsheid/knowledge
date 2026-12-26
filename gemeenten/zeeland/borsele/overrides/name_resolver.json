@@ -39,6 +39,18 @@
   },
   {
    "gemeente": "Borsele",
+   "street": "Bakkersweg",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'unspecified_individual' backed by 9 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.469, margin 0.265)"
+  },
+  {
+   "gemeente": "Borsele",
    "street": "Bloemdijken",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -492,6 +504,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.646, margin 0.275)"
+  },
+  {
+   "gemeente": "Borsele",
+   "street": "Prunusstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Prunus (cherry/plum)",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.572, margin 0.201)"
   },
   {
    "gemeente": "Borsele",

@@ -1,0 +1,53 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Nissewaard",
+   "street": "Centrumrotonde",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Centrumrotonde",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/13799721736",
+   "notes": "Same-named OpenStreetMap feature 'Centrumrotonde' (place=locality) 15 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Nissewaard",
+   "street": "Dallelaan",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Dalle",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1492431936",
+   "notes": "Same-named OpenStreetMap feature 'Dalle' (waterway=canal) 443 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Nissewaard",
+   "street": "Harregatplein",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Harregat",
+   "entity_description": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1019571559",
+   "notes": "Same-named OpenStreetMap feature 'Harregat' (waterway=ditch) 75 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Nissewaard",
+   "street": "Wolvenpolder",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Wolvenpolder",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1418751538",
+   "notes": "Same-named OpenStreetMap feature 'Wolvenpolder' (leisure=nature_reserve) 211 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

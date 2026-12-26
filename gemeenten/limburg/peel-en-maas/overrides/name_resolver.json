@@ -63,6 +63,18 @@
   },
   {
    "gemeente": "Peel en Maas",
+   "street": "Bakkersweg",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'unspecified_individual' backed by 9 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.519, margin 0.384)"
+  },
+  {
+   "gemeente": "Peel en Maas",
    "street": "Beeselseweg",
    "category": "place",
    "subcategory": "dutch_town",

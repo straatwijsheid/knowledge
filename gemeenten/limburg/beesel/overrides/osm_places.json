@@ -1,0 +1,113 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Beesel",
+   "street": "Bakheide",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Bakheide",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/42264543",
+   "notes": "Same-named OpenStreetMap feature 'Bakheide' (place=hamlet) 555 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Beesel",
+   "street": "De Beuckelen",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Beuckelen",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/165282203",
+   "notes": "Same-named OpenStreetMap feature 'Beuckelen' (waterway=stream) 5 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Beesel",
+   "street": "Donderbergweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Donderberg",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/6313282",
+   "notes": "Same-named OpenStreetMap feature 'Donderberg' (leisure=nature_reserve) 392 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Beesel",
+   "street": "Huilbeekweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Huilbeek",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/165280621",
+   "notes": "Same-named OpenStreetMap feature 'Huilbeek' (waterway=stream) 217 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Beesel",
+   "street": "Kasteel Nieuwenbroeck",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kasteel Nieuwenbroeck",
+   "entity_description": "historic=castle (OpenStreetMap historic=castle); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/296258218",
+   "notes": "Same-named OpenStreetMap feature 'Kasteel Nieuwenbroeck' (historic=castle) 55 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Beesel",
+   "street": "Klaashofweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Klaashof",
+   "entity_description": "place=farm (OpenStreetMap place=farm); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/3000244927",
+   "notes": "Same-named OpenStreetMap feature 'Klaashof' (place=farm) 55 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Beesel",
+   "street": "Maasstraat",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Maas",
+   "entity_description": "river (OpenStreetMap waterway=river); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/924351886",
+   "notes": "Same-named OpenStreetMap feature 'Maas' (waterway=river) 774 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Beesel",
+   "street": "Ronkenstein",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Ronkenstein",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/3245953933",
+   "notes": "Same-named OpenStreetMap feature 'Ronkenstein' (place=hamlet) 42 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Beesel",
+   "street": "Schellekensbeeksingel",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Schellekensbeek",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/44908356",
+   "notes": "Same-named OpenStreetMap feature 'Schellekensbeek' (waterway=stream) 120 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

@@ -219,6 +219,18 @@
   },
   {
    "gemeente": "Roosendaal",
+   "street": "Van Lenneplaan",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.594, margin 0.223)"
+  },
+  {
+   "gemeente": "Roosendaal",
    "street": "Venpoorten",
    "category": "place",
    "subcategory": "local_landscape_feature",

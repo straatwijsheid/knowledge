@@ -1,0 +1,41 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Ridderkerk",
+   "street": "Crezeepolder",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Crezéepolder",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1364881675",
+   "notes": "Same-named OpenStreetMap feature 'Crezéepolder' (leisure=nature_reserve) 832 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Ridderkerk",
+   "street": "Oosterparkweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Oosterpark",
+   "entity_description": "park (OpenStreetMap leisure=park); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/6314950",
+   "notes": "Same-named OpenStreetMap feature 'Oosterpark' (leisure=park) 121 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Ridderkerk",
+   "street": "Ridderhaven",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Ridderhaven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/331976933",
+   "notes": "Same-named OpenStreetMap feature 'Ridderhaven' (waterway=canal) 330 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

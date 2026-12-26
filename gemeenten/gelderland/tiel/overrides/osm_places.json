@@ -1,0 +1,53 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Tiel",
+   "street": "Bergakker",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Bergakker",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/13373977755",
+   "notes": "Same-named OpenStreetMap feature 'Bergakker' (place=hamlet) 442 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Tiel",
+   "street": "De Elzenpasch",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "De Elzenpasch",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/13219107259",
+   "notes": "Same-named OpenStreetMap feature 'De Elzenpasch' (place=neighbourhood) 302 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Tiel",
+   "street": "Rauwenhoflaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Rauwenhof",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/8181237046",
+   "notes": "Same-named OpenStreetMap feature 'Rauwenhof' (place=neighbourhood) 212 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Tiel",
+   "street": "Sterrebos",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Sterrebos",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/8181237043",
+   "notes": "Same-named OpenStreetMap feature 'Sterrebos' (place=neighbourhood) 123 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

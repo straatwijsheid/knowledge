@@ -1,0 +1,53 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Borsele",
+   "street": "'s-Heerenbosch",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "'s Heerenbosch",
+   "entity_description": "forest (OpenStreetMap landuse=forest); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/78198303",
+   "notes": "Same-named OpenStreetMap feature ''s Heerenbosch' (landuse=forest) 67 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Borsele",
+   "street": "Hellenburgstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Hellenburg",
+   "entity_description": "historic=castle (OpenStreetMap historic=castle); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/2336791096",
+   "notes": "Same-named OpenStreetMap feature 'Hellenburg' (historic=castle) 783 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Borsele",
+   "street": "Knaphof",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Knaphof",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/42717808",
+   "notes": "Same-named OpenStreetMap feature 'Knaphof' (place=hamlet) 94 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Borsele",
+   "street": "Stelleplas",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Stelleplas",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/46333672",
+   "notes": "Same-named OpenStreetMap feature 'Stelleplas' (natural=water) 425 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

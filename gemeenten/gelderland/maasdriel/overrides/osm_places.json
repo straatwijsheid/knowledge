@@ -3,6 +3,42 @@
  "overrides": [
   {
    "gemeente": "Maasdriel",
+   "street": "Berm",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Berm",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/43822035",
+   "notes": "Same-named OpenStreetMap feature 'Berm' (place=hamlet) 440 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Maasdriel",
+   "street": "Doorningstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Doorning",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/43914202",
+   "notes": "Same-named OpenStreetMap feature 'Doorning' (place=hamlet) 508 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Maasdriel",
+   "street": "Hoorzik",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Hoorzik",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/43813257",
+   "notes": "Same-named OpenStreetMap feature 'Hoorzik' (place=hamlet) 152 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Maasdriel",
    "street": "Sint Andries",
    "category": "place",
    "subcategory": "local_landscape_feature",

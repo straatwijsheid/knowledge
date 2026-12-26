@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Tilburg",
+   "street": "Koetshuis",
+   "category": "thing",
+   "subcategory": "architecture_term",
+   "entity_label": null,
+   "entity_description": "Fortification or castle term",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Harmonised with the same-named street elsewhere (3/4 agree on 'thing'); the street's own buurt gave no support for a different reading"
+  },
+  {
+   "gemeente": "Tilburg",
    "street": "Pauwstraat",
    "category": "thing",
    "subcategory": "fauna",

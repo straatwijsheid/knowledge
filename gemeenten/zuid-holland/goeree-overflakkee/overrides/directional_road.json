@@ -1,0 +1,65 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Goeree-Overflakkee",
+   "street": "Achthuizensedijk",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Achthuizen",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Goeree-Overflakkee",
+   "street": "Doetinchemsestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Doetinchem",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Goeree-Overflakkee",
+   "street": "Klarenbeeksepad",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Klarenbeek",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Goeree-Overflakkee",
+   "street": "Nieuwlandsedijk",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Nieuwland",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Goeree-Overflakkee",
+   "street": "Oostdijkseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Oostdijk",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

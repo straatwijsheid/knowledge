@@ -1,0 +1,89 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Zwijndrecht",
+   "street": "De Werf",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "De Werf",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/8785496190",
+   "notes": "Same-named OpenStreetMap feature 'De Werf' (place=neighbourhood) 39 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zwijndrecht",
+   "street": "Goeman Borgesiussingel",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Goeman Borgesiussingel",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/133330914",
+   "notes": "Same-named OpenStreetMap feature 'Goeman Borgesiussingel' (natural=water) 56 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zwijndrecht",
+   "street": "Kijfhoek",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kijfhoek",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/43983831",
+   "notes": "Same-named OpenStreetMap feature 'Kijfhoek' (place=hamlet) 328 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zwijndrecht",
+   "street": "Laurensvliet",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Laurensvliet",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/464284313",
+   "notes": "Same-named OpenStreetMap feature 'Laurensvliet' (waterway=canal) 12 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zwijndrecht",
+   "street": "Oostkeetshaven",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Oostkeetshaven",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1196173369",
+   "notes": "Same-named OpenStreetMap feature 'Oostkeetshaven' (natural=water) 42 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zwijndrecht",
+   "street": "Oudemaasweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Oude Maas",
+   "entity_description": "river (OpenStreetMap waterway=river); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/785361148",
+   "notes": "Same-named OpenStreetMap feature 'Oude Maas' (waterway=river) 711 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zwijndrecht",
+   "street": "Uilenvlietsehaven",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Uilenvlietsehaven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/820936741",
+   "notes": "Same-named OpenStreetMap feature 'Uilenvlietsehaven' (waterway=canal) 52 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

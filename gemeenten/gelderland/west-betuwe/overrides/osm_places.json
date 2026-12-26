@@ -1,0 +1,113 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "West Betuwe",
+   "street": "Boomkamp",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Boomkamp",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/4513696274",
+   "notes": "Same-named OpenStreetMap feature 'Boomkamp' (place=neighbourhood) 170 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "West Betuwe",
+   "street": "Crob",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Crob",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/43946644",
+   "notes": "Same-named OpenStreetMap feature 'Crob' (place=hamlet) 382 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "West Betuwe",
+   "street": "De Klingelenberg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Klingelenberg",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/13227523013",
+   "notes": "Same-named OpenStreetMap feature 'Klingelenberg' (place=neighbourhood) 105 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "West Betuwe",
+   "street": "Hoekenburg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Hoekenburg",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/13227529879",
+   "notes": "Same-named OpenStreetMap feature 'Hoekenburg' (place=neighbourhood) 113 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "West Betuwe",
+   "street": "Hooge Hoeven",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Hooge Hoeven",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/4530565339",
+   "notes": "Same-named OpenStreetMap feature 'Hooge Hoeven' (place=neighbourhood) 35 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "West Betuwe",
+   "street": "Mark",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Mark",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/3134264605",
+   "notes": "Same-named OpenStreetMap feature 'Mark' (place=hamlet) 253 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "West Betuwe",
+   "street": "Nieuwe Graafsteeg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Nieuwe Graaf",
+   "entity_description": "waterway=drain (OpenStreetMap waterway=drain); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/921357740",
+   "notes": "Same-named OpenStreetMap feature 'Nieuwe Graaf' (waterway=drain) 697 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "West Betuwe",
+   "street": "Slingerbos",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Slingerbos",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/13228036330",
+   "notes": "Same-named OpenStreetMap feature 'Slingerbos' (place=neighbourhood) 26 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "West Betuwe",
+   "street": "Steenvliet",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Steenvliet",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/76612600",
+   "notes": "Same-named OpenStreetMap feature 'Steenvliet' (natural=water) 102 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

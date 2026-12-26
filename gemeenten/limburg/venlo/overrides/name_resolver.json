@@ -1095,6 +1095,18 @@
   },
   {
    "gemeente": "Venlo",
+   "street": "P C Hooftstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'architect_or_historian' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.577, margin 0.281)"
+  },
+  {
+   "gemeente": "Venlo",
    "street": "Planetenstraat",
    "category": "thing",
    "subcategory": "astronomy",

@@ -39,6 +39,18 @@
   },
   {
    "gemeente": "Veere",
+   "street": "Rijsoordselaan",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Rijsoord",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Veere",
    "street": "Schellachseweg",
    "category": "place",
    "subcategory": "dutch_town",

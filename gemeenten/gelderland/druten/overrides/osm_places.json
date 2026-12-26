@@ -1,0 +1,29 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Druten",
+   "street": "Boldershoflaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Boldershof",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/13227351197",
+   "notes": "Same-named OpenStreetMap feature 'Boldershof' (place=neighbourhood) 169 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Druten",
+   "street": "Klepperheide",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Klepperheide",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/21061863",
+   "notes": "Same-named OpenStreetMap feature 'Klepperheide' (place=neighbourhood) 28 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

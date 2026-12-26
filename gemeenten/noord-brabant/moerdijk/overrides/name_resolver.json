@@ -87,6 +87,18 @@
   },
   {
    "gemeente": "Moerdijk",
+   "street": "Kwarts",
+   "category": "thing",
+   "subcategory": "mineral",
+   "entity_label": "quartz",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mineral' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.877, margin 0.877)"
+  },
+  {
+   "gemeente": "Moerdijk",
    "street": "Looierij",
    "category": "thing",
    "subcategory": "occupation_guild",
