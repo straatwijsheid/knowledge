@@ -1,0 +1,41 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Albrandswaard",
+   "street": "'t Wiel",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Wiel",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/134385533",
+   "notes": "Same-named OpenStreetMap feature 'Wiel' (natural=water) 78 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Albrandswaard",
+   "street": "Bakkersparkweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Bakkerspark",
+   "entity_description": "park (OpenStreetMap leisure=park); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/75871722",
+   "notes": "Same-named OpenStreetMap feature 'Bakkerspark' (leisure=park) 121 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Albrandswaard",
+   "street": "Carnisse Grienden",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Carnisse Grienden",
+   "entity_description": "boundary=protected_area (OpenStreetMap boundary=protected_area); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/747405836",
+   "notes": "Same-named OpenStreetMap feature 'Carnisse Grienden' (boundary=protected_area) 226 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

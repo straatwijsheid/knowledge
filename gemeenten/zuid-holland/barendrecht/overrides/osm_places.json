@@ -1,0 +1,41 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Barendrecht",
+   "street": "Bijdorpplein",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Bijdorp",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/12744305",
+   "notes": "Same-named OpenStreetMap feature 'Bijdorp' (place=neighbourhood) 262 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Barendrecht",
+   "street": "Carnisse Grienden",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Carnisse Grienden",
+   "entity_description": "boundary=protected_area (OpenStreetMap boundary=protected_area); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/747405836",
+   "notes": "Same-named OpenStreetMap feature 'Carnisse Grienden' (boundary=protected_area) 625 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Barendrecht",
+   "street": "Kleine Duikerpad",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Kleine Duiker",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/440499391",
+   "notes": "Same-named OpenStreetMap feature 'Kleine Duiker' (waterway=canal) 120 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

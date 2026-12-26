@@ -1,0 +1,29 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Neder-Betuwe",
+   "street": "Het Hoogbroek",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Hoogbroek",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/44363146",
+   "notes": "Same-named OpenStreetMap feature 'Hoogbroek' (place=hamlet) 93 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Neder-Betuwe",
+   "street": "Westeinde",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Westeinde",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/4830799905",
+   "notes": "Same-named OpenStreetMap feature 'Westeinde' (place=neighbourhood) 85 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

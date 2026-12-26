@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Berg en Dal",
+   "street": "Grafwegen",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Grafwegen",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/43745984",
+   "notes": "Same-named OpenStreetMap feature 'Grafwegen' (place=hamlet) 166 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Berg en Dal",
    "street": "Kastanjedal",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -12,6 +24,30 @@
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/relation/13818958",
    "notes": "Same-named OpenStreetMap feature 'Kastanjedal' (landuse=forest) 189 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Berg en Dal",
+   "street": "Lagewald",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Lagewald",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/8709324625",
+   "notes": "Same-named OpenStreetMap feature 'Lagewald' (place=hamlet) 350 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Berg en Dal",
+   "street": "Sint Jansberg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Sint-Jansberg",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/6324108",
+   "notes": "Same-named OpenStreetMap feature 'Sint-Jansberg' (leisure=nature_reserve) 358 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
   }
  ]
 }

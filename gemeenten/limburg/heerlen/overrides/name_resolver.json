@@ -63,6 +63,18 @@
   },
   {
    "gemeente": "Heerlen",
+   "street": "Damiaanstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Father Damien",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'religious' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.615, margin 0.324)"
+  },
+  {
+   "gemeente": "Heerlen",
    "street": "De Genestetstraat",
    "category": "person",
    "subcategory": "writer_poet",

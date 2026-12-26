@@ -219,6 +219,18 @@
   },
   {
    "gemeente": "Gemert-Bakel",
+   "street": "Koksedijk",
+   "category": "place",
+   "subcategory": "city",
+   "entity_label": "Kokshetau",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'city' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.495, margin 0.389)"
+  },
+  {
+   "gemeente": "Gemert-Bakel",
    "street": "Marne",
    "category": "place",
    "subcategory": "river",

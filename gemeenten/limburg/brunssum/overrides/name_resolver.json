@@ -207,6 +207,18 @@
   },
   {
    "gemeente": "Brunssum",
+   "street": "Waubacherweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Waubach",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.835, margin 0.835)"
+  },
+  {
+   "gemeente": "Brunssum",
    "street": "Zadelmaker",
    "category": "thing",
    "subcategory": "occupation_guild",

@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Gennep",
+   "street": "De Diepen",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "De Diepen",
+   "entity_description": "grassland (OpenStreetMap natural=grassland); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/79303552",
+   "notes": "Same-named OpenStreetMap feature 'De Diepen' (natural=grassland) 192 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Gennep",
    "street": "Genneperhuisweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -12,6 +24,30 @@
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/240170644",
    "notes": "Same-named OpenStreetMap feature 'Genneperhuis' (historic=ruins) 803 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Gennep",
+   "street": "Het Heijderbos",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Het Heijderbos",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/6323703",
+   "notes": "Same-named OpenStreetMap feature 'Het Heijderbos' (leisure=nature_reserve) 147 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Gennep",
+   "street": "Langeven",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Lange Ven",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1181735126",
+   "notes": "Same-named OpenStreetMap feature 'Lange Ven' (natural=water) 496 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
   },
   {
    "gemeente": "Gennep",
@@ -48,6 +84,42 @@
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/78802955",
    "notes": "Same-named OpenStreetMap feature 'Paesplas' (natural=water) 687 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Gennep",
+   "street": "Sint Jansberg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Sint-Jansberg",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/6324108",
+   "notes": "Same-named OpenStreetMap feature 'Sint-Jansberg' (leisure=nature_reserve) 919 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Gennep",
+   "street": "Spiekerbeekstraat",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Spiekerbeek",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/240299934",
+   "notes": "Same-named OpenStreetMap feature 'Spiekerbeek' (waterway=stream) 70 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Gennep",
+   "street": "Zelder",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Zelder",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/43565806",
+   "notes": "Same-named OpenStreetMap feature 'Zelder' (place=hamlet) 229 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
   }
  ]
 }

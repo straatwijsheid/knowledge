@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Landerd",
+   "street": "Rosmolen",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": null,
+   "entity_description": "Craft or mill term",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Harmonised with the same-named street elsewhere (5/7 agree on 'thing'); the street's own buurt gave no support for a different reading"
+  },
+  {
+   "gemeente": "Landerd",
    "street": "Waterstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",

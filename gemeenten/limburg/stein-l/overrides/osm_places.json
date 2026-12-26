@@ -1,0 +1,53 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Stein (L.)",
+   "street": "Geversdalweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Geversdal",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/906786728",
+   "notes": "Same-named OpenStreetMap feature 'Geversdal' (waterway=stream) 82 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Stein (L.)",
+   "street": "Sickendaelweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Sickendael",
+   "entity_description": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/906936571",
+   "notes": "Same-named OpenStreetMap feature 'Sickendael' (waterway=ditch) 84 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Stein (L.)",
+   "street": "Veldschuurdijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Veldschuur",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/10257591242",
+   "notes": "Same-named OpenStreetMap feature 'Veldschuur' (place=hamlet) 243 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Stein (L.)",
+   "street": "Veldschuurweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Veldschuur",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/10257591242",
+   "notes": "Same-named OpenStreetMap feature 'Veldschuur' (place=hamlet) 314 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

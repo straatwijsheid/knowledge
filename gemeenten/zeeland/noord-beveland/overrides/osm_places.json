@@ -1,0 +1,77 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Noord-Beveland",
+   "street": "Campensnieuwland",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Campensnieuwland",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/10768332906",
+   "notes": "Same-named OpenStreetMap feature 'Campensnieuwland' (place=hamlet) 163 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Noord-Beveland",
+   "street": "Campensnieuwlanddijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Campensnieuwland",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/10768332906",
+   "notes": "Same-named OpenStreetMap feature 'Campensnieuwland' (place=hamlet) 756 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Noord-Beveland",
+   "street": "Goudplaatweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Goudplaat",
+   "entity_description": "park (OpenStreetMap leisure=park); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/6323007",
+   "notes": "Same-named OpenStreetMap feature 'Goudplaat' (leisure=park) 211 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Noord-Beveland",
+   "street": "Jacobahaven",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Jacobahaven",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/379139004",
+   "notes": "Same-named OpenStreetMap feature 'Jacobahaven' (natural=water) 159 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Noord-Beveland",
+   "street": "Oude Haven",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Oude Haven",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/804823669",
+   "notes": "Same-named OpenStreetMap feature 'Oude Haven' (natural=water) 33 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Noord-Beveland",
+   "street": "Stroodorp",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Stroodorp",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/3130214239",
+   "notes": "Same-named OpenStreetMap feature 'Stroodorp' (place=hamlet) 317 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

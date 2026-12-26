@@ -1,0 +1,77 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Culemborg",
+   "street": "Achter 't Zand",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Achter 't Zand",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/4787615576",
+   "notes": "Same-named OpenStreetMap feature 'Achter 't Zand' (place=neighbourhood) 64 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Culemborg",
+   "street": "Landzichtweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Landzicht",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/4721513312",
+   "notes": "Same-named OpenStreetMap feature 'Landzicht' (place=neighbourhood) 182 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Culemborg",
+   "street": "Ronde Haven",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Ronde Haven",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/68595638",
+   "notes": "Same-named OpenStreetMap feature 'Ronde Haven' (natural=water) 96 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Culemborg",
+   "street": "Sprokkelenburglaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Sprokkelenburg",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/4763506333",
+   "notes": "Same-named OpenStreetMap feature 'Sprokkelenburg' (place=neighbourhood) 27 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Culemborg",
+   "street": "Sprokkelenburgpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Sprokkelenburg",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/4763506333",
+   "notes": "Same-named OpenStreetMap feature 'Sprokkelenburg' (place=neighbourhood) 110 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Culemborg",
+   "street": "Ter Weijdelaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Terweijde",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/605007167",
+   "notes": "Same-named OpenStreetMap feature 'Terweijde' (place=neighbourhood) 65 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

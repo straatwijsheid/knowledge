@@ -1,0 +1,77 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Landgraaf",
+   "street": "Eikske",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Eikske",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6131403497",
+   "notes": "Same-named OpenStreetMap feature 'Eikske' (place=neighbourhood) 81 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Landgraaf",
+   "street": "Heihof",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Heihof",
+   "entity_description": "boundary=protected_area (OpenStreetMap boundary=protected_area); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/316487049",
+   "notes": "Same-named OpenStreetMap feature 'Heihof' (boundary=protected_area) 28 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Landgraaf",
+   "street": "Heiveldstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Heiveld",
+   "entity_description": "park (OpenStreetMap leisure=park); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/351779006",
+   "notes": "Same-named OpenStreetMap feature 'Heiveld' (leisure=park) 213 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Landgraaf",
+   "street": "Moltbos",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Moltbos",
+   "entity_description": "forest (OpenStreetMap landuse=forest); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/2608247",
+   "notes": "Same-named OpenStreetMap feature 'Moltbos' (landuse=forest) 440 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Landgraaf",
+   "street": "Nieuwenhagerheidestraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Nieuwenhagerheide",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6131403504",
+   "notes": "Same-named OpenStreetMap feature 'Nieuwenhagerheide' (place=neighbourhood) 749 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Landgraaf",
+   "street": "Op de Pan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Op de Pan",
+   "entity_description": "forest (OpenStreetMap landuse=forest); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/766818439",
+   "notes": "Same-named OpenStreetMap feature 'Op de Pan' (landuse=forest) 287 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

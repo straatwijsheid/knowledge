@@ -12,6 +12,30 @@
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/924503567",
    "notes": "Same-named OpenStreetMap feature 'Bergsche Maas' (waterway=river) 639 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zaltbommel",
+   "street": "Kloosterwiel",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Kloosterwiel",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/79844320",
+   "notes": "Same-named OpenStreetMap feature 'Kloosterwiel' (natural=water) 295 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zaltbommel",
+   "street": "Vergtweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Vergt",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6223418062",
+   "notes": "Same-named OpenStreetMap feature 'Vergt' (place=neighbourhood) 106 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
   }
  ]
 }

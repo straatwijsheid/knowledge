@@ -159,6 +159,18 @@
   },
   {
    "gemeente": "Zevenaar",
+   "street": "Contrabas",
+   "category": "thing",
+   "subcategory": "instrument",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'instrument' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.54, margin 0.54)"
+  },
+  {
+   "gemeente": "Zevenaar",
    "street": "Damstraat",
    "category": "person",
    "subcategory": "unspecified_individual",
@@ -768,6 +780,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'artist_visual' backed by 6 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.616, margin 0.231)"
+  },
+  {
+   "gemeente": "Zevenaar",
+   "street": "Van Beethovenstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 2 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.536, margin 0.232)"
   },
   {
    "gemeente": "Zevenaar",

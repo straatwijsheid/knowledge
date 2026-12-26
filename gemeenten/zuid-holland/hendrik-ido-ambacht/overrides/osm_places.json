@@ -1,0 +1,41 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Hendrik-Ido-Ambacht",
+   "street": "Crezéepolderweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Crezéepolder",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1364881675",
+   "notes": "Same-named OpenStreetMap feature 'Crezéepolder' (leisure=nature_reserve) 944 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Hendrik-Ido-Ambacht",
+   "street": "Kruiswiel",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kruiswiel",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/8785553929",
+   "notes": "Same-named OpenStreetMap feature 'Kruiswiel' (place=neighbourhood) 347 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Hendrik-Ido-Ambacht",
+   "street": "Sophiapolder",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Sophiapolder",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/828568862",
+   "notes": "Same-named OpenStreetMap feature 'Sophiapolder' (leisure=nature_reserve) 440 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

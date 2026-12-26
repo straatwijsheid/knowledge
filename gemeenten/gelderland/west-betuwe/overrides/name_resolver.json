@@ -615,6 +615,18 @@
   },
   {
    "gemeente": "West Betuwe",
+   "street": "Leuvense Kweldijk",
+   "category": "place",
+   "subcategory": "foreign_town",
+   "entity_label": "Leuven",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'foreign_town' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.605, margin 0.605)"
+  },
+  {
+   "gemeente": "West Betuwe",
    "street": "Lunet",
    "category": "thing",
    "subcategory": "architecture_term",

@@ -1215,6 +1215,18 @@
   },
   {
    "gemeente": "Apeldoorn",
+   "street": "Ooiweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Ewe",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.451, margin 0.228)"
+  },
+  {
+   "gemeente": "Apeldoorn",
    "street": "Oudedijk",
    "category": "place",
    "subcategory": "local_landscape_feature",

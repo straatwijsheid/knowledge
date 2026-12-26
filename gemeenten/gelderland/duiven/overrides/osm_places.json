@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Duiven",
+   "street": "Helhoek",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Helhoek",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/4363454411",
+   "notes": "Same-named OpenStreetMap feature 'Helhoek' (place=hamlet) 221 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Duiven",
    "street": "Horsterparklaan",
    "category": "place",
    "subcategory": "local_landscape_feature",

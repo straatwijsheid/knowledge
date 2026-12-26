@@ -1,0 +1,53 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Kerkrade",
+   "street": "Cranenweyerweg",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Cranenweyer",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/1210286",
+   "notes": "Same-named OpenStreetMap feature 'Cranenweyer' (natural=water) 446 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Kerkrade",
+   "street": "Heiluststraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Heilust",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/41991963",
+   "notes": "Same-named OpenStreetMap feature 'Heilust' (place=neighbourhood) 171 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Kerkrade",
+   "street": "Holzstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Holz",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6175517833",
+   "notes": "Same-named OpenStreetMap feature 'Holz' (place=neighbourhood) 152 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Kerkrade",
+   "street": "Locht",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Locht",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/9108626427",
+   "notes": "Same-named OpenStreetMap feature 'Locht' (place=hamlet) 668 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

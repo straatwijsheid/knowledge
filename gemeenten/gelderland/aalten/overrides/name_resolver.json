@@ -135,6 +135,18 @@
   },
   {
    "gemeente": "Aalten",
+   "street": "Prunusstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Prunus (cherry/plum)",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.523, margin 0.209)"
+  },
+  {
+   "gemeente": "Aalten",
    "street": "Ringkampsweg",
    "category": "place",
    "subcategory": "local_landscape_feature",

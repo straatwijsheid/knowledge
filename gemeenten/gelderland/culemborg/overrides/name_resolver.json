@@ -195,6 +195,18 @@
   },
   {
    "gemeente": "Culemborg",
+   "street": "Eidereend",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Common Eider",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.585, margin 0.293)"
+  },
+  {
+   "gemeente": "Culemborg",
    "street": "Eikeboom",
    "category": "thing",
    "subcategory": null,
@@ -420,6 +432,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.687, margin 0.687)"
+  },
+  {
+   "gemeente": "Culemborg",
+   "street": "Ridderspoor",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Larkspur",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.629, margin 0.207)"
+  },
+  {
+   "gemeente": "Culemborg",
+   "street": "Ringmuspad",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Eurasian Tree Sparrow",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.827, margin 0.827)"
   },
   {
    "gemeente": "Culemborg",

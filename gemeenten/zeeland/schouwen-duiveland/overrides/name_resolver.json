@@ -939,6 +939,18 @@
   },
   {
    "gemeente": "Schouwen-Duiveland",
+   "street": "Zeelandbrug",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Zeeland",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.867, margin 0.867)"
+  },
+  {
+   "gemeente": "Schouwen-Duiveland",
    "street": "Zeilweg",
    "category": "thing",
    "subcategory": "technology_term",

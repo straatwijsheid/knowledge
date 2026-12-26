@@ -855,6 +855,18 @@
   },
   {
    "gemeente": "Tilburg",
+   "street": "Van Lennepstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.611, margin 0.23)"
+  },
+  {
+   "gemeente": "Tilburg",
    "street": "Verdipad",
    "category": "person",
    "subcategory": "musician_composer",

@@ -99,6 +99,18 @@
   },
   {
    "gemeente": "Barneveld",
+   "street": "Bakkersweg",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'unspecified_individual' backed by 9 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.708, margin 0.605)"
+  },
+  {
+   "gemeente": "Barneveld",
    "street": "Bijenveld",
    "category": "thing",
    "subcategory": null,
@@ -756,6 +768,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.583, margin 0.452)"
+  },
+  {
+   "gemeente": "Barneveld",
+   "street": "Van Lennepstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.528, margin 0.219)"
   },
   {
    "gemeente": "Barneveld",

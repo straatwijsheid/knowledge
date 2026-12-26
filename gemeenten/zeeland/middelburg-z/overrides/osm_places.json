@@ -1,0 +1,101 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Middelburg (Z.)",
+   "street": "Dokhavenpad",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Dokhaven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/835819817",
+   "notes": "Same-named OpenStreetMap feature 'Dokhaven' (waterway=canal) 25 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Middelburg (Z.)",
+   "street": "Griffioenpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Griffioen",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/10672599",
+   "notes": "Same-named OpenStreetMap feature 'Griffioen' (place=neighbourhood) 790 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Middelburg (Z.)",
+   "street": "Griffioenstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Griffioen",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/10672599",
+   "notes": "Same-named OpenStreetMap feature 'Griffioen' (place=neighbourhood) 431 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Middelburg (Z.)",
+   "street": "Meiveldpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Meiveld",
+   "entity_description": "park (OpenStreetMap leisure=park); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/6313976",
+   "notes": "Same-named OpenStreetMap feature 'Meiveld' (leisure=park) 99 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Middelburg (Z.)",
+   "street": "Mortiereboulevard",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Mortiere",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/10672775",
+   "notes": "Same-named OpenStreetMap feature 'Mortiere' (place=neighbourhood) 719 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Middelburg (Z.)",
+   "street": "Mortierepad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Mortiere",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/10672775",
+   "notes": "Same-named OpenStreetMap feature 'Mortiere' (place=neighbourhood) 263 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Middelburg (Z.)",
+   "street": "Oranjeplaat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Oranjeplaat",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/7160326356",
+   "notes": "Same-named OpenStreetMap feature 'Oranjeplaat' (place=hamlet) 445 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Middelburg (Z.)",
+   "street": "Oranjeplaatweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Oranjeplaat",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/7160326356",
+   "notes": "Same-named OpenStreetMap feature 'Oranjeplaat' (place=hamlet) 566 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

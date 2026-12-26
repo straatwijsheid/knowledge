@@ -87,6 +87,18 @@
   },
   {
    "gemeente": "Goes",
+   "street": "Contrabasweg",
+   "category": "thing",
+   "subcategory": "instrument",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'instrument' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.518, margin 0.518)"
+  },
+  {
+   "gemeente": "Goes",
    "street": "Cort van der Lindenstraat",
    "category": "person",
    "subcategory": "politician_statesman",
@@ -384,6 +396,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.538, margin 0.538)"
+  },
+  {
+   "gemeente": "Goes",
+   "street": "M.H. Trompstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.652, margin 0.652)"
   },
   {
    "gemeente": "Goes",

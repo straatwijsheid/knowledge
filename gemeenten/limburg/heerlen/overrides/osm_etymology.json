@@ -1,0 +1,41 @@
+{
+ "layer": "osm_etymology",
+ "overrides": [
+  {
+   "gemeente": "Heerlen",
+   "street": "Bocholtzer Weg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Bocholtz",
+   "entity_description": "village in Simpelveld, Netherlands",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q2217726",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q2217726"
+  },
+  {
+   "gemeente": "Heerlen",
+   "street": "Damiaanstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Father Damien",
+   "entity_description": "19th century Belgian Roman Catholic priest and saint (1840–1889)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q232785",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q232785"
+  },
+  {
+   "gemeente": "Heerlen",
+   "street": "Doctor Martin Luther Kinglaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Martin Luther King Jr.",
+   "entity_description": "American Baptist minister and civil rights leader (1929–1968)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q8027",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q8027"
+  }
+ ]
+}

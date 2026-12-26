@@ -87,6 +87,18 @@
   },
   {
    "gemeente": "Vlissingen",
+   "street": "De Willem Ruysstraat",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'other' backed by 2 classified streets elsewhere, rules ['title_pattern']; neighbours in the buurt/wijk fit it (score 0.785, margin 0.785)"
+  },
+  {
+   "gemeente": "Vlissingen",
    "street": "Donkereweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -420,6 +432,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'musician_composer' backed by 2 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.629, margin 0.243)"
+  },
+  {
+   "gemeente": "Vlissingen",
+   "street": "Westerscheldestraat",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Western Scheldt",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'river' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.691, margin 0.44)"
   },
   {
    "gemeente": "Vlissingen",
