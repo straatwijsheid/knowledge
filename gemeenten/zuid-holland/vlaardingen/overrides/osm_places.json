@@ -1,0 +1,101 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Vlaardingen",
+   "street": "Broekpolderpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Broekpolder",
+   "entity_description": "park (OpenStreetMap leisure=park); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/41615029",
+   "notes": "Same-named OpenStreetMap feature 'Broekpolder' (leisure=park) 365 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Vlaardingen",
+   "street": "Buizengat",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Buizengat",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/171962116",
+   "notes": "Same-named OpenStreetMap feature 'Buizengat' (waterway=canal) 48 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Vlaardingen",
+   "street": "Heemtuinpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Heemtuin",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/5319114251",
+   "notes": "Same-named OpenStreetMap feature 'Heemtuin' (place=locality) 84 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Vlaardingen",
+   "street": "Hoogstad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Hoogstad",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/9711074466",
+   "notes": "Same-named OpenStreetMap feature 'Hoogstad' (place=neighbourhood) 88 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Vlaardingen",
+   "street": "Hoogstadpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Hoogstad",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/9711074466",
+   "notes": "Same-named OpenStreetMap feature 'Hoogstad' (place=neighbourhood) 201 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Vlaardingen",
+   "street": "Kulkplein",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Kulk",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1451435485",
+   "notes": "Same-named OpenStreetMap feature 'Kulk' (natural=water) 87 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Vlaardingen",
+   "street": "Plein 1940",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Plein 1940",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/13934920609",
+   "notes": "Same-named OpenStreetMap feature 'Plein 1940' (place=locality) 27 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Vlaardingen",
+   "street": "Zuidbuurt",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Zuidbuurt",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/5878365464",
+   "notes": "Same-named OpenStreetMap feature 'Zuidbuurt' (place=hamlet) 596 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

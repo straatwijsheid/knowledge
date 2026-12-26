@@ -543,6 +543,18 @@
   },
   {
    "gemeente": "Zevenaar",
+   "street": "P.C. Boutensstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.755, margin 0.29)"
+  },
+  {
+   "gemeente": "Zevenaar",
    "street": "Palestrinastraat",
    "category": "person",
    "subcategory": "musician_composer",

@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Zwijndrecht",
+   "street": "Aalscholverstraat",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Great cormorant",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.821, margin 0.215)"
+  },
+  {
+   "gemeente": "Zwijndrecht",
    "street": "Abdij",
    "category": "place",
    "subcategory": "local_landmark",
@@ -147,6 +159,18 @@
   },
   {
    "gemeente": "Zwijndrecht",
+   "street": "Fransen van de Puttestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.642, margin 0.337)"
+  },
+  {
+   "gemeente": "Zwijndrecht",
    "street": "Goeman Borgesiussingel",
    "category": "person",
    "subcategory": "politician_statesman",
@@ -180,6 +204,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.876, margin 0.876)"
+  },
+  {
+   "gemeente": "Zwijndrecht",
+   "street": "Kappeyne van de Coppelloplantsoen",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.742, margin 0.742)"
   },
   {
    "gemeente": "Zwijndrecht",
@@ -423,6 +459,18 @@
   },
   {
    "gemeente": "Zwijndrecht",
+   "street": "Tak van Poortvlietstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 2 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.534, margin 0.269)"
+  },
+  {
+   "gemeente": "Zwijndrecht",
    "street": "Thorbeckelaan",
    "category": "person",
    "subcategory": "politician_statesman",
@@ -504,6 +552,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'musician_composer' backed by 2 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.777, margin 0.472)"
+  },
+  {
+   "gemeente": "Zwijndrecht",
+   "street": "Waterhoenstraat",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Common moorhen",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.821, margin 0.215)"
   },
   {
    "gemeente": "Zwijndrecht",

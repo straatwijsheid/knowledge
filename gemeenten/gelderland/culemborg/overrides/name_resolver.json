@@ -411,6 +411,18 @@
   },
   {
    "gemeente": "Culemborg",
+   "street": "Oeverloperpad",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Common Sandpiper",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.711, margin 0.2)"
+  },
+  {
+   "gemeente": "Culemborg",
    "street": "Parallelweg Oost",
    "category": "place",
    "subcategory": "local_landscape_feature",

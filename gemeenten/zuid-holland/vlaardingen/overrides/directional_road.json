@@ -1,0 +1,65 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Vlaardingen",
+   "street": "Maassluissedijk",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Maassluis",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Vlaardingen",
+   "street": "Rotterdamseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Rotterdam",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Vlaardingen",
+   "street": "Schiedamsedijk",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Schiedam",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Vlaardingen",
+   "street": "Schiedamseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Schiedam",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Vlaardingen",
+   "street": "Zuidbuurtseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Zuidbuurt",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

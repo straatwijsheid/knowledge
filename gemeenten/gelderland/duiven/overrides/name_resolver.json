@@ -183,6 +183,18 @@
   },
   {
    "gemeente": "Duiven",
+   "street": "Fuutstraat",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Great crested grebe",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 8 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.676, margin 0.205)"
+  },
+  {
+   "gemeente": "Duiven",
    "street": "Giesbeeksestraat",
    "category": "place",
    "subcategory": "dutch_town",
@@ -540,6 +552,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'instrument' backed by 6 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.555, margin 0.238)"
+  },
+  {
+   "gemeente": "Duiven",
+   "street": "Van Eyckstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan van Eyck",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'artist_visual' backed by 2 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.573, margin 0.22)"
   },
   {
    "gemeente": "Duiven",

@@ -507,6 +507,18 @@
   },
   {
    "gemeente": "Arnhem",
+   "street": "Lijnbaan",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": "ropewalk",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.468, margin 0.248)"
+  },
+  {
+   "gemeente": "Arnhem",
    "street": "Lobeliastraat",
    "category": "thing",
    "subcategory": null,
@@ -540,6 +552,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'river' backed by 16 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.787, margin 0.568)"
+  },
+  {
+   "gemeente": "Arnhem",
+   "street": "Mathilde Wibauthof",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.721, margin 0.721)"
   },
   {
    "gemeente": "Arnhem",
@@ -819,6 +843,18 @@
   },
   {
    "gemeente": "Arnhem",
+   "street": "Spiekmanlaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.648, margin 0.648)"
+  },
+  {
+   "gemeente": "Arnhem",
    "street": "Spoorwegstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -948,6 +984,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.655, margin 0.459)"
+  },
+  {
+   "gemeente": "Arnhem",
+   "street": "Van Beuningenstraat",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'other' backed by 0 classified streets elsewhere, rules ['title_pattern'], OSM; neighbours in the buurt/wijk fit it (score 0.576, margin 0.435)"
   },
   {
    "gemeente": "Arnhem",

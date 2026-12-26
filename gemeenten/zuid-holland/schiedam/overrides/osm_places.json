@@ -1,0 +1,161 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Schiedam",
+   "street": "Buitenhavenweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Buitenhaven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/143035641",
+   "notes": "Same-named OpenStreetMap feature 'Buitenhaven' (waterway=canal) 139 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Schiedam",
+   "street": "Huis te Riviere",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Huis te Riviere",
+   "entity_description": "historic=ruins (OpenStreetMap historic=ruins); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/273851165",
+   "notes": "Same-named OpenStreetMap feature 'Huis te Riviere' (historic=ruins) 26 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Schiedam",
+   "street": "Korte Haven",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Korte Haven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/143035640",
+   "notes": "Same-named OpenStreetMap feature 'Korte Haven' (waterway=canal) 35 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Schiedam",
+   "street": "Korte Havensteeg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Korte Haven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/143035640",
+   "notes": "Same-named OpenStreetMap feature 'Korte Haven' (waterway=canal) 71 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Schiedam",
+   "street": "Lange Haven",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Lange Haven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/359738400",
+   "notes": "Same-named OpenStreetMap feature 'Lange Haven' (waterway=canal) 124 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Schiedam",
+   "street": "Nieuwe Haven",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Nieuwe Haven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/137894920",
+   "notes": "Same-named OpenStreetMap feature 'Nieuwe Haven' (waterway=canal) 72 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Schiedam",
+   "street": "Nieuwe Sluisstraat",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Nieuwe Sluis",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/359738399",
+   "notes": "Same-named OpenStreetMap feature 'Nieuwe Sluis' (waterway=canal) 14 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Schiedam",
+   "street": "Noordvest",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Noordvest",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/137894922",
+   "notes": "Same-named OpenStreetMap feature 'Noordvest' (waterway=canal) 112 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Schiedam",
+   "street": "Noordvestsingel",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Noordvest",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/137894922",
+   "notes": "Same-named OpenStreetMap feature 'Noordvest' (waterway=canal) 152 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Schiedam",
+   "street": "Poldervaartpad",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Poldervaart",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/137723012",
+   "notes": "Same-named OpenStreetMap feature 'Poldervaart' (waterway=canal) 102 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Schiedam",
+   "street": "Voorhavenkade",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Voorhaven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/179576994",
+   "notes": "Same-named OpenStreetMap feature 'Voorhaven' (waterway=canal) 43 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Schiedam",
+   "street": "Windas",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Windas",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/5878345091",
+   "notes": "Same-named OpenStreetMap feature 'Windas' (place=hamlet) 129 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Schiedam",
+   "street": "Woudhoekpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Woudhoek",
+   "entity_description": "park (OpenStreetMap leisure=park); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1319900505",
+   "notes": "Same-named OpenStreetMap feature 'Woudhoek' (leisure=park) 450 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

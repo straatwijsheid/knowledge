@@ -63,6 +63,18 @@
   },
   {
    "gemeente": "Voorst",
+   "street": "Bosweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Forest (woodland)",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.461, margin 0.201)"
+  },
+  {
+   "gemeente": "Voorst",
    "street": "De Robbenkamp",
    "category": "thing",
    "subcategory": "fauna",

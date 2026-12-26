@@ -843,6 +843,18 @@
   },
   {
    "gemeente": "Overbetuwe",
+   "street": "Weteringsewal",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Wetering",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 1 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.549, margin 0.549)"
+  },
+  {
+   "gemeente": "Overbetuwe",
    "street": "Weverkamp",
    "category": "thing",
    "subcategory": "occupation_guild",

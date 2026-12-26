@@ -179,7 +179,8 @@
   "Overste Senecalstraat": "'Overste' is a military rank, not a religious title"
  },
  "osm_etymology": {
-  "Jupiterweg": "the OSM tag says juniper; the buurten (Loovelt: planets and gods; an industrial estate) point to Jupiter"
+  "Jupiterweg": "the OSM tag says juniper; the buurten (Loovelt: planets and gods; an industrial estate) point to Jupiter",
+  "Uitweg": "OpenStreetMap tags this Rotterdam way as named after the rose; an uitweg is a way out (core#82)"
  },
  "name_resolver": {
   "Schellingstraat": "Schelling the philosopher, not the coin (ambiguous across gemeenten)",
@@ -461,7 +462,9 @@
   "Meikers": "'meikers' is a May cherry, not the madder plant",
   "Meikersstraat": "'meikers' is a May cherry, not the madder plant",
   "De Roskam": "A roskam is a curry comb, not a flower (core#26)",
-  "Bovenhof": "On the not_surnames list: an everyday word, not a person (core#26)"
+  "Bovenhof": "On the not_surnames list: an everyday word, not a person (core#26)",
+  "Uitweg": "not a rose: the proposal followed one wrong OpenStreetMap tag on a Rotterdam Uitweg (core#82)",
+  "Uithof": "not a rose: the proposal followed one wrong OpenStreetMap tag on a Rotterdam Uitweg (core#82)"
  },
  "unconfirmed_match": {
   "Leuvenlaan": "Leuven is tier 1 (confirmed); do not demote",
@@ -592,5 +595,8 @@
   "De Neréestraat": "a surname, not an ordinary word",
   "Van der Scheurstraat": "a surname, not an ordinary word",
   "Goulmy en Baarplein": "a surname, not an ordinary word"
+ },
+ "stage_name_match": {
+  "Zolastraat": "the street is named after Émile Zola; this would replace that with an unidentified person"
  }
 }

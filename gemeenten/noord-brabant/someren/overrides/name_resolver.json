@@ -207,6 +207,18 @@
   },
   {
    "gemeente": "Someren",
+   "street": "Gildeplein",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": "Gilde (guild)",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 8 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.57, margin 0.205)"
+  },
+  {
+   "gemeente": "Someren",
    "street": "Grebbe",
    "category": "place",
    "subcategory": "river",
@@ -348,6 +360,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'river' backed by 5 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.788, margin 0.542)"
+  },
+  {
+   "gemeente": "Someren",
+   "street": "Waver",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Waver",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'river' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.873, margin 0.873)"
   },
   {
    "gemeente": "Someren",

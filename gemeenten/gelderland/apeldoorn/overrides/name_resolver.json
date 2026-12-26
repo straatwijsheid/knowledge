@@ -27,6 +27,18 @@
   },
   {
    "gemeente": "Apeldoorn",
+   "street": "Aalscholverweg",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Great cormorant",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.601, margin 0.241)"
+  },
+  {
+   "gemeente": "Apeldoorn",
    "street": "Abrikozenweg",
    "category": "thing",
    "subcategory": "flora",
@@ -867,6 +879,18 @@
   },
   {
    "gemeente": "Apeldoorn",
+   "street": "Kersenlaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Cherry",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.484, margin 0.201)"
+  },
+  {
+   "gemeente": "Apeldoorn",
    "street": "Kometenstraat",
    "category": "thing",
    "subcategory": "astronomy",
@@ -1116,6 +1140,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'river' backed by 6 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.529, margin 0.248)"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Mathilde Wibautstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.645, margin 0.645)"
   },
   {
    "gemeente": "Apeldoorn",
