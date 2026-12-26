@@ -1,0 +1,53 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Maassluis",
+   "street": "Jan van Galenstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Johan van Galen",
+   "entity_description": "Dutch admiral",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q71734",
+   "notes": "Wikidata matched 'Jan van Galen' (1 sitelinks); 'Johan van Galen' (11 sitelinks) is also called 'Jan van Galen' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Maassluis",
+   "street": "Jeroen Boschstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Hieronymus Bosch",
+   "entity_description": "painters in art (1450–1516)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q130531",
+   "notes": "Wikidata matched 'Jeroen Bosch' (2 sitelinks); 'Hieronymus Bosch' (94 sitelinks) is also called 'Jeroen Bosch' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Maassluis",
+   "street": "Van Alphenstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Hieronymus van Alphen",
+   "entity_description": "Dutch poet and writer (1746–1803)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q2570642",
+   "notes": "Wikidata matched 'van Alphen' (0 sitelinks); 'Hieronymus van Alphen' (16 sitelinks) is also called 'Van Alphen' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Maassluis",
+   "street": "Van der Helstplein",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Bartholomeus van der Helst",
+   "entity_description": "painter from the Northern Netherlands (1613–1670)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q380704",
+   "notes": "Wikidata matched 'Van der Helst' (0 sitelinks); 'Bartholomeus van der Helst' (30 sitelinks) is also called 'Van der Helst' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

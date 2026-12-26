@@ -147,6 +147,18 @@
   },
   {
    "gemeente": "Zundert",
+   "street": "Kikkerpad",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Anura",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.586, margin 0.428)"
+  },
+  {
+   "gemeente": "Zundert",
    "street": "Klein-Zundertseweg",
    "category": "place",
    "subcategory": "dutch_town",

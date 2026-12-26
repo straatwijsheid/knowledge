@@ -327,6 +327,18 @@
   },
   {
    "gemeente": "Oost Gelre",
+   "street": "Troelstrastraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Jelles Troelstra",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 19 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.556, margin 0.206)"
+  },
+  {
+   "gemeente": "Oost Gelre",
    "street": "Vossenburcht",
    "category": "thing",
    "subcategory": null,
@@ -348,6 +360,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'occupation_guild' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.653, margin 0.497)"
+  },
+  {
+   "gemeente": "Oost Gelre",
+   "street": "Waterhoen",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Common moorhen",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.747, margin 0.215)"
   },
   {
    "gemeente": "Oost Gelre",

@@ -1,0 +1,53 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Midden-Delfland",
+   "street": "Groeneveldsepad",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Groeneveld",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Midden-Delfland",
+   "street": "Hodenpijlsepad",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Hodenpijl",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Midden-Delfland",
+   "street": "Hoornseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Hoorn",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Midden-Delfland",
+   "street": "Rotterdamseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Rotterdam",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

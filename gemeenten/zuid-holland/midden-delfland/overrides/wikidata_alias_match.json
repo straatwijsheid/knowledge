@@ -1,0 +1,29 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Midden-Delfland",
+   "street": "Hadrianuslaan",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Hadrian",
+   "entity_description": "14th Roman Emperor (117–138)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q1427",
+   "notes": "Wikidata matched 'Hadrianus' (3 sitelinks); 'Hadrian' (113 sitelinks) is also called 'Hadrianus' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Midden-Delfland",
+   "street": "Reinier de Graafpad",
+   "category": "person",
+   "subcategory": "scientist_physician",
+   "entity_label": "Regnier de Graaf",
+   "entity_description": "Dutch physician (1641-1673)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q266995",
+   "notes": "Wikidata matched 'Reinier de Graaf' (3 sitelinks); 'Regnier de Graaf' (29 sitelinks) is also called 'Reinier de Graaf' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

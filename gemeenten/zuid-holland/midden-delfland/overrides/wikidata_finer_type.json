@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Midden-Delfland",
+   "street": "Annie M.G. Schmidtplein",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Annie M.G. Schmidt",
+   "entity_description": "Dutch writer (1911-1995)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'physician_medical') read from the person's occupations and description: Dutch writer (1911-1995)"
+  },
+  {
+   "gemeente": "Midden-Delfland",
+   "street": "St Barbarasteeg",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Barbara",
+   "entity_description": "early Christian saint and martyr, from Nicomedia (273-306)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: early Christian saint and martyr, from Nicomedia (273-306)"
+  },
+  {
+   "gemeente": "Midden-Delfland",
+   "street": "Willibrordusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Willibrord",
+   "entity_description": "7th–8th-century Anglo-Saxon missionary bishop, Catholic saint, Apostle of the Frisians and first bishop of Utrecht",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: 7th–8th-century Anglo-Saxon missionary bishop, Catholic saint, Apostle"
+  }
+ ]
+}

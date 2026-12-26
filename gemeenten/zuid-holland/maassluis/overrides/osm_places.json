@@ -1,0 +1,77 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Maassluis",
+   "street": "Boonerhavenkade",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Boonerhaven",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/139716575",
+   "notes": "Same-named OpenStreetMap feature 'Boonerhaven' (natural=water) 50 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Maassluis",
+   "street": "Kortebuurt",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Kortebuurt",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/974852529",
+   "notes": "Same-named OpenStreetMap feature 'Kortebuurt' (waterway=canal) 70 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Maassluis",
+   "street": "Noordvliet",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Noordvliet",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/41645160",
+   "notes": "Same-named OpenStreetMap feature 'Noordvliet' (waterway=canal) 49 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Maassluis",
+   "street": "Westgaag",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Westgaag",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/311014693",
+   "notes": "Same-named OpenStreetMap feature 'Westgaag' (waterway=canal) 319 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Maassluis",
+   "street": "Zuidbuurt",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Zuidbuurt",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/5878365464",
+   "notes": "Same-named OpenStreetMap feature 'Zuidbuurt' (place=hamlet) 490 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Maassluis",
+   "street": "Zuidvliet",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Zuidvliet",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/118089967",
+   "notes": "Same-named OpenStreetMap feature 'Zuidvliet' (waterway=canal) 33 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

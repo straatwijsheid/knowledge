@@ -663,6 +663,18 @@
   },
   {
    "gemeente": "Sluis",
+   "street": "P.C. Boutensstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.53, margin 0.227)"
+  },
+  {
+   "gemeente": "Sluis",
    "street": "Retranchementseweg",
    "category": "place",
    "subcategory": "dutch_town",

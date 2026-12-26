@@ -303,6 +303,18 @@
   },
   {
    "gemeente": "Barendrecht",
+   "street": "Smitshoekse Baan",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Smitshoek",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 1 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.803, margin 0.803)"
+  },
+  {
+   "gemeente": "Barendrecht",
    "street": "Stadsmolen",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -324,6 +336,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'technology_term' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.644, margin 0.339)"
+  },
+  {
+   "gemeente": "Barendrecht",
+   "street": "Strawinskysingel",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.628, margin 0.286)"
   },
   {
    "gemeente": "Barendrecht",

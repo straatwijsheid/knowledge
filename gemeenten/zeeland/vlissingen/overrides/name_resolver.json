@@ -63,6 +63,18 @@
   },
   {
    "gemeente": "Vlissingen",
+   "street": "De Kempenaerstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.532, margin 0.341)"
+  },
+  {
+   "gemeente": "Vlissingen",
    "street": "De Koperslagerij",
    "category": "thing",
    "subcategory": "occupation_guild",
@@ -99,6 +111,18 @@
   },
   {
    "gemeente": "Vlissingen",
+   "street": "Donker Curtiusstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.537, margin 0.285)"
+  },
+  {
+   "gemeente": "Vlissingen",
    "street": "Donkereweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -120,6 +144,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.465, margin 0.304)"
+  },
+  {
+   "gemeente": "Vlissingen",
+   "street": "Fransen van de Putteplein",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.634, margin 0.367)"
   },
   {
    "gemeente": "Vlissingen",
@@ -156,6 +192,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.639, margin 0.376)"
+  },
+  {
+   "gemeente": "Vlissingen",
+   "street": "Kappeyne van de Coppellostraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.734, margin 0.734)"
+  },
+  {
+   "gemeente": "Vlissingen",
+   "street": "Keizer Karelhof",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'monarch_statesman' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.512, margin 0.247)"
   },
   {
    "gemeente": "Vlissingen",
@@ -324,6 +384,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landmark' backed by 7 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.481, margin 0.265)"
+  },
+  {
+   "gemeente": "Vlissingen",
+   "street": "Ridderspoorlaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Larkspur",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.47, margin 0.208)"
   },
   {
    "gemeente": "Vlissingen",

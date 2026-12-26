@@ -159,6 +159,18 @@
   },
   {
    "gemeente": "Hoeksche Waard",
+   "street": "Brittenstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Benjamin Britten",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.613, margin 0.247)"
+  },
+  {
+   "gemeente": "Hoeksche Waard",
    "street": "Buiteneinde",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -432,6 +444,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'fauna' backed by 7 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.625, margin 0.211)"
+  },
+  {
+   "gemeente": "Hoeksche Waard",
+   "street": "Kikkersteeg",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Anura",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.696, margin 0.597)"
   },
   {
    "gemeente": "Hoeksche Waard",

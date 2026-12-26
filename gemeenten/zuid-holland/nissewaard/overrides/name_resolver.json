@@ -483,6 +483,18 @@
   },
   {
    "gemeente": "Nissewaard",
+   "street": "Jupiterstraat",
+   "category": "person",
+   "subcategory": "mythological_figure",
+   "entity_label": "Jupiter",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mythological_figure' backed by 12 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.462, margin 0.208)"
+  },
+  {
+   "gemeente": "Nissewaard",
    "street": "Kamgras",
    "category": "thing",
    "subcategory": null,
@@ -1176,6 +1188,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'astronomy' backed by 8 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.671, margin 0.671)"
+  },
+  {
+   "gemeente": "Nissewaard",
+   "street": "Strawinskystraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.586, margin 0.268)"
   },
   {
    "gemeente": "Nissewaard",

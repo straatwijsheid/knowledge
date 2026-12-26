@@ -171,6 +171,18 @@
   },
   {
    "gemeente": "Goes",
+   "street": "Fransen van de Puttestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.547, margin 0.309)"
+  },
+  {
+   "gemeente": "Goes",
    "street": "Fruitlaan",
    "category": "thing",
    "subcategory": null,

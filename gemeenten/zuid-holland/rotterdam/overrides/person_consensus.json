@@ -1,0 +1,89 @@
+{
+ "layer": "person_consensus",
+ "overrides": [
+  {
+   "gemeente": "Rotterdam",
+   "street": "Berlagestraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "H.P. Berlage",
+   "entity_description": "Chosen because the buurt 'Het Lage Land' has 10 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Galvanistraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Luigi Galvani",
+   "entity_description": "Chosen because the buurt 'Nieuw Mathenesse' has 4 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Pergolesilaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Giovanni Battista Pergolesi",
+   "entity_description": "Chosen because the buurt 'Molenlaankwartier' has 25 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Talmastraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Talma (Dutch politician)",
+   "entity_description": "Chosen because the buurt 'Bergpolder' has 2 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Troelstrastraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Jelles Troelstra",
+   "entity_description": "Chosen because the buurt 'Bergpolder' has 2 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Verhulstlaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Johannes Verhulst",
+   "entity_description": "Chosen because the buurt 'Molenlaankwartier' has 25 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Von Weberlaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Carl Maria von Weber",
+   "entity_description": "Chosen because the buurt 'Molenlaankwartier' has 25 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}
