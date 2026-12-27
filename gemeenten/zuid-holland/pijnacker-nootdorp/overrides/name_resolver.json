@@ -867,6 +867,18 @@
   },
   {
    "gemeente": "Pijnacker-Nootdorp",
+   "street": "Platanendreef",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Plane tree",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.643, margin 0.203)"
+  },
+  {
+   "gemeente": "Pijnacker-Nootdorp",
    "street": "Pottenbakkerstraat",
    "category": "thing",
    "subcategory": "occupation_guild",

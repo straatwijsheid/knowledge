@@ -1,0 +1,65 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Teylingen",
+   "street": "Klaas Hennepoelpolder",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Klaas Hennepoelpolder",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/7400870",
+   "notes": "Same-named OpenStreetMap feature 'Klaas Hennepoelpolder' (natural=water) 227 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Teylingen",
+   "street": "Lakerpolder",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Lakerpolder",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/525591757",
+   "notes": "Same-named OpenStreetMap feature 'Lakerpolder' (leisure=nature_reserve) 299 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Teylingen",
+   "street": "Oude Haven",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Oude Haven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/481547478",
+   "notes": "Same-named OpenStreetMap feature 'Oude Haven' (waterway=canal) 128 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Teylingen",
+   "street": "Watertuin",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Watertuin",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/97401090",
+   "notes": "Same-named OpenStreetMap feature 'Watertuin' (natural=water) 54 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Teylingen",
+   "street": "Zandslootkade",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Zandsloot",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/97401164",
+   "notes": "Same-named OpenStreetMap feature 'Zandsloot' (waterway=canal) 179 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

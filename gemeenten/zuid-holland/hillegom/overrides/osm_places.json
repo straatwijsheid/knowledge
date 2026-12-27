@@ -1,0 +1,41 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Hillegom",
+   "street": "Haven",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Haven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/101807298",
+   "notes": "Same-named OpenStreetMap feature 'Haven' (waterway=canal) 140 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Hillegom",
+   "street": "Havenstraat",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Haven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/101807298",
+   "notes": "Same-named OpenStreetMap feature 'Haven' (waterway=canal) 207 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Hillegom",
+   "street": "Weeresteinstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Weerestein",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/46089658",
+   "notes": "Same-named OpenStreetMap feature 'Weerestein' (place=hamlet) 196 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

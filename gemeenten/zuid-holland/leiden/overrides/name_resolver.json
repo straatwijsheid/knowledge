@@ -303,6 +303,18 @@
   },
   {
    "gemeente": "Leiden",
+   "street": "Clusiusplaats",
+   "category": "person",
+   "subcategory": "scientist_physician",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist_physician' backed by 5 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.459, margin 0.231)"
+  },
+  {
+   "gemeente": "Leiden",
    "street": "Condorhorst",
    "category": "thing",
    "subcategory": null,

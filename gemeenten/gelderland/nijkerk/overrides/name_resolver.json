@@ -483,6 +483,18 @@
   },
   {
    "gemeente": "Nijkerk",
+   "street": "Valeriaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Valerian",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.586, margin 0.201)"
+  },
+  {
+   "gemeente": "Nijkerk",
    "street": "Veenbos",
    "category": "place",
    "subcategory": "local_landscape_feature",

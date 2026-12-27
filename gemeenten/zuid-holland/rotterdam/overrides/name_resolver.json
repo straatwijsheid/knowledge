@@ -3207,6 +3207,18 @@
   },
   {
    "gemeente": "Rotterdam",
+   "street": "Tooroplaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan Toorop",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'artist_visual' backed by 11 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.559, margin 0.205)"
+  },
+  {
+   "gemeente": "Rotterdam",
    "street": "Topaasstraat",
    "category": "thing",
    "subcategory": "mineral",
