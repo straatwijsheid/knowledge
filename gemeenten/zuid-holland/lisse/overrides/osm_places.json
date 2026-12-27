@@ -1,0 +1,53 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Lisse",
+   "street": "Amaliarotonde",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Amaliarotonde",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/12419464657",
+   "notes": "Same-named OpenStreetMap feature 'Amaliarotonde' (place=locality) 14 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Lisse",
+   "street": "Grevelingstraat",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Greveling",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/195542995",
+   "notes": "Same-named OpenStreetMap feature 'Greveling' (waterway=canal) 126 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Lisse",
+   "street": "Leidsevaart",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Leidsevaart",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/17908371",
+   "notes": "Same-named OpenStreetMap feature 'Leidsevaart' (waterway=canal) 971 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Lisse",
+   "street": "Rooversbroekdijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Rooversbroek",
+   "entity_description": "isolated dwelling (OpenStreetMap place=isolated_dwelling); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/45826432",
+   "notes": "Same-named OpenStreetMap feature 'Rooversbroek' (place=isolated_dwelling) 521 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "layer": "name_resolver",
+ "overrides": [
+  {
+   "gemeente": "Hillegom",
+   "street": "Achter de watertoren",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.824, margin 0.824)"
+  },
+  {
+   "gemeente": "Hillegom",
+   "street": "Havendwarsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.591, margin 0.591)"
+  },
+  {
+   "gemeente": "Hillegom",
+   "street": "Jan Prinsheem",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Stijn Streuvels",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.923, margin 0.923)"
+  },
+  {
+   "gemeente": "Hillegom",
+   "street": "Kortenaer",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military_naval_or_politician' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.572, margin 0.233)"
+  },
+  {
+   "gemeente": "Hillegom",
+   "street": "Maerten Trompstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.739, margin 0.739)"
+  },
+  {
+   "gemeente": "Hillegom",
+   "street": "Meerdorpstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.503, margin 0.503)"
+  },
+  {
+   "gemeente": "Hillegom",
+   "street": "Noorderlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.46, margin 0.214)"
+  },
+  {
+   "gemeente": "Hillegom",
+   "street": "Vosselaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Fox",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.613, margin 0.362)"
+  },
+  {
+   "gemeente": "Hillegom",
+   "street": "Willem Alexanderheem",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "William Alexander of the Netherlands",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'monarch_statesman' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.826, margin 0.826)"
+  }
+ ]
+}

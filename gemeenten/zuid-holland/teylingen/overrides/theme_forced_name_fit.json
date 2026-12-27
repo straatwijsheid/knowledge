@@ -1,0 +1,53 @@
+{
+ "layer": "theme_forced_name_fit",
+ "overrides": [
+  {
+   "gemeente": "Teylingen",
+   "street": "Floris Schoutenstraat",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name has a title/first-name pattern, so it is a person; the buurt theme had forced 'place/village'; individual not identified"
+  },
+  {
+   "gemeente": "Teylingen",
+   "street": "G.B. de Vroomenstraat",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name has a title/first-name pattern, so it is a person; the buurt theme had forced 'place/village'; individual not identified"
+  },
+  {
+   "gemeente": "Teylingen",
+   "street": "W. Moolenaarshof",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name has a title/first-name pattern, so it is a person; the buurt theme had forced 'place/village'; individual not identified"
+  },
+  {
+   "gemeente": "Teylingen",
+   "street": "Zuilhofstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Standardised rule: the label 'place/village' came from the buurt theme alone and the street name itself does not indicate it; no namesake identified"
+  }
+ ]
+}

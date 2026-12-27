@@ -1011,6 +1011,18 @@
   },
   {
    "gemeente": "Nissewaard",
+   "street": "Pianopad",
+   "category": "thing",
+   "subcategory": "instrument",
+   "entity_label": "Piano",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'instrument' backed by 3 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.487, margin 0.23)"
+  },
+  {
+   "gemeente": "Nissewaard",
    "street": "Pimperneldonk",
    "category": "thing",
    "subcategory": null,

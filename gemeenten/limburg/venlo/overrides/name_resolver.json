@@ -1191,6 +1191,18 @@
   },
   {
    "gemeente": "Venlo",
+   "street": "Rietweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Reed",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.45, margin 0.281)"
+  },
+  {
+   "gemeente": "Venlo",
    "street": "Robijn",
    "category": "thing",
    "subcategory": "mineral",
@@ -1380,6 +1392,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'mineral' backed by 2 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.599, margin 0.245)"
+  },
+  {
+   "gemeente": "Venlo",
+   "street": "Ursulastraatje",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'religious' backed by 5 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.475, margin 0.245)"
   },
   {
    "gemeente": "Venlo",

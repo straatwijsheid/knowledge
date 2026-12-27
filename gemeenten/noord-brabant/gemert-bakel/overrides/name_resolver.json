@@ -303,6 +303,30 @@
   },
   {
    "gemeente": "Gemert-Bakel",
+   "street": "Ripsestraat",
+   "category": "place",
+   "subcategory": "mountain",
+   "entity_label": "Ripsey Hill",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mountain' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.473, margin 0.399)"
+  },
+  {
+   "gemeente": "Gemert-Bakel",
+   "street": "Ripseweg",
+   "category": "place",
+   "subcategory": "mountain",
+   "entity_label": "Ripsey Hill",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mountain' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.594, margin 0.278)"
+  },
+  {
+   "gemeente": "Gemert-Bakel",
    "street": "Roer",
    "category": "place",
    "subcategory": "river",

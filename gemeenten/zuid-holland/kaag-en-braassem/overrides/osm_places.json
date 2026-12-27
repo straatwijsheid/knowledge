@@ -1,0 +1,101 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Kaag en Braassem",
+   "street": "Bilderdam",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Bilderdam",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/5525675949",
+   "notes": "Same-named OpenStreetMap feature 'Bilderdam' (place=hamlet) 67 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Kaag en Braassem",
+   "street": "Doespolderkade",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Doespolder",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/7345332845",
+   "notes": "Same-named OpenStreetMap feature 'Doespolder' (place=locality) 316 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Kaag en Braassem",
+   "street": "Doespolderweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Doespolder",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/7345332845",
+   "notes": "Same-named OpenStreetMap feature 'Doespolder' (place=locality) 514 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Kaag en Braassem",
+   "street": "Ofwegen",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Ofwegen",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/7162555205",
+   "notes": "Same-named OpenStreetMap feature 'Ofwegen' (place=hamlet) 630 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Kaag en Braassem",
+   "street": "Poelhaven",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Poelhaven",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1173104196",
+   "notes": "Same-named OpenStreetMap feature 'Poelhaven' (natural=water) 67 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Kaag en Braassem",
+   "street": "Vennemeer",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Vennemeer",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/97401151",
+   "notes": "Same-named OpenStreetMap feature 'Vennemeer' (natural=water) 258 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Kaag en Braassem",
+   "street": "Vriezekoop",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Vriezekoop",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/176857205",
+   "notes": "Same-named OpenStreetMap feature 'Vriezekoop' (place=hamlet) 208 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Kaag en Braassem",
+   "street": "Watertuin",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Watertuin",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/97401090",
+   "notes": "Same-named OpenStreetMap feature 'Watertuin' (natural=water) 133 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

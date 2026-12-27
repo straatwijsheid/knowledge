@@ -1,0 +1,65 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Nieuwkoop",
+   "street": "Aarlanderveenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Aarlanderveen",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Nieuwkoop",
+   "street": "Korteraarseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Korteraar",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Nieuwkoop",
+   "street": "Nieuwveenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Nieuwveen",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Nieuwkoop",
+   "street": "Voordijkseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Voordijk",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Nieuwkoop",
+   "street": "Zevenhovenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Zevenhoven",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}
