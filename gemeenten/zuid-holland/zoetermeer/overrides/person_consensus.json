@@ -1,0 +1,41 @@
+{
+ "layer": "person_consensus",
+ "overrides": [
+  {
+   "gemeente": "Zoetermeer",
+   "street": "Galvanistraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Luigi Galvani",
+   "entity_description": "Chosen because the buurt 'Zoeterhage c.a.' has 3 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Zoetermeer",
+   "street": "Kelvinstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Lord Kelvin",
+   "entity_description": "Chosen because the buurt 'Zoeterhage c.a.' has 3 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Zoetermeer",
+   "street": "Perkstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Jacques Perk",
+   "entity_description": "Chosen because the buurt 'Dorp' has 10 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

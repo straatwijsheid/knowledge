@@ -1,0 +1,29 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Krimpen aan den IJssel",
+   "street": "Slikslootstraat",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Sliksloot",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/207078365",
+   "notes": "Same-named OpenStreetMap feature 'Sliksloot' (waterway=canal) 395 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Krimpen aan den IJssel",
+   "street": "Sluisvlietpad",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Sluisvliet",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/148128765",
+   "notes": "Same-named OpenStreetMap feature 'Sluisvliet' (waterway=stream) 905 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

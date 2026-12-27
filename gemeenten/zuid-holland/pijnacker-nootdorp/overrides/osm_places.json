@@ -1,0 +1,77 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Pijnacker-Nootdorp",
+   "street": "Bovenvaart",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Bovenvaart",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/44194224",
+   "notes": "Same-named OpenStreetMap feature 'Bovenvaart' (waterway=canal) 876 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Pijnacker-Nootdorp",
+   "street": "Gooland",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Gooland",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/13660764122",
+   "notes": "Same-named OpenStreetMap feature 'Gooland' (place=hamlet) 32 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Pijnacker-Nootdorp",
+   "street": "Koningshof",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Koningshof",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/5868027040",
+   "notes": "Same-named OpenStreetMap feature 'Koningshof' (place=neighbourhood) 480 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Pijnacker-Nootdorp",
+   "street": "Oranjeplein",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Oranjeplein",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/13950942116",
+   "notes": "Same-named OpenStreetMap feature 'Oranjeplein' (place=locality) 12 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Pijnacker-Nootdorp",
+   "street": "Oude Leedeweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Oude Leede",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/1678738543",
+   "notes": "Same-named OpenStreetMap feature 'Oude Leede' (place=hamlet) 782 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Pijnacker-Nootdorp",
+   "street": "Tolhekplein",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Tolhek",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/5868027038",
+   "notes": "Same-named OpenStreetMap feature 'Tolhek' (place=neighbourhood) 451 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

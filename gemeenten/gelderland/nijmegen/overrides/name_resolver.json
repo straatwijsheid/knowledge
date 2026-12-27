@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Nijmegen",
+   "street": "Aalscholverplaats",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.555, margin 0.207)"
+  },
+  {
+   "gemeente": "Nijmegen",
    "street": "Achter de Oude Gracht",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -24,6 +36,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'mineral' backed by 5 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.584, margin 0.584)"
+  },
+  {
+   "gemeente": "Nijmegen",
+   "street": "Akkerhommelhof",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Bombus pascuorum",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.564, margin 0.256)"
   },
   {
    "gemeente": "Nijmegen",
@@ -408,6 +432,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.567, margin 0.268)"
+  },
+  {
+   "gemeente": "Nijmegen",
+   "street": "Kangoeroestraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Kangaroo",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.51, margin 0.223)"
   },
   {
    "gemeente": "Nijmegen",
@@ -1152,6 +1188,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.675, margin 0.675)"
+  },
+  {
+   "gemeente": "Nijmegen",
+   "street": "Waterhoenplaats",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.555, margin 0.207)"
   },
   {
    "gemeente": "Nijmegen",
