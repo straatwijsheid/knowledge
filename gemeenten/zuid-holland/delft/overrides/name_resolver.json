@@ -1299,6 +1299,18 @@
   },
   {
    "gemeente": "Delft",
+   "street": "Teslaweg",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Nikola Tesla",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.501, margin 0.264)"
+  },
+  {
+   "gemeente": "Delft",
    "street": "Toscaninipad",
    "category": "person",
    "subcategory": "musician_composer",

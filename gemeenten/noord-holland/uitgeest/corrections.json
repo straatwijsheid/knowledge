@@ -1,0 +1,64 @@
+{
+ "corrections": [
+  {
+   "gemeente": "Uitgeest",
+   "street": "Geesterweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Uitgeest",
+   "street": "J.E. de Witstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "J.E. de Wit",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Uitgeest",
+   "street": "Leeghwaterstraat",
+   "category": "person",
+   "subcategory": "engineer",
+   "entity_label": "Jan Leeghwater",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the drainage engineer"
+  },
+  {
+   "gemeente": "Uitgeest",
+   "street": "Oosterwerf",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Uitgeest",
+   "street": "Uitgeesterweg",
+   "category": "place",
+   "subcategory": "village",
+   "entity_label": "Uitgeest",
+   "entity_description": "village in North Holland",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Uitgeest",
+   "street": "Westergeest",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  }
+ ]
+}

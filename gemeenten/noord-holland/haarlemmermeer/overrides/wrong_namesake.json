@@ -1,0 +1,101 @@
+{
+ "layer": "wrong_namesake",
+ "overrides": [
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Asserweg",
+   "category": "person",
+   "subcategory": "legal_scholar",
+   "entity_label": "Tobias Asser",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Asser' rejected: the match is a Welsh bishop; the neighbours are statesmen of the peace movement"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Dynamoweg",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "Dynamo",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Dynamo' rejected: the match is an illusionist; the neighbours are about electricity"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Emmalaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Queen Emma",
+   "entity_description": "Queen consort of the Netherlands, later regent",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Hemma' rejected: the search does not return Queen Emma; the Frankish queen Hemma is also called Emma"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Emmaplein",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Queen Emma",
+   "entity_description": "Queen consort of the Netherlands, later regent",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Hemma' rejected: the search does not return Queen Emma; the Frankish queen Hemma is also called Emma"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Fandango",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Fandango' rejected: a performer or athlete who goes by the street's one word"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Irenestraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Princess Irene",
+   "entity_description": "Dutch princess, born 1939",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Irene' rejected: the match is a South Korean singer"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Siriusdreef",
+   "category": "thing",
+   "subcategory": "astronomy",
+   "entity_label": "Sirius",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Sirius' rejected: the match is a comic artist; the neighbours are stars and planets"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Sophialaan",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Sophia' rejected: the match is a Byzantine empress; a queen, a princess or a polder of that name is meant"
+  }
+ ]
+}

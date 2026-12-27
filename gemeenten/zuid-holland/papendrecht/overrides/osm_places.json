@@ -1,0 +1,17 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Papendrecht",
+   "street": "Tinbergenplantsoen",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Tinbergenplantsoen",
+   "entity_description": "forest (OpenStreetMap landuse=forest); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/727867908",
+   "notes": "Same-named OpenStreetMap feature 'Tinbergenplantsoen' (landuse=forest) 60 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

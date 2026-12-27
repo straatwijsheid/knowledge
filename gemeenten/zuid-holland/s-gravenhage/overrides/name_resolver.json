@@ -1419,6 +1419,18 @@
   },
   {
    "gemeente": "'s-Gravenhage",
+   "street": "Riviervismarkt",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "fish as food",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.548, margin 0.548)"
+  },
+  {
+   "gemeente": "'s-Gravenhage",
    "street": "Roodborstlaan",
    "category": "thing",
    "subcategory": "fauna",
@@ -1440,6 +1452,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'artist_visual' backed by 2 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.709, margin 0.293)"
+  },
+  {
+   "gemeente": "'s-Gravenhage",
+   "street": "Schapenlaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Sheep",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.457, margin 0.355)"
   },
   {
    "gemeente": "'s-Gravenhage",

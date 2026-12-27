@@ -1,0 +1,53 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Gorinchem",
+   "street": "Dalemsedijk",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Dalem",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Gorinchem",
+   "street": "Spijksedijk",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Spijk",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Gorinchem",
+   "street": "Spijksesteeg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Spijk",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Gorinchem",
+   "street": "Spijkseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Spijk",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

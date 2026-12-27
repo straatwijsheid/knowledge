@@ -291,6 +291,18 @@
   },
   {
    "gemeente": "Dordrecht",
+   "street": "Daltonstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "John Dalton",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 7 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.646, margin 0.204)"
+  },
+  {
+   "gemeente": "Dordrecht",
    "street": "De Oosterweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -420,6 +432,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.513, margin 0.513)"
+  },
+  {
+   "gemeente": "Dordrecht",
+   "street": "H.W. Mesdagstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'artist_visual' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.803, margin 0.211)"
   },
   {
    "gemeente": "Dordrecht",

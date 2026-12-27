@@ -1,0 +1,29 @@
+{
+ "layer": "person_consensus",
+ "overrides": [
+  {
+   "gemeente": "Haarlem",
+   "street": "Rietveldstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Gerrit Rietveld",
+   "entity_description": "Chosen because the buurt 'Kunstschildersbuurt' has 4 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Haarlem",
+   "street": "Weissenbruchstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Johan Hendrik Weissenbruch",
+   "entity_description": "Chosen because the buurt 'Kleverpark-zuid' has 12 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

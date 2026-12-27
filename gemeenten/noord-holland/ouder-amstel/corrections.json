@@ -1,0 +1,114 @@
+{
+ "corrections": [
+  {
+   "gemeente": "Ouder-Amstel",
+   "street": "Brugstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "bridge",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a street by a bridge; not Bruges"
+  },
+  {
+   "gemeente": "Ouder-Amstel",
+   "street": "Industrieweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "industry",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an industrial estate; not a place named Industrie"
+  },
+  {
+   "gemeente": "Ouder-Amstel",
+   "street": "Ouderkerkerlaan",
+   "category": "place",
+   "subcategory": "village",
+   "entity_label": "Ouderkerk aan de Amstel",
+   "entity_description": "village on the Amstel",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Ouder-Amstel",
+   "street": "Overweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+  },
+  {
+   "gemeente": "Ouder-Amstel",
+   "street": "Roosmarijnhof",
+   "category": "thing",
+   "subcategory": "flora_herb",
+   "entity_label": "Rosemary",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Ouder-Amstel",
+   "street": "Trapperspad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Ouder-Amstel",
+   "street": "Tussenpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Ouder-Amstel",
+   "street": "Vondelpad",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Joost van den Vondel",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the Dutch poet and playwright"
+  },
+  {
+   "gemeente": "Ouder-Amstel",
+   "street": "Vondelstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Joost van den Vondel",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the Dutch poet and playwright"
+  },
+  {
+   "gemeente": "Ouder-Amstel",
+   "street": "Weteringpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Ouder-Amstel",
+   "street": "Winkeldijk",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Winkel",
+   "entity_description": "small river in the Amstel area",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  }
+ ]
+}

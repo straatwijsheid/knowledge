@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Tholen",
+   "street": "Dalemsestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Dalem",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Tholen",
    "street": "Hengelosestraat",
    "category": "place",
    "subcategory": "dutch_town",
@@ -19,6 +31,30 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Molendijk",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Tholen",
+   "street": "Molenvlietsedijk",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Molenvliet",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Tholen",
+   "street": "Molenvlietsestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Molenvliet",
    "entity_description": "Road named after the place it leads to",
    "confidence": 0.6,
    "source": "claude_knowledge",

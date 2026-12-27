@@ -1,0 +1,65 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Ouder-Amstel",
+   "street": "Dotterweg",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Dotter",
+   "entity_description": "Swedish singer and songwriter",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'other') read from the person's occupations and description: Swedish singer and songwriter"
+  },
+  {
+   "gemeente": "Ouder-Amstel",
+   "street": "Jacob van Ruisdaelweg",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jacob van Ruisdael",
+   "entity_description": "Dutch painter and engraver (1628-1682)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'physician_medical') read from the person's occupations and description: Dutch painter and engraver (1628-1682)"
+  },
+  {
+   "gemeente": "Ouder-Amstel",
+   "street": "Jan Persijnstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Jan Persijn",
+   "entity_description": null,
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'other') read from the person's occupations and description: "
+  },
+  {
+   "gemeente": "Ouder-Amstel",
+   "street": "Jan Vroegopsingel",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Jan Vroegop",
+   "entity_description": "Dutch police officer",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'military' (was 'other') read from the person's occupations and description: Dutch police officer"
+  },
+  {
+   "gemeente": "Ouder-Amstel",
+   "street": "Linnaeuslaan",
+   "category": "person",
+   "subcategory": "scientist_physician",
+   "entity_label": "Carl Linnaeus",
+   "entity_description": "Swedish botanist, physician, and zoologist (1707–1778); developed the foundations of modern taxonomy",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist_physician' (was 'scientist') read from the person's occupations and description: Swedish botanist, physician, and zoologist (1707–1778); developed the "
+  }
+ ]
+}

@@ -27,6 +27,18 @@
   },
   {
    "gemeente": "Neder-Betuwe",
+   "street": "Baarsweg",
+   "category": "thing",
+   "subcategory": "fauna_fish",
+   "entity_label": "European perch",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna_fish' backed by 16 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.453, margin 0.268)"
+  },
+  {
+   "gemeente": "Neder-Betuwe",
    "street": "Bloemee",
    "category": "place",
    "subcategory": "local_landscape_feature",

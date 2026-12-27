@@ -87,6 +87,18 @@
   },
   {
    "gemeente": "Kerkrade",
+   "street": "Kanariestraat",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Canary",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 5 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.58, margin 0.211)"
+  },
+  {
+   "gemeente": "Kerkrade",
    "street": "Kapelaan Friedrichsstraat",
    "category": "person",
    "subcategory": "religious",

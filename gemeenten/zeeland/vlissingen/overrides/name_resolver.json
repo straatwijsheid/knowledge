@@ -471,6 +471,18 @@
   },
   {
    "gemeente": "Vlissingen",
+   "street": "Teslalaan",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.518, margin 0.233)"
+  },
+  {
+   "gemeente": "Vlissingen",
    "street": "Thorbeckelaan",
    "category": "person",
    "subcategory": "politician_statesman",

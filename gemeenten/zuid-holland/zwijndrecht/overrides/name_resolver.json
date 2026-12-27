@@ -531,6 +531,18 @@
   },
   {
    "gemeente": "Zwijndrecht",
+   "street": "Vlaamsestraat",
+   "category": "place",
+   "subcategory": "foreign_town",
+   "entity_label": "County of Flanders",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'foreign_town' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.524, margin 0.285)"
+  },
+  {
+   "gemeente": "Zwijndrecht",
    "street": "Vlasakkers",
    "category": "thing",
    "subcategory": null,
