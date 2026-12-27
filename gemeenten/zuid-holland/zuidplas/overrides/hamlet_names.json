@@ -1,0 +1,41 @@
+{
+ "layer": "hamlet_names",
+ "overrides": [
+  {
+   "gemeente": "Zuidplas",
+   "street": "'s-Gravenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "'s-Gravenweg",
+   "entity_description": "buurtschap (hamlet) at or near this street (OpenStreetMap place=hamlet)",
+   "confidence": 0.75,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6635786150",
+   "notes": "Same-named OpenStreetMap hamlet ''s-Gravenweg' 14 m from the street; read as named after it. Dutch Wikipedia's general article on the buurtschap (https://nl.wikipedia.org/wiki/Buurtschap, section Adres) says that many a buurtschap shares its name with its (only) street; it cites no source for that and says nothing about this one. The hamlet's name itself ends in a road word, so it may take its name from a road. No source checked states that this street is named for 's-Gravenweg, and which of the two was named first is not known."
+  },
+  {
+   "gemeente": "Zuidplas",
+   "street": "IJssellaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "IJssellaan",
+   "entity_description": "buurtschap (hamlet) at or near this street (OpenStreetMap place=hamlet)",
+   "confidence": 0.75,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/7966762151",
+   "notes": "Same-named OpenStreetMap hamlet 'IJssellaan' 861 m from the street; read as named after it. Dutch Wikipedia's general article on the buurtschap (https://nl.wikipedia.org/wiki/Buurtschap, section Adres) says that many a buurtschap shares its name with its (only) street; it cites no source for that and says nothing about this one. The hamlet's name itself ends in a road word, so it may take its name from a road. No source checked states that this street is named for IJssellaan, and which of the two was named first is not known. Replaces another reading of the name: place 'IJssel'."
+  },
+  {
+   "gemeente": "Zuidplas",
+   "street": "Rottekade",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Rotte",
+   "entity_description": "buurtschap (hamlet) at or near this street (OpenStreetMap place=hamlet)",
+   "confidence": 0.75,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/307744966",
+   "notes": "Same-named OpenStreetMap hamlet 'Rotte' 735 m from the street; read as named after it. Dutch Wikipedia's general article on the buurtschap (https://nl.wikipedia.org/wiki/Buurtschap, section Adres) says that many a buurtschap shares its name with its (only) street; it cites no source for that and says nothing about this one. 2 streets within 1 km carry this name. No source checked states that this street is named for Rotte, and which of the two was named first is not known."
+  }
+ ]
+}

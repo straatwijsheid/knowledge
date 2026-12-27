@@ -579,6 +579,18 @@
   },
   {
    "gemeente": "Wijchen",
+   "street": "Zomertaling",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Anas querquedula",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.726, margin 0.231)"
+  },
+  {
+   "gemeente": "Wijchen",
    "street": "Zuiderdreef",
    "category": "place",
    "subcategory": "local_landscape_feature",

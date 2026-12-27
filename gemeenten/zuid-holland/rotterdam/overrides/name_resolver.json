@@ -267,6 +267,18 @@
   },
   {
    "gemeente": "Rotterdam",
+   "street": "Aalscholverstraat",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.518, margin 0.208)"
+  },
+  {
+   "gemeente": "Rotterdam",
    "street": "Abrikozendreef",
    "category": "thing",
    "subcategory": "flora",
@@ -2667,6 +2679,18 @@
   },
   {
    "gemeente": "Rotterdam",
+   "street": "Pirandellostraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.533, margin 0.269)"
+  },
+  {
+   "gemeente": "Rotterdam",
    "street": "Polderbrug",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -2712,6 +2736,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'country' backed by 9 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.56, margin 0.507)"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Raaigras",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Lolium",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.493, margin 0.315)"
   },
   {
    "gemeente": "Rotterdam",
@@ -4380,6 +4416,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.481, margin 0.252)"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Zebrastraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Zebra",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.479, margin 0.297)"
   },
   {
    "gemeente": "Rotterdam",

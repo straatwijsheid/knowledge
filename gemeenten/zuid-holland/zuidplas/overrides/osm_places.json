@@ -1,0 +1,125 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Zuidplas",
+   "street": "'t Weegje",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "'t Weegje",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/1377644",
+   "notes": "Same-named OpenStreetMap feature ''t Weegje' (natural=water) 318 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zuidplas",
+   "street": "Bentwoudpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Bentwoud",
+   "entity_description": "park (OpenStreetMap leisure=park); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/7951847",
+   "notes": "Same-named OpenStreetMap feature 'Bentwoud' (leisure=park) 859 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zuidplas",
+   "street": "Bosgrachtpad",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Bosgracht",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/701085326",
+   "notes": "Same-named OpenStreetMap feature 'Bosgracht' (waterway=canal) 41 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zuidplas",
+   "street": "Klein Hitland",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Klein Hitland",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/7175669815",
+   "notes": "Same-named OpenStreetMap feature 'Klein Hitland' (place=neighbourhood) 75 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zuidplas",
+   "street": "Ringslootpad",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Ringsloot",
+   "entity_description": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1330886637",
+   "notes": "Same-named OpenStreetMap feature 'Ringsloot' (waterway=ditch) 21 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zuidplas",
+   "street": "Ringvaartlaan",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Ringvaart",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/491682152",
+   "notes": "Same-named OpenStreetMap feature 'Ringvaart' (waterway=canal) 880 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zuidplas",
+   "street": "Singel",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Singel",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/45030148",
+   "notes": "Same-named OpenStreetMap feature 'Singel' (natural=water) 71 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zuidplas",
+   "street": "Vierde Tochtweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Vierde Tocht",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/650541720",
+   "notes": "Same-named OpenStreetMap feature 'Vierde Tocht' (waterway=canal) 127 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zuidplas",
+   "street": "Vijfde Tochtweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Vijfde Tocht",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/481381653",
+   "notes": "Same-named OpenStreetMap feature 'Vijfde Tocht' (waterway=canal) 104 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zuidplas",
+   "street": "Zevenrozenhofpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Zevenrozenhof",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6956379694",
+   "notes": "Same-named OpenStreetMap feature 'Zevenrozenhof' (place=neighbourhood) 50 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

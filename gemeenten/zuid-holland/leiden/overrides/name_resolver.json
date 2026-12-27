@@ -723,6 +723,18 @@
   },
   {
    "gemeente": "Leiden",
+   "street": "Kersen pad",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Cherry",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.558, margin 0.203)"
+  },
+  {
+   "gemeente": "Leiden",
    "street": "Klavertuin",
    "category": "thing",
    "subcategory": null,
@@ -1668,6 +1680,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.606, margin 0.257)"
+  },
+  {
+   "gemeente": "Leiden",
+   "street": "W.F. Hermanshof",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.747, margin 0.215)"
   },
   {
    "gemeente": "Leiden",

@@ -279,6 +279,18 @@
   },
   {
    "gemeente": "Overbetuwe",
+   "street": "Gansstraat",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Goose",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 5 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.488, margin 0.214)"
+  },
+  {
+   "gemeente": "Overbetuwe",
    "street": "Gele Lis",
    "category": "thing",
    "subcategory": null,
@@ -828,6 +840,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'musician_composer' backed by 2 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.556, margin 0.203)"
+  },
+  {
+   "gemeente": "Overbetuwe",
+   "street": "Vogelmuur",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Stellaria media",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.641, margin 0.319)"
   },
   {
    "gemeente": "Overbetuwe",

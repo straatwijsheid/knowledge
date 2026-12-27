@@ -1,0 +1,74 @@
+{
+ "corrections": [
+  {
+   "gemeente": "Zoeterwoude",
+   "street": "Blankaartweg",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Zoeterwoude",
+   "street": "Broekweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+  },
+  {
+   "gemeente": "Zoeterwoude",
+   "street": "Industrieweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "industry",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an industrial estate; not a place named Industrie"
+  },
+  {
+   "gemeente": "Zoeterwoude",
+   "street": "Nassaulaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "House of Nassau",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the Dutch noble house; not the city of Nassau"
+  },
+  {
+   "gemeente": "Zoeterwoude",
+   "street": "Nassaupad",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "House of Nassau",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match named the wrong person or a place"
+  },
+  {
+   "gemeente": "Zoeterwoude",
+   "street": "Verlaatweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Zoeterwoude",
+   "street": "Weddepad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  }
+ ]
+}

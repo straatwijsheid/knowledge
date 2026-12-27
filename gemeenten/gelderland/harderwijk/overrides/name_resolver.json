@@ -327,6 +327,18 @@
   },
   {
    "gemeente": "Harderwijk",
+   "street": "Kelvinstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Lord Kelvin",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 4 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.656, margin 0.2)"
+  },
+  {
+   "gemeente": "Harderwijk",
    "street": "Kikkerpad",
    "category": "thing",
    "subcategory": "fauna",

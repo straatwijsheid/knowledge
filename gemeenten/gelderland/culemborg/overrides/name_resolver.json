@@ -339,6 +339,18 @@
   },
   {
    "gemeente": "Culemborg",
+   "street": "Kuifeend",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 3 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.565, margin 0.254)"
+  },
+  {
+   "gemeente": "Culemborg",
    "street": "Lange Havendijk",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -732,6 +744,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.898, margin 0.898)"
+  },
+  {
+   "gemeente": "Culemborg",
+   "street": "Zomertaling",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Anas querquedula",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.585, margin 0.293)"
   },
   {
    "gemeente": "Culemborg",
