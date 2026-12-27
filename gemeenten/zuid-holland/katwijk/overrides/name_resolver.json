@@ -39,6 +39,18 @@
   },
   {
    "gemeente": "Katwijk",
+   "street": "Blekerstraat",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.609, margin 0.306)"
+  },
+  {
+   "gemeente": "Katwijk",
    "street": "Buitensluis",
    "category": "place",
    "subcategory": "local_landscape_feature",

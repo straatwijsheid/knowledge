@@ -1,0 +1,125 @@
+{
+ "layer": "corrections",
+ "overrides": [
+  {
+   "gemeente": "Alblasserdam",
+   "street": "Jan Smitkade",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Jan Smit",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Alblasserdam",
+   "street": "Newtonweg",
+   "category": "person",
+   "subcategory": null,
+   "entity_label": "Isaac Newton",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: named after a person; not a place of the same name"
+  },
+  {
+   "gemeente": "Alblasserdam",
+   "street": "Talmastraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Syb Talma",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a statesman"
+  },
+  {
+   "gemeente": "Alblasserdam",
+   "street": "Thorbeckestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johan Rudolph Thorbecke",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a statesman"
+  },
+  {
+   "gemeente": "Alblasserdam",
+   "street": "Treubstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Willem Treub",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the neighbourhood is named after Dutch statesmen and politicians"
+  },
+  {
+   "gemeente": "Alblasserdam",
+   "street": "Troelstrastraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Jelles Troelstra",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a statesman"
+  },
+  {
+   "gemeente": "Alblasserdam",
+   "street": "Van Lennepstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Jacob van Lennep",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a Dutch writer or politician"
+  },
+  {
+   "gemeente": "Alblasserdam",
+   "street": "Van der Leestraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Van der Lee",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Alblasserdam",
+   "street": "Vondellaan",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Joost van den Vondel",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the Dutch poet and playwright"
+  },
+  {
+   "gemeente": "Alblasserdam",
+   "street": "West Kinderdijk",
+   "category": "place",
+   "subcategory": "village",
+   "entity_label": "Kinderdijk",
+   "entity_description": "village in the Alblasserwaard",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the automatic match was a different place or thing of the same name"
+  }
+ ]
+}

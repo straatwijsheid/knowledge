@@ -1,0 +1,65 @@
+{
+ "layer": "person_consensus",
+ "overrides": [
+  {
+   "gemeente": "Alblasserdam",
+   "street": "Colijnstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Hendrikus Colijn",
+   "entity_description": "Chosen because the buurt 'Staatsliedenbuurt' has 4 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Alblasserdam",
+   "street": "Talmastraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Talma (Dutch politician)",
+   "entity_description": "Chosen because the buurt 'Staatsliedenbuurt' has 4 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Alblasserdam",
+   "street": "Thorbeckestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johan Rudolph Thorbecke",
+   "entity_description": "Chosen because the buurt 'Staatsliedenbuurt' has 4 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Alblasserdam",
+   "street": "Tooropstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan Toorop",
+   "entity_description": "Chosen because the buurt 'Schildersbuurt' has 11 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Alblasserdam",
+   "street": "Troelstrastraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Jelles Troelstra",
+   "entity_description": "Chosen because the buurt 'Staatsliedenbuurt' has 4 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

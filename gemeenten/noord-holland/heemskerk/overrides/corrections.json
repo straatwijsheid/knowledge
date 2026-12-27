@@ -1,0 +1,149 @@
+{
+ "layer": "corrections",
+ "overrides": [
+  {
+   "gemeente": "Heemskerk",
+   "street": "De Wildtstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "De Wildt",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Heemskerk",
+   "street": "Frankrijklaan",
+   "category": "place",
+   "subcategory": "country",
+   "entity_label": "France",
+   "entity_description": "country in Europe",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Heemskerk",
+   "street": "Helmlaan",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Marram grass",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a plant, not a village"
+  },
+  {
+   "gemeente": "Heemskerk",
+   "street": "Jan van Kuikweg",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Jan van Kuik",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Heemskerk",
+   "street": "Maerelaan",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Heemskerk",
+   "street": "Marquettelaan",
+   "category": "place",
+   "subcategory": "castle_estate",
+   "entity_label": "Marquette",
+   "entity_description": "manor house in Heemskerk",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Heemskerk",
+   "street": "Mekelstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Mekel",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Heemskerk",
+   "street": "Mendelssohnstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Felix Mendelssohn",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a composer"
+  },
+  {
+   "gemeente": "Heemskerk",
+   "street": "Offenbachstraat",
+   "category": "person",
+   "subcategory": null,
+   "entity_label": "Jacques Offenbach",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: named after a person; not a place of the same name"
+  },
+  {
+   "gemeente": "Heemskerk",
+   "street": "Van Lennepstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Jacob van Lennep",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a Dutch writer or politician"
+  },
+  {
+   "gemeente": "Heemskerk",
+   "street": "Wezerstraat",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Weser",
+   "entity_description": "river in Germany",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Heemskerk",
+   "street": "van der Ploegstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Van der Ploeg",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the automatic match is a different person with a similar name; which person is meant is not established"
+  }
+ ]
+}

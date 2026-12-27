@@ -87,6 +87,18 @@
   },
   {
    "gemeente": "West Maas en Waal",
+   "street": "Florastraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Flora (goddess of flowers)",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.613, margin 0.208)"
+  },
+  {
+   "gemeente": "West Maas en Waal",
    "street": "Fruitplein",
    "category": "thing",
    "subcategory": null,
@@ -96,6 +108,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.617, margin 0.43)"
+  },
+  {
+   "gemeente": "West Maas en Waal",
+   "street": "Gladiolenstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Gladiolus",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.58, margin 0.213)"
   },
   {
    "gemeente": "West Maas en Waal",

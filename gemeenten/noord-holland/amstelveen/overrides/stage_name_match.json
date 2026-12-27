@@ -1,0 +1,89 @@
+{
+ "layer": "stage_name_match",
+ "overrides": [
+  {
+   "gemeente": "Amstelveen",
+   "street": "Corneillelaan",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": "A person's name; which person is not established",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Wikidata matched 'Corneille' (Canadian singer; 9 sitelinks, no Dutch Wikipedia article) on the one-word name alone; the name is read as a person's name without identifying them"
+  },
+  {
+   "gemeente": "Amstelveen",
+   "street": "Dignahoeve",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": "A person's name; which person is not established",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Wikidata matched 'Digna' (Roman martyr, venerated as saint by the Catholic Church; 0 sitelinks, no Dutch Wikipedia article) on the one-word name alone; the name is read as a person's name without identifying them"
+  },
+  {
+   "gemeente": "Amstelveen",
+   "street": "Julianapark",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": "A person's name; which person is not established",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Wikidata matched 'Juliana' (wife of John Mystacon; 1 sitelinks, no Dutch Wikipedia article) on the one-word name alone; the name is read as a person's name without identifying them"
+  },
+  {
+   "gemeente": "Amstelveen",
+   "street": "Kamillelaan",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": "A person's name; which person is not established",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Wikidata matched 'Kamille' (British singer; 5 sitelinks, no Dutch Wikipedia article) on the one-word name alone; the name is read as a person's name without identifying them"
+  },
+  {
+   "gemeente": "Amstelveen",
+   "street": "Princesselaan",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": "A person's name; which person is not established",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Wikidata matched 'Princesse' (; 0 sitelinks, no Dutch Wikipedia article) on the one-word name alone; the name is read as a person's name without identifying them"
+  },
+  {
+   "gemeente": "Amstelveen",
+   "street": "Rambaldolaan",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": "A person's name; which person is not established",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Wikidata matched 'Rambaldo' (; 1 sitelinks, no Dutch Wikipedia article) on the one-word name alone; the name is read as a person's name without identifying them"
+  },
+  {
+   "gemeente": "Amstelveen",
+   "street": "Tamarindelaan",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": "A person's name; which person is not established",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Wikidata matched 'Tamarinde' (Spanish painter, active 1897; 0 sitelinks, no Dutch Wikipedia article) on the one-word name alone; the name is read as a person's name without identifying them"
+  }
+ ]
+}

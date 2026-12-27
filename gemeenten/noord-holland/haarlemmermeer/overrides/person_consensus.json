@@ -1,0 +1,29 @@
+{
+ "layer": "person_consensus",
+ "overrides": [
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Boylestraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Robert Boyle",
+   "entity_description": "Chosen because the buurt 'Badhoevedorp Bouwlust' has 8 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Hortastraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Victor Horta",
+   "entity_description": "Chosen because the buurt 'Hoofddorp Hyde Park' has 4 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

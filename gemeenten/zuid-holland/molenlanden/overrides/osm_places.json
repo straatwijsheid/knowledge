@@ -1,0 +1,53 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Molenlanden",
+   "street": "Graafland",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Graafland",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/44411905",
+   "notes": "Same-named OpenStreetMap feature 'Graafland' (place=hamlet) 435 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Molenlanden",
+   "street": "Kooiwijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kooiwijk",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/7162404755",
+   "notes": "Same-named OpenStreetMap feature 'Kooiwijk' (place=hamlet) 360 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Molenlanden",
+   "street": "Kromme Giessen",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Kromme Giessen",
+   "entity_description": "river (OpenStreetMap waterway=river); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/345547375",
+   "notes": "Same-named OpenStreetMap feature 'Kromme Giessen' (waterway=river) 832 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Molenlanden",
+   "street": "Minkeloos",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Minkeloos",
+   "entity_description": "river (OpenStreetMap waterway=river); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1420034926",
+   "notes": "Same-named OpenStreetMap feature 'Minkeloos' (waterway=river) 216 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

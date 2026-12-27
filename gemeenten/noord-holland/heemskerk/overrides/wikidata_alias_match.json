@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Heemskerk",
+   "street": "Antonio Morstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Antonis Mor",
+   "entity_description": "painter from the Northern Netherlands (1519–1575)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q176694",
+   "notes": "Wikidata matched 'Antonio Moron' (0 sitelinks); 'Antonis Mor' (29 sitelinks) is also called 'Antonio Mor' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Heemskerk",
+   "street": "Carel van Manderstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Karel van Mander the Elder",
+   "entity_description": "Flemish painter, poet and art historian (1548–1606)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q206173",
+   "notes": "Wikidata matched 'Karel van Mander' (0 sitelinks); 'Karel van Mander the Elder' (38 sitelinks) is also called 'Carel van Mander' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Heemskerk",
+   "street": "Pieter Breughelstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Pieter Bruegel the Elder",
+   "entity_description": "Flemish painter (1526–1569)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q43270",
+   "notes": "Wikidata matched 'Pieter III. Brueghel' (5 sitelinks); 'Pieter Bruegel the Elder' (92 sitelinks) is also called 'Pieter Breughel' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

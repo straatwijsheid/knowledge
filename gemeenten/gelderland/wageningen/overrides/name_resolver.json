@@ -99,6 +99,18 @@
   },
   {
    "gemeente": "Wageningen",
+   "street": "Gravinnestraat",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'other' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.56, margin 0.56)"
+  },
+  {
+   "gemeente": "Wageningen",
    "street": "Hazekamp",
    "category": "thing",
    "subcategory": null,

@@ -411,6 +411,18 @@
   },
   {
    "gemeente": "Nieuwkoop",
+   "street": "Weissenbruchlaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Johan Hendrik Weissenbruch",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'artist_visual' backed by 4 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.478, margin 0.216)"
+  },
+  {
+   "gemeente": "Nieuwkoop",
    "street": "Westkanaalweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
