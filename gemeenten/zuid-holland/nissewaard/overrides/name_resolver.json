@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Nissewaard",
+   "street": "Abrikozengaard",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Prunus armeniaca",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.683, margin 0.208)"
+  },
+  {
+   "gemeente": "Nissewaard",
    "street": "Achterdijk",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -408,6 +420,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'astronomy' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.761, margin 0.354)"
+  },
+  {
+   "gemeente": "Nissewaard",
+   "street": "Hadewychplaats",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 5 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.562, margin 0.21)"
   },
   {
    "gemeente": "Nissewaard",
@@ -1047,6 +1071,18 @@
   },
   {
    "gemeente": "Nissewaard",
+   "street": "Raaigras",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Lolium",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.72, margin 0.387)"
+  },
+  {
+   "gemeente": "Nissewaard",
    "street": "Rabarberdreef",
    "category": "thing",
    "subcategory": null,
@@ -1227,6 +1263,18 @@
   },
   {
    "gemeente": "Nissewaard",
+   "street": "Trilgras",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Briza",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.72, margin 0.387)"
+  },
+  {
+   "gemeente": "Nissewaard",
    "street": "Tubastraat",
    "category": "thing",
    "subcategory": "instrument",
@@ -1296,6 +1344,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'occupation_guild' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.881, margin 0.809)"
+  },
+  {
+   "gemeente": "Nissewaard",
+   "street": "Waldhoornstraat",
+   "category": "thing",
+   "subcategory": "instrument",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'instrument' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.454, margin 0.283)"
   },
   {
    "gemeente": "Nissewaard",

@@ -1,0 +1,144 @@
+{
+ "corrections": [
+  {
+   "gemeente": "Leiderdorp",
+   "street": "Bedrijvenweg",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": "Trade or craft term",
+   "confidence": 0.45,
+   "reason": "a business-park word (bedrijven = businesses), a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+  },
+  {
+   "gemeente": "Leiderdorp",
+   "street": "Bloemhofstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a flower garden, not the South African town"
+  },
+  {
+   "gemeente": "Leiderdorp",
+   "street": "Burchtpad",
+   "category": "thing",
+   "subcategory": "architecture_term",
+   "entity_label": "Burcht",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the faraway place of the same name"
+  },
+  {
+   "gemeente": "Leiderdorp",
+   "street": "Ericalaan",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Heather",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "Erica is heather; the match with a village is wrong"
+  },
+  {
+   "gemeente": "Leiderdorp",
+   "street": "Essenpark",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Ash",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the tree, not the German town"
+  },
+  {
+   "gemeente": "Leiderdorp",
+   "street": "Hans Vonkstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Hans Vonk",
+   "entity_description": "Dutch conductor",
+   "confidence": 0.45,
+   "reason": "the automatic match named the wrong person or a place"
+  },
+  {
+   "gemeente": "Leiderdorp",
+   "street": "Leithonpark",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Leiderdorp",
+   "street": "Maria van Hongarijelaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Mary of Hungary",
+   "entity_description": "16th-century governor of the Netherlands",
+   "confidence": 0.45,
+   "reason": "the automatic match named the wrong person or a place"
+  },
+  {
+   "gemeente": "Leiderdorp",
+   "street": "Muzenlaan",
+   "category": "person",
+   "subcategory": "mythological_figure",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "mythological groups are filed as person/mythological_figure everywhere else; OSM supplies the namesake"
+  },
+  {
+   "gemeente": "Leiderdorp",
+   "street": "Overtocht",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Leiderdorp",
+   "street": "Ridderhof",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not a place"
+  },
+  {
+   "gemeente": "Leiderdorp",
+   "street": "Simon Smitweg",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Simon Smit",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Leiderdorp",
+   "street": "Van Leeuwenpark",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Van Leeuwen",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Leiderdorp",
+   "street": "Winkelhof",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  }
+ ]
+}

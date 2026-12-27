@@ -1,0 +1,173 @@
+{
+ "layer": "name_resolver",
+ "overrides": [
+  {
+   "gemeente": "Voorschoten",
+   "street": "Berliozlaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 7 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.702, margin 0.36)"
+  },
+  {
+   "gemeente": "Voorschoten",
+   "street": "Kalkoenstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Turkey",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.464, margin 0.205)"
+  },
+  {
+   "gemeente": "Voorschoten",
+   "street": "Kortenaerlaan",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military_naval_or_politician' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.577, margin 0.241)"
+  },
+  {
+   "gemeente": "Voorschoten",
+   "street": "Mathilde Wibauterf",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.714, margin 0.714)"
+  },
+  {
+   "gemeente": "Voorschoten",
+   "street": "Nieuw Voordorpstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.514, margin 0.514)"
+  },
+  {
+   "gemeente": "Voorschoten",
+   "street": "Oostbosch",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.541, margin 0.541)"
+  },
+  {
+   "gemeente": "Voorschoten",
+   "street": "Oude Stationslaantje",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.523, margin 0.523)"
+  },
+  {
+   "gemeente": "Voorschoten",
+   "street": "Oude Veenpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.56, margin 0.56)"
+  },
+  {
+   "gemeente": "Voorschoten",
+   "street": "P.C. Boutensstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.788, margin 0.277)"
+  },
+  {
+   "gemeente": "Voorschoten",
+   "street": "Palestrinalaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 8 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.782, margin 0.678)"
+  },
+  {
+   "gemeente": "Voorschoten",
+   "street": "Raadhuislaan",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": "Rathaus",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 30 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.481, margin 0.438)"
+  },
+  {
+   "gemeente": "Voorschoten",
+   "street": "Sterrenpad",
+   "category": "thing",
+   "subcategory": "astronomy",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'astronomy' backed by 8 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.561, margin 0.561)"
+  },
+  {
+   "gemeente": "Voorschoten",
+   "street": "Van Beethovenlaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 2 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.541, margin 0.264)"
+  },
+  {
+   "gemeente": "Voorschoten",
+   "street": "Von Weberlaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Carl Maria von Weber",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 3 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.749, margin 0.453)"
+  }
+ ]
+}

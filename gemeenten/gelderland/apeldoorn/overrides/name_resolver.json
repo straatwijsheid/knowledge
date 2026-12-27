@@ -27,6 +27,18 @@
   },
   {
    "gemeente": "Apeldoorn",
+   "street": "Aalbessenlaan",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Ribes rubrum",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.597, margin 0.597)"
+  },
+  {
+   "gemeente": "Apeldoorn",
    "street": "Aalscholverweg",
    "category": "thing",
    "subcategory": "fauna",
@@ -1347,6 +1359,18 @@
   },
   {
    "gemeente": "Apeldoorn",
+   "street": "Prinsesselaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'monarch_statesman' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.696, margin 0.696)"
+  },
+  {
+   "gemeente": "Apeldoorn",
    "street": "Ramweg",
    "category": "thing",
    "subcategory": null,
@@ -1416,6 +1440,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'mineral' backed by 9 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.563, margin 0.563)"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Roodborstweg",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "European robin",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.705, margin 0.214)"
   },
   {
    "gemeente": "Apeldoorn",

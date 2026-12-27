@@ -1,0 +1,41 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Voorschoten",
+   "street": "Bijdorpstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Bijdorp",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/8350517877",
+   "notes": "Same-named OpenStreetMap feature 'Bijdorp' (place=neighbourhood) 663 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Voorschoten",
+   "street": "Roosenhorstlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Roosenhorst",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/8350517881",
+   "notes": "Same-named OpenStreetMap feature 'Roosenhorst' (place=neighbourhood) 20 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Voorschoten",
+   "street": "Voorwatering",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Voorwatering",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/95980955",
+   "notes": "Same-named OpenStreetMap feature 'Voorwatering' (waterway=canal) 712 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

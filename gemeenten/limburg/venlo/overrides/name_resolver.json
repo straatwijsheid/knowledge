@@ -1143,6 +1143,18 @@
   },
   {
    "gemeente": "Venlo",
+   "street": "Prinsessesingel",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'monarch_statesman' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.576, margin 0.576)"
+  },
+  {
+   "gemeente": "Venlo",
    "street": "Raadhuislaan",
    "category": "place",
    "subcategory": "local_landmark",
@@ -1371,6 +1383,18 @@
   },
   {
    "gemeente": "Venlo",
+   "street": "Van Leeuwenhoekstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 3 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.499, margin 0.209)"
+  },
+  {
+   "gemeente": "Venlo",
    "street": "Veldenseweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -1536,6 +1560,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.635, margin 0.635)"
+  },
+  {
+   "gemeente": "Venlo",
+   "street": "Zirkoon",
+   "category": "thing",
+   "subcategory": "mineral",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mineral' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.629, margin 0.629)"
   }
  ]
 }

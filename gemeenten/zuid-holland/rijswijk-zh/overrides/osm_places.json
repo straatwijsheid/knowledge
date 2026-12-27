@@ -1,0 +1,125 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Rijswijk (ZH.)",
+   "street": "Broekslootkade",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Broeksloot",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1367661837",
+   "notes": "Same-named OpenStreetMap feature 'Broeksloot' (waterway=stream) 51 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Rijswijk (ZH.)",
+   "street": "Buitensingel",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Buitensingel",
+   "entity_description": "waterway=drain (OpenStreetMap waterway=drain); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/850208660",
+   "notes": "Same-named OpenStreetMap feature 'Buitensingel' (waterway=drain) 19 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Rijswijk (ZH.)",
+   "street": "Cromvlietkade",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Cromvliet",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/3122461062",
+   "notes": "Same-named OpenStreetMap feature 'Cromvliet' (place=neighbourhood) 229 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Rijswijk (ZH.)",
+   "street": "Hoekpolderweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Hoekpolder",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/1618195920",
+   "notes": "Same-named OpenStreetMap feature 'Hoekpolder' (place=neighbourhood) 192 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Rijswijk (ZH.)",
+   "street": "Huis te Landelaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Huis te Lande",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/2708592164",
+   "notes": "Same-named OpenStreetMap feature 'Huis te Lande' (place=neighbourhood) 114 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Rijswijk (ZH.)",
+   "street": "Leeuwendaallaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Leeuwendaal",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/3122461065",
+   "notes": "Same-named OpenStreetMap feature 'Leeuwendaal' (place=neighbourhood) 63 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Rijswijk (ZH.)",
+   "street": "Pasgeldlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Pasgeld",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/8501944228",
+   "notes": "Same-named OpenStreetMap feature 'Pasgeld' (place=neighbourhood) 117 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Rijswijk (ZH.)",
+   "street": "Plaspoelpolderpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Plaspoelpolder",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/1518480924",
+   "notes": "Same-named OpenStreetMap feature 'Plaspoelpolder' (place=neighbourhood) 256 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Rijswijk (ZH.)",
+   "street": "Spieringsweteringweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Spieringswetering",
+   "entity_description": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/427598863",
+   "notes": "Same-named OpenStreetMap feature 'Spieringswetering' (waterway=ditch) 33 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Rijswijk (ZH.)",
+   "street": "Strijplaan",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Strijp",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/41276538",
+   "notes": "Same-named OpenStreetMap feature 'Strijp' (waterway=canal) 211 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

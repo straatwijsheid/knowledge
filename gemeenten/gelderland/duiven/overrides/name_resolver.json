@@ -627,6 +627,18 @@
   },
   {
    "gemeente": "Duiven",
+   "street": "Zirkoon",
+   "category": "thing",
+   "subcategory": "mineral",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mineral' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.613, margin 0.613)"
+  },
+  {
+   "gemeente": "Duiven",
    "street": "Zoete Kroon",
    "category": "thing",
    "subcategory": null,

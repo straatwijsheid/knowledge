@@ -963,6 +963,18 @@
   },
   {
    "gemeente": "Terneuzen",
+   "street": "Platschelp",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Tellinidae",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.847, margin 0.847)"
+  },
+  {
+   "gemeente": "Terneuzen",
    "street": "Polderstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -984,6 +996,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'occupation_guild' backed by 3 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.489, margin 0.396)"
+  },
+  {
+   "gemeente": "Terneuzen",
+   "street": "Prinsessestraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'monarch_statesman' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.687, margin 0.687)"
   },
   {
    "gemeente": "Terneuzen",

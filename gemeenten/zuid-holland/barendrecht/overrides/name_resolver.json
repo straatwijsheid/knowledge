@@ -123,6 +123,18 @@
   },
   {
    "gemeente": "Barendrecht",
+   "street": "IJsselmeer",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "IJsselmeer",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'lake' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.695, margin 0.452)"
+  },
+  {
+   "gemeente": "Barendrecht",
    "street": "Kersentuin",
    "category": "thing",
    "subcategory": null,
@@ -216,6 +228,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'river' backed by 16 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.8, margin 0.581)"
+  },
+  {
+   "gemeente": "Barendrecht",
+   "street": "Markermeer",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Markermeer",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'lake' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.829, margin 0.693)"
   },
   {
    "gemeente": "Barendrecht",

@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Voorne aan Zee",
+   "street": "Aalbessenstraat",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Ribes rubrum",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.754, margin 0.754)"
+  },
+  {
+   "gemeente": "Voorne aan Zee",
    "street": "Abrikozenhof",
    "category": "thing",
    "subcategory": "flora",
@@ -228,6 +240,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.727, margin 0.565)"
+  },
+  {
+   "gemeente": "Voorne aan Zee",
+   "street": "Frambozenstraat",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.575, margin 0.236)"
   },
   {
    "gemeente": "Voorne aan Zee",
