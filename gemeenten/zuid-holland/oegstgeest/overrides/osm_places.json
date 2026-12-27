@@ -1,0 +1,53 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Oegstgeest",
+   "street": "Haaswijklaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Haaswijk",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/3309082445",
+   "notes": "Same-named OpenStreetMap feature 'Haaswijk' (place=neighbourhood) 229 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Oegstgeest",
+   "street": "Morsebellaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Morsebel",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/3309082446",
+   "notes": "Same-named OpenStreetMap feature 'Morsebel' (place=neighbourhood) 38 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Oegstgeest",
+   "street": "Rhijngeestpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Rhijngeest",
+   "entity_description": "park (OpenStreetMap leisure=park); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/24261547",
+   "notes": "Same-named OpenStreetMap feature 'Rhijngeest' (leisure=park) 257 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Oegstgeest",
+   "street": "Willibrordrotonde",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Willibrordrotonde",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/13755545925",
+   "notes": "Same-named OpenStreetMap feature 'Willibrordrotonde' (place=locality) 15 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

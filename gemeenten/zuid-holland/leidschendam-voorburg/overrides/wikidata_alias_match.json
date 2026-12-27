@@ -1,0 +1,65 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Leidschendam-Voorburg",
+   "street": "Hadrianusstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Hadrian",
+   "entity_description": "14th Roman Emperor (117–138)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q1427",
+   "notes": "Wikidata matched 'Hadrianus' (3 sitelinks); 'Hadrian' (113 sitelinks) is also called 'Hadrianus' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Leidschendam-Voorburg",
+   "street": "Jan Mulderstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Jan Mulder",
+   "entity_description": "Dutch football player, writer, actor and television personality (born 1945)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q710080",
+   "notes": "Wikidata matched 'Jan Mulder' (0 sitelinks); 'Jan Mulder' (11 sitelinks) is also called 'Jan Mulder' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Leidschendam-Voorburg",
+   "street": "Jan van Galenstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Johan van Galen",
+   "entity_description": "Dutch admiral",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q71734",
+   "notes": "Wikidata matched 'Jan van Galen' (1 sitelinks); 'Johan van Galen' (11 sitelinks) is also called 'Jan van Galen' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Leidschendam-Voorburg",
+   "street": "Van Alphenstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Hieronymus van Alphen",
+   "entity_description": "Dutch poet and writer (1746–1803)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q2570642",
+   "notes": "Wikidata matched 'van Alphen' (0 sitelinks); 'Hieronymus van Alphen' (16 sitelinks) is also called 'Van Alphen' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Leidschendam-Voorburg",
+   "street": "Van Kampenlaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Hendrick Avercamp",
+   "entity_description": "Dutch painter (1585–1634)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q212593",
+   "notes": "Wikidata matched 'Garmt van Kampen' (0 sitelinks); 'Hendrick Avercamp' (44 sitelinks) is also called 'Van Kampen' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

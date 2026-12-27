@@ -207,6 +207,18 @@
   },
   {
    "gemeente": "Dordrecht",
+   "street": "Brandts Buysstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.556, margin 0.288)"
+  },
+  {
+   "gemeente": "Dordrecht",
    "street": "Buiten Walevest",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -891,6 +903,18 @@
   },
   {
    "gemeente": "Dordrecht",
+   "street": "Van Leeuwenhoekweg",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 3 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.494, margin 0.218)"
+  },
+  {
+   "gemeente": "Dordrecht",
    "street": "Varkenmarkt",
    "category": "thing",
    "subcategory": "fauna",
@@ -1020,6 +1044,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'musician_composer' backed by 4 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.715, margin 0.37)"
+  },
+  {
+   "gemeente": "Dordrecht",
+   "street": "Zirkoon",
+   "category": "thing",
+   "subcategory": "mineral",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mineral' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.596, margin 0.596)"
   },
   {
    "gemeente": "Dordrecht",

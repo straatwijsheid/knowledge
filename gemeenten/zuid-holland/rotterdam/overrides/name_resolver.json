@@ -531,6 +531,18 @@
   },
   {
    "gemeente": "Rotterdam",
+   "street": "Bertrand Russellplaats",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.683, margin 0.683)"
+  },
+  {
+   "gemeente": "Rotterdam",
    "street": "Beukelaarsstraat",
    "category": "thing",
    "subcategory": null,
@@ -1491,6 +1503,18 @@
   },
   {
    "gemeente": "Rotterdam",
+   "street": "Karekiet",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Reed warbler",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 7 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.554, margin 0.211)"
+  },
+  {
+   "gemeente": "Rotterdam",
    "street": "Karwijstraat",
    "category": "thing",
    "subcategory": null,
@@ -1800,6 +1824,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.574, margin 0.574)"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Landrélaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Willem Landré",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 2 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.588, margin 0.223)"
   },
   {
    "gemeente": "Rotterdam",
@@ -2583,6 +2619,18 @@
   },
   {
    "gemeente": "Rotterdam",
+   "street": "Pearl Buckplaats",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.664, margin 0.664)"
+  },
+  {
+   "gemeente": "Rotterdam",
    "street": "Peperboomstraat",
    "category": "thing",
    "subcategory": null,
@@ -3108,6 +3156,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.463, margin 0.258)"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Talingstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Teal",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.503, margin 0.223)"
   },
   {
    "gemeente": "Rotterdam",

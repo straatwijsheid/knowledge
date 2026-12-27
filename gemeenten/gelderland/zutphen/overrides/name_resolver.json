@@ -363,6 +363,18 @@
   },
   {
    "gemeente": "Zutphen",
+   "street": "Margo Antinkstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.79, margin 0.79)"
+  },
+  {
+   "gemeente": "Zutphen",
    "street": "Noorsestraat",
    "category": "place",
    "subcategory": "country",

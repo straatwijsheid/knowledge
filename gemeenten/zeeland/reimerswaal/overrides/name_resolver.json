@@ -471,6 +471,18 @@
   },
   {
    "gemeente": "Reimerswaal",
+   "street": "Van Leeuwenhoeklaan",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 3 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.501, margin 0.222)"
+  },
+  {
+   "gemeente": "Reimerswaal",
    "street": "Vijverbogerd",
    "category": "place",
    "subcategory": "local_landscape_feature",

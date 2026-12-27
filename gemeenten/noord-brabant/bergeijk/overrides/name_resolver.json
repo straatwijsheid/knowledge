@@ -75,6 +75,18 @@
   },
   {
    "gemeente": "Bergeijk",
+   "street": "Van Galenstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military' backed by 25 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.569, margin 0.21)"
+  },
+  {
+   "gemeente": "Bergeijk",
    "street": "Venakkerweg",
    "category": "place",
    "subcategory": "local_landscape_feature",

@@ -1,0 +1,53 @@
+{
+ "layer": "person_consensus",
+ "overrides": [
+  {
+   "gemeente": "Leiden",
+   "street": "Daendelsstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Herman Willem Daendels",
+   "entity_description": "Chosen because the buurt 'Noorderkwartier' has 5 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Leiden",
+   "street": "Gerbrandylaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Sjoerds Gerbrandy",
+   "entity_description": "Chosen because the buurt 'Waardeiland' has 4 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Leiden",
+   "street": "Musschenbroekstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Pieter van Musschenbroek",
+   "entity_description": "Chosen because the buurt 'Groenoord' has 9 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Leiden",
+   "street": "Van 't Hoffstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Jacobus van 't Hoff",
+   "entity_description": "Chosen because the buurt 'Professorenwijk-West' has 8 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

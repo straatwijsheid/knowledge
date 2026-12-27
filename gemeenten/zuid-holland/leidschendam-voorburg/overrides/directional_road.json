@@ -1,0 +1,53 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Leidschendam-Voorburg",
+   "street": "Rotterdamsebaan",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Rotterdam",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Leidschendam-Voorburg",
+   "street": "Stompwijksepad",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Stompwijk",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Leidschendam-Voorburg",
+   "street": "Stompwijkseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Stompwijk",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Leidschendam-Voorburg",
+   "street": "Utrechtsebaan",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Utrecht",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Leiderdorp",
+   "street": "Buitenhoflaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Buitenhof",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6615125377",
+   "notes": "Same-named OpenStreetMap feature 'Buitenhof' (place=neighbourhood) 75 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Leiderdorp",
+   "street": "Doeslaan",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Does",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/632573627",
+   "notes": "Same-named OpenStreetMap feature 'Does' (waterway=canal) 96 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Leiderdorp",
+   "street": "Doespolderweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Doespolder",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/7345332845",
+   "notes": "Same-named OpenStreetMap feature 'Doespolder' (place=locality) 666 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Leiderdorp",
+   "street": "Voorhoflaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Voorhof",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6615082942",
+   "notes": "Same-named OpenStreetMap feature 'Voorhof' (place=neighbourhood) 187 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

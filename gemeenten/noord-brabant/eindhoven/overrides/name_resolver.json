@@ -843,6 +843,18 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Parijslaan",
+   "category": "place",
+   "subcategory": "foreign_town",
+   "entity_label": "Paris",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'foreign_town' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.578, margin 0.336)"
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Peter Noorwitspad",
    "category": "person",
    "subcategory": "architect_or_historian",

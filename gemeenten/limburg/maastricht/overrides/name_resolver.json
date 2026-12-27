@@ -591,6 +591,18 @@
   },
   {
    "gemeente": "Maastricht",
+   "street": "Prinsesselaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'monarch_statesman' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.667, margin 0.667)"
+  },
+  {
+   "gemeente": "Maastricht",
    "street": "Ravengaard",
    "category": "thing",
    "subcategory": null,

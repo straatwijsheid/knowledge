@@ -1,0 +1,89 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Leidschendam-Voorburg",
+   "street": "Broekslootkade",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Broeksloot",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/14344707",
+   "notes": "Same-named OpenStreetMap feature 'Broeksloot' (waterway=stream) 75 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Leidschendam-Voorburg",
+   "street": "Eemwijkplein",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Eemwijk",
+   "entity_description": "park (OpenStreetMap leisure=park); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/361214020",
+   "notes": "Same-named OpenStreetMap feature 'Eemwijk' (leisure=park) 186 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Leidschendam-Voorburg",
+   "street": "Eemwijkstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Eemwijk",
+   "entity_description": "park (OpenStreetMap leisure=park); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/361214020",
+   "notes": "Same-named OpenStreetMap feature 'Eemwijk' (leisure=park) 148 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Leidschendam-Voorburg",
+   "street": "Nieuwe Vaartlaan",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Nieuwe Vaart",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/95980928",
+   "notes": "Same-named OpenStreetMap feature 'Nieuwe Vaart' (waterway=canal) 149 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Leidschendam-Voorburg",
+   "street": "Park Leeuwenberghlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Park Leeuwenbergh",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/3138736372",
+   "notes": "Same-named OpenStreetMap feature 'Park Leeuwenbergh' (place=neighbourhood) 84 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Leidschendam-Voorburg",
+   "street": "Starrevaartpad",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Starrevaart",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/705992512",
+   "notes": "Same-named OpenStreetMap feature 'Starrevaart' (waterway=canal) 50 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Leidschendam-Voorburg",
+   "street": "Wilsveen",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Wilsveen",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6632662301",
+   "notes": "Same-named OpenStreetMap feature 'Wilsveen' (place=hamlet) 18 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

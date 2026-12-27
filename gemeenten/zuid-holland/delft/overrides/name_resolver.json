@@ -1095,6 +1095,18 @@
   },
   {
    "gemeente": "Delft",
+   "street": "Roodborstlaan",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "European robin",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.751, margin 0.212)"
+  },
+  {
+   "gemeente": "Delft",
    "street": "Ruys de Beerenbrouckplein",
    "category": "person",
    "subcategory": "politician_statesman",
@@ -1239,6 +1251,18 @@
   },
   {
    "gemeente": "Delft",
+   "street": "Talinghof",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Teal",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.792, margin 0.2)"
+  },
+  {
+   "gemeente": "Delft",
    "street": "Toscaninipad",
    "category": "person",
    "subcategory": "musician_composer",
@@ -1344,6 +1368,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.527, margin 0.527)"
+  },
+  {
+   "gemeente": "Delft",
+   "street": "Vrijenbansekade",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Vrijenban",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 4 classified streets elsewhere, rules ['directional_road'], OSM; neighbours in the buurt/wijk fit it (score 0.535, margin 0.339)"
   },
   {
    "gemeente": "Delft",

@@ -111,6 +111,18 @@
   },
   {
    "gemeente": "Arnhem",
+   "street": "Brandts Buysweg",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.65, margin 0.369)"
+  },
+  {
+   "gemeente": "Arnhem",
    "street": "Brinkenhofsestraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -768,6 +780,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.755, margin 0.297)"
+  },
+  {
+   "gemeente": "Arnhem",
+   "street": "Prinsessestraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'monarch_statesman' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.713, margin 0.713)"
   },
   {
    "gemeente": "Arnhem",

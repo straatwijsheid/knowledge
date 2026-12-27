@@ -135,6 +135,18 @@
   },
   {
    "gemeente": "Vlissingen",
+   "street": "Duitslandweg",
+   "category": "place",
+   "subcategory": "country",
+   "entity_label": "Germany",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'country' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.844, margin 0.247)"
+  },
+  {
+   "gemeente": "Vlissingen",
    "street": "Flamingoweg",
    "category": "thing",
    "subcategory": null,

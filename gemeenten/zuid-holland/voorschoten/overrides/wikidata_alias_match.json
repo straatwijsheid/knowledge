@@ -1,0 +1,53 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Voorschoten",
+   "street": "Charlotte de Bourbonlaan",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": "Charlotte of Bourbon",
+   "entity_description": "French noblewoman (1546-1582); third wife of William the Silent (1546-1582)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q271581",
+   "notes": "Wikidata matched 'Charlotte de Bourbon' (0 sitelinks); 'Charlotte of Bourbon' (18 sitelinks) is also called 'Charlotte de Bourbon' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Voorschoten",
+   "street": "Jan van Galenlaan",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Johan van Galen",
+   "entity_description": "Dutch admiral",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q71734",
+   "notes": "Wikidata matched 'Jan van Galen' (1 sitelinks); 'Johan van Galen' (11 sitelinks) is also called 'Jan van Galen' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Voorschoten",
+   "street": "Planciusplantsoen",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Petrus Plancius",
+   "entity_description": "Dutch-Flemish astronomer, cartographer and clergyman",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q333534",
+   "notes": "Wikidata matched 'Plancius' (0 sitelinks); 'Petrus Plancius' (38 sitelinks) is also called 'Plancius' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Voorschoten",
+   "street": "Willem van der Polpad",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Willem van de Poll",
+   "entity_description": "Dutch photographer (1895–1970)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q2265355",
+   "notes": "Wikidata matched 'Willem van der Pol' (0 sitelinks); 'Willem van de Poll' (11 sitelinks) is also called 'Willem van der Pol' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

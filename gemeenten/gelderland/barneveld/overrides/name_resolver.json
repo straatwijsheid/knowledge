@@ -840,6 +840,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.641, margin 0.373)"
+  },
+  {
+   "gemeente": "Barneveld",
+   "street": "Waldhoorn",
+   "category": "thing",
+   "subcategory": "instrument",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'instrument' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.671, margin 0.464)"
   }
  ]
 }
