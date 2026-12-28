@@ -63,6 +63,18 @@
   },
   {
    "gemeente": "Alblasserdam",
+   "street": "Kelvinring",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Lord Kelvin",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 6 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.61, margin 0.251)"
+  },
+  {
+   "gemeente": "Alblasserdam",
    "street": "Krabbescheer",
    "category": "thing",
    "subcategory": null,

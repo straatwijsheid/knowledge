@@ -1,0 +1,101 @@
+{
+ "layer": "name_resolver",
+ "overrides": [
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "'t Tuintje",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.519, margin 0.519)"
+  },
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "Berkenlaantje",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Birch",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.642, margin 0.642)"
+  },
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "Breeweg",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'unspecified_individual' backed by 17 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.57, margin 0.413)"
+  },
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "Brinklaantje",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.59, margin 0.59)"
+  },
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "De Leemkuil",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.456, margin 0.21)"
+  },
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "Esseboom",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.465, margin 0.21)"
+  },
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "Groene Kampen",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.557, margin 0.557)"
+  },
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "Zandgat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.554, margin 0.554)"
+  }
+ ]
+}

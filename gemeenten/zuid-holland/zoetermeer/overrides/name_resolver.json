@@ -279,6 +279,18 @@
   },
   {
    "gemeente": "Zoetermeer",
+   "street": "Florahoek",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Flora (goddess of flowers)",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.471, margin 0.255)"
+  },
+  {
+   "gemeente": "Zoetermeer",
    "street": "Gentiaanvaart",
    "category": "thing",
    "subcategory": null,

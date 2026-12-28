@@ -1,0 +1,149 @@
+{
+ "layer": "name_resolver",
+ "overrides": [
+  {
+   "gemeente": "Texel",
+   "street": "Biesbosweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Rush",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.613, margin 0.453)"
+  },
+  {
+   "gemeente": "Texel",
+   "street": "Bosrandweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Forest (woodland)",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.58, margin 0.382)"
+  },
+  {
+   "gemeente": "Texel",
+   "street": "Duinroosstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Burnet rose",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.544, margin 0.245)"
+  },
+  {
+   "gemeente": "Texel",
+   "street": "Lagewegje",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.75, margin 0.75)"
+  },
+  {
+   "gemeente": "Texel",
+   "street": "Leemkuil",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.495, margin 0.223)"
+  },
+  {
+   "gemeente": "Texel",
+   "street": "Noordvlak",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.524, margin 0.524)"
+  },
+  {
+   "gemeente": "Texel",
+   "street": "Noordwester",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.524, margin 0.524)"
+  },
+  {
+   "gemeente": "Texel",
+   "street": "Oude Dijkje",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.528, margin 0.528)"
+  },
+  {
+   "gemeente": "Texel",
+   "street": "Rietdijk",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Reed",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.455, margin 0.223)"
+  },
+  {
+   "gemeente": "Texel",
+   "street": "Veenselangweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.614, margin 0.614)"
+  },
+  {
+   "gemeente": "Texel",
+   "street": "Watermoleneweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.684, margin 0.684)"
+  },
+  {
+   "gemeente": "Texel",
+   "street": "Zilvermeeuw",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 6 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.668, margin 0.222)"
+  }
+ ]
+}

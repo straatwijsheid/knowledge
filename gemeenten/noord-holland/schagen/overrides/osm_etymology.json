@@ -1,0 +1,41 @@
+{
+ "layer": "osm_etymology",
+ "overrides": [
+  {
+   "gemeente": "Schagen",
+   "street": "A. Mauvestraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Anton Rudolf Mauve",
+   "entity_description": "Dutch painter (1876-1962)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q29559495",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q29559495"
+  },
+  {
+   "gemeente": "Schagen",
+   "street": "A. Schelfhoutstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Andreas Schelfhout",
+   "entity_description": "Dutch painter, etcher and lithographer (1787-1870)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q500379",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q500379"
+  },
+  {
+   "gemeente": "Schagen",
+   "street": "H.W. Mesdagstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Hendrik Willem Mesdag",
+   "entity_description": "Dutch painter (1831–1915)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q474238",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q474238"
+  }
+ ]
+}

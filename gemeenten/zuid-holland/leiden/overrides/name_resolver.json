@@ -147,6 +147,18 @@
   },
   {
    "gemeente": "Leiden",
+   "street": "Atalantapad",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Red admiral",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.613, margin 0.2)"
+  },
+  {
+   "gemeente": "Leiden",
    "street": "Beelpad",
    "category": "person",
    "subcategory": "politician_statesman",
@@ -300,6 +312,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.592, margin 0.208)"
+  },
+  {
+   "gemeente": "Leiden",
+   "street": "Clara Visserplaats",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'other' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.692, margin 0.341)"
   },
   {
    "gemeente": "Leiden",

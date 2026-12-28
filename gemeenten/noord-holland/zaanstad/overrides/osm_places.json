@@ -1,0 +1,89 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Zaanstad",
+   "street": "Haaldersbroek",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Haaldersbroek",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/211092465",
+   "notes": "Same-named OpenStreetMap feature 'Haaldersbroek' (place=hamlet) 36 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Hoofdtocht",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Hoofdtocht",
+   "entity_description": "waterway=drain (OpenStreetMap waterway=drain); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/455402339",
+   "notes": "Same-named OpenStreetMap feature 'Hoofdtocht' (waterway=drain) 181 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Kreekrijklaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kreekrijk",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/9312432462",
+   "notes": "Same-named OpenStreetMap feature 'Kreekrijk' (place=neighbourhood) 213 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Middel",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Middel",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/7170593071",
+   "notes": "Same-named OpenStreetMap feature 'Middel' (place=hamlet) 67 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Nauerna",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Nauerna",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/46619224",
+   "notes": "Same-named OpenStreetMap feature 'Nauerna' (place=hamlet) 650 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Nauernasche Vaartdijk",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Nauernasche Vaart",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/879770810",
+   "notes": "Same-named OpenStreetMap feature 'Nauernasche Vaart' (waterway=canal) 258 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Zuidervaart",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Zuidervaart",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/188867783",
+   "notes": "Same-named OpenStreetMap feature 'Zuidervaart' (waterway=canal) 117 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

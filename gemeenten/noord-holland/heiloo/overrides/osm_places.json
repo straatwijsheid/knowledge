@@ -1,0 +1,53 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Heiloo",
+   "street": "Bollendorp",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Bollendorp",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/46980248",
+   "notes": "Same-named OpenStreetMap feature 'Bollendorp' (place=hamlet) 404 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Heiloo",
+   "street": "De Karremel",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "De Karremel",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/107753358",
+   "notes": "Same-named OpenStreetMap feature 'De Karremel' (natural=water) 169 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Heiloo",
+   "street": "Kapellaan",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": "Kapel",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/4908557011",
+   "notes": "Same-named OpenStreetMap feature 'Kapel' (place=hamlet) 190 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Heiloo",
+   "street": "Oosterboslaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Oosterbos",
+   "entity_description": "park (OpenStreetMap leisure=park); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/6316807",
+   "notes": "Same-named OpenStreetMap feature 'Oosterbos' (leisure=park) 90 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

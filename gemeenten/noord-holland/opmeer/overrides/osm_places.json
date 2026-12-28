@@ -1,0 +1,29 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Opmeer",
+   "street": "Lage Hoek",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Lage Hoek",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1363875814",
+   "notes": "Same-named OpenStreetMap feature 'Lage Hoek' (leisure=nature_reserve) 633 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Opmeer",
+   "street": "Zandwerven",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Zandwerven",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47189231",
+   "notes": "Same-named OpenStreetMap feature 'Zandwerven' (place=hamlet) 316 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

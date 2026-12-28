@@ -1,0 +1,41 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Purmerend",
+   "street": "Gorsebospad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Gorsebos",
+   "entity_description": "park (OpenStreetMap leisure=park); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/6316650",
+   "notes": "Same-named OpenStreetMap feature 'Gorsebos' (leisure=park) 98 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Purmerend",
+   "street": "Kwadijkerpark",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kwadijkerpark",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/11639208036",
+   "notes": "Same-named OpenStreetMap feature 'Kwadijkerpark' (place=neighbourhood) 121 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Purmerend",
+   "street": "Purmerbospad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Purmerbos",
+   "entity_description": "forest (OpenStreetMap landuse=forest); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/11334858",
+   "notes": "Same-named OpenStreetMap feature 'Purmerbos' (landuse=forest) 69 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

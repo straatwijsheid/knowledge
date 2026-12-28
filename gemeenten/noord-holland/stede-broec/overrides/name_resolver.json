@@ -1,0 +1,149 @@
+{
+ "layer": "name_resolver",
+ "overrides": [
+  {
+   "gemeente": "Stede Broec",
+   "street": "Anjelierlaan",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Carnation",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora_flower' backed by 9 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.59, margin 0.226)"
+  },
+  {
+   "gemeente": "Stede Broec",
+   "street": "Dorsvlegel",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "Dorsvlegel",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'technology_term' backed by 9 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.517, margin 0.32)"
+  },
+  {
+   "gemeente": "Stede Broec",
+   "street": "Eg",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "Eg",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'technology_term' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.51, margin 0.41)"
+  },
+  {
+   "gemeente": "Stede Broec",
+   "street": "Flamingohof",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Flamingo",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.5, margin 0.406)"
+  },
+  {
+   "gemeente": "Stede Broec",
+   "street": "Fuut",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Great crested grebe",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 8 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.757, margin 0.405)"
+  },
+  {
+   "gemeente": "Stede Broec",
+   "street": "Hoefspoor",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.831, margin 0.831)"
+  },
+  {
+   "gemeente": "Stede Broec",
+   "street": "Kloosterpoort",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.616, margin 0.616)"
+  },
+  {
+   "gemeente": "Stede Broec",
+   "street": "Kruisgang",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.616, margin 0.616)"
+  },
+  {
+   "gemeente": "Stede Broec",
+   "street": "Raadhuislaan",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": "Rathaus",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 30 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.722, margin 0.658)"
+  },
+  {
+   "gemeente": "Stede Broec",
+   "street": "Waterhoen",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.72, margin 0.323)"
+  },
+  {
+   "gemeente": "Stede Broec",
+   "street": "Waterkuil",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.831, margin 0.831)"
+  },
+  {
+   "gemeente": "Stede Broec",
+   "street": "Zuiderdijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.598, margin 0.344)"
+  }
+ ]
+}

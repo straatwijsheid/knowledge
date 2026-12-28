@@ -339,6 +339,18 @@
   },
   {
    "gemeente": "Vlaardingen",
+   "street": "Marnixlaan",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Philips van Marnix van St. Aldegonde",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 8 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.555, margin 0.201)"
+  },
+  {
+   "gemeente": "Vlaardingen",
    "street": "Middenbospad",
    "category": "place",
    "subcategory": "local_landscape_feature",

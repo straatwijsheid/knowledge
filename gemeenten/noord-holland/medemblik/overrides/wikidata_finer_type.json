@@ -1,0 +1,65 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Medemblik",
+   "street": "Emmalaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Medemblik",
+   "street": "Laurens van Teylingenstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Laurens van Teylingen",
+   "entity_description": "print artist, diesinker, cartographer, mintmaster",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: print artist, diesinker, cartographer, mintmaster"
+  },
+  {
+   "gemeente": "Medemblik",
+   "street": "Legipontlaan",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Oliver Legipont",
+   "entity_description": "German Benedictine bibliographer",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'physician_medical') read from the person's occupations and description: German Benedictine bibliographer"
+  },
+  {
+   "gemeente": "Medemblik",
+   "street": "Nanne Jansz. Grootstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Nanne Jansz. Groot",
+   "entity_description": "Dutch botanist (1771-1855)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist' (was 'other') read from the person's occupations and description: Dutch botanist (1771-1855)"
+  },
+  {
+   "gemeente": "Medemblik",
+   "street": "Willem Saallaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Willem Saal",
+   "entity_description": "Dutch conductor (1868–1917)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'other') read from the person's occupations and description: Dutch conductor (1868–1917)"
+  }
+ ]
+}

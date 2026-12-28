@@ -1,0 +1,17 @@
+{
+ "layer": "person_consensus",
+ "overrides": [
+  {
+   "gemeente": "Castricum",
+   "street": "Weberstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Weber (composer)",
+   "entity_description": "Chosen because the buurt 'Kooiweg' has 10 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "Hector Treublaan",
+   "category": "person",
+   "subcategory": "scientist_physician",
+   "entity_label": "Hector Treub",
+   "entity_description": "Dutch gynaecologist and feminist",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist_physician' (was 'scientist') read from the person's occupations and description: Dutch gynaecologist and feminist"
+  },
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "Henriëtte Roland Holsthof",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Henriette Roland Holst",
+   "entity_description": "Dutch politician, editor (1869-1952)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'writer_poet') read from the person's occupations and description: Dutch politician, editor (1869-1952)"
+  }
+ ]
+}

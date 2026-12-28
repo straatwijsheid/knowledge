@@ -51,6 +51,18 @@
   },
   {
    "gemeente": "Leiderdorp",
+   "street": "Dom Helder Camaraplaats",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'religious' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.68, margin 0.68)"
+  },
+  {
+   "gemeente": "Leiderdorp",
    "street": "Dragontuin",
    "category": "thing",
    "subcategory": null,
@@ -156,6 +168,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.551, margin 0.551)"
+  },
+  {
+   "gemeente": "Leiderdorp",
+   "street": "Prunusdreef",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Prunus (cherry/plum)",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.641, margin 0.239)"
   },
   {
    "gemeente": "Leiderdorp",

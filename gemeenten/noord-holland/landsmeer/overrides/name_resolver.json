@@ -1,0 +1,137 @@
+{
+ "layer": "name_resolver",
+ "overrides": [
+  {
+   "gemeente": "Landsmeer",
+   "street": "Duinkerker",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.556, margin 0.556)"
+  },
+  {
+   "gemeente": "Landsmeer",
+   "street": "Gruttolaantje",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Black-tailed godwit",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.711, margin 0.711)"
+  },
+  {
+   "gemeente": "Landsmeer",
+   "street": "Het Amsterdamse Pad",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Amsterdam",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 10 classified streets elsewhere, rules ['directional_road'], OSM; neighbours in the buurt/wijk fit it (score 0.593, margin 0.593)"
+  },
+  {
+   "gemeente": "Landsmeer",
+   "street": "Hondsdraflaantje",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Ground ivy",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.918, margin 0.918)"
+  },
+  {
+   "gemeente": "Landsmeer",
+   "street": "Rietland",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Reed",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.86, margin 0.815)"
+  },
+  {
+   "gemeente": "Landsmeer",
+   "street": "Ringweg-Noord",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.593, margin 0.593)"
+  },
+  {
+   "gemeente": "Landsmeer",
+   "street": "Scholeksterstraat",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.742, margin 0.305)"
+  },
+  {
+   "gemeente": "Landsmeer",
+   "street": "Talingweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Teal",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.765, margin 0.387)"
+  },
+  {
+   "gemeente": "Landsmeer",
+   "street": "Tormentilstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Tormentil",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.689, margin 0.398)"
+  },
+  {
+   "gemeente": "Landsmeer",
+   "street": "Varenstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Fern",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.564, margin 0.228)"
+  },
+  {
+   "gemeente": "Landsmeer",
+   "street": "Watermuntlaantje",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Water mint",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.918, margin 0.918)"
+  }
+ ]
+}

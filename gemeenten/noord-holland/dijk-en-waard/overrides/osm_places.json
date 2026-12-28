@@ -1,0 +1,101 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Dijk en Waard",
+   "street": "Bruggesloot",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Bruggesloot",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1287649285",
+   "notes": "Same-named OpenStreetMap feature 'Bruggesloot' (waterway=canal) 521 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Dijk en Waard",
+   "street": "Frik",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Frik",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47258769",
+   "notes": "Same-named OpenStreetMap feature 'Frik' (place=hamlet) 448 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Dijk en Waard",
+   "street": "Huygenhoekring",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Huygenhoek 1",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/8785247996",
+   "notes": "Same-named OpenStreetMap feature 'Huygenhoek 1' (place=neighbourhood) 160 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Dijk en Waard",
+   "street": "Molentogt",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Molentogt",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/714614524",
+   "notes": "Same-named OpenStreetMap feature 'Molentogt' (waterway=canal) 58 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Dijk en Waard",
+   "street": "Oostertochtpad",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Oostertocht",
+   "entity_description": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/125082908",
+   "notes": "Same-named OpenStreetMap feature 'Oostertocht' (waterway=ditch) 159 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Dijk en Waard",
+   "street": "Pannekeetweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Pannekeet",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47221997",
+   "notes": "Same-named OpenStreetMap feature 'Pannekeet' (place=hamlet) 328 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Dijk en Waard",
+   "street": "Schoutenbosweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Schoutenbos",
+   "entity_description": "forest (OpenStreetMap landuse=forest); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/107806895",
+   "notes": "Same-named OpenStreetMap feature 'Schoutenbos' (landuse=forest) 543 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Dijk en Waard",
+   "street": "Stationsplein",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Stationsplein",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/8785248001",
+   "notes": "Same-named OpenStreetMap feature 'Stationsplein' (place=neighbourhood) 107 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

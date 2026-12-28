@@ -1,0 +1,53 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Heiloo",
+   "street": "Dirk Bakkerhof",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Dirk Bakker",
+   "entity_description": "Artist (born 1944)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: Artist (born 1944)"
+  },
+  {
+   "gemeente": "Heiloo",
+   "street": "J.H. van der Palmweg",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johannes van der Palm",
+   "entity_description": "Dutch politician (1763-1840)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'scientist') read from the person's occupations and description: Dutch politician (1763-1840)"
+  },
+  {
+   "gemeente": "Heiloo",
+   "street": "Nicolaas Beetsweg",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Nicolaas Beets",
+   "entity_description": "Dutch theologian, professor, writer and poet, also known as Hildebrand (1814-1903)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'scientist') read from the person's occupations and description: Dutch theologian, professor, writer and poet, also known as Hildebrand"
+  },
+  {
+   "gemeente": "Heiloo",
+   "street": "Willibrordusweg",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Willibrord",
+   "entity_description": "7th–8th-century Anglo-Saxon missionary bishop, Catholic saint, Apostle of the Frisians and first bishop of Utrecht",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: 7th–8th-century Anglo-Saxon missionary bishop, Catholic saint, Apostle"
+  }
+ ]
+}
