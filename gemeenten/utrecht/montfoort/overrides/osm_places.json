@@ -1,0 +1,89 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Montfoort",
+   "street": "Blokland",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Blokland",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/44973630",
+   "notes": "Same-named OpenStreetMap feature 'Blokland' (place=hamlet) 758 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Montfoort",
+   "street": "Heeswijkerpoort",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Heeswijkerpoort",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/14214436575",
+   "notes": "Same-named OpenStreetMap feature 'Heeswijkerpoort' (place=locality) 33 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Montfoort",
+   "street": "Knollemanshoek",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Knollemanshoek",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/12749057635",
+   "notes": "Same-named OpenStreetMap feature 'Knollemanshoek' (place=hamlet) 4 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Montfoort",
+   "street": "Noordzijdse Kade",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Noordzijdse",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/800485687",
+   "notes": "Same-named OpenStreetMap feature 'Noordzijdse' (natural=water) 653 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Montfoort",
+   "street": "Tabakshof",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Tabakshof",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/14206948732",
+   "notes": "Same-named OpenStreetMap feature 'Tabakshof' (place=neighbourhood) 216 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Montfoort",
+   "street": "Waterpoort",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Waterpoort",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/45010306",
+   "notes": "Same-named OpenStreetMap feature 'Waterpoort' (place=locality) 23 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Montfoort",
+   "street": "Willeskopperpoort",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Willeskopperpoort",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/14205787902",
+   "notes": "Same-named OpenStreetMap feature 'Willeskopperpoort' (place=locality) 14 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

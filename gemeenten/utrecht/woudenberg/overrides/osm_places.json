@@ -1,0 +1,41 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Woudenberg",
+   "street": "De Heygraeff",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "De Heygraeff",
+   "entity_description": "forest (OpenStreetMap landuse=forest); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/75763402",
+   "notes": "Same-named OpenStreetMap feature 'De Heygraeff' (landuse=forest) 264 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Woudenberg",
+   "street": "Roffelaarskade",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Roffelaarskade",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1059846930",
+   "notes": "Same-named OpenStreetMap feature 'Roffelaarskade' (leisure=nature_reserve) 136 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Woudenberg",
+   "street": "Westerwoudvijver",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Westerwoudvijver",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/75581455",
+   "notes": "Same-named OpenStreetMap feature 'Westerwoudvijver' (natural=water) 66 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

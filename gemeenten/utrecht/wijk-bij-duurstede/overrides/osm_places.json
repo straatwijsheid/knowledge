@@ -1,0 +1,77 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Wijk bij Duurstede",
+   "street": "Amerongerwetering",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Ameronger Wetering",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1040194892",
+   "notes": "Same-named OpenStreetMap feature 'Ameronger Wetering' (waterway=stream) 589 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Wijk bij Duurstede",
+   "street": "Dwarsdijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Dwarsdijk",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/1780105234",
+   "notes": "Same-named OpenStreetMap feature 'Dwarsdijk' (place=hamlet) 62 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Wijk bij Duurstede",
+   "street": "Noorderwaardpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Noorderwaard",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6749954908",
+   "notes": "Same-named OpenStreetMap feature 'Noorderwaard' (place=neighbourhood) 392 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Wijk bij Duurstede",
+   "street": "Rhijnestein",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Rhijnestein",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1263305679",
+   "notes": "Same-named OpenStreetMap feature 'Rhijnestein' (leisure=nature_reserve) 34 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Wijk bij Duurstede",
+   "street": "Rhijnesteinstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Rhijnestein",
+   "entity_description": "historic=castle (OpenStreetMap historic=castle); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/57925757",
+   "notes": "Same-named OpenStreetMap feature 'Rhijnestein' (historic=castle) 218 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Wijk bij Duurstede",
+   "street": "Wijkersloot",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Wijkersloot",
+   "entity_description": "waterway=drain (OpenStreetMap waterway=drain); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1259800320",
+   "notes": "Same-named OpenStreetMap feature 'Wijkersloot' (waterway=drain) 457 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

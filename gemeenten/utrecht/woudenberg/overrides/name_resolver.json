@@ -1,0 +1,149 @@
+{
+ "layer": "name_resolver",
+ "overrides": [
+  {
+   "gemeente": "Woudenberg",
+   "street": "Bevrijdingshof",
+   "category": "thing",
+   "subcategory": "military",
+   "entity_label": "Liberation of 1944",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.501, margin 0.396)"
+  },
+  {
+   "gemeente": "Woudenberg",
+   "street": "Brug Noord",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.628, margin 0.628)"
+  },
+  {
+   "gemeente": "Woudenberg",
+   "street": "Brug Zuid",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.628, margin 0.628)"
+  },
+  {
+   "gemeente": "Woudenberg",
+   "street": "De Weteringsehof",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Wetering",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 1 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.56, margin 0.56)"
+  },
+  {
+   "gemeente": "Woudenberg",
+   "street": "Hooiland",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Hay meadow",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.651, margin 0.462)"
+  },
+  {
+   "gemeente": "Woudenberg",
+   "street": "Kersentuin",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Cherry",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.564, margin 0.564)"
+  },
+  {
+   "gemeente": "Woudenberg",
+   "street": "Laagerfseweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.769, margin 0.769)"
+  },
+  {
+   "gemeente": "Woudenberg",
+   "street": "Liesgras",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Reed sweet-grass",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.679, margin 0.295)"
+  },
+  {
+   "gemeente": "Woudenberg",
+   "street": "Prunushof",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Prunus (cherry/plum)",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.645, margin 0.207)"
+  },
+  {
+   "gemeente": "Woudenberg",
+   "street": "Stationsweg Oost",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.828, margin 0.828)"
+  },
+  {
+   "gemeente": "Woudenberg",
+   "street": "Stationsweg West",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.507, margin 0.507)"
+  },
+  {
+   "gemeente": "Woudenberg",
+   "street": "Zomertaling",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Anas querquedula",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.655, margin 0.224)"
+  }
+ ]
+}

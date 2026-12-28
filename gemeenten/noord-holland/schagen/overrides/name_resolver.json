@@ -75,6 +75,18 @@
   },
   {
    "gemeente": "Schagen",
+   "street": "De Hoge Werf",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'other' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.525, margin 0.525)"
+  },
+  {
+   "gemeente": "Schagen",
    "street": "De Langeloop",
    "category": "place",
    "subcategory": "local_landscape_feature",

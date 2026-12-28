@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Oudewater",
+   "street": "G.J. van der Veenstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Gerrit van der Veen",
+   "entity_description": "Dutch sculptor and resistance fighter (1902-1944)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: Dutch sculptor and resistance fighter (1902-1944)"
+  },
+  {
+   "gemeente": "Oudewater",
+   "street": "Johan van Hulstkade",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johan van Hulst",
+   "entity_description": "Dutch politician, professor and teacher (1911–2018)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'scientist') read from the person's occupations and description: Dutch politician, professor and teacher (1911–2018)"
+  },
+  {
+   "gemeente": "Oudewater",
+   "street": "Titus Brandsmastraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Titus Brandsma",
+   "entity_description": "Dutch Carmelite friar, Catholic priest, professor of philosophy and saint (1881–1942)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'scientist') read from the person's occupations and description: Dutch Carmelite friar, Catholic priest, professor of philosophy and sa"
+  }
+ ]
+}

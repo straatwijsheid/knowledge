@@ -1,0 +1,17 @@
+{
+ "layer": "wrong_namesake",
+ "overrides": [
+  {
+   "gemeente": "Bunnik",
+   "street": "Barbarapad",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Barbara",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Barbara' rejected: the match is a French singer; the saint is patron of miners"
+  }
+ ]
+}

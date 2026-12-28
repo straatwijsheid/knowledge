@@ -1,0 +1,77 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Soest",
+   "street": "Boerenstreek",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Boerenstreek",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/13001259572",
+   "notes": "Same-named OpenStreetMap feature 'Boerenstreek' (place=neighbourhood) 474 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Soest",
+   "street": "Grote Melmweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Grote Melm",
+   "entity_description": "isolated dwelling (OpenStreetMap place=isolated_dwelling); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/3018755237",
+   "notes": "Same-named OpenStreetMap feature 'Grote Melm' (place=isolated_dwelling) 314 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Soest",
+   "street": "Klein Engendaalweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Klein Engendaal",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/13001259566",
+   "notes": "Same-named OpenStreetMap feature 'Klein Engendaal' (place=neighbourhood) 249 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Soest",
+   "street": "Landgoed de Paltz",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Landgoed De Paltz",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/808115351",
+   "notes": "Same-named OpenStreetMap feature 'Landgoed De Paltz' (leisure=nature_reserve) 218 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Soest",
+   "street": "Praamgracht",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Praamgracht",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/986791536",
+   "notes": "Same-named OpenStreetMap feature 'Praamgracht' (waterway=canal) 27 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Soest",
+   "street": "Soesterengweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Soester Eng",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/72284191",
+   "notes": "Same-named OpenStreetMap feature 'Soester Eng' (place=locality) 957 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

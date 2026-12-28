@@ -123,6 +123,18 @@
   },
   {
    "gemeente": "Teylingen",
+   "street": "Gladiool",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Gladiolus",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.64, margin 0.208)"
+  },
+  {
+   "gemeente": "Teylingen",
    "street": "Hageveldhof",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -375,6 +387,18 @@
   },
   {
    "gemeente": "Teylingen",
+   "street": "Selderiestraat",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Apium graveolens",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.631, margin 0.631)"
+  },
+  {
+   "gemeente": "Teylingen",
    "street": "Seminarielaan",
    "category": "place",
    "subcategory": "local_landmark",
@@ -420,6 +444,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.901, margin 0.901)"
+  },
+  {
+   "gemeente": "Teylingen",
+   "street": "Valeriaanstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Valerian",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.697, margin 0.222)"
   },
   {
    "gemeente": "Teylingen",

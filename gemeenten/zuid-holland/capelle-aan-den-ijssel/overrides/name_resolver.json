@@ -303,6 +303,18 @@
   },
   {
    "gemeente": "Capelle aan den IJssel",
+   "street": "Parelduiker",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Black-throated loon",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.685, margin 0.267)"
+  },
+  {
+   "gemeente": "Capelle aan den IJssel",
    "street": "Pergolesistraat",
    "category": "person",
    "subcategory": "musician_composer",

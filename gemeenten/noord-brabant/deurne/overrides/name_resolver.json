@@ -99,6 +99,18 @@
   },
   {
    "gemeente": "Deurne",
+   "street": "Hoendiep",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Hoendiep",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'river' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.673, margin 0.408)"
+  },
+  {
+   "gemeente": "Deurne",
    "street": "Hoevenseweg",
    "category": "place",
    "subcategory": "dutch_town",

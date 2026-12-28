@@ -1,0 +1,29 @@
+{
+ "layer": "osm_etymology",
+ "overrides": [
+  {
+   "gemeente": "De Bilt",
+   "street": "Massijslaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Quinten Metsys",
+   "entity_description": "Flemish painter (1466-1530)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q314275",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q314275"
+  },
+  {
+   "gemeente": "De Bilt",
+   "street": "Prins Willem-Alexanderplantsoen",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "William Alexander of the Netherlands",
+   "entity_description": "King of the Netherlands (born 1967)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q154952",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q154952"
+  }
+ ]
+}

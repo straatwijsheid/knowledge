@@ -1,0 +1,53 @@
+{
+ "layer": "wrong_namesake",
+ "overrides": [
+  {
+   "gemeente": "Vijfheerenlanden",
+   "street": "Alexiahof",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Princess Alexia",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Alexia' rejected: the match is an Italian singer"
+  },
+  {
+   "gemeente": "Vijfheerenlanden",
+   "street": "Hortensiaerf",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Hydrangea",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Hortensia' rejected: the match is a Roman orator; the neighbours are flowering shrubs"
+  },
+  {
+   "gemeente": "Vijfheerenlanden",
+   "street": "Hyacinthstraat",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Hyacinth",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Hyacinth' rejected: the match is a Russian missionary; the neighbours are flowers"
+  },
+  {
+   "gemeente": "Vijfheerenlanden",
+   "street": "Irenestraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Princess Irene",
+   "entity_description": "Dutch princess, born 1939",
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Irene' rejected: the match is a South Korean singer"
+  }
+ ]
+}

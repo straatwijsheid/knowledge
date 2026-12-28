@@ -1,0 +1,89 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Zeist",
+   "street": "Biltseweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Biltseweg",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1245018667",
+   "notes": "Same-named OpenStreetMap feature 'Biltseweg' (leisure=nature_reserve) 282 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zeist",
+   "street": "Kerckeboschlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kerckebosch",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/676634596",
+   "notes": "Same-named OpenStreetMap feature 'Kerckebosch' (place=neighbourhood) 138 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zeist",
+   "street": "Kersbergenlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kersbergen",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/13791184389",
+   "notes": "Same-named OpenStreetMap feature 'Kersbergen' (place=neighbourhood) 67 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zeist",
+   "street": "Kersbergenplein",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kersbergen",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/13791184389",
+   "notes": "Same-named OpenStreetMap feature 'Kersbergen' (place=neighbourhood) 31 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zeist",
+   "street": "Lommerlust",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Lommerlust",
+   "entity_description": "historic=manor (OpenStreetMap historic=manor); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/273915568",
+   "notes": "Same-named OpenStreetMap feature 'Lommerlust' (historic=manor) 115 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zeist",
+   "street": "Wulperhorstpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Wulperhorst",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/751106794",
+   "notes": "Same-named OpenStreetMap feature 'Wulperhorst' (place=locality) 293 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zeist",
+   "street": "Zandbergenlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Zandbergen",
+   "entity_description": "historic=castle (OpenStreetMap historic=castle); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/273533161",
+   "notes": "Same-named OpenStreetMap feature 'Zandbergen' (historic=castle) 455 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

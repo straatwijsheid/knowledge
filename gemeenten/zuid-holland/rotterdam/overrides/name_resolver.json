@@ -795,6 +795,18 @@
   },
   {
    "gemeente": "Rotterdam",
+   "street": "Dalkruidstraat",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Maianthemum bifolium",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.539, margin 0.256)"
+  },
+  {
+   "gemeente": "Rotterdam",
    "street": "De Damhouderstraat",
    "category": "person",
    "subcategory": "legal_scholar",
@@ -1032,6 +1044,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'country' backed by 7 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.497, margin 0.417)"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Erroll Garnerstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.715, margin 0.715)"
   },
   {
    "gemeente": "Rotterdam",
@@ -2775,6 +2799,18 @@
   },
   {
    "gemeente": "Rotterdam",
+   "street": "Prunuslaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Prunus (cherry/plum)",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.476, margin 0.2)"
+  },
+  {
+   "gemeente": "Rotterdam",
    "street": "Raaigras",
    "category": "thing",
    "subcategory": "flora",
@@ -3156,6 +3192,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.614, margin 0.614)"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Specerijenhof",
+   "category": "thing",
+   "subcategory": "flora_food",
+   "entity_label": "spice",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora_food' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.55, margin 0.55)"
   },
   {
    "gemeente": "Rotterdam",

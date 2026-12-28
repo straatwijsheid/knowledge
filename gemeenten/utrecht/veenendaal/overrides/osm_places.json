@@ -1,0 +1,41 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Veenendaal",
+   "street": "Benedeneind",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Benedeneind",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/10695502895",
+   "notes": "Same-named OpenStreetMap feature 'Benedeneind' (place=hamlet) 747 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Veenendaal",
+   "street": "Brouwersgracht",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Brouwersgracht",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/416590468",
+   "notes": "Same-named OpenStreetMap feature 'Brouwersgracht' (waterway=canal) 72 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Veenendaal",
+   "street": "De Grote Pekken",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Grote Pekken",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/75759082",
+   "notes": "Same-named OpenStreetMap feature 'Grote Pekken' (natural=water) 63 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

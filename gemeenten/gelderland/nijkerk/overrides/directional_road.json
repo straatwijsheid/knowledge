@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Nijkerk",
+   "street": "Amersfoortseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Amersfoort",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Nijkerk",
    "street": "Arkemheensepad",
    "category": "place",
    "subcategory": "dutch_town",
@@ -43,6 +55,18 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Hoevelaken",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Nijkerk",
+   "street": "Hooglandseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Hoogland",
    "entity_description": "Road named after the place it leads to",
    "confidence": 0.6,
    "source": "claude_knowledge",

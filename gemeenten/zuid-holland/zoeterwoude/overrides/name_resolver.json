@@ -39,6 +39,30 @@
   },
   {
    "gemeente": "Zoeterwoude",
+   "street": "Lange Kerkpad",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": "Grote of Sint-Janskerk",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.578, margin 0.578)"
+  },
+  {
+   "gemeente": "Zoeterwoude",
+   "street": "Noordbuurtsehof",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Noordbuurt",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 1 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.777, margin 0.777)"
+  },
+  {
+   "gemeente": "Zoeterwoude",
    "street": "Populierenlaantje",
    "category": "thing",
    "subcategory": null,

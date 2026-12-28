@@ -1,0 +1,161 @@
+{
+ "layer": "name_resolver",
+ "overrides": [
+  {
+   "gemeente": "Bunnik",
+   "street": "Appelaar",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Apple",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.555, margin 0.269)"
+  },
+  {
+   "gemeente": "Bunnik",
+   "street": "Bovenkamp",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'unspecified_individual' backed by 9 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.57, margin 0.492)"
+  },
+  {
+   "gemeente": "Bunnik",
+   "street": "Fruitweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Fruit",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.484, margin 0.389)"
+  },
+  {
+   "gemeente": "Bunnik",
+   "street": "Hoge Bospad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.589, margin 0.589)"
+  },
+  {
+   "gemeente": "Bunnik",
+   "street": "Huisbospad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.589, margin 0.589)"
+  },
+  {
+   "gemeente": "Bunnik",
+   "street": "Kattedoornpad",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Spiny restharrow",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.533, margin 0.255)"
+  },
+  {
+   "gemeente": "Bunnik",
+   "street": "Klompenmakershof",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 3 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.537, margin 0.537)"
+  },
+  {
+   "gemeente": "Bunnik",
+   "street": "Leemkolkweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.591, margin 0.591)"
+  },
+  {
+   "gemeente": "Bunnik",
+   "street": "Lindelaar",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Lime (linden)",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.783, margin 0.783)"
+  },
+  {
+   "gemeente": "Bunnik",
+   "street": "Molenspoor",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.591, margin 0.591)"
+  },
+  {
+   "gemeente": "Bunnik",
+   "street": "Rietkamp",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Reed",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.634, margin 0.359)"
+  },
+  {
+   "gemeente": "Bunnik",
+   "street": "Salamander",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Salamander",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.511, margin 0.212)"
+  },
+  {
+   "gemeente": "Bunnik",
+   "street": "Vogelenboslaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Bird",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.671, margin 0.671)"
+  }
+ ]
+}

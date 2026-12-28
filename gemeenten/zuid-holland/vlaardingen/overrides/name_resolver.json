@@ -279,6 +279,18 @@
   },
   {
    "gemeente": "Vlaardingen",
+   "street": "Kornoeljedreef",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Dogwood",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.641, margin 0.2)"
+  },
+  {
+   "gemeente": "Vlaardingen",
    "street": "Korte Hoogstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -432,6 +444,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.547, margin 0.235)"
+  },
+  {
+   "gemeente": "Vlaardingen",
+   "street": "Specerijenstraat",
+   "category": "thing",
+   "subcategory": "flora_food",
+   "entity_label": "spice",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora_food' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.623, margin 0.623)"
   },
   {
    "gemeente": "Vlaardingen",

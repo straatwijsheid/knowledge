@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Utrechtse Heuvelrug",
+   "street": "Beatrixlaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Beatrix of the Netherlands",
+   "entity_description": "Queen of the Netherlands from 1980 to 2013 (born 1938)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q29574",
+   "notes": "Wikidata matched 'Beatrix' (0 sitelinks); 'Beatrix of the Netherlands' (102 sitelinks) is also called 'Beatrix' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Utrechtse Heuvelrug",
+   "street": "Jacob van Wassenaerlaan",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Jacob van Wassenaer Obdam",
+   "entity_description": "Dutch admiral (1610-1665)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q1386569",
+   "notes": "Wikidata matched 'Jacob van Wassenaer' (1 sitelinks); 'Jacob van Wassenaer Obdam' (11 sitelinks) is also called 'Jacob van Wassenaer' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Utrechtse Heuvelrug",
+   "street": "Julianaweg",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Juliana of the Netherlands",
+   "entity_description": "Queen of the Netherlands from 1948 to 1980 (1909-2004)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q154946",
+   "notes": "Wikidata matched 'Juliana' (1 sitelinks); 'Juliana of the Netherlands' (68 sitelinks) is also called 'Juliana' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

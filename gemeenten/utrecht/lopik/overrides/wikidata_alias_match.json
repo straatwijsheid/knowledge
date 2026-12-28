@@ -1,0 +1,65 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Lopik",
+   "street": "Beatrixplantsoen",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Beatrix of the Netherlands",
+   "entity_description": "Queen of the Netherlands from 1980 to 2013 (born 1938)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q29574",
+   "notes": "Wikidata matched 'Beatrix' (0 sitelinks); 'Beatrix of the Netherlands' (102 sitelinks) is also called 'Beatrix' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Lopik",
+   "street": "Hendrick Potlaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Hendrik Gerritsz Pot",
+   "entity_description": "painter from the Northern Netherlands (1585–1657)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q2257386",
+   "notes": "Wikidata matched 'Hendrik Potuyl' (1 sitelinks); 'Hendrik Gerritsz Pot' (14 sitelinks) is also called 'Hendrick Pot' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Lopik",
+   "street": "Jeroen Boschlaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Hieronymus Bosch",
+   "entity_description": "painters in art (1450–1516)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q130531",
+   "notes": "Wikidata matched 'Jeroen Bosch' (2 sitelinks); 'Hieronymus Bosch' (94 sitelinks) is also called 'Jeroen Bosch' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Lopik",
+   "street": "Pieter Brueghellaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Pieter Bruegel the Elder",
+   "entity_description": "Flemish painter (1526–1569)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q43270",
+   "notes": "Wikidata matched 'Pieter III. Brueghel' (5 sitelinks); 'Pieter Bruegel the Elder' (92 sitelinks) is also called 'Pieter Brueghel' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Lopik",
+   "street": "Sophiahof",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Sophia",
+   "entity_description": "Byzantine empress",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q271671",
+   "notes": "Wikidata matched 'Sophia' (6 sitelinks); 'Sophia' (24 sitelinks) is also called 'Sophia' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "layer": "name_resolver",
+ "overrides": [
+  {
+   "gemeente": "Renswoude",
+   "street": "Biesbosserweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Rush",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.852, margin 0.852)"
+  },
+  {
+   "gemeente": "Renswoude",
+   "street": "Binnenveldbos",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.549, margin 0.549)"
+  },
+  {
+   "gemeente": "Renswoude",
+   "street": "Hopeseweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Hop",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.852, margin 0.852)"
+  },
+  {
+   "gemeente": "Renswoude",
+   "street": "Munnikenweg",
+   "category": "thing",
+   "subcategory": "religious_order",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'religious_order' backed by 3 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.526, margin 0.361)"
+  },
+  {
+   "gemeente": "Renswoude",
+   "street": "Platanenlaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Plane tree",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.633, margin 0.217)"
+  },
+  {
+   "gemeente": "Renswoude",
+   "street": "Rondweg Bos",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.549, margin 0.549)"
+  },
+  {
+   "gemeente": "Renswoude",
+   "street": "Scholeksterweide",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.716, margin 0.344)"
+  }
+ ]
+}

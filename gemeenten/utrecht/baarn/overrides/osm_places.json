@@ -1,0 +1,29 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Baarn",
+   "street": "Pijnenburg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Pijnenburg",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/45567970",
+   "notes": "Same-named OpenStreetMap feature 'Pijnenburg' (place=hamlet) 719 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Baarn",
+   "street": "Praamgracht",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Praamgracht",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/986791536",
+   "notes": "Same-named OpenStreetMap feature 'Praamgracht' (waterway=canal) 52 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

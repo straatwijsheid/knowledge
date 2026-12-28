@@ -39,6 +39,18 @@
   },
   {
    "gemeente": "Hilversum",
+   "street": "Maartensdijkseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Maartensdijk",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Hilversum",
    "street": "Nieuwlandseweg",
    "category": "place",
    "subcategory": "dutch_town",
@@ -55,6 +67,18 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Utrecht",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Vreelandseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Vreeland",
    "entity_description": "Road named after the place it leads to",
    "confidence": 0.6,
    "source": "claude_knowledge",

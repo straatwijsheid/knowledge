@@ -1,0 +1,44 @@
+{
+ "corrections": [
+  {
+   "gemeente": "Oudewater",
+   "street": "Brede Dijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Oudewater",
+   "street": "Damweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word; not a person or place"
+  },
+  {
+   "gemeente": "Oudewater",
+   "street": "Kapellestraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "chapel",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a street by a chapel"
+  },
+  {
+   "gemeente": "Oudewater",
+   "street": "Wagenerf",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Wagon",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the faraway place of the same name"
+  }
+ ]
+}

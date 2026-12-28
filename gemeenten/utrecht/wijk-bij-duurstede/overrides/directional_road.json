@@ -1,0 +1,29 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Wijk bij Duurstede",
+   "street": "Doornseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Doorn",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Wijk bij Duurstede",
+   "street": "Langbroekseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Langbroek",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

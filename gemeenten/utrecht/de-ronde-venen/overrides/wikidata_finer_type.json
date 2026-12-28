@@ -1,0 +1,29 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "De Ronde Venen",
+   "street": "Dotter",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Dotter",
+   "entity_description": "Swedish singer and songwriter",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'other') read from the person's occupations and description: Swedish singer and songwriter"
+  },
+  {
+   "gemeente": "De Ronde Venen",
+   "street": "Godebaldstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Godbald",
+   "entity_description": "German bishop",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: German bishop"
+  }
+ ]
+}

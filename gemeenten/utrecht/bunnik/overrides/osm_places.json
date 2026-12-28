@@ -1,0 +1,53 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Bunnik",
+   "street": "Huisbospad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Huisbos",
+   "entity_description": "park (OpenStreetMap leisure=park); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/345707132",
+   "notes": "Same-named OpenStreetMap feature 'Huisbos' (leisure=park) 286 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Bunnik",
+   "street": "Jachtrustlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Jachtrust",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1263298272",
+   "notes": "Same-named OpenStreetMap feature 'Jachtrust' (leisure=nature_reserve) 673 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Bunnik",
+   "street": "Krommerijnstraat",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Kromme Rijn",
+   "entity_description": "river (OpenStreetMap waterway=river); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1352338384",
+   "notes": "Same-named OpenStreetMap feature 'Kromme Rijn' (waterway=river) 507 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Bunnik",
+   "street": "Wulperhorstpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Wulperhorst",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/751106794",
+   "notes": "Same-named OpenStreetMap feature 'Wulperhorst' (place=locality) 530 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}
