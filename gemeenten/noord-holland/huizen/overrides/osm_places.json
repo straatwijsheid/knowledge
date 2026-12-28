@@ -1,0 +1,65 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Huizen",
+   "street": "Bovenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Bovenweg",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/19225401",
+   "notes": "Same-named OpenStreetMap feature 'Bovenweg' (place=neighbourhood) 166 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Huizen",
+   "street": "Flevolaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Flevo",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/8846563827",
+   "notes": "Same-named OpenStreetMap feature 'Flevo' (place=neighbourhood) 279 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Huizen",
+   "street": "Havenstraat",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Haven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/875533682",
+   "notes": "Same-named OpenStreetMap feature 'Haven' (waterway=canal) 896 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Huizen",
+   "street": "IJzeren Veldweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "IJzeren Veld",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/955867332",
+   "notes": "Same-named OpenStreetMap feature 'IJzeren Veld' (place=neighbourhood) 157 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Huizen",
+   "street": "Wolfskamerstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Wolfskamer",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/3893909070",
+   "notes": "Same-named OpenStreetMap feature 'Wolfskamer' (place=neighbourhood) 455 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

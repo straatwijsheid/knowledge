@@ -1,0 +1,94 @@
+{
+ "corrections": [
+  {
+   "gemeente": "Drechterland",
+   "street": "De Haard",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Hearth",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Drechterland",
+   "street": "Dirk Hulstweg",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Dirk Hulst",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Drechterland",
+   "street": "Dirk Rooslaan",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Dirk Roos",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Drechterland",
+   "street": "Elba",
+   "category": "place",
+   "subcategory": null,
+   "entity_label": "Elba",
+   "entity_description": "island in Italy",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Drechterland",
+   "street": "Hemweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Drechterland",
+   "street": "Hoekstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Drechterland",
+   "street": "Hoekweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Drechterland",
+   "street": "Industrieweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "industry",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an industrial estate; not a place named Industrie"
+  },
+  {
+   "gemeente": "Drechterland",
+   "street": "Wouter Smitstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Wouter Smit",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  }
+ ]
+}

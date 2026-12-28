@@ -1,0 +1,29 @@
+{
+ "layer": "osm_etymology",
+ "overrides": [
+  {
+   "gemeente": "Zaanstad",
+   "street": "Dominee Martin Luther Kingweg",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Martin Luther King Jr.",
+   "entity_description": "American Baptist minister and civil rights leader (1929–1968)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q8027",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q8027"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Zamenhofstraat",
+   "category": "person",
+   "subcategory": "scientist_physician",
+   "entity_label": "L. L. Zamenhof",
+   "entity_description": "Polish-Jewish physician and inventor of Esperanto (1859-1917)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q11758",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q11758"
+  }
+ ]
+}

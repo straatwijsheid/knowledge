@@ -255,6 +255,18 @@
   },
   {
    "gemeente": "Nijmegen",
+   "street": "Floraweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Flora (goddess of flowers)",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.65, margin 0.235)"
+  },
+  {
+   "gemeente": "Nijmegen",
    "street": "Fransen van de Puttestraat",
    "category": "person",
    "subcategory": "politician_statesman",
@@ -852,6 +864,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.492, margin 0.2)"
+  },
+  {
+   "gemeente": "Nijmegen",
+   "street": "Rendierpad",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Reindeer",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.518, margin 0.201)"
+  },
+  {
+   "gemeente": "Nijmegen",
+   "street": "Rendierstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Reindeer",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.518, margin 0.201)"
   },
   {
    "gemeente": "Nijmegen",

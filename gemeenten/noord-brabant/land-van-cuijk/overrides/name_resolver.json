@@ -111,6 +111,18 @@
   },
   {
    "gemeente": "Land van Cuijk",
+   "street": "Helderseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Den Helder",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.772, margin 0.532)"
+  },
+  {
+   "gemeente": "Land van Cuijk",
    "street": "Hendrikstraat",
    "category": "person",
    "subcategory": "monarch_statesman",

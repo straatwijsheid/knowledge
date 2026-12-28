@@ -1,0 +1,17 @@
+{
+ "layer": "person_consensus",
+ "overrides": [
+  {
+   "gemeente": "Huizen",
+   "street": "Berlagestraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "H.P. Berlage",
+   "entity_description": "Chosen because the buurt 'De Zuid' has 4 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

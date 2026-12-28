@@ -1,0 +1,113 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Hilversum",
+   "street": "'t Hoogt van 't Kruis",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Hoogt van 't Kruis",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/317100805",
+   "notes": "Same-named OpenStreetMap feature 'Hoogt van 't Kruis' (leisure=nature_reserve) 441 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "3e Havenarm",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "3e havenarm",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/769034533",
+   "notes": "Same-named OpenStreetMap feature '3e havenarm' (waterway=canal) 90 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Bosje van Zeverijn",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Bosje van Zeverijn",
+   "entity_description": "forest (OpenStreetMap landuse=forest); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/72523082",
+   "notes": "Same-named OpenStreetMap feature 'Bosje van Zeverijn' (landuse=forest) 89 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Joost den Draaijerrotonde",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Joost den Draaijerrotonde",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/12578611638",
+   "notes": "Same-named OpenStreetMap feature 'Joost den Draaijerrotonde' (place=locality) 17 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Kerkelandenlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kerkelanden",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/11251865935",
+   "notes": "Same-named OpenStreetMap feature 'Kerkelanden' (place=neighbourhood) 511 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Loosdrechtse Bos",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Loosdrechtse Bos",
+   "entity_description": "boundary=protected_area (OpenStreetMap boundary=protected_area); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/5737334",
+   "notes": "Same-named OpenStreetMap feature 'Loosdrechtse Bos' (boundary=protected_area) 135 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Oude Haven",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Oude Haven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/311434330",
+   "notes": "Same-named OpenStreetMap feature 'Oude Haven' (waterway=canal) 220 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Smithuyserbos",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Smithuyserbos",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1122915656",
+   "notes": "Same-named OpenStreetMap feature 'Smithuyserbos' (leisure=nature_reserve) 189 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Sporthavenpad",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Sporthaven",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/769034530",
+   "notes": "Same-named OpenStreetMap feature 'Sporthaven' (natural=water) 131 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

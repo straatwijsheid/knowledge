@@ -1,0 +1,53 @@
+{
+ "layer": "name_resolver",
+ "overrides": [
+  {
+   "gemeente": "Oostzaan",
+   "street": "De Hoper",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Hop",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.791, margin 0.791)"
+  },
+  {
+   "gemeente": "Oostzaan",
+   "street": "Molenkolk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.519, margin 0.519)"
+  },
+  {
+   "gemeente": "Oostzaan",
+   "street": "Otterbospad",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Otter",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.732, margin 0.732)"
+  },
+  {
+   "gemeente": "Oostzaan",
+   "street": "Scholekster",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.628, margin 0.317)"
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Landsmeer",
+   "street": "Burgtpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Burgt",
+   "entity_description": "waterway=drain (OpenStreetMap waterway=drain); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/624764387",
+   "notes": "Same-named OpenStreetMap feature 'Burgt' (waterway=drain) 677 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Landsmeer",
+   "street": "Den Ilp",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Den Ilp",
+   "entity_description": "village (OpenStreetMap place=village); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/4736047396",
+   "notes": "Same-named OpenStreetMap feature 'Den Ilp' (place=village) 717 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Landsmeer",
+   "street": "Dorre Ilp",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Dorre Ilp",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/452544811",
+   "notes": "Same-named OpenStreetMap feature 'Dorre Ilp' (waterway=canal) 861 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Landsmeer",
+   "street": "Geijenbreek",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Geijenbreek",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/982288003",
+   "notes": "Same-named OpenStreetMap feature 'Geijenbreek' (natural=water) 831 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Landsmeer",
+   "street": "Gortesloot",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Gortesloot",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/385153001",
+   "notes": "Same-named OpenStreetMap feature 'Gortesloot' (place=neighbourhood) 375 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Landsmeer",
+   "street": "Kerkebreek",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Kerkebreek",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/1472353",
+   "notes": "Same-named OpenStreetMap feature 'Kerkebreek' (natural=water) 743 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Landsmeer",
+   "street": "Nieuwe Gouw",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Nieuwe Gouw",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/271789437",
+   "notes": "Same-named OpenStreetMap feature 'Nieuwe Gouw' (waterway=canal) 642 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Landsmeer",
+   "street": "Ringvaart",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Ringvaart",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1374442069",
+   "notes": "Same-named OpenStreetMap feature 'Ringvaart' (waterway=canal) 264 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

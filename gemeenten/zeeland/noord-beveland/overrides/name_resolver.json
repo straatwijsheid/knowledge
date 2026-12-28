@@ -195,6 +195,18 @@
   },
   {
    "gemeente": "Noord-Beveland",
+   "street": "Krokusstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Crocus",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.517, margin 0.223)"
+  },
+  {
+   "gemeente": "Noord-Beveland",
    "street": "Kruisdwars Weg",
    "category": "place",
    "subcategory": "local_landscape_feature",

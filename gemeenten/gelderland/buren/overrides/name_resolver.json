@@ -291,6 +291,18 @@
   },
   {
    "gemeente": "Buren",
+   "street": "Jonathanhof",
+   "category": "thing",
+   "subcategory": "flora_food",
+   "entity_label": "Jonathan apple",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora_food' backed by 8 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.561, margin 0.203)"
+  },
+  {
+   "gemeente": "Buren",
    "street": "Kamphofstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",

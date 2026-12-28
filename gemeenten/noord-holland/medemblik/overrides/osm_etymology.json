@@ -1,0 +1,41 @@
+{
+ "layer": "osm_etymology",
+ "overrides": [
+  {
+   "gemeente": "Medemblik",
+   "street": "Ambachtsweg",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": "craft",
+   "entity_description": "field of work that requires particular skills and knowledge of skilled work",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q2207288",
+   "notes": "OpenStreetMap wikidata P138: Q2207288"
+  },
+  {
+   "gemeente": "Medemblik",
+   "street": "Broerdijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Broerdijk",
+   "entity_description": "hamlet in Medemblik, the Netherlands",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q3287471",
+   "notes": "OpenStreetMap wikidata P138: Q3287471"
+  },
+  {
+   "gemeente": "Medemblik",
+   "street": "Koningin Emmapark",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Emma of Waldeck and Pyrmont",
+   "entity_description": "Queen consort of the Netherlands (r. 1879–1890)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q57664",
+   "notes": "OpenStreetMap wikidata P138: Q57664"
+  }
+ ]
+}

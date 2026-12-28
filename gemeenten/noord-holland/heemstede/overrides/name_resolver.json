@@ -111,6 +111,18 @@
   },
   {
    "gemeente": "Heemstede",
+   "street": "H.W. Mesdaglaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Hendrik Willem Mesdag",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'artist_visual' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.731, margin 0.247)"
+  },
+  {
+   "gemeente": "Heemstede",
    "street": "Maaslaan",
    "category": "place",
    "subcategory": "river",

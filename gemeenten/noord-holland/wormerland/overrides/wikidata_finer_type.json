@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Wormerland",
+   "street": "Jan Allanhof",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Jan Allan",
+   "entity_description": "Swedish trumpeter and composer",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'scientist') read from the person's occupations and description: Swedish trumpeter and composer"
+  },
+  {
+   "gemeente": "Wormerland",
+   "street": "Jan Houtmanhof",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Jan Houtman",
+   "entity_description": "Dutch resistance fighter (1917-1944)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'other') read from the person's occupations and description: Dutch resistance fighter (1917-1944)"
+  },
+  {
+   "gemeente": "Wormerland",
+   "street": "Willem de Grootstraat",
+   "category": "person",
+   "subcategory": "legal_scholar",
+   "entity_label": "Willem de Groot",
+   "entity_description": null,
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'legal_scholar' (was 'other') read from the person's occupations and description: "
+  }
+ ]
+}

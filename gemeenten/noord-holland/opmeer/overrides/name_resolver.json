@@ -1,0 +1,101 @@
+{
+ "layer": "name_resolver",
+ "overrides": [
+  {
+   "gemeente": "Opmeer",
+   "street": "Barnsteen",
+   "category": "thing",
+   "subcategory": "mineral",
+   "entity_label": "Barnsteen",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mineral' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.542, margin 0.326)"
+  },
+  {
+   "gemeente": "Opmeer",
+   "street": "Heerenvest",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.684, margin 0.684)"
+  },
+  {
+   "gemeente": "Opmeer",
+   "street": "Meibloem",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Wood anemone (may flower)",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.717, margin 0.23)"
+  },
+  {
+   "gemeente": "Opmeer",
+   "street": "Scholekster",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.862, margin 0.445)"
+  },
+  {
+   "gemeente": "Opmeer",
+   "street": "Waterhoen",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.805, margin 0.296)"
+  },
+  {
+   "gemeente": "Opmeer",
+   "street": "Zaagmolenweg",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'technology_term' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.538, margin 0.368)"
+  },
+  {
+   "gemeente": "Opmeer",
+   "street": "Zomertaling",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Anas querquedula",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.808, margin 0.301)"
+  },
+  {
+   "gemeente": "Opmeer",
+   "street": "kade Hoekpolder",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.867, margin 0.867)"
+  }
+ ]
+}

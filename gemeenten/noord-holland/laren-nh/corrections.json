@@ -1,0 +1,74 @@
+{
+ "corrections": [
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "Cornelis Bakkerlaan",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Cornelis Bakker",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "Ericaweg",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Heather",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "Erica is heather; the match with a village is wrong"
+  },
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "Koloniepad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "Melkweg",
+   "category": "thing",
+   "subcategory": "astronomy",
+   "entity_label": "Milky Way",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the Milky Way, or a milk route; the label named the river Melk"
+  },
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "Mendes da Costalaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Joseph Mendes da Costa",
+   "entity_description": "Dutch sculptor",
+   "confidence": 0.45,
+   "reason": "the automatic match named the wrong person or a place"
+  },
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "Tafelbergweg",
+   "category": "place",
+   "subcategory": "mountain",
+   "entity_label": "Tafelberg",
+   "entity_description": "hill in the Gooi",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "Wagenpad",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Wagon",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  }
+ ]
+}

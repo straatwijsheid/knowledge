@@ -1,0 +1,17 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Oostzaan",
+   "street": "Jacob Corneliszstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jacob Cornelisz van Oostsanen",
+   "entity_description": "Dutch painter and designer of woodcuts (before 1470-1533)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q1029143",
+   "notes": "Wikidata matched 'Jacob Cornelisz' (1 sitelinks); 'Jacob Cornelisz van Oostsanen' (18 sitelinks) is also called 'Jacob Cornelisz' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

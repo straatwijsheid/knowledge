@@ -1,0 +1,29 @@
+{
+ "layer": "corrections",
+ "overrides": [
+  {
+   "gemeente": "Landsmeer",
+   "street": "Waterlandse Hof",
+   "category": "place",
+   "subcategory": "dutch_region",
+   "entity_label": "Waterland",
+   "entity_description": "region north of Amsterdam",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Landsmeer",
+   "street": "Zultestraat",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Sea aster",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a thing, not the place or person of the automatic match"
+  }
+ ]
+}

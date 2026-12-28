@@ -1,0 +1,101 @@
+{
+ "layer": "corrections",
+ "overrides": [
+  {
+   "gemeente": "Koggenland",
+   "street": "Brugstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "bridge",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a street by a bridge; not Bruges"
+  },
+  {
+   "gemeente": "Koggenland",
+   "street": "Dirk Kampstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Dirk Kamp",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Koggenland",
+   "street": "Dirk Laanstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Dirk Laan",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Koggenland",
+   "street": "Jan Kampstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Jan Kamp",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Koggenland",
+   "street": "Oostdijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Koggenland",
+   "street": "Overweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+  },
+  {
+   "gemeente": "Koggenland",
+   "street": "Pieter Grootstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Pieter Groot",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Koggenland",
+   "street": "Weelpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: an ordinary word, not the faraway place or person of the automatic match"
+  }
+ ]
+}

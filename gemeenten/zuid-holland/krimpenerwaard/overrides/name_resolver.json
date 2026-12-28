@@ -75,6 +75,18 @@
   },
   {
    "gemeente": "Krimpenerwaard",
+   "street": "Bosboomhof",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Johannes Bosboom",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'artist_visual' backed by 6 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.487, margin 0.202)"
+  },
+  {
+   "gemeente": "Krimpenerwaard",
    "street": "Buiten de Veerpoort",
    "category": "place",
    "subcategory": "local_landscape_feature",

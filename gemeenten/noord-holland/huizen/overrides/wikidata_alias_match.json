@@ -1,0 +1,53 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Huizen",
+   "street": "Aristoteleslaan",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Aristotle",
+   "entity_description": "Greek philosopher",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q868",
+   "notes": "Wikidata matched 'Aristoteles' (8 sitelinks); 'Aristotle' (321 sitelinks) is also called 'Aristoteles' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Huizen",
+   "street": "Hugo de Grootsingel",
+   "category": "person",
+   "subcategory": "legal_scholar",
+   "entity_label": "Hugo Grotius",
+   "entity_description": "Dutch jurist and scholar (1583-1645)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q154959",
+   "notes": "Wikidata matched 'Hugo de Groot' (3 sitelinks); 'Hugo Grotius' (94 sitelinks) is also called 'Hugo de Groot' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Huizen",
+   "street": "Jacob van Wassenaerstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Jacob van Wassenaer Obdam",
+   "entity_description": "Dutch admiral (1610-1665)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q1386569",
+   "notes": "Wikidata matched 'Jacob van Wassenaer' (1 sitelinks); 'Jacob van Wassenaer Obdam' (11 sitelinks) is also called 'Jacob van Wassenaer' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Huizen",
+   "street": "Jan van Galenstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Johan van Galen",
+   "entity_description": "Dutch admiral",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q71734",
+   "notes": "Wikidata matched 'Jan van Galen' (1 sitelinks); 'Johan van Galen' (11 sitelinks) is also called 'Jan van Galen' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

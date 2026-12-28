@@ -1,0 +1,65 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Hollands Kroon",
+   "street": "Albert Beensweg",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Albert Beens",
+   "entity_description": "Dutch resistance fighter (1918-1944)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'other') read from the person's occupations and description: Dutch resistance fighter (1918-1944)"
+  },
+  {
+   "gemeente": "Hollands Kroon",
+   "street": "Emmahoeve",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Hollands Kroon",
+   "street": "John F. Kennedylaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "John F. Kennedy",
+   "entity_description": "president of the United States from 1961 to 1963 (1917–1963)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'writer_poet') read from the person's occupations and description: president of the United States from 1961 to 1963 (1917–1963)"
+  },
+  {
+   "gemeente": "Hollands Kroon",
+   "street": "Mien Ruysstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Mien Ruys",
+   "entity_description": "Dutch landscape and garden architect (1904-1999)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'other') read from the person's occupations and description: Dutch landscape and garden architect (1904-1999)"
+  },
+  {
+   "gemeente": "Hollands Kroon",
+   "street": "Reine Victoriaweg",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Victoria",
+   "entity_description": "Queen of the United Kingdom from 1837 to 1901 (1819–1901)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'artist_visual') read from the person's occupations and description: Queen of the United Kingdom from 1837 to 1901 (1819–1901)"
+  }
+ ]
+}

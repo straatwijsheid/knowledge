@@ -1,0 +1,113 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Gooise Meren",
+   "street": "Flevolaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Flevo",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/8846563827",
+   "notes": "Same-named OpenStreetMap feature 'Flevo' (place=neighbourhood) 879 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Gooise Meren",
+   "street": "Grote Wiel",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Grote Wiel",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/74531628",
+   "notes": "Same-named OpenStreetMap feature 'Grote Wiel' (natural=water) 94 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Gooise Meren",
+   "street": "Hakkelaarsbrug",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Hakkelaarsbrug",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/423464136",
+   "notes": "Same-named OpenStreetMap feature 'Hakkelaarsbrug' (place=hamlet) 116 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Gooise Meren",
+   "street": "Kleine Wiel",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Kleine Wiel",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/74531031",
+   "notes": "Same-named OpenStreetMap feature 'Kleine Wiel' (natural=water) 175 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Gooise Meren",
+   "street": "Laegieskampweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Laegies Kamp",
+   "entity_description": "park (OpenStreetMap leisure=park); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/6316109",
+   "notes": "Same-named OpenStreetMap feature 'Laegies Kamp' (leisure=park) 347 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Gooise Meren",
+   "street": "Nieuwe Haven",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Nieuwe Haven",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1081160052",
+   "notes": "Same-named OpenStreetMap feature 'Nieuwe Haven' (natural=water) 30 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Gooise Meren",
+   "street": "Oostdijkpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Oostdijk",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/675550946",
+   "notes": "Same-named OpenStreetMap feature 'Oostdijk' (leisure=nature_reserve) 988 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Gooise Meren",
+   "street": "Oude Haven",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Oude Haven",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/74568582",
+   "notes": "Same-named OpenStreetMap feature 'Oude Haven' (natural=water) 63 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Gooise Meren",
+   "street": "Singelgracht",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Singelgracht",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/195584119",
+   "notes": "Same-named OpenStreetMap feature 'Singelgracht' (waterway=canal) 39 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

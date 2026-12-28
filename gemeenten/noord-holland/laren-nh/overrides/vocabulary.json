@@ -1,0 +1,101 @@
+{
+ "layer": "vocabulary",
+ "overrides": [
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "De Kwartel",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Common quail",
+   "entity_description": "Coturnix coturnix; Dutch name 'kwartel'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "De Mees",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Tit",
+   "entity_description": "Paridae; Dutch name 'mees'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "De Sparren",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Spruce",
+   "entity_description": "Picea abies; Dutch name 'sparren'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "Diepenbrocklaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Alphons Diepenbrock",
+   "entity_description": "Composer",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "Sint Janstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint John",
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "Sint Lucasweg",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Luke",
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "Vinkebaan",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Finch",
+   "entity_description": "Fringillidae; Dutch name 'vink'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Laren (NH.)",
+   "street": "Zonnedauw",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Sundew",
+   "entity_description": "Drosera; Dutch name 'zonnedauw'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  }
+ ]
+}

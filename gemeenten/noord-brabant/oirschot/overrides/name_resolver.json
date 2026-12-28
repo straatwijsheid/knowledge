@@ -27,6 +27,18 @@
   },
   {
    "gemeente": "Oirschot",
+   "street": "Heldersestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Den Helder",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.738, margin 0.395)"
+  },
+  {
+   "gemeente": "Oirschot",
    "street": "Kapeldijk",
    "category": "place",
    "subcategory": "local_landmark",

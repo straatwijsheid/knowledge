@@ -1,0 +1,694 @@
+{
+ "corrections": [
+  {
+   "gemeente": "Zaanstad",
+   "street": "Albardastraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johan Willem Albarda",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the neighbourhood is named after Dutch statesmen and politicians"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Albert Huismanpad",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Albert Huisman",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Andes",
+   "category": "place",
+   "subcategory": "mountain",
+   "entity_label": "Andes",
+   "entity_description": "mountain range in South America",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Antillenstraat",
+   "category": "place",
+   "subcategory": "region",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the Caribbean islands"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Balistraat",
+   "category": "place",
+   "subcategory": "dutch_east_indies",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a region of the former Dutch East Indies"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Barendszstraat",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Willem Barentsz",
+   "entity_description": "Dutch Arctic explorer",
+   "confidence": 0.45,
+   "reason": "the automatic match named the wrong person or a place"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Bob Angelostraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Bob Angelo",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Boekenbergpark",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Borneostraat",
+   "category": "place",
+   "subcategory": "dutch_east_indies",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the neighbourhood is named after places in the former Dutch East Indies"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Celebesstraat",
+   "category": "place",
+   "subcategory": "dutch_east_indies",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the neighbourhood is named after places in the former Dutch East Indies"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Czarinastraat",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Damstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word; not a person or place"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "De Wetstraat",
+   "category": "person",
+   "subcategory": "boer_war_figure",
+   "entity_label": "Christiaan de Wet",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the neighbourhood is named after South African leaders"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Delistraat",
+   "category": "place",
+   "subcategory": "dutch_east_indies",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the neighbourhood is named after places in the former Dutch East Indies"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Dirk de Kortestraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Dirk de Korte",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Domela Nieuwenhuisstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Ferdinand Domela Nieuwenhuis",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a statesman"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Eikelaan",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Oak",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the tree, not a Norwegian village"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Evertsenstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Johan Evertsen",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a Dutch naval officer"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Franklinstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Benjamin Franklin",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the American scientist and statesman"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Fred Waltonlaan",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Fred Walton",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "G. Molstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "G. Mol",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Ganimedesstraat",
+   "category": "person",
+   "subcategory": "mythological_figure",
+   "entity_label": "Ganymede",
+   "entity_description": "cupbearer of the gods in Greek myth",
+   "confidence": 0.45,
+   "reason": "the automatic match named the wrong person or a place"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Gerrit Bolkade",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Gerrit Bol",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Guldenakker",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "H Gerhardstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "H. Gerhard",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Harz",
+   "category": "place",
+   "subcategory": "region",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a mountain range"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Hemkade",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Industrieweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "industry",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an industrial estate; not a place named Industrie"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Jaap de Boerstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Jaap de Boer",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Jacob Honigstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Jacob Honig",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Jan Sijbrandsteeg",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Jan Sijbrand",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Jan de Wittestraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Jan de Witte",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Javastraat",
+   "category": "place",
+   "subcategory": "dutch_east_indies",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a region of the former Dutch East Indies"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Johan Vermeerkade",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Johan Vermeer",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Jupiterstraat",
+   "category": "thing",
+   "subcategory": "astronomy",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "planet names"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "K Kanstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "K. Kan",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Kaaikhof",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Kaaikpad",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Kimito",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Klampersstraat",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Krugerstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Paul Kruger",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a leader of the Boer republics, in a neighbourhood named for the Boer war"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "La Palma",
+   "category": "place",
+   "subcategory": null,
+   "entity_label": "La Palma",
+   "entity_description": "one of the Canary Islands",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Leeghwaterstraat",
+   "category": "person",
+   "subcategory": "engineer",
+   "entity_label": "Jan Leeghwater",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the drainage engineer"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Madeira",
+   "category": "place",
+   "subcategory": null,
+   "entity_label": "Madeira",
+   "entity_description": "Portuguese island",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Middelhovenweg",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Middelhoven",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Mosakker",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Nassaukade",
+   "category": "person",
+   "subcategory": "nobility_royalty",
+   "entity_label": "House of Orange-Nassau",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the Dutch royal house, not the city in the Bahamas"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Omberstraat",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Oosterwerf",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Paalveld",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Pieter Lakplantsoen",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Pieter Lak",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Plutostraat",
+   "category": "thing",
+   "subcategory": "astronomy",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "planet names"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Rangerstraat",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Rode Ring",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Rokade",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Castling",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "S. Hartstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "S. Hart",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Sijbrandakker",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Sijbrand",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Smeet",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Talmastraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Syb Talma",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a statesman"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Theodorus de Vriesstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Theodorus de Vries",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Timorstraat",
+   "category": "place",
+   "subcategory": "dutch_east_indies",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the neighbourhood is named after places in the former Dutch East Indies"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Tolstoistraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Leo Tolstoy",
+   "entity_description": "Russian writer",
+   "confidence": 0.45,
+   "reason": "the automatic match named the wrong person or a place"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Tritonlaan",
+   "category": "person",
+   "subcategory": "mythological_figure",
+   "entity_label": "Triton",
+   "entity_description": "sea god of Greek myth",
+   "confidence": 0.45,
+   "reason": "the automatic match named the wrong person or a place"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Van Allenstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "James Van Allen",
+   "entity_description": "American space physicist",
+   "confidence": 0.45,
+   "reason": "the automatic match named the wrong person or a place"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Venhof",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a landscape word"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Vondelpark",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Joost van den Vondel",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the Dutch poet and playwright"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Vondelstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Joost van den Vondel",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the Dutch poet and playwright"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Wibautstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Floor Wibaut",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the neighbourhood is named after Dutch statesmen and politicians"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "van Hogendorpstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Gijsbert Karel van Hogendorp",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a statesman"
+  }
+ ]
+}
