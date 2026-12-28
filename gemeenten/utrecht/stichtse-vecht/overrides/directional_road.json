@@ -1,0 +1,65 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Stichtse Vecht",
+   "street": "Loenenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Loenen",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Stichtse Vecht",
+   "street": "Meeuwenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Meeuwen",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Stichtse Vecht",
+   "street": "Mijndensedijk",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Mijnden",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Stichtse Vecht",
+   "street": "Vreelandseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Vreeland",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Stichtse Vecht",
+   "street": "Woerdenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Woerden",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

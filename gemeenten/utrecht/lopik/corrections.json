@@ -1,0 +1,94 @@
+{
+ "corrections": [
+  {
+   "gemeente": "Lopik",
+   "street": "Ambachtsweg",
+   "category": "thing",
+   "subcategory": "development_concept",
+   "entity_label": null,
+   "entity_description": "Trade, industry or profession term",
+   "confidence": 0.45,
+   "reason": "an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+  },
+  {
+   "gemeente": "Lopik",
+   "street": "Damweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word; not a person or place"
+  },
+  {
+   "gemeente": "Lopik",
+   "street": "De Ruiterpad",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "De Ruiter",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Lopik",
+   "street": "Jan Kooiweg",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Jan Kooi",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Lopik",
+   "street": "Rembrandtsplein",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Rembrandt",
+   "entity_description": "Dutch painter",
+   "confidence": 0.45,
+   "reason": "the automatic match named the wrong person or a place"
+  },
+  {
+   "gemeente": "Lopik",
+   "street": "Uitweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an uitweg is a way out; the rose tag in OpenStreetMap does not fit"
+  },
+  {
+   "gemeente": "Lopik",
+   "street": "Van Mieropstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Van Mierop",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Lopik",
+   "street": "Vrijheidslaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "liberation of the Netherlands",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "named after the liberation in 1944-1945"
+  },
+  {
+   "gemeente": "Lopik",
+   "street": "Wilgestraat",
+   "category": "thing",
+   "subcategory": "flora_tree",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a tree"
+  }
+ ]
+}

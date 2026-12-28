@@ -1,0 +1,41 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "IJsselstein",
+   "street": "Achtersloot",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Achtersloot",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/44954508",
+   "notes": "Same-named OpenStreetMap feature 'Achtersloot' (place=hamlet) 541 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "IJsselstein",
+   "street": "Het Klaphek",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Klaphek",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/11138678569",
+   "notes": "Same-named OpenStreetMap feature 'Klaphek' (place=hamlet) 255 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "IJsselstein",
+   "street": "Prinses Maximahaven",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Prinses Maximahaven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/904484362",
+   "notes": "Same-named OpenStreetMap feature 'Prinses Maximahaven' (waterway=canal) 15 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

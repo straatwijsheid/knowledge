@@ -1,0 +1,94 @@
+{
+ "corrections": [
+  {
+   "gemeente": "Rhenen",
+   "street": "Candialaan",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Rhenen",
+   "street": "Ericalaan",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Heather",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "Erica is heather; the match with a village is wrong"
+  },
+  {
+   "gemeente": "Rhenen",
+   "street": "Hannes Hu",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Rhenen",
+   "street": "Harry Slinger",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Harry Slinger",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Rhenen",
+   "street": "Heideweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+  },
+  {
+   "gemeente": "Rhenen",
+   "street": "Tussenpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Rhenen",
+   "street": "Van Zwietenhof",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Van Zwieten",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Rhenen",
+   "street": "Veenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+  },
+  {
+   "gemeente": "Rhenen",
+   "street": "Wageningselaan",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Wageningen",
+   "entity_description": "town in Gelderland",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  }
+ ]
+}

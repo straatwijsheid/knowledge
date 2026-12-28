@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Bunnik",
+   "street": "Albert Nijlandpad",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Albert Nijland",
+   "entity_description": "Dutch architect",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'other') read from the person's occupations and description: Dutch architect"
+  },
+  {
+   "gemeente": "Bunnik",
+   "street": "Leonard Springerpad",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Leonard Anthony Springer",
+   "entity_description": "Dutch landscape architect (1855-1940)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'artist_visual') read from the person's occupations and description: Dutch landscape architect (1855-1940)"
+  },
+  {
+   "gemeente": "Bunnik",
+   "street": "Sint Nicolaaslaan",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Nicholas",
+   "entity_description": "4th-century Christian bishop and saint",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: 4th-century Christian bishop and saint"
+  }
+ ]
+}

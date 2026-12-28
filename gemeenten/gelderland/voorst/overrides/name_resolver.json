@@ -195,6 +195,18 @@
   },
   {
    "gemeente": "Voorst",
+   "street": "Jan Kokplaats",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'other' backed by 1 classified streets elsewhere, rules ['title_pattern']; neighbours in the buurt/wijk fit it (score 0.592, margin 0.592)"
+  },
+  {
+   "gemeente": "Voorst",
    "street": "Korte Binnenweg",
    "category": "place",
    "subcategory": "local_landscape_feature",

@@ -231,6 +231,18 @@
   },
   {
    "gemeente": "Noordwijk",
+   "street": "Kersenhof",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Cherry",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.565, margin 0.206)"
+  },
+  {
+   "gemeente": "Noordwijk",
    "street": "Kleine Schoolstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -360,6 +372,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.528, margin 0.528)"
+  },
+  {
+   "gemeente": "Noordwijk",
+   "street": "Parelduiker",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Black-throated loon",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.581, margin 0.275)"
+  },
+  {
+   "gemeente": "Noordwijk",
+   "street": "Prunuslaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Prunus (cherry/plum)",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.477, margin 0.2)"
   },
   {
    "gemeente": "Noordwijk",

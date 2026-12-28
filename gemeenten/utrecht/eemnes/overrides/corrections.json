@@ -1,0 +1,53 @@
+{
+ "layer": "corrections",
+ "overrides": [
+  {
+   "gemeente": "Eemnes",
+   "street": "Forelweg",
+   "category": "thing",
+   "subcategory": "fauna_fish",
+   "entity_label": "Trout",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Eemnes",
+   "street": "Heidelaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Eemnes",
+   "street": "Van Wijkplantsoen",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Van Wijk",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Eemnes",
+   "street": "Zegge",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Sedge",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a plant, not a village"
+  }
+ ]
+}

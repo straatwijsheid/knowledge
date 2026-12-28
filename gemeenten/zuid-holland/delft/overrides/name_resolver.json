@@ -303,6 +303,18 @@
   },
   {
    "gemeente": "Delft",
+   "street": "De Genestetstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 3 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.649, margin 0.201)"
+  },
+  {
+   "gemeente": "Delft",
    "street": "De Groene Haven",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -1107,6 +1119,18 @@
   },
   {
    "gemeente": "Delft",
+   "street": "Prunuslaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Prunus (cherry/plum)",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.678, margin 0.2)"
+  },
+  {
+   "gemeente": "Delft",
    "street": "Rietveld",
    "category": "thing",
    "subcategory": null,
@@ -1428,6 +1452,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.527, margin 0.527)"
+  },
+  {
+   "gemeente": "Delft",
+   "street": "Vlinderweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Butterfly",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.581, margin 0.237)"
   },
   {
    "gemeente": "Delft",

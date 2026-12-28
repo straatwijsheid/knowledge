@@ -1,0 +1,53 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Leusden",
+   "street": "Arnhemseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Arnhem",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Leusden",
+   "street": "Doornseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Doorn",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Leusden",
+   "street": "Dorresteinseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Dorrestein",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Leusden",
+   "street": "Leusdensepad",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Leusden",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

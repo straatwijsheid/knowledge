@@ -255,6 +255,18 @@
   },
   {
    "gemeente": "Hoorn",
+   "street": "Lange Kerkstraat",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": "Grote of Sint-Janskerk",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.535, margin 0.535)"
+  },
+  {
+   "gemeente": "Hoorn",
    "street": "Larix",
    "category": "thing",
    "subcategory": null,

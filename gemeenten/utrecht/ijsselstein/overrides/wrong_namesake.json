@@ -1,0 +1,29 @@
+{
+ "layer": "wrong_namesake",
+ "overrides": [
+  {
+   "gemeente": "IJsselstein",
+   "street": "Alaskahof",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Alaska' rejected: a performer or athlete who goes by the street's one word"
+  },
+  {
+   "gemeente": "IJsselstein",
+   "street": "Siriushof",
+   "category": "thing",
+   "subcategory": "astronomy",
+   "entity_label": "Sirius",
+   "entity_description": null,
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Sirius' rejected: the match is a comic artist; the neighbours are stars and planets"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Veenendaal",
+   "street": "Geerseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Geer",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Veenendaal",
+   "street": "Groeneveldselaan",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Groeneveld",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Veenendaal",
+   "street": "Middelbuurtseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Middelbuurt",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

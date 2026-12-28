@@ -399,6 +399,18 @@
   },
   {
    "gemeente": "Alphen aan den Rijn",
+   "street": "Mierikswortel",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Armoracia rusticana",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.467, margin 0.235)"
+  },
+  {
+   "gemeente": "Alphen aan den Rijn",
    "street": "Moerhoek",
    "category": "place",
    "subcategory": "local_landscape_feature",

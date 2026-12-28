@@ -123,6 +123,18 @@
   },
   {
    "gemeente": "Wassenaar",
+   "street": "Lange Kerkdam",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": "Grote of Sint-Janskerk",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.51, margin 0.51)"
+  },
+  {
+   "gemeente": "Wassenaar",
    "street": "Lindenhoflaan",
    "category": "thing",
    "subcategory": null,

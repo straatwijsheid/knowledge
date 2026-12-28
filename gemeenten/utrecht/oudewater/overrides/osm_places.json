@@ -1,0 +1,53 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Oudewater",
+   "street": "Diemerbroek",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Diemerbroek",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/45038220",
+   "notes": "Same-named OpenStreetMap feature 'Diemerbroek' (place=neighbourhood) 54 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Oudewater",
+   "street": "Kerkwetering",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Kerkwetering",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/231619024",
+   "notes": "Same-named OpenStreetMap feature 'Kerkwetering' (waterway=canal) 196 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Oudewater",
+   "street": "Ruige Weide",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Ruigeweide",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/6636055984",
+   "notes": "Same-named OpenStreetMap feature 'Ruigeweide' (place=hamlet) 515 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Oudewater",
+   "street": "Vliet",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Vliet",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/7162555196",
+   "notes": "Same-named OpenStreetMap feature 'Vliet' (place=hamlet) 807 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

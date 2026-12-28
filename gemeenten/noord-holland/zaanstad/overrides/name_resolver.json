@@ -603,6 +603,18 @@
   },
   {
    "gemeente": "Zaanstad",
+   "street": "Prunuslaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Prunus (cherry/plum)",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.559, margin 0.204)"
+  },
+  {
+   "gemeente": "Zaanstad",
    "street": "Ramsbeek",
    "category": "thing",
    "subcategory": null,
@@ -756,6 +768,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.463, margin 0.2)"
+  },
+  {
+   "gemeente": "Zaanstad",
+   "street": "Valeriaanstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Valerian",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.532, margin 0.221)"
   },
   {
    "gemeente": "Zaanstad",

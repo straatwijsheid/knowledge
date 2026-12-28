@@ -111,6 +111,18 @@
   },
   {
    "gemeente": "Texel",
+   "street": "Stormvogel",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Storm petrel",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.665, margin 0.216)"
+  },
+  {
+   "gemeente": "Texel",
    "street": "Veenselangweg",
    "category": "place",
    "subcategory": "local_landscape_feature",

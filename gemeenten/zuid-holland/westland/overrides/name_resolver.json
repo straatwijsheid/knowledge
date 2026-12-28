@@ -387,6 +387,18 @@
   },
   {
    "gemeente": "Westland",
+   "street": "Florastraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Flora (goddess of flowers)",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.456, margin 0.251)"
+  },
+  {
+   "gemeente": "Westland",
    "street": "Fluwijn",
    "category": "thing",
    "subcategory": "fauna",
@@ -924,6 +936,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'military_naval_or_politician' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.454, margin 0.232)"
+  },
+  {
+   "gemeente": "Westland",
+   "street": "Monarchvlinder",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Danaus plexippus",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.628, margin 0.207)"
   },
   {
    "gemeente": "Westland",

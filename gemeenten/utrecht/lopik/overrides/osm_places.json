@@ -1,0 +1,41 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Lopik",
+   "street": "Benschopper Molenvliet",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Benschopper Molenvliet",
+   "entity_description": "natural=wood (OpenStreetMap natural=wood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/1363823",
+   "notes": "Same-named OpenStreetMap feature 'Benschopper Molenvliet' (natural=wood) 33 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Lopik",
+   "street": "Graafdijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Graaf",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/8920280430",
+   "notes": "Same-named OpenStreetMap feature 'Graaf' (place=hamlet) 520 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Lopik",
+   "street": "Uitweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Uitweg",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/5535865660",
+   "notes": "Same-named OpenStreetMap feature 'Uitweg' (place=hamlet) 226 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "De Bilt",
+   "street": "Noord-Houdringelaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Noord-Houdringe",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1470123785",
+   "notes": "Same-named OpenStreetMap feature 'Noord-Houdringe' (leisure=nature_reserve) 902 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "De Bilt",
+   "street": "Schepersveld",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Schepersveld",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1004148165",
+   "notes": "Same-named OpenStreetMap feature 'Schepersveld' (leisure=nature_reserve) 803 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

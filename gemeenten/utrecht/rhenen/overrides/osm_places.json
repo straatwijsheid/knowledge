@@ -1,0 +1,29 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Rhenen",
+   "street": "Zijdvang",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Zijdvang",
+   "entity_description": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/984475238",
+   "notes": "Same-named OpenStreetMap feature 'Zijdvang' (waterway=ditch) 231 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Rhenen",
+   "street": "Zwijnsbergen",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Zwijnsbergen",
+   "entity_description": "forest (OpenStreetMap landuse=forest); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1234448718",
+   "notes": "Same-named OpenStreetMap feature 'Zwijnsbergen' (landuse=forest) 359 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

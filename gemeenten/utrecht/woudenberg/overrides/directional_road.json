@@ -1,0 +1,53 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Woudenberg",
+   "street": "Amersfoortseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Amersfoort",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Woudenberg",
+   "street": "Doornseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Doorn",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Woudenberg",
+   "street": "Geeresteinselaan",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Geerestein",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Woudenberg",
+   "street": "Groenewoudsesteeg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Groenewoud",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

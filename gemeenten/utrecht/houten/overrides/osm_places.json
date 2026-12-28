@@ -1,0 +1,77 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Houten",
+   "street": "Houtensewetering",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Houtensewetering",
+   "entity_description": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/279967625",
+   "notes": "Same-named OpenStreetMap feature 'Houtensewetering' (waterway=ditch) 38 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Houten",
+   "street": "Leebrugpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Leebrug",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/3131333060",
+   "notes": "Same-named OpenStreetMap feature 'Leebrug' (place=neighbourhood) 557 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Houten",
+   "street": "Ossenwaard",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Ossenwaard",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/44761265",
+   "notes": "Same-named OpenStreetMap feature 'Ossenwaard' (place=hamlet) 423 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Houten",
+   "street": "Ravensewetering",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Ravensewetering",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1092112974",
+   "notes": "Same-named OpenStreetMap feature 'Ravensewetering' (waterway=stream) 33 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Houten",
+   "street": "Steenwaardpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Steenwaard",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1408615972",
+   "notes": "Same-named OpenStreetMap feature 'Steenwaard' (leisure=nature_reserve) 694 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Houten",
+   "street": "Verdronken Bos",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Verdronken Bos",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1050878796",
+   "notes": "Same-named OpenStreetMap feature 'Verdronken Bos' (natural=water) 170 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

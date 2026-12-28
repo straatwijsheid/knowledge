@@ -1,0 +1,65 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Woudenberg",
+   "street": "Emmahof",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Woudenberg",
+   "street": "John F. Kennedylaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "John F. Kennedy",
+   "entity_description": "president of the United States from 1961 to 1963 (1917–1963)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'writer_poet') read from the person's occupations and description: president of the United States from 1961 to 1963 (1917–1963)"
+  },
+  {
+   "gemeente": "Woudenberg",
+   "street": "Juliana van Stolberglaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Juliana of Stolberg",
+   "entity_description": "German countess (1506–1580)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: German countess (1506–1580)"
+  },
+  {
+   "gemeente": "Woudenberg",
+   "street": "Piet Heynlaan",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Piet Heyn",
+   "entity_description": "Dutch architect (1857–1929)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'other') read from the person's occupations and description: Dutch architect (1857–1929)"
+  },
+  {
+   "gemeente": "Woudenberg",
+   "street": "Van Ginkellaan",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Sandy van Ginkel",
+   "entity_description": "Dutch-Canadian architect",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'other') read from the person's occupations and description: Dutch-Canadian architect"
+  }
+ ]
+}

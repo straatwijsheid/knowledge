@@ -1,0 +1,53 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Nieuwegein",
+   "street": "Houtenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Houten",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Nieuwegein",
+   "street": "IJsselsteinseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "IJsselstein",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Nieuwegein",
+   "street": "Laagravenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Laagraven",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Nieuwegein",
+   "street": "Zandveldseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Zandveld",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Leusden",
+   "street": "Ansfriduslaan",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Ansfried of Utrecht",
+   "entity_description": "Dutch bishop and count",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q569687",
+   "notes": "Wikidata matched 'Ansfridus Hulsbosch' (0 sitelinks); 'Ansfried of Utrecht' (12 sitelinks) is also called 'Ansfridus' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Leusden",
+   "street": "Geertrudishof",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Gertrude of Nivelles",
+   "entity_description": "Benedictine abbess and saint (626-659)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q235619",
+   "notes": "Wikidata matched 'Geertrudis van Grinsven' (0 sitelinks); 'Gertrude of Nivelles' (31 sitelinks) is also called 'Geertrudis' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Leusden",
+   "street": "Jan van Arkelweg",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "John of Arkel",
+   "entity_description": "Bishop of Utrecht and Liège (1314-1378)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q776595",
+   "notes": "Wikidata matched 'Jan van Arkel' (0 sitelinks); 'John of Arkel' (12 sitelinks) is also called 'Jan van Arkel' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Leusden",
+   "street": "Willem Alexanderhof",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "William Alexander of the Netherlands",
+   "entity_description": "King of the Netherlands (born 1967)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q154952",
+   "notes": "Wikidata matched 'Willem-Alexander' (1 sitelinks); 'William Alexander of the Netherlands' (109 sitelinks) is also called 'Willem Alexander' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Bunnik",
+   "street": "Hogelandseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Hogeland",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Bunnik",
+   "street": "Houtenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Houten",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Bunnik",
+   "street": "Werkhovenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Werkhoven",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

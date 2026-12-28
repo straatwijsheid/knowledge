@@ -1,0 +1,17 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Renswoude",
+   "street": "Slaperdijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Slaperdijk",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/14133499",
+   "notes": "Same-named OpenStreetMap feature 'Slaperdijk' (leisure=nature_reserve) 934 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

@@ -483,6 +483,18 @@
   },
   {
    "gemeente": "Venlo",
+   "street": "Goudvinkweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Bullfinch",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.734, margin 0.227)"
+  },
+  {
+   "gemeente": "Venlo",
    "street": "Grote Parallelstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -1140,6 +1152,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'architect_or_historian' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.577, margin 0.281)"
+  },
+  {
+   "gemeente": "Venlo",
+   "street": "Parelduikerstraat",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Black-throated loon",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.631, margin 0.215)"
   },
   {
    "gemeente": "Venlo",

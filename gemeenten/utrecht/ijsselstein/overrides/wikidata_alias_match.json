@@ -1,0 +1,29 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "IJsselstein",
+   "street": "Johannes Blaeustraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Joan Blaeu",
+   "entity_description": "Dutch cartographer (1596-1673)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q379677",
+   "notes": "Wikidata matched 'Johannes B. Blaeu' (1 sitelinks); 'Joan Blaeu' (27 sitelinks) is also called 'Johannes Blaeu' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "IJsselstein",
+   "street": "Maria van Henegouwenstraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Mary, Countess of Blois",
+   "entity_description": "Countess suo jure of Blois",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q274783",
+   "notes": "Wikidata matched 'Maria van Avesnes' (2 sitelinks); 'Mary, Countess of Blois' (16 sitelinks) is also called 'Maria van Henegouwen' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}
