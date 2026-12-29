@@ -135,6 +135,18 @@
   },
   {
    "gemeente": "Terneuzen",
+   "street": "Amberboomstraat",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Liquidambar styraciflua",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.65, margin 0.228)"
+  },
+  {
+   "gemeente": "Terneuzen",
    "street": "Argusvlinder",
    "category": "thing",
    "subcategory": null,
@@ -999,6 +1011,18 @@
   },
   {
    "gemeente": "Terneuzen",
+   "street": "Paviljoenweg",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": "pavilion",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.538, margin 0.538)"
+  },
+  {
+   "gemeente": "Terneuzen",
    "street": "Platschelp",
    "category": "thing",
    "subcategory": "fauna",
@@ -1080,6 +1104,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.452, margin 0.214)"
+  },
+  {
+   "gemeente": "Terneuzen",
+   "street": "Rietgans",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "taiga bean goose",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.781, margin 0.278)"
   },
   {
    "gemeente": "Terneuzen",

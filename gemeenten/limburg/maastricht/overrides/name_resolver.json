@@ -627,6 +627,18 @@
   },
   {
    "gemeente": "Maastricht",
+   "street": "Raamstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'unspecified_individual' backed by 7 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.574, margin 0.408)"
+  },
+  {
+   "gemeente": "Maastricht",
    "street": "Ravengaard",
    "category": "thing",
    "subcategory": null,
@@ -768,6 +780,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'instrument' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.474, margin 0.278)"
+  },
+  {
+   "gemeente": "Maastricht",
+   "street": "Veldspaatstraat",
+   "category": "thing",
+   "subcategory": "mineral",
+   "entity_label": "feldspar",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mineral' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.63, margin 0.63)"
   },
   {
    "gemeente": "Maastricht",

@@ -195,6 +195,18 @@
   },
   {
    "gemeente": "Heemskerk",
+   "street": "Linthorst Homanstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.71, margin 0.71)"
+  },
+  {
+   "gemeente": "Heemskerk",
    "street": "Léharstraat",
    "category": "person",
    "subcategory": "musician_composer",
@@ -336,6 +348,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.719, margin 0.205)"
+  },
+  {
+   "gemeente": "Heemskerk",
+   "street": "Van Lennepstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.512, margin 0.214)"
+  },
+  {
+   "gemeente": "Heemskerk",
+   "street": "Van Ruusbroecstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 2 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.586, margin 0.209)"
   },
   {
    "gemeente": "Heemskerk",

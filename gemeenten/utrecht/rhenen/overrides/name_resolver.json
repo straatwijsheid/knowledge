@@ -39,6 +39,30 @@
   },
   {
    "gemeente": "Rhenen",
+   "street": "Dwarsweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.484, margin 0.325)"
+  },
+  {
+   "gemeente": "Rhenen",
+   "street": "Het Bosje",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Forest (woodland)",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.547, margin 0.25)"
+  },
+  {
+   "gemeente": "Rhenen",
    "street": "Kampjesweg",
    "category": "place",
    "subcategory": "local_landscape_feature",

@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Voerendaal",
+   "street": "Dassenpad",
+   "category": "thing",
+   "subcategory": "fauna_mammal",
+   "entity_label": "Badger",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna_mammal' backed by 9 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.526, margin 0.256)"
+  },
+  {
+   "gemeente": "Voerendaal",
    "street": "Hamersvaart",
    "category": "place",
    "subcategory": "local_landscape_feature",

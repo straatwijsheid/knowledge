@@ -399,6 +399,18 @@
   },
   {
    "gemeente": "Houten",
+   "street": "Kostersgang",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": "sacristan",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.506, margin 0.506)"
+  },
+  {
+   "gemeente": "Houten",
    "street": "Kriekengaarde",
    "category": "thing",
    "subcategory": null,
@@ -696,6 +708,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.526, margin 0.29)"
+  },
+  {
+   "gemeente": "Houten",
+   "street": "Sandelhout",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "sandalwood",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.677, margin 0.466)"
   },
   {
    "gemeente": "Houten",

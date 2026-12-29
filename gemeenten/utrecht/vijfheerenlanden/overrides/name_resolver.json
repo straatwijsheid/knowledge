@@ -99,6 +99,18 @@
   },
   {
    "gemeente": "Vijfheerenlanden",
+   "street": "Eendrachtsweg",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'explorer' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.468, margin 0.214)"
+  },
+  {
+   "gemeente": "Vijfheerenlanden",
    "street": "Fluitenkruiderf",
    "category": "thing",
    "subcategory": null,

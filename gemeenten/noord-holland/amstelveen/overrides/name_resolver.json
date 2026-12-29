@@ -75,6 +75,18 @@
   },
   {
    "gemeente": "Amstelveen",
+   "street": "Cort van der Lindenplantsoen",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 3 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.659, margin 0.204)"
+  },
+  {
+   "gemeente": "Amstelveen",
    "street": "De Nessermolen",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -216,6 +228,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'monarch_statesman' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.485, margin 0.256)"
+  },
+  {
+   "gemeente": "Amstelveen",
+   "street": "Kuifeend",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Tufted Duck",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 3 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.45, margin 0.242)"
   },
   {
    "gemeente": "Amstelveen",

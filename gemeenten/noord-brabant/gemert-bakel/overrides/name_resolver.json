@@ -408,6 +408,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'fauna' backed by 2 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.461, margin 0.323)"
+  },
+  {
+   "gemeente": "Gemert-Bakel",
+   "street": "Zwarte-Waterweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Zwarte Water",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'river' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.455, margin 0.21)"
   }
  ]
 }

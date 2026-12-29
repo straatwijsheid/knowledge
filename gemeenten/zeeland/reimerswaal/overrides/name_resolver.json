@@ -399,6 +399,18 @@
   },
   {
    "gemeente": "Reimerswaal",
+   "street": "Paviljoen",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": "pavilion",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.558, margin 0.558)"
+  },
+  {
+   "gemeente": "Reimerswaal",
    "street": "Puthoekseweg",
    "category": "place",
    "subcategory": "local_landscape_feature",

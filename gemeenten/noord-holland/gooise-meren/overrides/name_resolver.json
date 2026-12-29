@@ -3,6 +3,30 @@
  "overrides": [
   {
    "gemeente": "Gooise Meren",
+   "street": "Aalscholver",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Great Cormorant",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.704, margin 0.206)"
+  },
+  {
+   "gemeente": "Gooise Meren",
+   "street": "Aalscholverstraat",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Great Cormorant",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.45, margin 0.298)"
+  },
+  {
+   "gemeente": "Gooise Meren",
    "street": "Alberdingk Thijmlaan",
    "category": "person",
    "subcategory": "writer_poet",
@@ -396,6 +420,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.654, margin 0.654)"
+  },
+  {
+   "gemeente": "Gooise Meren",
+   "street": "Waterhoen",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Common Moorhen",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.713, margin 0.223)"
   },
   {
    "gemeente": "Gooise Meren",

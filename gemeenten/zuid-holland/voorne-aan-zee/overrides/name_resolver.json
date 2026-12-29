@@ -615,6 +615,18 @@
   },
   {
    "gemeente": "Voorne aan Zee",
+   "street": "Máximastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'monarch_statesman' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.738, margin 0.239)"
+  },
+  {
+   "gemeente": "Voorne aan Zee",
    "street": "Nieuwdorpsstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -1080,6 +1092,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.53, margin 0.53)"
+  },
+  {
+   "gemeente": "Voorne aan Zee",
+   "street": "Zeedistellaan",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Eryngium maritimum",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.675, margin 0.675)"
   },
   {
    "gemeente": "Voorne aan Zee",

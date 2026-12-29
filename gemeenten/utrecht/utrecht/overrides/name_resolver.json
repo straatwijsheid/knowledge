@@ -1971,6 +1971,18 @@
   },
   {
    "gemeente": "Utrecht",
+   "street": "Voetiusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'religious' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.633, margin 0.633)"
+  },
+  {
+   "gemeente": "Utrecht",
    "street": "Von Weberstraat",
    "category": "person",
    "subcategory": "musician_composer",
@@ -2160,6 +2172,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.48, margin 0.313)"
+  },
+  {
+   "gemeente": "Utrecht",
+   "street": "Zeedistel",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Eryngium maritimum",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.55, margin 0.55)"
   },
   {
    "gemeente": "Utrecht",

@@ -399,6 +399,18 @@
   },
   {
    "gemeente": "Alkmaar",
+   "street": "Dwarsweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.549, margin 0.248)"
+  },
+  {
+   "gemeente": "Alkmaar",
    "street": "Eikelenbergstraat",
    "category": "thing",
    "subcategory": null,
@@ -408,6 +420,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.726, margin 0.726)"
+  },
+  {
+   "gemeente": "Alkmaar",
+   "street": "Emmabrug",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'monarch_statesman' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.764, margin 0.764)"
   },
   {
    "gemeente": "Alkmaar",
@@ -999,6 +1023,18 @@
   },
   {
    "gemeente": "Alkmaar",
+   "street": "Pyrietstraat",
+   "category": "thing",
+   "subcategory": "mineral",
+   "entity_label": "pyrite",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mineral' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.718, margin 0.718)"
+  },
+  {
+   "gemeente": "Alkmaar",
    "street": "Ramen",
    "category": "thing",
    "subcategory": null,
@@ -1176,6 +1212,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.56, margin 0.56)"
+  },
+  {
+   "gemeente": "Alkmaar",
+   "street": "Velduilstraat",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Short-eared Owl",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.797, margin 0.304)"
   },
   {
    "gemeente": "Alkmaar",

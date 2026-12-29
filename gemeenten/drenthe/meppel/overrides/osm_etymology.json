@@ -1,0 +1,29 @@
+{
+ "layer": "osm_etymology",
+ "overrides": [
+  {
+   "gemeente": "Meppel",
+   "street": "Raadhuislaan",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": "Rathaus",
+   "entity_description": "municipal administration building in the German language; for a town hall use Q25550691",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q543654",
+   "notes": "OpenStreetMap wikidata P138: Q543654"
+  },
+  {
+   "gemeente": "Meppel",
+   "street": "Wilhelminastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Wilhelmina of the Netherlands",
+   "entity_description": "Queen of the Netherlands from 1890 to 1948 (1880-1962)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q150747",
+   "notes": "OpenStreetMap wikidata P138: Q150747"
+  }
+ ]
+}

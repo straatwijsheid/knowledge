@@ -147,6 +147,18 @@
   },
   {
    "gemeente": "Blaricum",
+   "street": "Stam",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'architect_or_historian' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.538, margin 0.538)"
+  },
+  {
+   "gemeente": "Blaricum",
    "street": "Verbindingsweg",
    "category": "place",
    "subcategory": "local_landscape_feature",

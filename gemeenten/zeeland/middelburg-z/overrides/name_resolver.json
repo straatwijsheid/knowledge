@@ -423,6 +423,18 @@
   },
   {
    "gemeente": "Middelburg (Z.)",
+   "street": "Kornoeljelaan",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.526, margin 0.23)"
+  },
+  {
+   "gemeente": "Middelburg (Z.)",
    "street": "Korte Geere",
    "category": "place",
    "subcategory": "local_landscape_feature",

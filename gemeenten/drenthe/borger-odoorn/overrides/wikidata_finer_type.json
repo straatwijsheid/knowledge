@@ -1,0 +1,29 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Borger-Odoorn",
+   "street": "Jan Pieter Pad",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan Veth",
+   "entity_description": "Dutch painter (1864–1925)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'scientist') read from the person's occupations and description: Dutch painter (1864–1925)"
+  },
+  {
+   "gemeente": "Borger-Odoorn",
+   "street": "Linnaeuslaan",
+   "category": "person",
+   "subcategory": "scientist_physician",
+   "entity_label": "Carl Linnaeus",
+   "entity_description": "Swedish botanist, physician, and zoologist (1707–1778); developed the foundations of modern taxonomy",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist_physician' (was 'scientist') read from the person's occupations and description: Swedish botanist, physician, and zoologist (1707–1778); developed the "
+  }
+ ]
+}

@@ -267,6 +267,18 @@
   },
   {
    "gemeente": "Enschede",
+   "street": "Grasjuffer",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Ischnura",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.752, margin 0.752)"
+  },
+  {
+   "gemeente": "Enschede",
    "street": "Grote Beerstraat",
    "category": "thing",
    "subcategory": "astronomy",
@@ -831,6 +843,18 @@
   },
   {
    "gemeente": "Enschede",
+   "street": "Velduilstraat",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Short-eared Owl",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.631, margin 0.303)"
+  },
+  {
+   "gemeente": "Enschede",
    "street": "Vogelvlinder",
    "category": "thing",
    "subcategory": null,
@@ -936,6 +960,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.749, margin 0.255)"
+  },
+  {
+   "gemeente": "Enschede",
+   "street": "Waterjuffer",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Coenagrionidae",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.512, margin 0.227)"
   },
   {
    "gemeente": "Enschede",

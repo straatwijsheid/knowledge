@@ -603,6 +603,18 @@
   },
   {
    "gemeente": "Zoetermeer",
+   "street": "Pyriet",
+   "category": "thing",
+   "subcategory": "mineral",
+   "entity_label": "pyrite",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mineral' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.585, margin 0.585)"
+  },
+  {
+   "gemeente": "Zoetermeer",
    "street": "Radijsakker",
    "category": "thing",
    "subcategory": null,

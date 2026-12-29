@@ -27,6 +27,18 @@
   },
   {
    "gemeente": "Hengelo",
+   "street": "Beekjuffer",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Calopteryx",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.533, margin 0.407)"
+  },
+  {
+   "gemeente": "Hengelo",
    "street": "Binnenbeekstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -48,6 +60,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.564, margin 0.305)"
+  },
+  {
+   "gemeente": "Hengelo",
+   "street": "C.T. Storkstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.617, margin 0.617)"
   },
   {
    "gemeente": "Hengelo",
@@ -108,6 +132,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.686, margin 0.686)"
+  },
+  {
+   "gemeente": "Hengelo",
+   "street": "Elsschotplantsoen",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.653, margin 0.204)"
   },
   {
    "gemeente": "Hengelo",
@@ -288,6 +324,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.542, margin 0.542)"
+  },
+  {
+   "gemeente": "Hengelo",
+   "street": "Pyrietstraat",
+   "category": "thing",
+   "subcategory": "mineral",
+   "entity_label": "pyrite",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mineral' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.585, margin 0.585)"
   },
   {
    "gemeente": "Hengelo",

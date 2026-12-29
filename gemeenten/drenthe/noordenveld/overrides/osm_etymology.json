@@ -1,0 +1,29 @@
+{
+ "layer": "osm_etymology",
+ "overrides": [
+  {
+   "gemeente": "Noordenveld",
+   "street": "Roderwolderdijk",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Roderwolde",
+   "entity_description": "village in Noordenveld, the Netherlands",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q2310264",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q2310264"
+  },
+  {
+   "gemeente": "Noordenveld",
+   "street": "Zamenhofstraat",
+   "category": "person",
+   "subcategory": "scientist_physician",
+   "entity_label": "L. L. Zamenhof",
+   "entity_description": "Polish-Jewish physician and inventor of Esperanto (1859-1917)",
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q11758",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q11758"
+  }
+ ]
+}

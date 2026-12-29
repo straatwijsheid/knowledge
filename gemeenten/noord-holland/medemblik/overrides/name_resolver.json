@@ -171,6 +171,30 @@
   },
   {
    "gemeente": "Medemblik",
+   "street": "Rietakker",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Reed",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.462, margin 0.21)"
+  },
+  {
+   "gemeente": "Medemblik",
+   "street": "Rietgans",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "taiga bean goose",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.605, margin 0.214)"
+  },
+  {
+   "gemeente": "Medemblik",
    "street": "Rietveen",
    "category": "thing",
    "subcategory": null,

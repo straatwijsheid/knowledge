@@ -99,6 +99,18 @@
   },
   {
    "gemeente": "Bodegraven-Reeuwijk",
+   "street": "Eendrachtsweg",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'explorer' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.46, margin 0.214)"
+  },
+  {
+   "gemeente": "Bodegraven-Reeuwijk",
    "street": "Gravin Margarethastraat",
    "category": "person",
    "subcategory": "politician_statesman",
@@ -324,6 +336,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.738, margin 0.435)"
+  },
+  {
+   "gemeente": "Bodegraven-Reeuwijk",
+   "street": "Waterhoen",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Common Moorhen",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.656, margin 0.234)"
   },
   {
    "gemeente": "Bodegraven-Reeuwijk",

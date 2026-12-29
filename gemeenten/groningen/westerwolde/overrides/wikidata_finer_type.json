@@ -1,0 +1,29 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Westerwolde",
+   "street": "Robert Kochstraat",
+   "category": "person",
+   "subcategory": "scientist_physician",
+   "entity_label": "Robert Koch",
+   "entity_description": "German physician, bacteriologist (1843–1910)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist_physician' (was 'scientist') read from the person's occupations and description: German physician, bacteriologist (1843–1910)"
+  },
+  {
+   "gemeente": "Westerwolde",
+   "street": "Sint Luciastraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Lucy",
+   "entity_description": "saint from Italy",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: saint from Italy"
+  }
+ ]
+}

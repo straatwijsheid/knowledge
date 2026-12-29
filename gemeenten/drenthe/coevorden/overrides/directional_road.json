@@ -1,0 +1,53 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Coevorden",
+   "street": "Dalerveensestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Dalerveen",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Coevorden",
+   "street": "Noordenveldseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Noordenveld",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Coevorden",
+   "street": "Ossehaarseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Ossehaar",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Coevorden",
+   "street": "Sallandsestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Salland",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

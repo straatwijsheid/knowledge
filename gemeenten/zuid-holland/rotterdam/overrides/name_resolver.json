@@ -267,6 +267,18 @@
   },
   {
    "gemeente": "Rotterdam",
+   "street": "Aalscholver",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Great Cormorant",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.531, margin 0.2)"
+  },
+  {
+   "gemeente": "Rotterdam",
    "street": "Aalscholverstraat",
    "category": "thing",
    "subcategory": "fauna",
@@ -1224,6 +1236,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.531, margin 0.226)"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Grift",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'unspecified_individual' backed by 9 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.528, margin 0.348)"
   },
   {
    "gemeente": "Rotterdam",
@@ -3519,6 +3543,18 @@
   },
   {
    "gemeente": "Rotterdam",
+   "street": "Voetiushof",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'religious' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.606, margin 0.606)"
+  },
+  {
+   "gemeente": "Rotterdam",
    "street": "Vogelaarspad",
    "category": "thing",
    "subcategory": null,
@@ -4419,6 +4455,18 @@
   },
   {
    "gemeente": "Rotterdam",
+   "street": "Weigelialaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Weigela",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.524, margin 0.225)"
+  },
+  {
+   "gemeente": "Rotterdam",
    "street": "West-Kruiskade",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -4548,6 +4596,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.479, margin 0.297)"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Zeedistel",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Eryngium maritimum",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.558, margin 0.558)"
   },
   {
    "gemeente": "Rotterdam",

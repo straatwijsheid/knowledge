@@ -615,6 +615,18 @@
   },
   {
    "gemeente": "Hoeksche Waard",
+   "street": "Kuifeend",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Tufted Duck",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 3 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.454, margin 0.238)"
+  },
+  {
+   "gemeente": "Hoeksche Waard",
    "street": "Laan 1",
    "category": "place",
    "subcategory": "local_landscape_feature",

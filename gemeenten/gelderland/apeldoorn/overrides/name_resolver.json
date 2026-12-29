@@ -1515,6 +1515,18 @@
   },
   {
    "gemeente": "Apeldoorn",
+   "street": "Reest",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Reest",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'river' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.57, margin 0.221)"
+  },
+  {
+   "gemeente": "Apeldoorn",
    "street": "Rendierstraat",
    "category": "thing",
    "subcategory": null,
