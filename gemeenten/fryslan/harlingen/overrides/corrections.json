@@ -1,0 +1,89 @@
+{
+ "layer": "corrections",
+ "overrides": [
+  {
+   "gemeente": "Harlingen",
+   "street": "Babingaweg",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Babinga",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Harlingen",
+   "street": "Celciusstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Anders Celsius",
+   "entity_description": "Swedish astronomer",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the automatic match named the wrong person or a place"
+  },
+  {
+   "gemeente": "Harlingen",
+   "street": "Industrieweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "industry",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: an industrial estate; not a place named Industrie"
+  },
+  {
+   "gemeente": "Harlingen",
+   "street": "Ludingaweg",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Ludinga",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Harlingen",
+   "street": "Romastraat",
+   "category": "place",
+   "subcategory": "city",
+   "entity_label": "Rome",
+   "entity_description": "capital of Italy",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the automatic match was a smaller or different place of the same name"
+  },
+  {
+   "gemeente": "Harlingen",
+   "street": "Roniaweg",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Harlingen",
+   "street": "Vianen",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: what the name refers to is not established; the automatic match does not fit"
+  }
+ ]
+}

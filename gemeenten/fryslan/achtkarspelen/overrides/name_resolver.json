@@ -1,0 +1,77 @@
+{
+ "layer": "name_resolver",
+ "overrides": [
+  {
+   "gemeente": "Achtkarspelen",
+   "street": "De Bulten",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.458, margin 0.277)"
+  },
+  {
+   "gemeente": "Achtkarspelen",
+   "street": "Groenkamp",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'unspecified_individual' backed by 19 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.473, margin 0.296)"
+  },
+  {
+   "gemeente": "Achtkarspelen",
+   "street": "Lange Turf",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.545, margin 0.545)"
+  },
+  {
+   "gemeente": "Achtkarspelen",
+   "street": "Menno van Coehoornstrjitte",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Menno van Coehoorn",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.642, margin 0.642)"
+  },
+  {
+   "gemeente": "Achtkarspelen",
+   "street": "Simke Kloostermanstrjitte",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.833, margin 0.833)"
+  },
+  {
+   "gemeente": "Achtkarspelen",
+   "street": "Westkern",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.832, margin 0.832)"
+  }
+ ]
+}

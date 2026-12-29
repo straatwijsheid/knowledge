@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Achtkarspelen",
+   "street": "Dotter",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Dotter",
+   "entity_description": "Swedish singer and songwriter",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'other') read from the person's occupations and description: Swedish singer and songwriter"
+  },
+  {
+   "gemeente": "Achtkarspelen",
+   "street": "Koop Kuipersweg",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Koop Kuipers",
+   "entity_description": "Dutch architect and local politician (1893–1949)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'other') read from the person's occupations and description: Dutch architect and local politician (1893–1949)"
+  },
+  {
+   "gemeente": "Achtkarspelen",
+   "street": "Taeke Schuilengalaan",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Taeke Schuilenga",
+   "entity_description": null,
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'explorer' (was 'other') read from the person's occupations and description: "
+  }
+ ]
+}

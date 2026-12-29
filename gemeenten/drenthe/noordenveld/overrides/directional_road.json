@@ -3,6 +3,30 @@
  "overrides": [
   {
    "gemeente": "Noordenveld",
+   "street": "Bakkeveenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Bakkeveen",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Noordenveld",
+   "street": "Nijlandseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Nijland",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Noordenveld",
    "street": "Noordsepad",
    "category": "place",
    "subcategory": "dutch_town",

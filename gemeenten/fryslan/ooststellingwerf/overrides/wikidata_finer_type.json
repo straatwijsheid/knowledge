@@ -1,0 +1,53 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Ooststellingwerf",
+   "street": "Anne Vondelingstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Anne Vondeling",
+   "entity_description": "Dutch politician (1916-1979)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'scientist') read from the person's occupations and description: Dutch politician (1916-1979)"
+  },
+  {
+   "gemeente": "Ooststellingwerf",
+   "street": "Laurentiusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Laurentius",
+   "entity_description": "archpriest, antipope elected in 498",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: archpriest, antipope elected in 498"
+  },
+  {
+   "gemeente": "Ooststellingwerf",
+   "street": "P.J. Troelstrastraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Jelles Troelstra",
+   "entity_description": "Dutch politician (1860-1930)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'writer_poet') read from the person's occupations and description: Dutch politician (1860-1930)"
+  },
+  {
+   "gemeente": "Ooststellingwerf",
+   "street": "Van Brederodestraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Zr. van Brederode",
+   "entity_description": "photographer",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: photographer"
+  }
+ ]
+}

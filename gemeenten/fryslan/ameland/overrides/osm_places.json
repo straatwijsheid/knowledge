@@ -1,0 +1,53 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Ameland",
+   "street": "Bramerduinenpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Bramerduinen",
+   "entity_description": "natural=scrub (OpenStreetMap natural=scrub); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/4429009",
+   "notes": "Same-named OpenStreetMap feature 'Bramerduinen' (natural=scrub) 624 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Ameland",
+   "street": "De Blieke",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "De Blieke",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/3255135658",
+   "notes": "Same-named OpenStreetMap feature 'De Blieke' (place=locality) 29 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Ameland",
+   "street": "Klein Vaarwaterweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Klein vaarwater",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/3254463246",
+   "notes": "Same-named OpenStreetMap feature 'Klein vaarwater' (place=locality) 132 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Ameland",
+   "street": "Kooiplaats",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kooiplaats",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/3254463243",
+   "notes": "Same-named OpenStreetMap feature 'Kooiplaats' (place=hamlet) 12 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

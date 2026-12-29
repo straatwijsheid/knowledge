@@ -1,0 +1,89 @@
+{
+ "layer": "vocabulary",
+ "overrides": [
+  {
+   "gemeente": "Vlieland",
+   "street": "Berkenlaan",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Birch",
+   "entity_description": "Betula; Dutch name 'berk'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Vlieland",
+   "street": "Bremweg",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Broom",
+   "entity_description": "Cytisus scoparius; Dutch name 'brem'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Vlieland",
+   "street": "Dennenlaan",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Pine",
+   "entity_description": "Pinus; Dutch name 'den'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Vlieland",
+   "street": "Esdoornlaan",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Maple",
+   "entity_description": "Acer; Dutch name 'esdoorn'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Vlieland",
+   "street": "Meidoornlaan",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Hawthorn",
+   "entity_description": "Crataegus; Dutch name 'meidoorn'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Vlieland",
+   "street": "Sint Nicolaasglop",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Nicolaasglop",
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Vlieland",
+   "street": "Sparrenlaan",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Spruce",
+   "entity_description": "Picea abies; Dutch name 'sparren'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  }
+ ]
+}

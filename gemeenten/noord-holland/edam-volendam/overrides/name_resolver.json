@@ -243,6 +243,18 @@
   },
   {
    "gemeente": "Edam-Volendam",
+   "street": "Plutostraat",
+   "category": "person",
+   "subcategory": "mythological_figure",
+   "entity_label": "Pluto",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mythological_figure' backed by 15 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.525, margin 0.204)"
+  },
+  {
+   "gemeente": "Edam-Volendam",
    "street": "Scholeksterstraat",
    "category": "thing",
    "subcategory": "fauna",

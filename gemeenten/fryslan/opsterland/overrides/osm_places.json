@@ -1,0 +1,77 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Opsterland",
+   "street": "De Kromten",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "De Kromten",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/86729248",
+   "notes": "Same-named OpenStreetMap feature 'De Kromten' (natural=water) 181 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Opsterland",
+   "street": "Foarwurk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Foarwurk",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47934456",
+   "notes": "Same-named OpenStreetMap feature 'Foarwurk' (place=hamlet) 61 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Opsterland",
+   "street": "Klein Groningen",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Klein Groningen",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/11682207911",
+   "notes": "Same-named OpenStreetMap feature 'Klein Groningen' (place=hamlet) 127 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Opsterland",
+   "street": "Mûdjip",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Mûdjip",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/86728188",
+   "notes": "Same-named OpenStreetMap feature 'Mûdjip' (natural=water) 15 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Opsterland",
+   "street": "Petersburg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Petersburg",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47801983",
+   "notes": "Same-named OpenStreetMap feature 'Petersburg' (place=hamlet) 234 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Opsterland",
+   "street": "Ulesprong",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Ulesprong",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47833859",
+   "notes": "Same-named OpenStreetMap feature 'Ulesprong' (place=hamlet) 330 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}
