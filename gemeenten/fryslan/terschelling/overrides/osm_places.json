@@ -1,0 +1,101 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Terschelling",
+   "street": "Dellewal",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Dellewal",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/498829392",
+   "notes": "Same-named OpenStreetMap feature 'Dellewal' (place=neighbourhood) 140 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Terschelling",
+   "street": "Groene Strand",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Groene Strand",
+   "entity_description": "grassland (OpenStreetMap natural=grassland); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/1638430",
+   "notes": "Same-named OpenStreetMap feature 'Groene Strand' (natural=grassland) 534 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Terschelling",
+   "street": "Hoorner Kooiweg",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Hoornerkooi",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/119095667",
+   "notes": "Same-named OpenStreetMap feature 'Hoornerkooi' (natural=water) 234 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Terschelling",
+   "street": "Horp",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Horp",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/48447974",
+   "notes": "Same-named OpenStreetMap feature 'Horp' (place=neighbourhood) 81 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Terschelling",
+   "street": "Kaard",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kaard",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/48445772",
+   "notes": "Same-named OpenStreetMap feature 'Kaard' (place=hamlet) 12 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Terschelling",
+   "street": "Kinnum",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kinnum",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/48444899",
+   "notes": "Same-named OpenStreetMap feature 'Kinnum' (place=hamlet) 78 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Terschelling",
+   "street": "Ponswielweg",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Ponswiel",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/119091042",
+   "notes": "Same-named OpenStreetMap feature 'Ponswiel' (natural=water) 268 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Terschelling",
+   "street": "Striep",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Striep",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/1405547023",
+   "notes": "Same-named OpenStreetMap feature 'Striep' (place=hamlet) 58 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

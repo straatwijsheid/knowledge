@@ -1,0 +1,53 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Noardeast-Fryslân",
+   "street": "Festus Hommiusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Festus Hommius",
+   "entity_description": "Dutch theologian (1576-1642)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'writer_poet') read from the person's occupations and description: Dutch theologian (1576-1642)"
+  },
+  {
+   "gemeente": "Noardeast-Fryslân",
+   "street": "Gemma Frisiusstraat",
+   "category": "person",
+   "subcategory": "scientist_physician",
+   "entity_label": "Gemma Frisius",
+   "entity_description": "Frisian physician, mathematician and cartographer (1508–1555)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist_physician' (was 'scientist') read from the person's occupations and description: Frisian physician, mathematician and cartographer (1508–1555)"
+  },
+  {
+   "gemeente": "Noardeast-Fryslân",
+   "street": "Turfmarkt",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Turf",
+   "entity_description": "French comics artist",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: French comics artist"
+  },
+  {
+   "gemeente": "Noardeast-Fryslân",
+   "street": "Woldringhstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Woldringh (Heiloo)",
+   "entity_description": "photographer",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: photographer"
+  }
+ ]
+}

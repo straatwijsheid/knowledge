@@ -1,0 +1,53 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Tytsjerksteradiel",
+   "street": "Bartlehiem",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Bartlehiem",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/4320431436",
+   "notes": "Same-named OpenStreetMap feature 'Bartlehiem' (place=hamlet) 152 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Tytsjerksteradiel",
+   "street": "Gytsjerksterhoeke",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Gytsjerksterhoeke",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/48261478",
+   "notes": "Same-named OpenStreetMap feature 'Gytsjerksterhoeke' (place=hamlet) 165 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Tytsjerksteradiel",
+   "street": "It Heechsân",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "It Heechsân",
+   "entity_description": "village (OpenStreetMap place=village); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/5091486794",
+   "notes": "Same-named OpenStreetMap feature 'It Heechsân' (place=village) 207 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Tytsjerksteradiel",
+   "street": "Lytsegeast",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Lytse Geast",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/48164970",
+   "notes": "Same-named OpenStreetMap feature 'Lytse Geast' (place=hamlet) 422 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

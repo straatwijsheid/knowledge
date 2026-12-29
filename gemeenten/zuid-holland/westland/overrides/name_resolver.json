@@ -315,6 +315,18 @@
   },
   {
    "gemeente": "Westland",
+   "street": "De Nesse",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Nes",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 5 classified streets elsewhere, rules ['directional_road', 'place_name']; neighbours in the buurt/wijk fit it (score 0.48, margin 0.364)"
+  },
+  {
+   "gemeente": "Westland",
    "street": "De Schie",
    "category": "place",
    "subcategory": "river",
@@ -804,6 +816,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'fauna' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.534, margin 0.251)"
+  },
+  {
+   "gemeente": "Westland",
+   "street": "Korte Kruisweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.452, margin 0.239)"
   },
   {
    "gemeente": "Westland",

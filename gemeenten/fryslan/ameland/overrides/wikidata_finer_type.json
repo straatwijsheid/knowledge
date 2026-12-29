@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Ameland",
+   "street": "Hans Jochemstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Hans Jochem",
+   "entity_description": "German architect (1923-2017)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'architect_or_historian' (was 'other') read from the person's occupations and description: German architect (1923-2017)"
+  },
+  {
+   "gemeente": "Ameland",
+   "street": "Jacob de Vriesstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jacob de Vries",
+   "entity_description": "Dutch photographer (1861–1943)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: Dutch photographer (1861–1943)"
+  },
+  {
+   "gemeente": "Ameland",
+   "street": "Willibrordusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Willibrord",
+   "entity_description": "7th–8th-century Anglo-Saxon missionary bishop, Catholic saint, Apostle of the Frisians and first bishop of Utrecht",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: 7th–8th-century Anglo-Saxon missionary bishop, Catholic saint, Apostle"
+  }
+ ]
+}

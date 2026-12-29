@@ -1,0 +1,65 @@
+{
+ "layer": "vocabulary",
+ "overrides": [
+  {
+   "gemeente": "Dantumadiel",
+   "street": "De Berken",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Birch",
+   "entity_description": "Betula; Dutch name 'berk'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Dantumadiel",
+   "street": "De Elzen",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Alder",
+   "entity_description": "Alnus glutinosa; Dutch name 'elzen'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Dantumadiel",
+   "street": "De Gentiaan",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Gentian",
+   "entity_description": "Gentiana; Dutch name 'gentiaan'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Dantumadiel",
+   "street": "Leeuwerikstraat",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Skylark",
+   "entity_description": "Alauda arvensis; Dutch name 'leeuwerik'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Dantumadiel",
+   "street": "Sleedoorn",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Blackthorn",
+   "entity_description": "Prunus spinosa; Dutch name 'sleedoorn'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  }
+ ]
+}

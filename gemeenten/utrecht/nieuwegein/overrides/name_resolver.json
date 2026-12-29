@@ -459,6 +459,18 @@
   },
   {
    "gemeente": "Nieuwegein",
+   "street": "Kelvinbaan",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Lord Kelvin",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 13 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.607, margin 0.212)"
+  },
+  {
+   "gemeente": "Nieuwegein",
    "street": "Kersegaarde",
    "category": "thing",
    "subcategory": null,

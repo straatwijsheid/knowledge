@@ -1,0 +1,101 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Weststellingwerf",
+   "street": "Blauwhof",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Blauwhof",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/13967869822",
+   "notes": "Same-named OpenStreetMap feature 'Blauwhof' (place=locality) 256 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Weststellingwerf",
+   "street": "Gracht",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Gracht",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/89593660",
+   "notes": "Same-named OpenStreetMap feature 'Gracht' (natural=water) 59 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Weststellingwerf",
+   "street": "Lombokweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Lombok",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47556725",
+   "notes": "Same-named OpenStreetMap feature 'Lombok' (place=hamlet) 309 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Weststellingwerf",
+   "street": "Overburen",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Overburen",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47511426",
+   "notes": "Same-named OpenStreetMap feature 'Overburen' (place=hamlet) 433 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Weststellingwerf",
+   "street": "Rode Dorp",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Rode Dorp",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47601293",
+   "notes": "Same-named OpenStreetMap feature 'Rode Dorp' (place=hamlet) 140 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Weststellingwerf",
+   "street": "Schipslootweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Schipsloot",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/206262618",
+   "notes": "Same-named OpenStreetMap feature 'Schipsloot' (waterway=canal) 517 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Weststellingwerf",
+   "street": "Schoterzijl",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Schoterzijl",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/4469208100",
+   "notes": "Same-named OpenStreetMap feature 'Schoterzijl' (place=hamlet) 48 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Weststellingwerf",
+   "street": "de Koeboschlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "de Koebosch",
+   "entity_description": "forest (OpenStreetMap landuse=forest); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/89347149",
+   "notes": "Same-named OpenStreetMap feature 'de Koebosch' (landuse=forest) 71 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

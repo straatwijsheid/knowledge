@@ -423,6 +423,18 @@
   },
   {
    "gemeente": "Rotterdam",
+   "street": "Amelandseplein",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Ameland",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 2 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.623, margin 0.623)"
+  },
+  {
+   "gemeente": "Rotterdam",
    "street": "Appelgaarde",
    "category": "thing",
    "subcategory": null,
@@ -2796,6 +2808,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'writer_poet' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.533, margin 0.269)"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Plutostraat",
+   "category": "person",
+   "subcategory": "mythological_figure",
+   "entity_label": "Pluto",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mythological_figure' backed by 15 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.533, margin 0.208)"
   },
   {
    "gemeente": "Rotterdam",

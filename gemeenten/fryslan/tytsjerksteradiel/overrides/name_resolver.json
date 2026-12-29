@@ -1,0 +1,89 @@
+{
+ "layer": "name_resolver",
+ "overrides": [
+  {
+   "gemeente": "Tytsjerksteradiel",
+   "street": "Achterwei",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.547, margin 0.547)"
+  },
+  {
+   "gemeente": "Tytsjerksteradiel",
+   "street": "Cichoreistraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Chicory",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.464, margin 0.34)"
+  },
+  {
+   "gemeente": "Tytsjerksteradiel",
+   "street": "Kikkerpad",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Anura",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.466, margin 0.347)"
+  },
+  {
+   "gemeente": "Tytsjerksteradiel",
+   "street": "Koekoekswei",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Cuckoo",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.529, margin 0.529)"
+  },
+  {
+   "gemeente": "Tytsjerksteradiel",
+   "street": "Simke Kloostermanstrjitte",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.764, margin 0.764)"
+  },
+  {
+   "gemeente": "Tytsjerksteradiel",
+   "street": "Vossenburcht",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Fox",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.61, margin 0.61)"
+  },
+  {
+   "gemeente": "Tytsjerksteradiel",
+   "street": "Waling Dykstrastrjitte",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.764, margin 0.764)"
+  }
+ ]
+}

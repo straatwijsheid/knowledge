@@ -471,6 +471,18 @@
   },
   {
    "gemeente": "Alphen aan den Rijn",
+   "street": "Nesse",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Nes",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 5 classified streets elsewhere, rules ['directional_road', 'place_name']; neighbours in the buurt/wijk fit it (score 0.546, margin 0.439)"
+  },
+  {
+   "gemeente": "Alphen aan den Rijn",
    "street": "Nieuwe Hoefweg",
    "category": "place",
    "subcategory": "local_landscape_feature",

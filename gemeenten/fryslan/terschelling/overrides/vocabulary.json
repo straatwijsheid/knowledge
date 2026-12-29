@@ -1,0 +1,65 @@
+{
+ "layer": "vocabulary",
+ "overrides": [
+  {
+   "gemeente": "Terschelling",
+   "street": "Ceresstraat",
+   "category": "person",
+   "subcategory": "mythological_figure",
+   "entity_label": "Ceres",
+   "entity_description": "Mythological figure or deity",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Terschelling",
+   "street": "Dennenweg",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Pine",
+   "entity_description": "Pinus; Dutch name 'den'",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Terschelling",
+   "street": "Europalaan",
+   "category": "place",
+   "subcategory": "country",
+   "entity_label": "Europe",
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Terschelling",
+   "street": "Prinses Margrietlaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Princess Margriet",
+   "entity_description": null,
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  },
+  {
+   "gemeente": "Terschelling",
+   "street": "Rozenlaan",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Rose",
+   "entity_description": "Rosa; Dutch name 'rozen'",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": null
+  }
+ ]
+}

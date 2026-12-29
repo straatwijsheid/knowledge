@@ -1,0 +1,17 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Heerenveen",
+   "street": "A. Kuyperstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Abraham Kuyper",
+   "entity_description": "Prime Minister of the Netherlands (1837-1920)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q320014",
+   "notes": "Wikidata matched 'A. Kuypers' (0 sitelinks); 'Abraham Kuyper' (42 sitelinks) is also called 'A. Kuyper' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}
