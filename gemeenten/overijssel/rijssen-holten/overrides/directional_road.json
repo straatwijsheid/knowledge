@@ -1,0 +1,41 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Rijssen-Holten",
+   "street": "Larenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Laren",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Rijssen-Holten",
+   "street": "Okkenbroekseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Okkenbroek",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Rijssen-Holten",
+   "street": "Wierdensestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Wierden",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

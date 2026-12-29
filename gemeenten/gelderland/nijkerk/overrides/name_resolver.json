@@ -27,6 +27,18 @@
   },
   {
    "gemeente": "Nijkerk",
+   "street": "Amandel",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "almond",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.534, margin 0.203)"
+  },
+  {
+   "gemeente": "Nijkerk",
    "street": "Appelsestraat",
    "category": "thing",
    "subcategory": null,
@@ -84,6 +96,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.691, margin 0.691)"
+  },
+  {
+   "gemeente": "Nijkerk",
+   "street": "Bramenhof",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "blackberry",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.552, margin 0.418)"
   },
   {
    "gemeente": "Nijkerk",

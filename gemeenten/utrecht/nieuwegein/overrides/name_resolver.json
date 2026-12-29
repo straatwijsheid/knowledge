@@ -591,6 +591,18 @@
   },
   {
    "gemeente": "Nieuwegein",
+   "street": "Matkopsingel",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Willow Tit",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.812, margin 0.251)"
+  },
+  {
+   "gemeente": "Nieuwegein",
    "street": "Melissegaarde",
    "category": "thing",
    "subcategory": null,
@@ -624,6 +636,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.667, margin 0.333)"
+  },
+  {
+   "gemeente": "Nieuwegein",
+   "street": "Morsebaan",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Samuel Morse",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 7 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.592, margin 0.204)"
   },
   {
    "gemeente": "Nieuwegein",
@@ -744,6 +768,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.827, margin 0.827)"
+  },
+  {
+   "gemeente": "Nieuwegein",
+   "street": "Rendierweide",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Reindeer",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.818, margin 0.219)"
   },
   {
    "gemeente": "Nieuwegein",
@@ -888,6 +924,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.837, margin 0.302)"
+  },
+  {
+   "gemeente": "Nieuwegein",
+   "street": "Strawinskystraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.599, margin 0.249)"
   },
   {
    "gemeente": "Nieuwegein",

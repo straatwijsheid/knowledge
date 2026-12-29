@@ -1,6 +1,7 @@
 {
  "_comment": "Gemeente acquisition exceptions (src/acquire.py). Default for any gemeente: street network from the outline of its own CBS/PDOK buurten, buurten fetched under the same name. Listed here only where that fails.",
  "aliases": {
+  "Hengelo": {"pdok": "Hengelo (O.)"},
   "Nuenen": {
    "pdok": "Nuenen, Gerwen en Nederwetten",
    "place": "Nuenen, North Brabant, Netherlands"

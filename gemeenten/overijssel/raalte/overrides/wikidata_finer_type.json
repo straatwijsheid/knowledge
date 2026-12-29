@@ -1,0 +1,65 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Raalte",
+   "street": "Beethovenlaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Ludwig van Beethoven",
+   "entity_description": "German composer (1770-1827)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'writer_poet') read from the person's occupations and description: German composer (1770-1827)"
+  },
+  {
+   "gemeente": "Raalte",
+   "street": "Bernhard van Galenstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Christoph Bernhard von Galen",
+   "entity_description": "German bishop",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: German bishop"
+  },
+  {
+   "gemeente": "Raalte",
+   "street": "Emmastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Raalte",
+   "street": "Pereland",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Perelandra Waddle",
+   "entity_description": "Métis artist in what is known as Canada",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: Métis artist in what is known as Canada"
+  },
+  {
+   "gemeente": "Raalte",
+   "street": "van Laarstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "van Laar",
+   "entity_description": "photographer",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: photographer"
+  }
+ ]
+}

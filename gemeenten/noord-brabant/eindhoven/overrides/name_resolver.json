@@ -63,6 +63,18 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Amandelpark",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "almond",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.756, margin 0.267)"
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Andromedaplaats",
    "category": "thing",
    "subcategory": "astronomy",
@@ -912,6 +924,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'musician_composer' backed by 9 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.857, margin 0.645)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Reimslaan",
+   "category": "place",
+   "subcategory": "foreign_town",
+   "entity_label": "Reims",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'foreign_town' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.578, margin 0.336)"
   },
   {
    "gemeente": "Eindhoven",

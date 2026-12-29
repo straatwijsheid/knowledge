@@ -1,0 +1,173 @@
+{
+ "layer": "corrections",
+ "overrides": [
+  {
+   "gemeente": "Lelystad",
+   "street": "Agorabaan",
+   "category": "thing",
+   "subcategory": "architecture_term",
+   "entity_label": "Agora, a market square",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Lelystad",
+   "street": "Agorahof",
+   "category": "thing",
+   "subcategory": "architecture_term",
+   "entity_label": "Agora, a market square",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Lelystad",
+   "street": "Agoraweg",
+   "category": "thing",
+   "subcategory": "architecture_term",
+   "entity_label": "Agora, a market square",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Lelystad",
+   "street": "Airport Plaza",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Airport",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Lelystad",
+   "street": "Eendragt",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Unity",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Lelystad",
+   "street": "Jagersbos",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Lelystad",
+   "street": "Marke",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: 'marke' is the old common land of a village, not the Belgian place"
+  },
+  {
+   "gemeente": "Lelystad",
+   "street": "Marquette",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Lelystad",
+   "street": "Memelstraat",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Memel",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the river; the automatic match named something else"
+  },
+  {
+   "gemeente": "Lelystad",
+   "street": "Parlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Lelystad",
+   "street": "Pekstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Pitch",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Lelystad",
+   "street": "Roderveld",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Lelystad",
+   "street": "Verlaatweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Lelystad",
+   "street": "Visbystraat",
+   "category": "place",
+   "subcategory": "city",
+   "entity_label": "Visby",
+   "entity_description": "town on Gotland, Sweden",
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the automatic match was a smaller or different place of the same name"
+  }
+ ]
+}

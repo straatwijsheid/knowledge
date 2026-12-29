@@ -1,0 +1,29 @@
+{
+ "layer": "person_consensus",
+ "overrides": [
+  {
+   "gemeente": "Oldenzaal",
+   "street": "Fabritiusstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Carel Fabritius",
+   "entity_description": "Chosen because the buurt 'Zuid-Berghuizen' has 21 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Oldenzaal",
+   "street": "Kelvinstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Lord Kelvin",
+   "entity_description": "Chosen because the buurt 'Eekte-Hazewinkel' has 2 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

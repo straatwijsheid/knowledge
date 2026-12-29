@@ -1,0 +1,89 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Borne",
+   "street": "Benthemstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "J. van Benthem",
+   "entity_description": "botanist",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist' (was 'other') read from the person's occupations and description: botanist"
+  },
+  {
+   "gemeente": "Borne",
+   "street": "Cor Hilbrinkstraat",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Cor Hilbrink",
+   "entity_description": null,
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'explorer' (was 'other') read from the person's occupations and description: "
+  },
+  {
+   "gemeente": "Borne",
+   "street": "Emmastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Borne",
+   "street": "Lidwinaweg",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Lidwina",
+   "entity_description": "Dutch Catholic saint",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: Dutch Catholic saint"
+  },
+  {
+   "gemeente": "Borne",
+   "street": "Sint Stephanusstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Saint Stephen",
+   "entity_description": "deacon, martyr, and saint",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'other') read from the person's occupations and description: deacon, martyr, and saint"
+  },
+  {
+   "gemeente": "Borne",
+   "street": "Siriusstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Sirius",
+   "entity_description": "Belgian comic artist (1911–1997)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: Belgian comic artist (1911–1997)"
+  },
+  {
+   "gemeente": "Borne",
+   "street": "Van Bemmelstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "van Bemmel",
+   "entity_description": "photographer",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: photographer"
+  }
+ ]
+}

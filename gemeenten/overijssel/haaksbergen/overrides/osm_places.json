@@ -1,0 +1,65 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Haaksbergen",
+   "street": "Hagmolenbeekweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Hagmolenbeek",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/149950752",
+   "notes": "Same-named OpenStreetMap feature 'Hagmolenbeek' (waterway=stream) 216 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Haaksbergen",
+   "street": "Hegebeekweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Hegebeek",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/338233103",
+   "notes": "Same-named OpenStreetMap feature 'Hegebeek' (waterway=stream) 98 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Haaksbergen",
+   "street": "Hegeveldweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Hegeveld",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/12829807422",
+   "notes": "Same-named OpenStreetMap feature 'Hegeveld' (place=locality) 466 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Haaksbergen",
+   "street": "Stepelerveldweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Stepelerveld",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/10860311066",
+   "notes": "Same-named OpenStreetMap feature 'Stepelerveld' (place=locality) 435 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Haaksbergen",
+   "street": "Zoddebeekweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Zoddebeek",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/354965255",
+   "notes": "Same-named OpenStreetMap feature 'Zoddebeek' (waterway=stream) 331 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

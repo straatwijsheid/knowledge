@@ -15,6 +15,18 @@
   },
   {
    "gemeente": "Diemen",
+   "street": "Bonte Kraai",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Hooded Crow",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.867, margin 0.751)"
+  },
+  {
+   "gemeente": "Diemen",
    "street": "Esstede",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -228,6 +240,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.965, margin 0.965)"
+  },
+  {
+   "gemeente": "Diemen",
+   "street": "Vlinderweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Butterfly",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.589, margin 0.221)"
   },
   {
    "gemeente": "Diemen",

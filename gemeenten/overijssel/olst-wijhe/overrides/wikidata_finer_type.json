@@ -1,0 +1,53 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Olst-Wijhe",
+   "street": "Emmalaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Olst-Wijhe",
+   "street": "Hannie Schaftlaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Hannie Schaft",
+   "entity_description": "Dutch communist resistance fighter and martyr (1920–1945)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'other') read from the person's occupations and description: Dutch communist resistance fighter and martyr (1920–1945)"
+  },
+  {
+   "gemeente": "Olst-Wijhe",
+   "street": "Johan de Wittstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Johan de Witt",
+   "entity_description": "Grand Pensionary of Holland (1625–1672)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'scientist') read from the person's occupations and description: Grand Pensionary of Holland (1625–1672)"
+  },
+  {
+   "gemeente": "Olst-Wijhe",
+   "street": "Joke Smitlaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Joke Smit",
+   "entity_description": "Dutch feminist and politician (1933–1981)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'writer_poet') read from the person's occupations and description: Dutch feminist and politician (1933–1981)"
+  }
+ ]
+}

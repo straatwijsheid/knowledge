@@ -27,6 +27,18 @@
   },
   {
    "gemeente": "De Ronde Venen",
+   "street": "Aalscholver",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.72, margin 0.205)"
+  },
+  {
+   "gemeente": "De Ronde Venen",
    "street": "Achter de Kerken",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -516,6 +528,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'occupation_guild' backed by 10 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.518, margin 0.298)"
+  },
+  {
+   "gemeente": "De Ronde Venen",
+   "street": "Waterhoen",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.72, margin 0.205)"
   },
   {
    "gemeente": "De Ronde Venen",

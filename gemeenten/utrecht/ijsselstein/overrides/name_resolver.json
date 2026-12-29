@@ -75,6 +75,30 @@
   },
   {
    "gemeente": "IJsselstein",
+   "street": "Engelandstraat",
+   "category": "place",
+   "subcategory": "country",
+   "entity_label": "England",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'country' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.636, margin 0.408)"
+  },
+  {
+   "gemeente": "IJsselstein",
+   "street": "Griekenlandweg",
+   "category": "place",
+   "subcategory": "country",
+   "entity_label": "Greece",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'country' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.646, margin 0.396)"
+  },
+  {
+   "gemeente": "IJsselstein",
    "street": "Guldenroede",
    "category": "thing",
    "subcategory": null,
@@ -96,6 +120,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'artist_visual' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.772, margin 0.334)"
+  },
+  {
+   "gemeente": "IJsselstein",
+   "street": "Ierlandweg",
+   "category": "place",
+   "subcategory": "country",
+   "entity_label": "Republic of Ireland",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'country' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.766, margin 0.594)"
   },
   {
    "gemeente": "IJsselstein",

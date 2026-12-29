@@ -1,0 +1,53 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Ommen",
+   "street": "Beatrixplein",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Beatrix of the Netherlands",
+   "entity_description": "Queen of the Netherlands from 1980 to 2013 (born 1938)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q29574",
+   "notes": "Wikidata matched 'Beatrix' (0 sitelinks); 'Beatrix of the Netherlands' (102 sitelinks) is also called 'Beatrix' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Ommen",
+   "street": "Jeroen Boschstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Hieronymus Bosch",
+   "entity_description": "painters in art (1450–1516)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q130531",
+   "notes": "Wikidata matched 'Jeroen Bosch' (2 sitelinks); 'Hieronymus Bosch' (94 sitelinks) is also called 'Jeroen Bosch' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Ommen",
+   "street": "Willem van de Veldestraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Willem van de Velde the Younger",
+   "entity_description": "Dutch painter (1633-1707)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q432266",
+   "notes": "Wikidata matched 'Willem van de Velde' (0 sitelinks); 'Willem van de Velde the Younger' (30 sitelinks) is also called 'Willem van de Velde' and is the better-known person; not confirmed that the street is named after them"
+  },
+  {
+   "gemeente": "Ommen",
+   "street": "van der Helststraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Bartholomeus van der Helst",
+   "entity_description": "painter from the Northern Netherlands (1613–1670)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q380704",
+   "notes": "Wikidata matched 'Van der Helst' (0 sitelinks); 'Bartholomeus van der Helst' (30 sitelinks) is also called 'van der Helst' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

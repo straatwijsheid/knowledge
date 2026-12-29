@@ -1,0 +1,89 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Kampen",
+   "street": "Haatlandhaven",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Haatlandhaven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/724564251",
+   "notes": "Same-named OpenStreetMap feature 'Haatlandhaven' (waterway=canal) 309 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Kampen",
+   "street": "Hogeweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Hogeweg",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/46809456",
+   "notes": "Same-named OpenStreetMap feature 'Hogeweg' (place=hamlet) 574 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Kampen",
+   "street": "Nieuwstad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Nieuwstad",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/46885258",
+   "notes": "Same-named OpenStreetMap feature 'Nieuwstad' (place=hamlet) 47 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Kampen",
+   "street": "Reevediepdijk",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Reevediep",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/686142526",
+   "notes": "Same-named OpenStreetMap feature 'Reevediep' (waterway=canal) 447 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Kampen",
+   "street": "Reevedijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Reeve",
+   "entity_description": "village (OpenStreetMap place=village); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/12199695318",
+   "notes": "Same-named OpenStreetMap feature 'Reeve' (place=village) 354 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Kampen",
+   "street": "Trekvaart",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Trekvaart",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/778589449",
+   "notes": "Same-named OpenStreetMap feature 'Trekvaart' (waterway=canal) 159 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Kampen",
+   "street": "de Heuvels",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "De Heuvels",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/46808304",
+   "notes": "Same-named OpenStreetMap feature 'De Heuvels' (place=hamlet) 223 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

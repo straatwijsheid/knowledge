@@ -1,0 +1,65 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Almelo",
+   "street": "Beeklustlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Beeklust",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/561187696",
+   "notes": "Same-named OpenStreetMap feature 'Beeklust' (leisure=nature_reserve) 478 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Almelo",
+   "street": "Krikkenven",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Krikkenven",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/54965187",
+   "notes": "Same-named OpenStreetMap feature 'Krikkenven' (natural=water) 189 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Almelo",
+   "street": "Markgravenweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Markgraven",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/401965957",
+   "notes": "Same-named OpenStreetMap feature 'Markgraven' (waterway=stream) 962 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Almelo",
+   "street": "Nieuwe Gravenweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Nieuwe Graven",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/151406426",
+   "notes": "Same-named OpenStreetMap feature 'Nieuwe Graven' (waterway=stream) 757 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Almelo",
+   "street": "Tusveld",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Tusveld",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/46166268",
+   "notes": "Same-named OpenStreetMap feature 'Tusveld' (place=hamlet) 775 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

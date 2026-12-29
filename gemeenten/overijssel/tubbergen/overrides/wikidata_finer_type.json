@@ -1,0 +1,65 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Tubbergen",
+   "street": "Beethovenstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Ludwig van Beethoven",
+   "entity_description": "German composer (1770-1827)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'writer_poet') read from the person's occupations and description: German composer (1770-1827)"
+  },
+  {
+   "gemeente": "Tubbergen",
+   "street": "Hattinkstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "T.A. Hattink",
+   "entity_description": "botanist",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist' (was 'other') read from the person's occupations and description: botanist"
+  },
+  {
+   "gemeente": "Tubbergen",
+   "street": "Kardinaal de Jongstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Johannes de Jong",
+   "entity_description": "Catholic cardinal (1885-1955)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'writer_poet') read from the person's occupations and description: Catholic cardinal (1885-1955)"
+  },
+  {
+   "gemeente": "Tubbergen",
+   "street": "Rouweweg",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Rouwenhorst",
+   "entity_description": "photographer",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: photographer"
+  },
+  {
+   "gemeente": "Tubbergen",
+   "street": "van Ruysdaelstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jacob van Ruisdael",
+   "entity_description": "Dutch painter and engraver (1628-1682)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'physician_medical') read from the person's occupations and description: Dutch painter and engraver (1628-1682)"
+  }
+ ]
+}

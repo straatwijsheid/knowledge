@@ -1,0 +1,137 @@
+{
+ "layer": "name_resolver",
+ "overrides": [
+  {
+   "gemeente": "Urk",
+   "street": "Botermarkt",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.461, margin 0.37)"
+  },
+  {
+   "gemeente": "Urk",
+   "street": "Domineesweg",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.575, margin 0.575)"
+  },
+  {
+   "gemeente": "Urk",
+   "street": "Ensgat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.546, margin 0.546)"
+  },
+  {
+   "gemeente": "Urk",
+   "street": "Handelskade",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 5 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.533, margin 0.406)"
+  },
+  {
+   "gemeente": "Urk",
+   "street": "Hertenwei",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Deer",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.83, margin 0.756)"
+  },
+  {
+   "gemeente": "Urk",
+   "street": "Het Top",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.521, margin 0.521)"
+  },
+  {
+   "gemeente": "Urk",
+   "street": "Hooiland",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Hay meadow",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.583, margin 0.397)"
+  },
+  {
+   "gemeente": "Urk",
+   "street": "Noorderzand",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.611, margin 0.611)"
+  },
+  {
+   "gemeente": "Urk",
+   "street": "Uilenvlucht",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Owl",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.873, margin 0.873)"
+  },
+  {
+   "gemeente": "Urk",
+   "street": "Vlet",
+   "category": "thing",
+   "subcategory": "vessel_type",
+   "entity_label": "punt",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'vessel_type' backed by 2 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.528, margin 0.347)"
+  },
+  {
+   "gemeente": "Urk",
+   "street": "Zuiderzand",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.59, margin 0.59)"
+  }
+ ]
+}

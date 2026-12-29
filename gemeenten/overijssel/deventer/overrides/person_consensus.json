@@ -1,0 +1,29 @@
+{
+ "layer": "person_consensus",
+ "overrides": [
+  {
+   "gemeente": "Deventer",
+   "street": "Rietveldstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Gerrit Rietveld",
+   "entity_description": "Chosen because the buurt 'Op den Haar' has 8 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Deventer",
+   "street": "Weissenbruchstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Johan Hendrik Weissenbruch",
+   "entity_description": "Chosen because the buurt 'Het Fetlaer en Spijkvoorder Enk' has 21 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

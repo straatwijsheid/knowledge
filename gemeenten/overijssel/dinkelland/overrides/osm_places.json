@@ -1,0 +1,89 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Dinkelland",
+   "street": "Beekdorpweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Beekdorp",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/46310748",
+   "notes": "Same-named OpenStreetMap feature 'Beekdorp' (place=hamlet) 687 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Dinkelland",
+   "street": "Beldhuismolenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Beldhuismolen",
+   "entity_description": "historic=ruins (OpenStreetMap historic=ruins); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1232495776",
+   "notes": "Same-named OpenStreetMap feature 'Beldhuismolen' (historic=ruins) 292 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Dinkelland",
+   "street": "Berghum",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Berghum",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/46372799",
+   "notes": "Same-named OpenStreetMap feature 'Berghum' (place=hamlet) 302 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Dinkelland",
+   "street": "Bergvennenweg",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Bergvennen",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/46112089",
+   "notes": "Same-named OpenStreetMap feature 'Bergvennen' (natural=water) 193 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Dinkelland",
+   "street": "Kleikoel",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Kleikoel",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/46277957",
+   "notes": "Same-named OpenStreetMap feature 'Kleikoel' (natural=water) 121 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Dinkelland",
+   "street": "Nijstadweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Nijstad",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/599028337",
+   "notes": "Same-named OpenStreetMap feature 'Nijstad' (place=hamlet) 50 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Dinkelland",
+   "street": "Rammelbeekweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Rammelbeek",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/363034786",
+   "notes": "Same-named OpenStreetMap feature 'Rammelbeek' (waterway=stream) 516 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

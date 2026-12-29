@@ -1,0 +1,89 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Wierden",
+   "street": "Elsgravenweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Elsgraven",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/239854209",
+   "notes": "Same-named OpenStreetMap feature 'Elsgraven' (waterway=stream) 262 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Wierden",
+   "street": "Het Loo",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Het Loo",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/46375809",
+   "notes": "Same-named OpenStreetMap feature 'Het Loo' (place=hamlet) 677 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Wierden",
+   "street": "Het Wendelpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Wendel",
+   "entity_description": "waterway=drain (OpenStreetMap waterway=drain); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/121133357",
+   "notes": "Same-named OpenStreetMap feature 'Wendel' (waterway=drain) 249 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Wierden",
+   "street": "Maatgravenweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Maatgraven",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/239854345",
+   "notes": "Same-named OpenStreetMap feature 'Maatgraven' (waterway=stream) 364 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Wierden",
+   "street": "Ypelohof",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Ypelo",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/5320208946",
+   "notes": "Same-named OpenStreetMap feature 'Ypelo' (place=hamlet) 414 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Wierden",
+   "street": "Ypeloweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Ypelo",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/5320208946",
+   "notes": "Same-named OpenStreetMap feature 'Ypelo' (place=hamlet) 414 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Wierden",
+   "street": "Zunaweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Zuna",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/46197737",
+   "notes": "Same-named OpenStreetMap feature 'Zuna' (place=hamlet) 132 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

@@ -111,6 +111,18 @@
   },
   {
    "gemeente": "Oost Gelre",
+   "street": "Groenling",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Greenfinch",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 5 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.617, margin 0.2)"
+  },
+  {
+   "gemeente": "Oost Gelre",
    "street": "Kerkwal",
    "category": "place",
    "subcategory": "local_landmark",

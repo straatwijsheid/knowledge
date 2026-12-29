@@ -195,6 +195,18 @@
   },
   {
    "gemeente": "Alphen aan den Rijn",
+   "street": "Engelandstraat",
+   "category": "place",
+   "subcategory": "country",
+   "entity_label": "England",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'country' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.661, margin 0.435)"
+  },
+  {
+   "gemeente": "Alphen aan den Rijn",
    "street": "Forsythiastraat",
    "category": "thing",
    "subcategory": null,
@@ -216,6 +228,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'politician_statesman' backed by 2 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.726, margin 0.726)"
+  },
+  {
+   "gemeente": "Alphen aan den Rijn",
+   "street": "Griekenlandstraat",
+   "category": "place",
+   "subcategory": "country",
+   "entity_label": "Greece",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'country' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.67, margin 0.426)"
   },
   {
    "gemeente": "Alphen aan den Rijn",
@@ -276,6 +300,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.635, margin 0.635)"
+  },
+  {
+   "gemeente": "Alphen aan den Rijn",
+   "street": "Ierlandstraat",
+   "category": "place",
+   "subcategory": "country",
+   "entity_label": "Republic of Ireland",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'country' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.791, margin 0.615)"
   },
   {
    "gemeente": "Alphen aan den Rijn",
@@ -720,6 +756,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.646, margin 0.247)"
+  },
+  {
+   "gemeente": "Alphen aan den Rijn",
+   "street": "Valeriaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Valerian",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.463, margin 0.236)"
   },
   {
    "gemeente": "Alphen aan den Rijn",

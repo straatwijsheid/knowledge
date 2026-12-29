@@ -1,0 +1,41 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Borne",
+   "street": "Bornsche Beeklaan",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Bornsche Beek",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/161713280",
+   "notes": "Same-named OpenStreetMap feature 'Bornsche Beek' (waterway=stream) 273 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Borne",
+   "street": "Bornschebeeklaan",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Bornsche Beek",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/161713280",
+   "notes": "Same-named OpenStreetMap feature 'Bornsche Beek' (waterway=stream) 142 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Borne",
+   "street": "Tusveld",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Tusveld",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/46166268",
+   "notes": "Same-named OpenStreetMap feature 'Tusveld' (place=hamlet) 780 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

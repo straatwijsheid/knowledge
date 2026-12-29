@@ -459,6 +459,18 @@
   },
   {
    "gemeente": "Zwijndrecht",
+   "street": "Schönbergplaats",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.702, margin 0.54)"
+  },
+  {
+   "gemeente": "Zwijndrecht",
    "street": "Steenbokstraat",
    "category": "thing",
    "subcategory": "astronomy",

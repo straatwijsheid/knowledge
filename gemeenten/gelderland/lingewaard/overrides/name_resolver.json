@@ -519,6 +519,18 @@
   },
   {
    "gemeente": "Lingewaard",
+   "street": "Luitenantstraat",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'other' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.6, margin 0.6)"
+  },
+  {
+   "gemeente": "Lingewaard",
    "street": "Molenwei",
    "category": "place",
    "subcategory": "local_landscape_feature",

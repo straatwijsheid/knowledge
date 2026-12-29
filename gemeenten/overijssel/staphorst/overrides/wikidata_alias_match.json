@@ -1,0 +1,17 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Staphorst",
+   "street": "John F Kennedystraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "John F. Kennedy",
+   "entity_description": "president of the United States from 1961 to 1963 (1917–1963)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q9696",
+   "notes": "Wikidata matched 'John F Kennedy' (0 sitelinks); 'John F. Kennedy' (252 sitelinks) is also called 'John F Kennedy' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Zeewolde",
+   "street": "Bolhaven",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Bolhaven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/636774075",
+   "notes": "Same-named OpenStreetMap feature 'Bolhaven' (waterway=canal) 171 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zeewolde",
+   "street": "Harderhaven",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Harderhaven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/803779504",
+   "notes": "Same-named OpenStreetMap feature 'Harderhaven' (waterway=canal) 113 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zeewolde",
+   "street": "Overloop",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Overloop",
+   "entity_description": "waterway=drain (OpenStreetMap waterway=drain); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/681140114",
+   "notes": "Same-named OpenStreetMap feature 'Overloop' (waterway=drain) 35 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}
