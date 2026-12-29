@@ -51,6 +51,18 @@
   },
   {
    "gemeente": "Capelle aan den IJssel",
+   "street": "Couperinstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.673, margin 0.202)"
+  },
+  {
+   "gemeente": "Capelle aan den IJssel",
    "street": "De Genestetstraat",
    "category": "person",
    "subcategory": "writer_poet",
@@ -384,6 +396,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.853, margin 0.853)"
+  },
+  {
+   "gemeente": "Capelle aan den IJssel",
+   "street": "Schönberglaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.663, margin 0.519)"
   },
   {
    "gemeente": "Capelle aan den IJssel",

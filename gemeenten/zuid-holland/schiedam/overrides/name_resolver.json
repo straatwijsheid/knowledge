@@ -15,6 +15,30 @@
   },
   {
    "gemeente": "Schiedam",
+   "street": "Atalantahof",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Red admiral",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.51, margin 0.232)"
+  },
+  {
+   "gemeente": "Schiedam",
+   "street": "Borodinlaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.749, margin 0.307)"
+  },
+  {
+   "gemeente": "Schiedam",
    "street": "Bosboomlaan",
    "category": "person",
    "subcategory": "artist_visual",

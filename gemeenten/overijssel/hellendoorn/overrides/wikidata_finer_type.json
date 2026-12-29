@@ -1,0 +1,125 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Hellendoorn",
+   "street": "Albert Verweystraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Albert Verwey",
+   "entity_description": "Dutch poet, professor, translator and critic (1865 - 1937)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'scientist') read from the person's occupations and description: Dutch poet, professor, translator and critic (1865 - 1937)"
+  },
+  {
+   "gemeente": "Hellendoorn",
+   "street": "Beethovenlaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Ludwig van Beethoven",
+   "entity_description": "German composer (1770-1827)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'writer_poet') read from the person's occupations and description: German composer (1770-1827)"
+  },
+  {
+   "gemeente": "Hellendoorn",
+   "street": "Benjamin Franklinstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Benjamin Franklin",
+   "entity_description": "American polymath and statesman (1706–1790)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'scientist') read from the person's occupations and description: American polymath and statesman (1706–1790)"
+  },
+  {
+   "gemeente": "Hellendoorn",
+   "street": "Cornelis Evertsenlaan",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Cornelis Evertsen the Elder",
+   "entity_description": "Dutch admiral",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'military' (was 'other') read from the person's occupations and description: Dutch admiral"
+  },
+  {
+   "gemeente": "Hellendoorn",
+   "street": "Emmastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Hellendoorn",
+   "street": "Groen van Prinstererstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Guillaume Groen van Prinsterer",
+   "entity_description": "Dutch politician and historian (1801–1876)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'writer_poet') read from the person's occupations and description: Dutch politician and historian (1801–1876)"
+  },
+  {
+   "gemeente": "Hellendoorn",
+   "street": "Jacob van Heemskercklaan",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Jacob van Heemskerck",
+   "entity_description": "Dutch explorer",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'explorer' (was 'other') read from the person's occupations and description: Dutch explorer"
+  },
+  {
+   "gemeente": "Hellendoorn",
+   "street": "Louis Braillestraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Louis Braille",
+   "entity_description": "French organist and teacher (1809-1852), inventor of braille, a system for reading and writing text and music, used by people who are blind or visually impaired",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist' (was 'other') read from the person's occupations and description: French organist and teacher (1809-1852), inventor of braille, a system"
+  },
+  {
+   "gemeente": "Hellendoorn",
+   "street": "Nicolaas Beetsstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Nicolaas Beets",
+   "entity_description": "Dutch theologian, professor, writer and poet, also known as Hildebrand (1814-1903)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'writer_poet' (was 'scientist') read from the person's occupations and description: Dutch theologian, professor, writer and poet, also known as Hildebrand"
+  },
+  {
+   "gemeente": "Hellendoorn",
+   "street": "van Ruysdaelstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jacob van Ruisdael",
+   "entity_description": "Dutch painter and engraver (1628-1682)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'physician_medical') read from the person's occupations and description: Dutch painter and engraver (1628-1682)"
+  }
+ ]
+}

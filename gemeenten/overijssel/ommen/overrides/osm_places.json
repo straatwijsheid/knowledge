@@ -1,0 +1,113 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Ommen",
+   "street": "Boksloot",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Boksloot",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1252789077",
+   "notes": "Same-named OpenStreetMap feature 'Boksloot' (waterway=stream) 24 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Ommen",
+   "street": "De Stouwe",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "De Stouwe",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/399247508",
+   "notes": "Same-named OpenStreetMap feature 'De Stouwe' (waterway=stream) 416 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Ommen",
+   "street": "Haven Oost",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Haven Oost",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/19730267",
+   "notes": "Same-named OpenStreetMap feature 'Haven Oost' (place=neighbourhood) 105 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Ommen",
+   "street": "Kloosterdijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kloosterdijk",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/46772981",
+   "notes": "Same-named OpenStreetMap feature 'Kloosterdijk' (place=hamlet) 495 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Ommen",
+   "street": "Ommerbosweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Ommerbos",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/12398605178",
+   "notes": "Same-named OpenStreetMap feature 'Ommerbos' (place=locality) 643 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Ommen",
+   "street": "Ommerkanaal",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Ommerkanaal",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/12420162371",
+   "notes": "Same-named OpenStreetMap feature 'Ommerkanaal' (place=hamlet) 736 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Ommen",
+   "street": "Vlierbelten",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Vlierbelten",
+   "entity_description": "forest (OpenStreetMap landuse=forest); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1425597137",
+   "notes": "Same-named OpenStreetMap feature 'Vlierbelten' (landuse=forest) 288 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Ommen",
+   "street": "de Leiding",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "De Leiding",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/399247514",
+   "notes": "Same-named OpenStreetMap feature 'De Leiding' (waterway=stream) 105 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Ommen",
+   "street": "het Laar",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Het Laar",
+   "entity_description": "historic=manor (OpenStreetMap historic=manor); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/257311956",
+   "notes": "Same-named OpenStreetMap feature 'Het Laar' (historic=manor) 282 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

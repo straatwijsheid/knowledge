@@ -171,6 +171,18 @@
   },
   {
    "gemeente": "Goeree-Overflakkee",
+   "street": "Gladiolenpad",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Gladiolus",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.505, margin 0.208)"
+  },
+  {
+   "gemeente": "Goeree-Overflakkee",
    "street": "Gladiolenstraat",
    "category": "thing",
    "subcategory": null,

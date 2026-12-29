@@ -51,6 +51,18 @@
   },
   {
    "gemeente": "Terneuzen",
+   "street": "Aalscholver",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.742, margin 0.2)"
+  },
+  {
+   "gemeente": "Terneuzen",
    "street": "Achterstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -411,6 +423,18 @@
   },
   {
    "gemeente": "Terneuzen",
+   "street": "Gladiolenlaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Gladiolus",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.655, margin 0.208)"
+  },
+  {
+   "gemeente": "Terneuzen",
    "street": "Groenewoudsedijk",
    "category": "place",
    "subcategory": "dutch_town",
@@ -540,6 +564,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.537, margin 0.537)"
+  },
+  {
+   "gemeente": "Terneuzen",
+   "street": "Kokkeldreef",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.775, margin 0.266)"
   },
   {
    "gemeente": "Terneuzen",
@@ -1119,6 +1155,18 @@
   },
   {
    "gemeente": "Terneuzen",
+   "street": "Strandgaper",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.487, margin 0.269)"
+  },
+  {
+   "gemeente": "Terneuzen",
    "street": "Terneuzensestraat",
    "category": "place",
    "subcategory": "dutch_town",
@@ -1176,6 +1224,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'politician_statesman' backed by 8 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.633, margin 0.347)"
+  },
+  {
+   "gemeente": "Terneuzen",
+   "street": "Valeriaanstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Valerian",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.584, margin 0.228)"
   },
   {
    "gemeente": "Terneuzen",

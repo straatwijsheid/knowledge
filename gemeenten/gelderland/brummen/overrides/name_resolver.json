@@ -15,6 +15,18 @@
   },
   {
    "gemeente": "Brummen",
+   "street": "De Pothof",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'other' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.619, margin 0.281)"
+  },
+  {
+   "gemeente": "Brummen",
    "street": "De Zicht",
    "category": "thing",
    "subcategory": "technology_term",

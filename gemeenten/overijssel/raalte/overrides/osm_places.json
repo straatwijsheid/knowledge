@@ -1,0 +1,41 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Raalte",
+   "street": "Boetelerveldweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Boetelerveld",
+   "entity_description": "natural=heath (OpenStreetMap natural=heath); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/relation/976120",
+   "notes": "Same-named OpenStreetMap feature 'Boetelerveld' (natural=heath) 493 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Raalte",
+   "street": "Colckhof",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Colckhof",
+   "entity_description": "historic=manor (OpenStreetMap historic=manor); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/274327690",
+   "notes": "Same-named OpenStreetMap feature 'Colckhof' (historic=manor) 229 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Raalte",
+   "street": "Kathuizenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kathuizen",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/11804665657",
+   "notes": "Same-named OpenStreetMap feature 'Kathuizen' (place=hamlet) 313 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

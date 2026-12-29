@@ -51,6 +51,18 @@
   },
   {
    "gemeente": "Doetinchem",
+   "street": "Bramenhof",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "blackberry",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.557, margin 0.409)"
+  },
+  {
+   "gemeente": "Doetinchem",
    "street": "Colijnlaan",
    "category": "person",
    "subcategory": "politician_statesman",

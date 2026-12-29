@@ -1,6 +1,94 @@
 {
  "_comment": "Gemeente identity. The key is the CBS gemeentecode (GM####): override layers, snapshots, review notes and the street data are keyed by it, the name is for display. 'historic' marks gemeenten that no longer exist (merged since); their street data is cut from the current gemeente's buurten by buurt prefix (see gemeenten.json 'merged'), so their code cannot come from PDOK. Codes from the CBS/PDOK gemeente list (2024), historic ones from Wikidata property P382. acquire.py adds new gemeenten.",
  "gemeenten": {
+  "GM0034": {
+   "name": "Almere",
+   "province": "Flevoland"
+  },
+  "GM0050": {
+   "name": "Zeewolde",
+   "province": "Flevoland"
+  },
+  "GM0141": {
+   "name": "Almelo",
+   "province": "Overijssel"
+  },
+  "GM0147": {
+   "name": "Borne",
+   "province": "Overijssel"
+  },
+  "GM0148": {
+   "name": "Dalfsen",
+   "province": "Overijssel"
+  },
+  "GM0150": {
+   "name": "Deventer",
+   "province": "Overijssel"
+  },
+  "GM0153": {
+   "name": "Enschede",
+   "province": "Overijssel"
+  },
+  "GM0158": {
+   "name": "Haaksbergen",
+   "province": "Overijssel"
+  },
+  "GM0160": {
+   "name": "Hardenberg",
+   "province": "Overijssel"
+  },
+  "GM0163": {
+   "name": "Hellendoorn",
+   "province": "Overijssel"
+  },
+  "GM0164": {
+   "name": "Hengelo",
+   "province": "Overijssel"
+  },
+  "GM0166": {
+   "name": "Kampen",
+   "province": "Overijssel"
+  },
+  "GM0168": {
+   "name": "Losser",
+   "province": "Overijssel"
+  },
+  "GM0171": {
+   "name": "Noordoostpolder",
+   "province": "Flevoland"
+  },
+  "GM0173": {
+   "name": "Oldenzaal",
+   "province": "Overijssel"
+  },
+  "GM0175": {
+   "name": "Ommen",
+   "province": "Overijssel"
+  },
+  "GM0177": {
+   "name": "Raalte",
+   "province": "Overijssel"
+  },
+  "GM0180": {
+   "name": "Staphorst",
+   "province": "Overijssel"
+  },
+  "GM0183": {
+   "name": "Tubbergen",
+   "province": "Overijssel"
+  },
+  "GM0184": {
+   "name": "Urk",
+   "province": "Flevoland"
+  },
+  "GM0189": {
+   "name": "Wierden",
+   "province": "Overijssel"
+  },
+  "GM0193": {
+   "name": "Zwolle",
+   "province": "Overijssel"
+  },
   "GM0197": {
    "name": "Aalten",
    "province": "Gelderland"
@@ -160,6 +248,10 @@
   "GM0302": {
    "name": "Nunspeet",
    "province": "Gelderland"
+  },
+  "GM0303": {
+   "name": "Dronten",
+   "province": "Flevoland"
   },
   "GM0307": {
    "name": "Amersfoort",
@@ -845,6 +937,10 @@
    "name": "Valkenburg aan de Geul",
    "province": "Limburg"
   },
+  "GM0995": {
+   "name": "Lelystad",
+   "province": "Flevoland"
+  },
   "GM1507": {
    "name": "Horst aan de Maas",
    "province": "Limburg"
@@ -926,6 +1022,10 @@
    "name": "Wijdemeren",
    "province": "Noord-Holland"
   },
+  "GM1700": {
+   "name": "Twenterand",
+   "province": "Overijssel"
+  },
   "GM1705": {
    "name": "Lingewaard",
    "province": "Gelderland"
@@ -933,6 +1033,10 @@
   "GM1706": {
    "name": "Cranendonck",
    "province": "Noord-Brabant"
+  },
+  "GM1708": {
+   "name": "Steenwijkerland",
+   "province": "Overijssel"
   },
   "GM1709": {
    "name": "Moerdijk",
@@ -974,13 +1078,29 @@
    "name": "Overbetuwe",
    "province": "Gelderland"
   },
+  "GM1735": {
+   "name": "Hof van Twente",
+   "province": "Overijssel"
+  },
   "GM1740": {
    "name": "Neder-Betuwe",
    "province": "Gelderland"
   },
+  "GM1742": {
+   "name": "Rijssen-Holten",
+   "province": "Overijssel"
+  },
   "GM1771": {
    "name": "Geldrop-Mierlo",
    "province": "Noord-Brabant"
+  },
+  "GM1773": {
+   "name": "Olst-Wijhe",
+   "province": "Overijssel"
+  },
+  "GM1774": {
+   "name": "Dinkelland",
+   "province": "Overijssel"
   },
   "GM1783": {
    "name": "Westland",
@@ -1013,6 +1133,10 @@
   "GM1894": {
    "name": "Peel en Maas",
    "province": "Limburg"
+  },
+  "GM1896": {
+   "name": "Zwartewaterland",
+   "province": "Overijssel"
   },
   "GM1901": {
    "name": "Bodegraven-Reeuwijk",

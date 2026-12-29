@@ -51,6 +51,18 @@
   },
   {
    "gemeente": "Meerssen",
+   "street": "Gansbaan",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Goose",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 6 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.464, margin 0.215)"
+  },
+  {
+   "gemeente": "Meerssen",
    "street": "Kampersheideweg",
    "category": "place",
    "subcategory": "local_landscape_feature",

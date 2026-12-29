@@ -1,0 +1,884 @@
+{
+ "corrections": [
+  {
+   "gemeente": "Almere",
+   "street": "Aarstraat",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Aar",
+   "entity_description": "river in South Holland",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Ambonstraat",
+   "category": "place",
+   "subcategory": "dutch_east_indies",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a region of the former Dutch East Indies"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Antennepad",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "Antenna",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Anzarstraat",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Arinnastraat",
+   "category": "person",
+   "subcategory": "mythological_figure",
+   "entity_label": "Arinna",
+   "entity_description": "Hittite sun goddess",
+   "confidence": 0.45,
+   "reason": "the automatic match named the wrong person or a place"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Aurorahof",
+   "category": "person",
+   "subcategory": "mythological_figure",
+   "entity_label": "Aurora",
+   "entity_description": "Roman goddess of the dawn",
+   "confidence": 0.45,
+   "reason": "the automatic match named the wrong person or a place"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Balistraat",
+   "category": "place",
+   "subcategory": "dutch_east_indies",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a region of the former Dutch East Indies"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Baltimoreplein",
+   "category": "place",
+   "subcategory": "city",
+   "entity_label": "Baltimore",
+   "entity_description": "city in Maryland, United States",
+   "confidence": 0.45,
+   "reason": "the automatic match was a smaller or different place of the same name"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Bandastraat",
+   "category": "place",
+   "subcategory": "dutch_east_indies",
+   "entity_label": "Banda Islands",
+   "entity_description": "islands in the Moluccas",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Banjostraat",
+   "category": "thing",
+   "subcategory": "instrument",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the neighbourhood is named after music"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Barnsteenstraat",
+   "category": "thing",
+   "subcategory": "mineral",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the neighbourhood is named after gemstones"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Bivak",
+   "category": "thing",
+   "subcategory": "military",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a military unit or term, named in the barracks district"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Bogotastraat",
+   "category": "place",
+   "subcategory": "city",
+   "entity_label": "Bogotá",
+   "entity_description": "capital of Colombia",
+   "confidence": 0.45,
+   "reason": "the automatic match was a smaller or different place of the same name"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Borneostraat",
+   "category": "place",
+   "subcategory": "dutch_east_indies",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the neighbourhood is named after places in the former Dutch East Indies"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Bostonweg",
+   "category": "place",
+   "subcategory": "city",
+   "entity_label": "Boston",
+   "entity_description": "city in Massachusetts, United States",
+   "confidence": 0.45,
+   "reason": "the automatic match was a smaller or different place of the same name"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Buffelstraat",
+   "category": "thing",
+   "subcategory": "fauna_mammal",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the neighbourhood is named after mammals"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Castorstraat",
+   "category": "thing",
+   "subcategory": "astronomy",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a star of the constellation Gemini"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Celebesstraat",
+   "category": "place",
+   "subcategory": "dutch_east_indies",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the neighbourhood is named after places in the former Dutch East Indies"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Chicagostraat",
+   "category": "place",
+   "subcategory": "city",
+   "entity_label": "Chicago",
+   "entity_description": "city in the United States",
+   "confidence": 0.45,
+   "reason": "the city, not the river"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Churchillweg",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Winston Churchill",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the British prime minister in the Second World War"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Cornus",
+   "category": "thing",
+   "subcategory": "flora_tree",
+   "entity_label": "Cornel (dogwood)",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Csardasstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a musical term, in a neighbourhood named after music"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Damarapad",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "De Held",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Hero",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Dek",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Elbastraat",
+   "category": "place",
+   "subcategory": null,
+   "entity_label": "Elba",
+   "entity_description": "island off the coast of Italy",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Goyastraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Francisco Goya",
+   "entity_description": "Spanish painter",
+   "confidence": 0.45,
+   "reason": "the automatic match named the wrong person or a place"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Ikatstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Ikat weaving",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Ineke Sluiterstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Ineke Sluiter",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Iskurstraat",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Iyohof",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "J. Springerpad",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "J. Springer",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Jarenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Jimmy Brownstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Jimmy Brown",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Julistraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "July",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Kakistraat",
+   "category": "thing",
+   "subcategory": "flora_food",
+   "entity_label": "Persimmon",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a fruit, not a village"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Lagoenstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Landdrostdreef",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Landdrost, a district governor",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Landdroststraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Landdrost, a district governor",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Leeuwstraat",
+   "category": "thing",
+   "subcategory": "fauna_mammal",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the neighbourhood is named after mammals"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Lierstraat",
+   "category": "thing",
+   "subcategory": "instrument",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the neighbourhood is named after music"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Liquidambar",
+   "category": "thing",
+   "subcategory": "flora_tree",
+   "entity_label": "Sweetgum",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Lombokstraat",
+   "category": "place",
+   "subcategory": "dutch_east_indies",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a region of the former Dutch East Indies"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Madridweg",
+   "category": "place",
+   "subcategory": "city",
+   "entity_label": "Madrid",
+   "entity_description": "capital of Spain",
+   "confidence": 0.45,
+   "reason": "the automatic match was a smaller or different place of the same name"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Majastraat",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Makassarhof",
+   "category": "place",
+   "subcategory": "dutch_east_indies",
+   "entity_label": "Makassar",
+   "entity_description": "city on Sulawesi",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Makassarpad",
+   "category": "place",
+   "subcategory": "dutch_east_indies",
+   "entity_label": "Makassar",
+   "entity_description": "city on Sulawesi",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Makassarweg",
+   "category": "place",
+   "subcategory": "dutch_east_indies",
+   "entity_label": "Makassar",
+   "entity_description": "city on Sulawesi",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Martiniquestraat",
+   "category": "place",
+   "subcategory": null,
+   "entity_label": "Martinique",
+   "entity_description": "island in the Caribbean",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Mazupad",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Mazustraat",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Melkweg",
+   "category": "thing",
+   "subcategory": "astronomy",
+   "entity_label": "Milky Way",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the Milky Way, or a milk route; the label named the river Melk"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Menadostraat",
+   "category": "place",
+   "subcategory": "city",
+   "entity_label": "Manado",
+   "entity_description": "city in Indonesia",
+   "confidence": 0.45,
+   "reason": "the automatic match was a smaller or different place of the same name"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Menelaosstraat",
+   "category": "person",
+   "subcategory": "mythological_figure",
+   "entity_label": "Menelaus",
+   "entity_description": "king of Sparta in Greek myth",
+   "confidence": 0.45,
+   "reason": "the automatic match named the wrong person or a place"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Menuetstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a musical term, in a neighbourhood named after music"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Mosweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Muiderweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Muiden",
+   "entity_description": "town on the IJmeer",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Nijenrodestraat",
+   "category": "place",
+   "subcategory": "castle_estate",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the neighbourhood is named after castles and country houses"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Nordlandstraat",
+   "category": "place",
+   "subcategory": "region",
+   "entity_label": "Nordland",
+   "entity_description": "county in Norway",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Notoshof",
+   "category": "person",
+   "subcategory": "mythological_figure",
+   "entity_label": "Notus",
+   "entity_description": "the south wind in Greek myth",
+   "confidence": 0.45,
+   "reason": "the automatic match named the wrong person or a place"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Oesterplantsoen",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Oyster",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Okerstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Ochre",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "P. Bakkerstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "P. Bakker",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "P. Lieftinckstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "P. Lieftinck",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Paukenstraat",
+   "category": "thing",
+   "subcategory": "instrument",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the neighbourhood is named after music"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Pembastraat",
+   "category": "place",
+   "subcategory": null,
+   "entity_label": "Pemba",
+   "entity_description": "island off the coast of Tanzania",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Plassenpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Polkastraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a musical term, in a neighbourhood named after music"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Polluxstraat",
+   "category": "thing",
+   "subcategory": "astronomy",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a star of the constellation Gemini"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Quickstepstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Quickstep",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Reine Claudestraat",
+   "category": "thing",
+   "subcategory": "flora_food",
+   "entity_label": "Greengage",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Rodosstraat",
+   "category": "place",
+   "subcategory": null,
+   "entity_label": "Rhodes",
+   "entity_description": "island in Greece",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Rooseveltweg",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Franklin D. Roosevelt",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a US president"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Sambastraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a title from opera or music, not a person or place"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Silokade",
+   "category": "thing",
+   "subcategory": "architecture_term",
+   "entity_label": "Silo",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Tantalusstraat",
+   "category": "person",
+   "subcategory": "mythological_figure",
+   "entity_label": "Tantalus",
+   "entity_description": "figure of Greek myth",
+   "confidence": 0.45,
+   "reason": "the automatic match named the wrong person or a place"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Tarbotpad",
+   "category": "thing",
+   "subcategory": "fauna_fish",
+   "entity_label": "Turbot",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Tom Welsstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Tom Wels",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Trinidadstraat",
+   "category": "place",
+   "subcategory": null,
+   "entity_label": "Trinidad",
+   "entity_description": "island in the Caribbean",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Tunerstraat",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Tussenring",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Verlaatweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Verzetslaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Dutch resistance in the Second World War",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "named after the resistance against the German occupation"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Vondelstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Joost van den Vondel",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the Dutch poet and playwright"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Washingtonstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "George Washington",
+   "entity_description": "first president of the United States",
+   "confidence": 0.45,
+   "reason": "the automatic match named the wrong person or a place"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Weteringkade",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Weteringweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Zonnebloemweg",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Sunflower",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  }
+ ]
+}

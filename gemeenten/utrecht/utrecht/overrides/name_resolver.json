@@ -171,6 +171,18 @@
   },
   {
    "gemeente": "Utrecht",
+   "street": "Amandelstraat",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "almond",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.619, margin 0.272)"
+  },
+  {
+   "gemeente": "Utrecht",
    "street": "Anjelierstraat",
    "category": "thing",
    "subcategory": "flora_flower",
@@ -1023,6 +1035,18 @@
   },
   {
    "gemeente": "Utrecht",
+   "street": "M.A. de Ruyterstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.69, margin 0.69)"
+  },
+  {
+   "gemeente": "Utrecht",
    "street": "M.H. Trompstraat",
    "category": "person",
    "subcategory": "military",
@@ -1536,6 +1560,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.59, margin 0.259)"
+  },
+  {
+   "gemeente": "Utrecht",
+   "street": "Schönberglaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.673, margin 0.507)"
   },
   {
    "gemeente": "Utrecht",

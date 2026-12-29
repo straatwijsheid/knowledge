@@ -1,0 +1,29 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Oldenzaal",
+   "street": "Beldhuismolenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Beldhuismolen",
+   "entity_description": "historic=ruins (OpenStreetMap historic=ruins); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1232495776",
+   "notes": "Same-named OpenStreetMap feature 'Beldhuismolen' (historic=ruins) 240 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Oldenzaal",
+   "street": "Stakenbeek",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Stakenbeek",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/429901068",
+   "notes": "Same-named OpenStreetMap feature 'Stakenbeek' (waterway=stream) 96 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

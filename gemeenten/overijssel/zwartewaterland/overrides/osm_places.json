@@ -1,0 +1,65 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Zwartewaterland",
+   "street": "Buitenhaven",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Buitenhaven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/842949979",
+   "notes": "Same-named OpenStreetMap feature 'Buitenhaven' (waterway=canal) 156 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zwartewaterland",
+   "street": "De Velde",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "De Velde",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47025646",
+   "notes": "Same-named OpenStreetMap feature 'De Velde' (place=hamlet) 398 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zwartewaterland",
+   "street": "Industriehaven",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Industriehaven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/842949975",
+   "notes": "Same-named OpenStreetMap feature 'Industriehaven' (waterway=canal) 70 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zwartewaterland",
+   "street": "Zwartewatersklooster",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Zwartewatersklooster",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47023982",
+   "notes": "Same-named OpenStreetMap feature 'Zwartewatersklooster' (place=hamlet) 449 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zwartewaterland",
+   "street": "Zwartewaterweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Zwarte Water",
+   "entity_description": "river (OpenStreetMap waterway=river); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/251651524",
+   "notes": "Same-named OpenStreetMap feature 'Zwarte Water' (waterway=river) 304 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

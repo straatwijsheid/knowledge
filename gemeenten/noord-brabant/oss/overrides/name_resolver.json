@@ -327,6 +327,18 @@
   },
   {
    "gemeente": "Oss",
+   "street": "Verwerstraat",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": "Verwer (dyer)",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 3 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.692, margin 0.605)"
+  },
+  {
+   "gemeente": "Oss",
    "street": "Wagenaarstraat",
    "category": "person",
    "subcategory": "musician_composer",

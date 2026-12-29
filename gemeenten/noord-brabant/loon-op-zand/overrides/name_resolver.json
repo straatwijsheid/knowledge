@@ -63,6 +63,18 @@
   },
   {
    "gemeente": "Loon op Zand",
+   "street": "Ierlandstraat",
+   "category": "place",
+   "subcategory": "country",
+   "entity_label": "Republic of Ireland",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'country' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.726, margin 0.554)"
+  },
+  {
+   "gemeente": "Loon op Zand",
    "street": "Kruisboogstraat",
    "category": "thing",
    "subcategory": "occupation_guild",

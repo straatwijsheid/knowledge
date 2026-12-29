@@ -1,0 +1,113 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Hellendoorn",
+   "street": "Bergleidingweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Bergleiding",
+   "entity_description": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1246416277",
+   "notes": "Same-named OpenStreetMap feature 'Bergleiding' (waterway=ditch) 181 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Hellendoorn",
+   "street": "Boksloot",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Boksloot",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1252487290",
+   "notes": "Same-named OpenStreetMap feature 'Boksloot' (waterway=stream) 343 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Hellendoorn",
+   "street": "De Grave",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "De Grave",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/13536004937",
+   "notes": "Same-named OpenStreetMap feature 'De Grave' (place=neighbourhood) 33 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Hellendoorn",
+   "street": "Duivecatelaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Duivecate",
+   "entity_description": "forest (OpenStreetMap landuse=forest); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/57700199",
+   "notes": "Same-named OpenStreetMap feature 'Duivecate' (landuse=forest) 86 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Hellendoorn",
+   "street": "Eversbergweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Eversberg",
+   "entity_description": "historic=ruins (OpenStreetMap historic=ruins); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1234411772",
+   "notes": "Same-named OpenStreetMap feature 'Eversberg' (historic=ruins) 357 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Hellendoorn",
+   "street": "Helhuizenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Helhuizen",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/46156235",
+   "notes": "Same-named OpenStreetMap feature 'Helhuizen' (place=hamlet) 379 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Hellendoorn",
+   "street": "Kathuizenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kathuizen",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/11804665657",
+   "notes": "Same-named OpenStreetMap feature 'Kathuizen' (place=hamlet) 345 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Hellendoorn",
+   "street": "Konijnenbergstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Konijnenberg",
+   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/12782248384",
+   "notes": "Same-named OpenStreetMap feature 'Konijnenberg' (place=neighbourhood) 38 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Hellendoorn",
+   "street": "Piksenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Piksen",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/46531520",
+   "notes": "Same-named OpenStreetMap feature 'Piksen' (place=hamlet) 970 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

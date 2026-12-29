@@ -231,6 +231,18 @@
   },
   {
    "gemeente": "Nissewaard",
+   "street": "Bramengaard",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "blackberry",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.606, margin 0.475)"
+  },
+  {
+   "gemeente": "Nissewaard",
    "street": "Brug Havenplein",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -564,6 +576,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.804, margin 0.475)"
+  },
+  {
+   "gemeente": "Nissewaard",
+   "street": "Kelvinweg",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Lord Kelvin",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 10 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.599, margin 0.215)"
   },
   {
    "gemeente": "Nissewaard",

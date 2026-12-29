@@ -159,6 +159,18 @@
   },
   {
    "gemeente": "Vlissingen",
+   "street": "Engelandweg",
+   "category": "place",
+   "subcategory": "country",
+   "entity_label": "England",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'country' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.718, margin 0.52)"
+  },
+  {
+   "gemeente": "Vlissingen",
    "street": "Flamingoweg",
    "category": "thing",
    "subcategory": null,

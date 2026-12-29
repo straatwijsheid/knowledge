@@ -63,6 +63,18 @@
   },
   {
    "gemeente": "Purmerend",
+   "street": "Frescobaldistraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.573, margin 0.207)"
+  },
+  {
+   "gemeente": "Purmerend",
    "street": "Fruitstraat",
    "category": "thing",
    "subcategory": null,

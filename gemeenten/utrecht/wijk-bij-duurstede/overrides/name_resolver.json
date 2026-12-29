@@ -39,6 +39,18 @@
   },
   {
    "gemeente": "Wijk bij Duurstede",
+   "street": "Bramengaard",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "blackberry",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.51, margin 0.295)"
+  },
+  {
+   "gemeente": "Wijk bij Duurstede",
    "street": "Crassus",
    "category": "person",
    "subcategory": "military",

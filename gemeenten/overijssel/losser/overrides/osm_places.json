@@ -1,0 +1,53 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Losser",
+   "street": "Lutterzandweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Lutterzand",
+   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/6326716",
+   "notes": "Same-named OpenStreetMap feature 'Lutterzand' (leisure=nature_reserve) 795 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Losser",
+   "street": "Mekkelhorststraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Mekkelhorst",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/46320277",
+   "notes": "Same-named OpenStreetMap feature 'Mekkelhorst' (place=hamlet) 178 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Losser",
+   "street": "het Welpelo",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Het Welpelo",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/2725609013",
+   "notes": "Same-named OpenStreetMap feature 'Het Welpelo' (place=locality) 855 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Losser",
+   "street": "het Witte Zand",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Het Witte Zand",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/2725609024",
+   "notes": "Same-named OpenStreetMap feature 'Het Witte Zand' (place=locality) 69 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

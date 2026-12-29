@@ -15,6 +15,18 @@
   },
   {
    "gemeente": "Roosendaal",
+   "street": "Aquamarijnpad",
+   "category": "thing",
+   "subcategory": "mineral",
+   "entity_label": "aquamarine",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mineral' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.762, margin 0.26)"
+  },
+  {
+   "gemeente": "Roosendaal",
    "street": "Bosmierdreef",
    "category": "thing",
    "subcategory": null,

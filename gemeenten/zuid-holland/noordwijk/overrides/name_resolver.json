@@ -255,6 +255,18 @@
   },
   {
    "gemeente": "Noordwijk",
+   "street": "Kokkel",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.599, margin 0.278)"
+  },
+  {
+   "gemeente": "Noordwijk",
    "street": "Koninginneweg",
    "category": "person",
    "subcategory": "monarch_statesman",

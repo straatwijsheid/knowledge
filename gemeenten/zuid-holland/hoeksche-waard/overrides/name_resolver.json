@@ -63,6 +63,18 @@
   },
   {
    "gemeente": "Hoeksche Waard",
+   "street": "Atalanta",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Red admiral",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.453, margin 0.214)"
+  },
+  {
+   "gemeente": "Hoeksche Waard",
    "street": "Berliozstraat",
    "category": "person",
    "subcategory": "musician_composer",
@@ -384,6 +396,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.494, margin 0.234)"
+  },
+  {
+   "gemeente": "Hoeksche Waard",
+   "street": "Gladioolerf",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Gladiolus",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.504, margin 0.239)"
   },
   {
    "gemeente": "Hoeksche Waard",
@@ -1404,6 +1428,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.463, margin 0.305)"
+  },
+  {
+   "gemeente": "Hoeksche Waard",
+   "street": "Rietgansstraat",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "taiga bean goose",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.634, margin 0.212)"
   },
   {
    "gemeente": "Hoeksche Waard",

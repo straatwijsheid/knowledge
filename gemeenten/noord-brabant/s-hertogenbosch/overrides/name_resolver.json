@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "'s-Hertogenbosch",
+   "street": "'s-Gravenhagestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "The Hague",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.523, margin 0.364)"
+  },
+  {
+   "gemeente": "'s-Hertogenbosch",
    "street": "Achter het Stadhuis",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -432,6 +444,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.628, margin 0.628)"
+  },
+  {
+   "gemeente": "'s-Hertogenbosch",
+   "street": "Hooiwagen",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Harvestman",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.615, margin 0.238)"
   },
   {
    "gemeente": "'s-Hertogenbosch",

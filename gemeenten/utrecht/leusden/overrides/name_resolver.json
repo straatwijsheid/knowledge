@@ -471,6 +471,18 @@
   },
   {
    "gemeente": "Leusden",
+   "street": "Waterhoen",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.665, margin 0.213)"
+  },
+  {
+   "gemeente": "Leusden",
    "street": "Zaagmolenhof",
    "category": "thing",
    "subcategory": "technology_term",

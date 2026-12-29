@@ -1,0 +1,41 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Haaksbergen",
+   "street": "Enschedesestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Enschede",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Haaksbergen",
+   "street": "Hengelosestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Hengelo",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Haaksbergen",
+   "street": "Rekkenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Rekken",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

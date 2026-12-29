@@ -1,0 +1,53 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Hof van Twente",
+   "street": "Dr. Schaepmanstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Herman Schaepman",
+   "entity_description": "Dutch politician, author, poet, hymnwriter (1844-1903)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'writer_poet') read from the person's occupations and description: Dutch politician, author, poet, hymnwriter (1844-1903)"
+  },
+  {
+   "gemeente": "Hof van Twente",
+   "street": "Emmastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Hof van Twente",
+   "street": "J. Ooststraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan Oostdijk",
+   "entity_description": "photographer",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: photographer"
+  },
+  {
+   "gemeente": "Hof van Twente",
+   "street": "Rutger Jan Schimmelpenninckstraat",
+   "category": "person",
+   "subcategory": "legal_scholar",
+   "entity_label": "Rutger Jan Schimmelpenninck",
+   "entity_description": "Dutch ambassador and Grand pensionary of Holland (1761-1825)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'legal_scholar' (was 'politician_statesman') read from the person's occupations and description: Dutch ambassador and Grand pensionary of Holland (1761-1825)"
+  }
+ ]
+}
