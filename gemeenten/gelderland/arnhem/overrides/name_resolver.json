@@ -1035,6 +1035,18 @@
   },
   {
    "gemeente": "Arnhem",
+   "street": "Voetiuslaan",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'religious' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.677, margin 0.677)"
+  },
+  {
+   "gemeente": "Arnhem",
    "street": "Waterbergseweg",
    "category": "place",
    "subcategory": "local_landscape_feature",

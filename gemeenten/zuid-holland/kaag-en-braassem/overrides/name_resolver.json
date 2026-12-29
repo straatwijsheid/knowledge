@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Kaag en Braassem",
+   "street": "Aalscholver",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Great Cormorant",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.668, margin 0.22)"
+  },
+  {
+   "gemeente": "Kaag en Braassem",
    "street": "Aardpeer",
    "category": "thing",
    "subcategory": null,

@@ -1,13 +1,45 @@
 {
  "_comment": "Gemeente identity. The key is the CBS gemeentecode (GM####): override layers, snapshots, review notes and the street data are keyed by it, the name is for display. 'historic' marks gemeenten that no longer exist (merged since); their street data is cut from the current gemeente's buurten by buurt prefix (see gemeenten.json 'merged'), so their code cannot come from PDOK. Codes from the CBS/PDOK gemeente list (2024), historic ones from Wikidata property P382. acquire.py adds new gemeenten.",
  "gemeenten": {
+  "GM0014": {
+   "name": "Groningen",
+   "province": "Groningen"
+  },
   "GM0034": {
    "name": "Almere",
    "province": "Flevoland"
   },
+  "GM0037": {
+   "name": "Stadskanaal",
+   "province": "Groningen"
+  },
+  "GM0047": {
+   "name": "Veendam",
+   "province": "Groningen"
+  },
   "GM0050": {
    "name": "Zeewolde",
    "province": "Flevoland"
+  },
+  "GM0106": {
+   "name": "Assen",
+   "province": "Drenthe"
+  },
+  "GM0109": {
+   "name": "Coevorden",
+   "province": "Drenthe"
+  },
+  "GM0114": {
+   "name": "Emmen",
+   "province": "Drenthe"
+  },
+  "GM0118": {
+   "name": "Hoogeveen",
+   "province": "Drenthe"
+  },
+  "GM0119": {
+   "name": "Meppel",
+   "province": "Drenthe"
   },
   "GM0141": {
    "name": "Almelo",
@@ -705,6 +737,10 @@
    "name": "Deurne",
    "province": "Noord-Brabant"
   },
+  "GM0765": {
+   "name": "Pekela",
+   "province": "Groningen"
+  },
   "GM0766": {
    "name": "Dongen",
    "province": "Noord-Brabant"
@@ -1009,10 +1045,22 @@
    "name": "Schouwen-Duiveland",
    "province": "Zeeland"
   },
+  "GM1680": {
+   "name": "Aa en Hunze",
+   "province": "Drenthe"
+  },
+  "GM1681": {
+   "name": "Borger-Odoorn",
+   "province": "Drenthe"
+  },
   "GM1685": {
    "name": "Landerd",
    "province": "Noord-Brabant",
    "historic": true
+  },
+  "GM1690": {
+   "name": "De Wolden",
+   "province": "Drenthe"
   },
   "GM1695": {
    "name": "Noord-Beveland",
@@ -1022,9 +1070,17 @@
    "name": "Wijdemeren",
    "province": "Noord-Holland"
   },
+  "GM1699": {
+   "name": "Noordenveld",
+   "province": "Drenthe"
+  },
   "GM1700": {
    "name": "Twenterand",
    "province": "Overijssel"
+  },
+  "GM1701": {
+   "name": "Westerveld",
+   "province": "Drenthe"
   },
   "GM1705": {
    "name": "Lingewaard",
@@ -1073,6 +1129,14 @@
   "GM1729": {
    "name": "Gulpen-Wittem",
    "province": "Limburg"
+  },
+  "GM1730": {
+   "name": "Tynaarlo",
+   "province": "Drenthe"
+  },
+  "GM1731": {
+   "name": "Midden-Drenthe",
+   "province": "Drenthe"
   },
   "GM1734": {
    "name": "Overbetuwe",
@@ -1134,6 +1198,10 @@
    "name": "Peel en Maas",
    "province": "Limburg"
   },
+  "GM1895": {
+   "name": "Oldambt",
+   "province": "Groningen"
+  },
   "GM1896": {
    "name": "Zwartewaterland",
    "province": "Overijssel"
@@ -1182,6 +1250,14 @@
    "name": "Berg en Dal",
    "province": "Gelderland"
   },
+  "GM1950": {
+   "name": "Westerwolde",
+   "province": "Groningen"
+  },
+  "GM1952": {
+   "name": "Midden-Groningen",
+   "province": "Groningen"
+  },
   "GM1954": {
    "name": "Beekdaelen",
    "province": "Limburg"
@@ -1206,9 +1282,21 @@
    "name": "Hoeksche Waard",
    "province": "Zuid-Holland"
   },
+  "GM1966": {
+   "name": "Het Hogeland",
+   "province": "Groningen"
+  },
+  "GM1969": {
+   "name": "Westerkwartier",
+   "province": "Groningen"
+  },
   "GM1978": {
    "name": "Molenlanden",
    "province": "Zuid-Holland"
+  },
+  "GM1979": {
+   "name": "Eemsdelta",
+   "province": "Groningen"
   },
   "GM1980": {
    "name": "Dijk en Waard",

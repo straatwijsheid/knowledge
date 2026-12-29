@@ -231,6 +231,18 @@
   },
   {
    "gemeente": "Beverwijk",
+   "street": "Leiestraat",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Lys",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'river' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.752, margin 0.557)"
+  },
+  {
+   "gemeente": "Beverwijk",
    "street": "Ligusterhof",
    "category": "thing",
    "subcategory": null,
@@ -252,6 +264,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.689, margin 0.218)"
+  },
+  {
+   "gemeente": "Beverwijk",
+   "street": "Prinsesselaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'monarch_statesman' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.626, margin 0.225)"
   },
   {
    "gemeente": "Beverwijk",

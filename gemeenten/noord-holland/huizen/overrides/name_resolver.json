@@ -243,6 +243,18 @@
   },
   {
    "gemeente": "Huizen",
+   "street": "Paviljoenweg",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": "pavilion",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.822, margin 0.822)"
+  },
+  {
+   "gemeente": "Huizen",
    "street": "Poolvos",
    "category": "thing",
    "subcategory": null,
@@ -312,6 +324,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.629, margin 0.257)"
+  },
+  {
+   "gemeente": "Huizen",
+   "street": "Stam",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'architect_or_historian' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.605, margin 0.605)"
   },
   {
    "gemeente": "Huizen",

@@ -1,0 +1,53 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Noordenveld",
+   "street": "Albert Schweitzerplantsoen",
+   "category": "person",
+   "subcategory": "scientist_physician",
+   "entity_label": "Albert Schweitzer",
+   "entity_description": "French-German physician, theologian, musician, and philosopher (1875-1965)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist_physician' (was 'scientist') read from the person's occupations and description: French-German physician, theologian, musician, and philosopher (1875-1"
+  },
+  {
+   "gemeente": "Noordenveld",
+   "street": "Asserstraat",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": "Asser",
+   "entity_description": "Welsh monk who became Bishop of Sherborne in the 890s",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'religious' (was 'writer_poet') read from the person's occupations and description: Welsh monk who became Bishop of Sherborne in the 890s"
+  },
+  {
+   "gemeente": "Noordenveld",
+   "street": "Camper Erf",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Petrus Camper",
+   "entity_description": "Dutch scientist (1722-1789)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'scientist') read from the person's occupations and description: Dutch scientist (1722-1789)"
+  },
+  {
+   "gemeente": "Noordenveld",
+   "street": "Martin Luther Kingstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Martin Luther King Jr.",
+   "entity_description": "American Baptist minister and civil rights leader (1929–1968)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'politician_statesman' (was 'writer_poet') read from the person's occupations and description: American Baptist minister and civil rights leader (1929–1968)"
+  }
+ ]
+}

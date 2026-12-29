@@ -603,6 +603,18 @@
   },
   {
    "gemeente": "Harderwijk",
+   "street": "Paviljoenplein",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": "pavilion",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landmark' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.843, margin 0.843)"
+  },
+  {
+   "gemeente": "Harderwijk",
    "street": "Poolseweg",
    "category": "place",
    "subcategory": "country",
@@ -783,6 +795,18 @@
   },
   {
    "gemeente": "Harderwijk",
+   "street": "Van Eedenstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.529, margin 0.228)"
+  },
+  {
+   "gemeente": "Harderwijk",
    "street": "Van Leeuwenhoekstraat",
    "category": "person",
    "subcategory": "scientist",
@@ -804,6 +828,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'writer_poet' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.607, margin 0.219)"
+  },
+  {
+   "gemeente": "Harderwijk",
+   "street": "Van Schendelstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.59, margin 0.216)"
   },
   {
    "gemeente": "Harderwijk",

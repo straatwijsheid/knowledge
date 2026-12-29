@@ -195,6 +195,18 @@
   },
   {
    "gemeente": "Lelystad",
+   "street": "Hondsdraf",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 3 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.494, margin 0.241)"
+  },
+  {
+   "gemeente": "Lelystad",
    "street": "Houttuinen",
    "category": "place",
    "subcategory": "local_landscape_feature",

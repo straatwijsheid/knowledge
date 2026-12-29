@@ -1,0 +1,17 @@
+{
+ "layer": "wikidata_alias_match",
+ "overrides": [
+  {
+   "gemeente": "Westerveld",
+   "street": "Demetriuspad",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Demetrius of Thessaloniki",
+   "entity_description": "Christian martyr (died 306)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": "https://www.wikidata.org/wiki/Q310633",
+   "notes": "Wikidata matched 'Demetrius' (14 sitelinks); 'Demetrius of Thessaloniki' (37 sitelinks) is also called 'Demetrius' and is the better-known person; not confirmed that the street is named after them"
+  }
+ ]
+}

@@ -315,6 +315,18 @@
   },
   {
    "gemeente": "Barendrecht",
+   "street": "Sandelhout",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "sandalwood",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.677, margin 0.504)"
+  },
+  {
+   "gemeente": "Barendrecht",
    "street": "Schoener",
    "category": "thing",
    "subcategory": "vessel_type",

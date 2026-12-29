@@ -1,0 +1,65 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Tynaarlo",
+   "street": "Donderenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Donderen",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Tynaarlo",
+   "street": "Oudemolenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Oudemolen",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Tynaarlo",
+   "street": "Taarloseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Taarlo",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Tynaarlo",
+   "street": "Tynaarlosestraat",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Tynaarlo",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Tynaarlo",
+   "street": "Ubbenaseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Ubbena",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

@@ -183,6 +183,18 @@
   },
   {
    "gemeente": "Hilversum",
+   "street": "Gomarushof",
+   "category": "person",
+   "subcategory": "religious",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'religious' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.625, margin 0.413)"
+  },
+  {
+   "gemeente": "Hilversum",
    "street": "Hagedisstraat",
    "category": "thing",
    "subcategory": "fauna",
@@ -240,6 +252,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'astronomy' backed by 6 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.63, margin 0.63)"
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Koninginneweg",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'monarch_statesman' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.46, margin 0.282)"
   },
   {
    "gemeente": "Hilversum",

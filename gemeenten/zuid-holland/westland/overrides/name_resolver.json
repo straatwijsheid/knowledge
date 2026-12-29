@@ -27,6 +27,18 @@
   },
   {
    "gemeente": "Westland",
+   "street": "Aalscholver",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Great Cormorant",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.503, margin 0.205)"
+  },
+  {
+   "gemeente": "Westland",
    "street": "Achter de Bergen",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -1668,6 +1680,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.562, margin 0.562)"
+  },
+  {
+   "gemeente": "Westland",
+   "street": "Zeedistelstraat",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Eryngium maritimum",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.613, margin 0.613)"
   },
   {
    "gemeente": "Westland",

@@ -783,6 +783,18 @@
   },
   {
    "gemeente": "Dijk en Waard",
+   "street": "Rietgans",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "taiga bean goose",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.695, margin 0.293)"
+  },
+  {
+   "gemeente": "Dijk en Waard",
    "street": "Rietvoorn",
    "category": "thing",
    "subcategory": null,
@@ -987,6 +999,42 @@
   },
   {
    "gemeente": "Dijk en Waard",
+   "street": "Van Eedenplein",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.513, margin 0.203)"
+  },
+  {
+   "gemeente": "Dijk en Waard",
+   "street": "Veldspaat",
+   "category": "thing",
+   "subcategory": "mineral",
+   "entity_label": "feldspar",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'mineral' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.64, margin 0.64)"
+  },
+  {
+   "gemeente": "Dijk en Waard",
+   "street": "Velduil",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Short-eared Owl",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.588, margin 0.236)"
+  },
+  {
+   "gemeente": "Dijk en Waard",
    "street": "Vlet",
    "category": "thing",
    "subcategory": "vessel_type",
@@ -1176,6 +1224,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.687, margin 0.687)"
+  },
+  {
+   "gemeente": "Dijk en Waard",
+   "street": "van Lennepstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.505, margin 0.217)"
   }
  ]
 }

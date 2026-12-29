@@ -39,6 +39,18 @@
   },
   {
    "gemeente": "Molenlanden",
+   "street": "Amandelhof",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "almond",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.601, margin 0.204)"
+  },
+  {
+   "gemeente": "Molenlanden",
    "street": "Cimbaalstraat",
    "category": "thing",
    "subcategory": "instrument",

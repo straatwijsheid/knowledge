@@ -1,0 +1,77 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Stadskanaal",
+   "street": "Aziëlaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Azie",
+   "entity_description": "Malaysian singer",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'musician_composer' (was 'other') read from the person's occupations and description: Malaysian singer"
+  },
+  {
+   "gemeente": "Stadskanaal",
+   "street": "Emmastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Hemma",
+   "entity_description": "Frankish queen",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'monarch_statesman' (was 'other') read from the person's occupations and description: Frankish queen"
+  },
+  {
+   "gemeente": "Stadskanaal",
+   "street": "Jacob van Ruysdaellaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jacob van Ruisdael",
+   "entity_description": "Dutch painter and engraver (1628-1682)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'physician_medical') read from the person's occupations and description: Dutch painter and engraver (1628-1682)"
+  },
+  {
+   "gemeente": "Stadskanaal",
+   "street": "Jan Wiegerslaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan Wiegers",
+   "entity_description": "Dutch painter and sculptor (1893–1959)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'scientist') read from the person's occupations and description: Dutch painter and sculptor (1893–1959)"
+  },
+  {
+   "gemeente": "Stadskanaal",
+   "street": "Robert Kochstraat",
+   "category": "person",
+   "subcategory": "scientist_physician",
+   "entity_label": "Robert Koch",
+   "entity_description": "German physician, bacteriologist (1843–1910)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'scientist_physician' (was 'scientist') read from the person's occupations and description: German physician, bacteriologist (1843–1910)"
+  },
+  {
+   "gemeente": "Stadskanaal",
+   "street": "Tellingerweg",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Tellinger István",
+   "entity_description": "Hungarian illustrator (1940–2008)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'artist_visual' (was 'other') read from the person's occupations and description: Hungarian illustrator (1940–2008)"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "layer": "directional_road",
+ "overrides": [
+  {
+   "gemeente": "Meppel",
+   "street": "Hoogeveenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Hoogeveen",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Meppel",
+   "street": "Nijeveenseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Nijeveen",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Meppel",
+   "street": "Oosterboerseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Oosterboer",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  },
+  {
+   "gemeente": "Meppel",
+   "street": "Ruinerwoldseweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Ruinerwold",
+   "entity_description": "Road named after the place it leads to",
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Directional road name (<place>se<road>): named after the place it runs toward"
+  }
+ ]
+}

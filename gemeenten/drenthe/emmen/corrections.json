@@ -1,0 +1,634 @@
+{
+ "corrections": [
+  {
+   "gemeente": "Emmen",
+   "street": "Albstraat",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Ambachtsweg",
+   "category": "thing",
+   "subcategory": "development_concept",
+   "entity_label": null,
+   "entity_description": "Trade, industry or profession term",
+   "confidence": 0.45,
+   "reason": "an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Antares",
+   "category": "thing",
+   "subcategory": "astronomy",
+   "entity_label": "Antares",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the star, not the place in Arizona"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Asserbrink",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "B. Nieuwenhuisweg",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "B. Nieuwenhuis",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Barnar",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Bedrijvenweg",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": "Trade or craft term",
+   "confidence": 0.45,
+   "reason": "a business-park word (bedrijven = businesses), a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Beekweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Broekweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Brugstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "bridge",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a street by a bridge; not Bruges"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Darg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "De Bente",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Dikbosstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Dingspellaan",
+   "category": "thing",
+   "subcategory": "other",
+   "entity_label": "Dingspel, a court district of medieval Drenthe",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Doumalaan",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Douma",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Duivenveld",
+   "category": "thing",
+   "subcategory": "fauna_bird",
+   "entity_label": "Pigeon",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Eisenhowerstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Dwight D. Eisenhower",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an Allied commander in the Second World War"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Emmerweg",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Emmen",
+   "entity_description": "town in Drenthe",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Frankrijklaan",
+   "category": "place",
+   "subcategory": "country",
+   "entity_label": "France",
+   "entity_description": "country in Europe",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Gorzenveld",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "H. de Langestraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "H. de Lange",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Halteweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word; not a person or place"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Heidelaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Hertenbaan",
+   "category": "thing",
+   "subcategory": "fauna_mammal",
+   "entity_label": "Deer",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Hillegondastraat",
+   "category": "person",
+   "subcategory": "mythological_legendary",
+   "entity_label": "Hillegonda",
+   "entity_description": "legendary founder of Hillegersberg",
+   "confidence": 0.45,
+   "reason": "the automatic match named the wrong person or a place"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Industrieweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "industry",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an industrial estate; not a place named Industrie"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "J. van der Veenstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "J. van der Veen",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Jan Horastraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Jan Hora",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Kampweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Kennedystraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "John F. Kennedy",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a statesman"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Klos",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Kolkje",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Korfstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Basket",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Laardijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Liaslaan",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Lindenstraat",
+   "category": "thing",
+   "subcategory": "flora_tree",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a tree"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Lok",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Looweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Melkweg",
+   "category": "thing",
+   "subcategory": "astronomy",
+   "entity_label": "Milky Way",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the Milky Way, or a milk route; the label named the river Melk"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Mezenveld",
+   "category": "thing",
+   "subcategory": "fauna_bird",
+   "entity_label": "Tit",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Michel Ardanstraat",
+   "category": "person",
+   "subcategory": "literary_mythical_figure",
+   "entity_label": "Michel Ardan",
+   "entity_description": "space traveller in Jules Verne's novels",
+   "confidence": 0.45,
+   "reason": "the automatic match named the wrong person or a place"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Mosweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Nassaulaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "House of Nassau",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the Dutch noble house; not the city of Nassau"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Nolsstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Nol",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Noordeind",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Odoornerweg",
+   "category": "place",
+   "subcategory": "village",
+   "entity_label": "Odoorn",
+   "entity_description": "village in Borger-Odoorn",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Pieter De Keyserstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Pieter de Keyser",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "R. Bouwmanstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "R. Bouwman",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Ridderstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "knight",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "knights; not a place"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Rooseveltstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Franklin D. Roosevelt",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a US statesman of the Second World War era"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Sandurdreef",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Serenga",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Spechtenveld",
+   "category": "thing",
+   "subcategory": "fauna_bird",
+   "entity_label": "Woodpecker",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Thorbeckestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johan Rudolph Thorbecke",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a statesman"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Tussenpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Van Eckweg",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Van Eck",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Veenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Wega",
+   "category": "thing",
+   "subcategory": "astronomy",
+   "entity_label": "Vega",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "the star"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Wembley",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Westerbeek",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Wimbledon",
+   "category": "unresolved",
+   "subcategory": null,
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "what the name refers to is not established; the automatic match does not fit"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Zegge",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Sedge",
+   "entity_description": null,
+   "confidence": 0.45,
+   "reason": "a plant, not a village"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Zuidlaarderbrink",
+   "category": "place",
+   "subcategory": "village",
+   "entity_label": "Zuidlaren",
+   "entity_description": "village in Tynaarlo",
+   "confidence": 0.45,
+   "reason": "the automatic match was a different place or thing of the same name"
+  }
+ ]
+}

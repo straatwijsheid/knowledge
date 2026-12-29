@@ -303,6 +303,18 @@
   },
   {
    "gemeente": "De Ronde Venen",
+   "street": "Máximalaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'monarch_statesman' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.469, margin 0.259)"
+  },
+  {
+   "gemeente": "De Ronde Venen",
    "street": "Oude Spoorbaan",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -348,6 +360,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.591, margin 0.591)"
+  },
+  {
+   "gemeente": "De Ronde Venen",
+   "street": "Rietgans",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "taiga bean goose",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.759, margin 0.284)"
   },
   {
    "gemeente": "De Ronde Venen",

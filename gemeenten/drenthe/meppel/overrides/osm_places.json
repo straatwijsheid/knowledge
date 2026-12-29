@@ -1,0 +1,161 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Meppel",
+   "street": "Buitenhaven",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Buitenhaven",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/206642319",
+   "notes": "Same-named OpenStreetMap feature 'Buitenhaven' (waterway=canal) 217 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Meppel",
+   "street": "De Kolk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "De Kolk",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47258808",
+   "notes": "Same-named OpenStreetMap feature 'De Kolk' (place=hamlet) 10 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Meppel",
+   "street": "Engelgaarde",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Engelgaarde",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/88901510",
+   "notes": "Same-named OpenStreetMap feature 'Engelgaarde' (natural=water) 910 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Meppel",
+   "street": "Groenmarktstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Groenmarkt",
+   "entity_description": "square (OpenStreetMap place=square); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1177865154",
+   "notes": "Same-named OpenStreetMap feature 'Groenmarkt' (place=square) 31 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Meppel",
+   "street": "Kolderveense Bovenboer",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kolderveense Bovenboer",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47338793",
+   "notes": "Same-named OpenStreetMap feature 'Kolderveense Bovenboer' (place=hamlet) 96 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Meppel",
+   "street": "Kraloo",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kraloo",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47256452",
+   "notes": "Same-named OpenStreetMap feature 'Kraloo' (place=hamlet) 385 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Meppel",
+   "street": "Leenders",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Leenders",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47211390",
+   "notes": "Same-named OpenStreetMap feature 'Leenders' (place=hamlet) 11 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Meppel",
+   "street": "Nijeveense Bovenboer",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Nijeveense Bovenboer",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47341336",
+   "notes": "Same-named OpenStreetMap feature 'Nijeveense Bovenboer' (place=hamlet) 65 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Meppel",
+   "street": "Prinsengracht",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Prinsengracht",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1135577839",
+   "notes": "Same-named OpenStreetMap feature 'Prinsengracht' (waterway=canal) 32 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Meppel",
+   "street": "Reestlaan",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Reest",
+   "entity_description": "river (OpenStreetMap waterway=river); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/165309192",
+   "notes": "Same-named OpenStreetMap feature 'Reest' (waterway=river) 716 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Meppel",
+   "street": "Reestplantsoen",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Reest",
+   "entity_description": "river (OpenStreetMap waterway=river); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/165309192",
+   "notes": "Same-named OpenStreetMap feature 'Reest' (waterway=river) 701 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Meppel",
+   "street": "Reestweg",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Reest",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/460779592",
+   "notes": "Same-named OpenStreetMap feature 'Reest' (waterway=stream) 303 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Meppel",
+   "street": "Slingenberg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Slingenberg",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47175833",
+   "notes": "Same-named OpenStreetMap feature 'Slingenberg' (place=hamlet) 499 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

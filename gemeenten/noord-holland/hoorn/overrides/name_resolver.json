@@ -183,6 +183,18 @@
   },
   {
    "gemeente": "Hoorn",
+   "street": "Kleine Appelsteeg",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "apple",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.649, margin 0.649)"
+  },
+  {
+   "gemeente": "Hoorn",
    "street": "Kleine Oost",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -516,6 +528,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.875, margin 0.875)"
+  },
+  {
+   "gemeente": "Hoorn",
+   "street": "Warmoesstraat",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.494, margin 0.299)"
   },
   {
    "gemeente": "Hoorn",

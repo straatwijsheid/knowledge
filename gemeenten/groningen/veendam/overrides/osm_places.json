@@ -1,0 +1,101 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Veendam",
+   "street": "Boven Veensloot",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Boven Veensloot",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47999612",
+   "notes": "Same-named OpenStreetMap feature 'Boven Veensloot' (place=locality) 616 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Veendam",
+   "street": "Kibbelgaarn",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Kibbelgaarn",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47977780",
+   "notes": "Same-named OpenStreetMap feature 'Kibbelgaarn' (place=hamlet) 613 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Veendam",
+   "street": "Korte Akkers",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Korte Akkers",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47995056",
+   "notes": "Same-named OpenStreetMap feature 'Korte Akkers' (place=hamlet) 475 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Veendam",
+   "street": "Molenwijk",
+   "category": "place",
+   "subcategory": "lake",
+   "entity_label": "Molenwijk",
+   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/44814560",
+   "notes": "Same-named OpenStreetMap feature 'Molenwijk' (natural=water) 127 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Veendam",
+   "street": "Numero Dertien",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Numero Dertien",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47836321",
+   "notes": "Same-named OpenStreetMap feature 'Numero Dertien' (place=hamlet) 919 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Veendam",
+   "street": "Westerdiepsterdallen",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Westerdiepsterdallen",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/726448993",
+   "notes": "Same-named OpenStreetMap feature 'Westerdiepsterdallen' (place=hamlet) 284 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Veendam",
+   "street": "Wildervanksterdallen",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Wildervanksterdallen",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47858790",
+   "notes": "Same-named OpenStreetMap feature 'Wildervanksterdallen' (place=hamlet) 534 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Veendam",
+   "street": "Zuidwending",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Zuidwending",
+   "entity_description": "village (OpenStreetMap place=village); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/9547389168",
+   "notes": "Same-named OpenStreetMap feature 'Zuidwending' (place=village) 437 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

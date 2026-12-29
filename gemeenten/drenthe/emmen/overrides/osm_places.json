@@ -1,0 +1,173 @@
+{
+ "layer": "osm_places",
+ "overrides": [
+  {
+   "gemeente": "Emmen",
+   "street": "De Runde",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "De Runde",
+   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/916403403",
+   "notes": "Same-named OpenStreetMap feature 'De Runde' (waterway=stream) 641 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Dikbroeken",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Dikbroeken",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47555791",
+   "notes": "Same-named OpenStreetMap feature 'Dikbroeken' (place=locality) 258 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Ermerveen",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Ermerveen",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47320881",
+   "notes": "Same-named OpenStreetMap feature 'Ermerveen' (place=hamlet) 113 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Foxel",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Foxel",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47427497",
+   "notes": "Same-named OpenStreetMap feature 'Foxel' (place=hamlet) 31 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Koelveenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Koelveen",
+   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47105571",
+   "notes": "Same-named OpenStreetMap feature 'Koelveen' (place=locality) 487 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Meester Ovingstraat",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Meester Ovingstraat",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/195748941",
+   "notes": "Same-named OpenStreetMap feature 'Meester Ovingstraat' (waterway=canal) 742 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Middendorp",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Middendorp",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47133318",
+   "notes": "Same-named OpenStreetMap feature 'Middendorp' (place=hamlet) 59 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Oostersebos",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Oosterse Bos",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47109747",
+   "notes": "Same-named OpenStreetMap feature 'Oosterse Bos' (place=hamlet) 11 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Stieltjeskanaal",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Stieltjeskanaal",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/197230414",
+   "notes": "Same-named OpenStreetMap feature 'Stieltjeskanaal' (waterway=canal) 374 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Tweede Boerwijk",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Tweede Boerwijk",
+   "entity_description": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1562793879",
+   "notes": "Same-named OpenStreetMap feature 'Tweede Boerwijk' (waterway=ditch) 140 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Tweede Kruisdiep",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Tweede Kruisdiep",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/6296968",
+   "notes": "Same-named OpenStreetMap feature 'Tweede Kruisdiep' (waterway=canal) 27 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Veldhuizerwijk",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Veldhuizerwijk",
+   "entity_description": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/1570444221",
+   "notes": "Same-named OpenStreetMap feature 'Veldhuizerwijk' (waterway=ditch) 14 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Vledderdiep",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Vledderdiep",
+   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/488862549",
+   "notes": "Same-named OpenStreetMap feature 'Vledderdiep' (waterway=canal) 307 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Westersebos",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "Westerse Bos",
+   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/47152233",
+   "notes": "Same-named OpenStreetMap feature 'Westerse Bos' (place=hamlet) 217 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  }
+ ]
+}

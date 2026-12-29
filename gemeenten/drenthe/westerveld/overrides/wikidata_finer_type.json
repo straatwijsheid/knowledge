@@ -1,0 +1,41 @@
+{
+ "layer": "wikidata_finer_type",
+ "overrides": [
+  {
+   "gemeente": "Westerveld",
+   "street": "J. Polstraat",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "J. Pollak",
+   "entity_description": "photographer",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'explorer' (was 'other') read from the person's occupations and description: photographer"
+  },
+  {
+   "gemeente": "Westerveld",
+   "street": "P.W. Janssenlaan",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Peter Wilhelm Janssen",
+   "entity_description": "Dutch entrepreneur (1821-1903)",
+   "confidence": 0.75,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'explorer' (was 'other') read from the person's occupations and description: Dutch entrepreneur (1821-1903)"
+  },
+  {
+   "gemeente": "Westerveld",
+   "street": "Piet Soerplein",
+   "category": "person",
+   "subcategory": "aviation_pioneer",
+   "entity_label": "Piet Soer",
+   "entity_description": "Dutch aircraft pilot (1903–1935)",
+   "confidence": 0.9,
+   "source": "wikidata",
+   "source_url": null,
+   "notes": "Finer type 'aviation_pioneer' (was 'other') read from the person's occupations and description: Dutch aircraft pilot (1903–1935)"
+  }
+ ]
+}

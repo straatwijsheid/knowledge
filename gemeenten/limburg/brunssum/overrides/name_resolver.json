@@ -99,6 +99,18 @@
   },
   {
    "gemeente": "Brunssum",
+   "street": "Kornoelje",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.691, margin 0.208)"
+  },
+  {
+   "gemeente": "Brunssum",
    "street": "Liguster",
    "category": "thing",
    "subcategory": null,

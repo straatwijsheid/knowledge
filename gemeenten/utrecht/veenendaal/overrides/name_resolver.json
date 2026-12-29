@@ -15,6 +15,18 @@
   },
   {
    "gemeente": "Veenendaal",
+   "street": "Atalantapark",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Red admiral",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.453, margin 0.214)"
+  },
+  {
+   "gemeente": "Veenendaal",
    "street": "Berliozstraat",
    "category": "person",
    "subcategory": "musician_composer",
@@ -600,6 +612,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.688, margin 0.688)"
+  },
+  {
+   "gemeente": "Veenendaal",
+   "street": "Waterhoen",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Common Moorhen",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.451, margin 0.279)"
   },
   {
    "gemeente": "Veenendaal",

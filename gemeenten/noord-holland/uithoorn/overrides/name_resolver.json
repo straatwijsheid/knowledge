@@ -51,6 +51,18 @@
   },
   {
    "gemeente": "Uithoorn",
+   "street": "C.T. Storkweg",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.556, margin 0.556)"
+  },
+  {
+   "gemeente": "Uithoorn",
    "street": "Cort van der Lindenplein",
    "category": "person",
    "subcategory": "politician_statesman",
@@ -60,6 +72,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'politician_statesman' backed by 3 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.664, margin 0.215)"
+  },
+  {
+   "gemeente": "Uithoorn",
+   "street": "De Mérodelaan",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.62, margin 0.328)"
   },
   {
    "gemeente": "Uithoorn",
@@ -255,6 +279,18 @@
   },
   {
    "gemeente": "Uithoorn",
+   "street": "Rietgans",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "taiga bean goose",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.576, margin 0.278)"
+  },
+  {
+   "gemeente": "Uithoorn",
    "street": "Rodenbachlaan",
    "category": "person",
    "subcategory": "writer_poet",
@@ -312,6 +348,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'writer_poet' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.68, margin 0.448)"
+  },
+  {
+   "gemeente": "Uithoorn",
+   "street": "Van Eedenlaan",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'writer_poet' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.562, margin 0.24)"
+  },
+  {
+   "gemeente": "Uithoorn",
+   "street": "Waterhoen",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Common Moorhen",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.575, margin 0.228)"
   },
   {
    "gemeente": "Uithoorn",

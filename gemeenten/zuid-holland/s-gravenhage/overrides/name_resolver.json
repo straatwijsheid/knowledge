@@ -111,6 +111,18 @@
   },
   {
    "gemeente": "'s-Gravenhage",
+   "street": "Beekjufferhof",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Calopteryx",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.623, margin 0.542)"
+  },
+  {
+   "gemeente": "'s-Gravenhage",
    "street": "Binnentuinen",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -1347,6 +1359,18 @@
   },
   {
    "gemeente": "'s-Gravenhage",
+   "street": "Raamstraat",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'unspecified_individual' backed by 7 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.466, margin 0.316)"
+  },
+  {
+   "gemeente": "'s-Gravenhage",
    "street": "Rabarberstraat",
    "category": "thing",
    "subcategory": null,
@@ -1872,6 +1896,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.771, margin 0.771)"
+  },
+  {
+   "gemeente": "'s-Gravenhage",
+   "street": "Vuurjuffersingel",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Large Red Damselfly",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.462, margin 0.329)"
   },
   {
    "gemeente": "'s-Gravenhage",

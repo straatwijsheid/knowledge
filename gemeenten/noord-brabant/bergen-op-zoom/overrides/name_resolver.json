@@ -351,6 +351,18 @@
   },
   {
    "gemeente": "Bergen op Zoom",
+   "street": "Warmoesdreef",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.459, margin 0.282)"
+  },
+  {
+   "gemeente": "Bergen op Zoom",
    "street": "Wilhelminaveld",
    "category": "person",
    "subcategory": "monarch_statesman",

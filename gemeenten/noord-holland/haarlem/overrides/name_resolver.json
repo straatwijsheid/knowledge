@@ -111,6 +111,18 @@
   },
   {
    "gemeente": "Haarlem",
+   "street": "Billitonstraat",
+   "category": "place",
+   "subcategory": "foreign_town",
+   "entity_label": "Belitung Island",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'foreign_town' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.499, margin 0.219)"
+  },
+  {
+   "gemeente": "Haarlem",
    "street": "Bloemertstraat",
    "category": "person",
    "subcategory": "religious",
@@ -324,6 +336,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'archaeology_term' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.484, margin 0.424)"
+  },
+  {
+   "gemeente": "Haarlem",
+   "street": "Galenusplein",
+   "category": "person",
+   "subcategory": "scientist_physician",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist_physician' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.527, margin 0.334)"
   },
   {
    "gemeente": "Haarlem",
@@ -1260,6 +1284,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'technology_term' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.491, margin 0.337)"
+  },
+  {
+   "gemeente": "Haarlem",
+   "street": "Zeedistelweg",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Eryngium maritimum",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.682, margin 0.682)"
   },
   {
    "gemeente": "Haarlem",

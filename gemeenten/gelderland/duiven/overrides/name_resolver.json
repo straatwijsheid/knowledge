@@ -603,6 +603,18 @@
   },
   {
    "gemeente": "Duiven",
+   "street": "Waterhoenstraat",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Common Moorhen",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.679, margin 0.206)"
+  },
+  {
+   "gemeente": "Duiven",
    "street": "Weverstraat",
    "category": "thing",
    "subcategory": "occupation_guild",

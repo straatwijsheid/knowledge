@@ -87,6 +87,18 @@
   },
   {
    "gemeente": "Wijk bij Duurstede",
+   "street": "Galenus",
+   "category": "person",
+   "subcategory": "scientist_physician",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist_physician' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.481, margin 0.239)"
+  },
+  {
+   "gemeente": "Wijk bij Duurstede",
    "street": "Groenewoudseweg",
    "category": "place",
    "subcategory": "dutch_town",
