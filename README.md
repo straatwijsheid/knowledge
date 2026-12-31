@@ -49,6 +49,7 @@ gemeenten/<province>/<gemeente>/
   REVIEW.md                              the review sheet (generated; answers go here); REVIEWING.md at the top: how to fill one in
   corrections.json                       reviewed street-level decisions, each with a reason; the last and strongest layer
   review_notes.json                      notes shown in the review sheet
+  buurt_themes.json                      the gemeente's own published buurt themes, where it has them; they replace the wording of the derived ones
   overrides/<layer>.json                 the street-level classification layers, one file per rule, plus two frozen hand layers: legacy_hand (first-wave classifications) and legacy_replaced (ones early rule runs had replaced, recovered 2026-12-01)
 ```
 
@@ -56,6 +57,7 @@ A street is identified by `(gemeente code, street)`: the CBS gemeentecode (GM###
 
 ## Corrections
 
-`corrections.json` holds `{"corrections": [ {gemeente, street, category, subcategory, entity_label, entity_description, confidence, reason, from_osm?}, ... ]}`.
+`corrections.json` holds `{"corrections": [ {gemeente, street, category, subcategory, entity_label, entity_description, confidence, reason, source?, source_url?, from_osm?}, ... ]}`.
 `category` is `person`, `place` or `thing`, or `unresolved` to withdraw a wrong answer when nothing is known instead (then give no name or subcategory). `from_osm: true` takes the namesake from the street's OpenStreetMap etymology tag and keeps the kind given here.
+`source` defaults to `claude_knowledge`; `gemeente_data` marks an answer from the gemeente's own published street name data (credit it in `ATTRIBUTION.md`).
 Always give a `reason`.

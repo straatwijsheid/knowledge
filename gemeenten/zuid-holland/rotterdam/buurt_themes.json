@@ -1,0 +1,337 @@
+{
+ "source_url": "https://rotterdam.maps.arcgis.com/apps/instant/basic/index.html?appid=1adc2c33f8ad42b78073c7ec3e81b8cb",
+ "themes": [
+  {
+   "buurt": "'s-Gravenland",
+   "theme": "Geschiedenis van Prins Alexander; Kralingse gemeenteraadsleden; Rotterdamse gemeenteraadsleden"
+  },
+  {
+   "buurt": "Afrikaanderwijk",
+   "theme": "Afrikaanders in de Boerenoorlog; Figuren uit Karakter van F. Bordewijk; Zuid-Afrika"
+  },
+  {
+   "buurt": "Agniesebuurt",
+   "theme": "Geschiedenis van Weena"
+  },
+  {
+   "buurt": "Bedrijvenpark Noord-West",
+   "theme": "Industriesteden"
+  },
+  {
+   "buurt": "Bergpolder",
+   "theme": "Staatsman"
+  },
+  {
+   "buurt": "Beverwaard",
+   "theme": "Kastelen in Nederland"
+  },
+  {
+   "buurt": "Blijdorp",
+   "theme": "Leden van het Rotterdamse vroedschap; 17e-eeuwse staatsmannen; Historische staatsinrichting"
+  },
+  {
+   "buurt": "Bloemhof",
+   "theme": "Bomen, bloemen en planten; Naam uit regio Zwijndrecht; Geschiedenis van Putten Overmaze"
+  },
+  {
+   "buurt": "Bospolder",
+   "theme": "Rotterdamse podiumkunstenaars; Naam uit de Arabische cultuur en natuur; Geschiedenis van strijd om Delfshaven (1572)"
+  },
+  {
+   "buurt": "Botlek",
+   "theme": "Topografie Brits-Ierse eilanden; Amerikaanse rivieren; Europese rivieren"
+  },
+  {
+   "buurt": "Carnisse",
+   "theme": "Geschiedenis van Charlois; Nederlandse eilanden; Vogels"
+  },
+  {
+   "buurt": "Charlois Zuidrand",
+   "theme": "Rotterdamse journalisten"
+  },
+  {
+   "buurt": "Cool",
+   "theme": "Admiralen"
+  },
+  {
+   "buurt": "Cs Kwartier",
+   "theme": "Geschiedenis van Weena"
+  },
+  {
+   "buurt": "De Esch",
+   "theme": "Voormalig terrein Drinkwaterleiding Rotterdam; Rotterdamse pioniers in De Esch; Rotterdamse politici in De Esch"
+  },
+  {
+   "buurt": "Delfshaven",
+   "theme": "Rotterdamse kunstenaars; V.O.C.-kamer Delft"
+  },
+  {
+   "buurt": "Dijkzigt",
+   "theme": "Joodse bioscoopexploitanten; Burgemeesters van Rotterdam"
+  },
+  {
+   "buurt": "Dorp",
+   "theme": "Zeevaarders; V.O.C.-schepen; Reddingswerk"
+  },
+  {
+   "buurt": "Eemhaven",
+   "theme": "Plaatsnamen in de provincie Utrecht; Nederlandse rivieren; Koninklijk Huis"
+  },
+  {
+   "buurt": "Europoort",
+   "theme": "Europese rivieren; Benelux"
+  },
+  {
+   "buurt": "Feijenoord",
+   "theme": "Landmetingen en woningbouw; Geschiedenis van de Oranjeboombrouwerij; Ingenieurs in Rotterdam"
+  },
+  {
+   "buurt": "Groot IJsselmonde",
+   "theme": "Plaatsen eindigend met bepaalde uitgang; Geschiedenis van IJsselmonde; Sportdorp"
+  },
+  {
+   "buurt": "Heijplaat",
+   "theme": "Schepen van de Rotterdamsche Droogdok Maatschappij; Polders in Zuid-Holland"
+  },
+  {
+   "buurt": "Het Lage Land",
+   "theme": "Architecten en bouwmeesters"
+  },
+  {
+   "buurt": "Hillegersberg Noord",
+   "theme": "Griekse en Romeinse mythologie; Geschiedenis van Hillegersberg"
+  },
+  {
+   "buurt": "Hillegersberg Zuid",
+   "theme": "Bomen, bloemen en planten; Geschiedenis van familie Van Oranje-Nassau; Geschiedenis van de Republiek"
+  },
+  {
+   "buurt": "Hillesluis",
+   "theme": "Nederlandse provincies; Sportnamen; Geschiedenis van Varkenoord"
+  },
+  {
+   "buurt": "Hoogvliet Noord",
+   "theme": "Opera's; Planten en kruiden; Landen en steden met aardolieproductie of -raffinage"
+  },
+  {
+   "buurt": "Hoogvliet Zuid",
+   "theme": "Vistuig en -attributen; Bomen, bloemen en planten; Vissen"
+  },
+  {
+   "buurt": "Katendrecht",
+   "theme": "Indische buurt op Katendrecht; Geschiedenis van Katendrecht; Aziatische hoofdsteden"
+  },
+  {
+   "buurt": "Kleinpolder",
+   "theme": "Polders in Zuid-Holland; Geschiedenis van Overschie; Schilders"
+  },
+  {
+   "buurt": "Kop van Zuid",
+   "theme": "Geschiedenis van de Holland-Amerika Lijn; Stedenbouwkundigen en architecten in Rotterdam"
+  },
+  {
+   "buurt": "Kop van Zuid - Entrepot",
+   "theme": "Geschiedenis van de Entrepothaven; Stedenbouwkundigen en architecten in Rotterdam; Geschiedenis van de R.T.M."
+  },
+  {
+   "buurt": "Kralingen Oost",
+   "theme": "Geschiedenis van Kralingen; Geschiedenis van familie Van Oranje-Nassau; Kunstschilders"
+  },
+  {
+   "buurt": "Kralingen West",
+   "theme": "Geschiedenis van de Duitse Orde, Bijbelse verhalen en locaties; Schrijvers en letterkundigen; Vlinders en insecten"
+  },
+  {
+   "buurt": "Kralingse Bos",
+   "theme": "Namen van het Kralingse Bos"
+  },
+  {
+   "buurt": "Kralingseveer",
+   "theme": "Grote landzoogdieren"
+  },
+  {
+   "buurt": "Liskwartier",
+   "theme": "Geschiedenis van Hillegersberg"
+  },
+  {
+   "buurt": "Lombardijen",
+   "theme": "Wijsgeren, schrijvers en dichters; Filosofen, wijsgeren en dichters uit de oudheid; Zuid-Europese dichters en schrijvers"
+  },
+  {
+   "buurt": "Maasvlakte",
+   "theme": "Zeestraten; Amerikaanse rivieren; Werelddelen"
+  },
+  {
+   "buurt": "Middelland",
+   "theme": "Geschiedenis van Rotterdam; Rotterdamse kunstschilders"
+  },
+  {
+   "buurt": "Molenlaankwartier",
+   "theme": "Componisten; Schilders; Vogels"
+  },
+  {
+   "buurt": "Nesselande",
+   "theme": "Moderne kunstenaars; Geschiedenis van het poldergebied; Eilanden in de Middellandse Zee"
+  },
+  {
+   "buurt": "Nieuw Crooswijk",
+   "theme": "Crooswijkers en Kralingers; Historische beroepen en ambachten; Veilingterrein"
+  },
+  {
+   "buurt": "Nieuw Mathenesse",
+   "theme": "Uitvinders en geleerden; Nederlandse rivieren"
+  },
+  {
+   "buurt": "Nieuwe Westen",
+   "theme": "Rotterdamse dichters, predikanten en geneesheren; Geschiedenis van het landbouwgebied; Rotterdamse wethouders"
+  },
+  {
+   "buurt": "Noordereiland",
+   "theme": "Zeevaartgeschiedenis; Sierbloem"
+  },
+  {
+   "buurt": "Ommoord",
+   "theme": "Nobelprijswinnaars; Planten en kruiden; Grassen"
+  },
+  {
+   "buurt": "Oosterflank",
+   "theme": "Havensteden"
+  },
+  {
+   "buurt": "Oud Charlois",
+   "theme": "Geschiedenis van Charlois; Vogels; Plaatsen in Zuid-Holland"
+  },
+  {
+   "buurt": "Oud Crooswijk",
+   "theme": "Rotterdamse cabaret- en variete-artiesten; Slachthuisterrein; Mariniersterrein"
+  },
+  {
+   "buurt": "Oud IJsselmonde",
+   "theme": "Feyenoordspelers en sporthelden; Zeilboottypen; Figuren uit ridderromans"
+  },
+  {
+   "buurt": "Oud Mathenesse",
+   "theme": "Scheepstypen; Europese landen; Seruminrichting"
+  },
+  {
+   "buurt": "Oude Noorden",
+   "theme": "Geschiedenis van Rotterdam"
+  },
+  {
+   "buurt": "Oude Westen",
+   "theme": "Schietbaan; Rotterdamse schilders"
+  },
+  {
+   "buurt": "Overschie",
+   "theme": "Schilders; Geschiedenis van Overschie; Polders in Zuid-Holland"
+  },
+  {
+   "buurt": "Pendrecht",
+   "theme": "Watersnoodramp 1953"
+  },
+  {
+   "buurt": "Pernis",
+   "theme": "Schouten, schepenen en heemraden; Burgemeesters van Pernis; Visserssloep"
+  },
+  {
+   "buurt": "Prinsenland",
+   "theme": "Rotterdamse vrouwen; Italiaanse renaissance; Internationale staatslieden"
+  },
+  {
+   "buurt": "Provenierswijk",
+   "theme": "Rotterdamse historici en archivarissen"
+  },
+  {
+   "buurt": "Rijnpoort",
+   "theme": "Landschapsnamen"
+  },
+  {
+   "buurt": "Rivium",
+   "theme": "Fascinatio, de Wonderwind"
+  },
+  {
+   "buurt": "Rozenburg",
+   "theme": "Bomen, bloemen en planten; Vogels; Koninklijk Huis"
+  },
+  {
+   "buurt": "Rubroek",
+   "theme": "Publicisten, letterkundigen en journalisten"
+  },
+  {
+   "buurt": "Schiebroek",
+   "theme": "Bomen, bloemen en planten; Rechtsgeleerden en juristen; Humanisten"
+  },
+  {
+   "buurt": "Schiemond",
+   "theme": "Geschiedenis van de Rotterdamsche Lloyd; Schepen van de Rotterdamsche Lloyd; Amerikaans-Nederlandse geschiedenis"
+  },
+  {
+   "buurt": "Spaanse Polder",
+   "theme": "Nederlandse rivieren"
+  },
+  {
+   "buurt": "Spangen",
+   "theme": "Dichters en schrijvers"
+  },
+  {
+   "buurt": "Strand en Duin",
+   "theme": "Hoekse geschiedenis; Strandflora en -fauna; Koninklijk Huis"
+  },
+  {
+   "buurt": "Struisenburg",
+   "theme": "Admiraliteitsbuurt; Gezondheidspioniers"
+  },
+  {
+   "buurt": "Tarwewijk",
+   "theme": "Plaatsen in Zuid-Holland; Geschiedenis van Charlois; Landbouwgewassen"
+  },
+  {
+   "buurt": "Terbregge",
+   "theme": "Spartanen en sporthelden; Water- en moerasplanten; Verzetsstrijders in de Tweede Wereldoorlog"
+  },
+  {
+   "buurt": "Tussendijken",
+   "theme": "Burgemeesters van Delfshaven; Visserijgeschiedenis"
+  },
+  {
+   "buurt": "Vreewijk",
+   "theme": "Landelijke omgeving"
+  },
+  {
+   "buurt": "Waalhaven",
+   "theme": "Rotterdamsche Droogdok Maatschappij; Plaatsnamen in de provincie Gelderland; Rotterdamse havenmeesters"
+  },
+  {
+   "buurt": "Waalhaven Zuid",
+   "theme": "Vliegeniers"
+  },
+  {
+   "buurt": "Wielewaal",
+   "theme": "Friese en Germaanse namen"
+  },
+  {
+   "buurt": "Witte Dorp",
+   "theme": "Scheepstypen"
+  },
+  {
+   "buurt": "Zestienhoven",
+   "theme": "Wetenschappenlijke pioniers; Internationale vliegvelden; Nederlandse vliegvelden"
+  },
+  {
+   "buurt": "Zevenkamp",
+   "theme": "Jazzmuzikant; Nederlandse waters; Nederlandse meren"
+  },
+  {
+   "buurt": "Zuiderpark",
+   "theme": "Antikoloniale denkers; Friese en Germaanse namen; Vrijheidsstrijders tegen koloniale overheersing en slavernij"
+  },
+  {
+   "buurt": "Zuidplein",
+   "theme": "Landstreken"
+  },
+  {
+   "buurt": "Zuidwijk",
+   "theme": "Plaatsen eindigend met bepaalde uitgang"
+  }
+ ]
+}
