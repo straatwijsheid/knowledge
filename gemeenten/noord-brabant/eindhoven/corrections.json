@@ -484,6 +484,39 @@
    "confidence": 0.75,
    "source_url": "https://nl.wikipedia.org/wiki/Beemd",
    "reason": "from form submission https://github.com/straatwijsheid/knowledge/issues/33: a beemd is grassland, and the street runs along the northern side of the Genderbeemd neighbourhood (our map data agrees for much of its length). The linked page supports what the word means; it does not say why this street got the name."
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Paradijslaan",
+   "category": "place",
+   "subcategory": "castle_estate",
+   "entity_label": "Het Paradijs",
+   "entity_description": "Former estate by the Dommel; the name Paradijs appears from 1656",
+   "confidence": 0.8,
+   "reason": "Named for the former estate Het Paradijs (Dutch Wikipedia article on the street). Looked into after form submission https://github.com/straatwijsheid/knowledge/issues/87",
+   "source_url": "https://nl.wikipedia.org/wiki/Paradijslaan_(Eindhoven)"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Groot Paradijs",
+   "category": "place",
+   "subcategory": "castle_estate",
+   "entity_label": "Het Paradijs",
+   "entity_description": "Former estate by the Dommel; the name Paradijs appears from 1656",
+   "confidence": 0.8,
+   "reason": "Named after the estate's main house, which stood about here (city street-name list 1920-2024, decision of 22 December 1987). Looked into after form submission https://github.com/straatwijsheid/knowledge/issues/87",
+   "source_url": "https://zichtopeindhoven.nl/spoorenberg/STRAATNAMEN%201920-2024.pdf"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Zwembadweg",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": "bathing and swimming baths",
+   "entity_description": "The bathing and swimming establishment that lay here by the Dommel in 1920",
+   "confidence": 0.8,
+   "reason": "Named in 1920 after the bathing and swimming establishment laid out there (1917 street survey of De Bergen). Looked into after form submission https://github.com/straatwijsheid/knowledge/issues/87",
+   "source_url": "https://www.ihesm.com/eindhoven/1917-7.html"
   }
  ]
 }
