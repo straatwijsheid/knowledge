@@ -63,6 +63,18 @@
   },
   {
    "gemeente": "Schagen",
+   "street": "De Camper",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'artist_visual' backed by 5 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.485, margin 0.249)"
+  },
+  {
+   "gemeente": "Schagen",
    "street": "De Gorsen",
    "category": "place",
    "subcategory": "local_landscape_feature",

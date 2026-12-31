@@ -111,6 +111,18 @@
   },
   {
    "gemeente": "Gulpen-Wittem",
+   "street": "Kanariestraat",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Canary",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 5 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.554, margin 0.203)"
+  },
+  {
+   "gemeente": "Gulpen-Wittem",
    "street": "Kapelaan Franckstraat",
    "category": "person",
    "subcategory": "religious",

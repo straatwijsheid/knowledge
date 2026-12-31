@@ -519,6 +519,18 @@
   },
   {
    "gemeente": "Zaanstad",
+   "street": "Mauvestraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Anton Mauve",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'artist_visual' backed by 8 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.567, margin 0.204)"
+  },
+  {
+   "gemeente": "Zaanstad",
    "street": "Merijntje Gijzenstraat",
    "category": "person",
    "subcategory": "literary_mythical_figure",

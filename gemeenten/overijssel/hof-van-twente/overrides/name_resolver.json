@@ -231,6 +231,18 @@
   },
   {
    "gemeente": "Hof van Twente",
+   "street": "Pluvierstraat",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Charadriidae",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.67, margin 0.245)"
+  },
+  {
+   "gemeente": "Hof van Twente",
    "street": "Potdijk",
    "category": "person",
    "subcategory": "other",
