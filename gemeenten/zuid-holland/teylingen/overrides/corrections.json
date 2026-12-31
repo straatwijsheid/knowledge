@@ -87,6 +87,18 @@
   },
   {
    "gemeente": "Teylingen",
+   "street": "Hofstraweg",
+   "category": "person",
+   "subcategory": "aviation_pioneer",
+   "entity_label": "Rinse Hofstra",
+   "entity_description": "early KLM pilot",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: No source states this: the street lies in the Vliegeniersbuurt, beside streets named after early aviators, including Geyssendorffer, who joined KLM together with Hofstra. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Teylingen",
    "street": "Hortuslaan",
    "category": "thing",
    "subcategory": null,
