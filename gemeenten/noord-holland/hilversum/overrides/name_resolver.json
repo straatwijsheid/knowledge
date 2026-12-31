@@ -39,6 +39,18 @@
   },
   {
    "gemeente": "Hilversum",
+   "street": "2e Kanaalbrug",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.545, margin 0.545)"
+  },
+  {
+   "gemeente": "Hilversum",
    "street": "2e Nieuwstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -75,6 +87,18 @@
   },
   {
    "gemeente": "Hilversum",
+   "street": "Aalscholverlaan",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Great Cormorant",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.519, margin 0.2)"
+  },
+  {
+   "gemeente": "Hilversum",
    "street": "Anjelierstraat",
    "category": "thing",
    "subcategory": "flora_flower",
@@ -84,6 +108,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'flora_flower' backed by 9 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.723, margin 0.234)"
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Bergse Pad",
+   "category": "place",
+   "subcategory": "dutch_town",
+   "entity_label": "Bergen op Zoom",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'dutch_town' backed by 12 classified streets elsewhere, rules ['directional_road'], OSM; neighbours in the buurt/wijk fit it (score 0.604, margin 0.462)"
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Catharina Amalia Plantsoen",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'other' backed by 3 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.636, margin 0.636)"
   },
   {
    "gemeente": "Hilversum",
@@ -111,6 +159,30 @@
   },
   {
    "gemeente": "Hilversum",
+   "street": "Dopheigang",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Cross-leaved heath",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.722, margin 0.722)"
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Dwarsweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.484, margin 0.227)"
+  },
+  {
+   "gemeente": "Hilversum",
    "street": "Eikbosserpad",
    "category": "thing",
    "subcategory": null,
@@ -132,6 +204,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.531, margin 0.531)"
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Eslaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.502, margin 0.502)"
   },
   {
    "gemeente": "Hilversum",
@@ -219,6 +303,18 @@
   },
   {
    "gemeente": "Hilversum",
+   "street": "Hazenest",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Hare",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.722, margin 0.722)"
+  },
+  {
+   "gemeente": "Hilversum",
    "street": "Hazenstraat",
    "category": "thing",
    "subcategory": "fauna_mammal",
@@ -291,6 +387,30 @@
   },
   {
    "gemeente": "Hilversum",
+   "street": "Kortenhoefsedijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.477, margin 0.365)"
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Krabbescheer",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Water soldier",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.574, margin 0.304)"
+  },
+  {
+   "gemeente": "Hilversum",
    "street": "Larixlaan",
    "category": "thing",
    "subcategory": null,
@@ -327,6 +447,42 @@
   },
   {
    "gemeente": "Hilversum",
+   "street": "Meerhoekweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.529, margin 0.529)"
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Moeraszegge",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Marsh sedge",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.574, margin 0.297)"
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Nieuw Walden",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.706, margin 0.706)"
+  },
+  {
+   "gemeente": "Hilversum",
    "street": "Nieuwe Havenbrug",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -360,6 +516,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.557, margin 0.557)"
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Noordereinde",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.587, margin 0.587)"
   },
   {
    "gemeente": "Hilversum",
@@ -411,6 +579,18 @@
   },
   {
    "gemeente": "Hilversum",
+   "street": "Oudergaarde",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.502, margin 0.502)"
+  },
+  {
+   "gemeente": "Hilversum",
    "street": "Palestrinalaan",
    "category": "person",
    "subcategory": "musician_composer",
@@ -420,6 +600,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'musician_composer' backed by 8 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.718, margin 0.547)"
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Platanenlaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Plane tree",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.667, margin 0.294)"
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Prunuslaan",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Prunus (cherry/plum)",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.623, margin 0.245)"
   },
   {
    "gemeente": "Hilversum",
@@ -495,6 +699,18 @@
   },
   {
    "gemeente": "Hilversum",
+   "street": "Veenderij",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.712, margin 0.712)"
+  },
+  {
+   "gemeente": "Hilversum",
    "street": "Verbindingslaan",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -528,6 +744,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.829, margin 0.829)"
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Zuidersluisbrug",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.502, margin 0.502)"
   }
  ]
 }

@@ -63,6 +63,18 @@
   },
   {
    "gemeente": "Hilversum",
+   "street": "Bergsche pad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Hilversum",
    "street": "Blesboklaan",
    "category": "thing",
    "subcategory": "fauna_mammal",
@@ -84,6 +96,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: Borneo is a place (Dutch East Indies theme), not a thing"
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Brugstraat",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "bridge",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a street by a bridge; not Bruges"
   },
   {
    "gemeente": "Hilversum",
@@ -192,6 +216,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: a sunken road (holle weg)"
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Industrieweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "industry",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: an industrial estate; not a place named Industrie"
   },
   {
    "gemeente": "Hilversum",
@@ -327,6 +363,18 @@
   },
   {
    "gemeente": "Hilversum",
+   "street": "Leeuwenlaan",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: an animal; the match with a place or person is wrong"
+  },
+  {
+   "gemeente": "Hilversum",
    "street": "Loodijk",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -411,10 +459,34 @@
   },
   {
    "gemeente": "Hilversum",
+   "street": "Olmenlaan",
+   "category": "thing",
+   "subcategory": "flora_tree",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: a tree"
+  },
+  {
+   "gemeente": "Hilversum",
    "street": "Otto'slaan",
    "category": "person",
    "subcategory": "unspecified_individual",
    "entity_label": "Otto",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Pieter van der Leelaan",
+   "category": "person",
+   "subcategory": "unspecified_individual",
+   "entity_label": "Pieter van der Lee",
    "entity_description": null,
    "confidence": 0.45,
    "source": "claude_knowledge",
@@ -519,6 +591,18 @@
   },
   {
    "gemeente": "Hilversum",
+   "street": "Veendijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Hilversum",
    "street": "Vondellaan",
    "category": "person",
    "subcategory": "writer_poet",
@@ -528,6 +612,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: the Dutch poet and playwright"
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Vrijheid",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "liberation of the Netherlands",
+   "entity_description": null,
+   "confidence": 0.45,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: named after the liberation in 1944-1945"
   },
   {
    "gemeente": "Hilversum",

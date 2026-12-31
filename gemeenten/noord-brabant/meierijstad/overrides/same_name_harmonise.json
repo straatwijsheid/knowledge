@@ -1,0 +1,53 @@
+{
+ "layer": "same_name_harmonise",
+ "overrides": [
+  {
+   "gemeente": "Meierijstad",
+   "street": "Gagel",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Bog myrtle",
+   "entity_description": "Myrica gale; Dutch name 'gagel'",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Harmonised with the same-named street elsewhere (6/7 agree on 'thing'); the street's own buurt gave no support for a different reading"
+  },
+  {
+   "gemeente": "Meierijstad",
+   "street": "Grasklokje",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Harebell",
+   "entity_description": "Campanula rotundifolia; Dutch name 'grasklokje'",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Harmonised with the same-named street elsewhere (5/6 agree on 'thing'); the street's own buurt gave no support for a different reading"
+  },
+  {
+   "gemeente": "Meierijstad",
+   "street": "Markt",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Harmonised with the same-named street elsewhere (25/33 agree on 'local'); the street's own buurt gave no support for a different reading"
+  },
+  {
+   "gemeente": "Meierijstad",
+   "street": "Peellandstraat",
+   "category": "thing",
+   "subcategory": "archaeology_term",
+   "entity_label": "Peelland",
+   "entity_description": "Historic people or region",
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Harmonised with the same-named street elsewhere (3/4 agree on 'thing'); the street's own buurt gave no support for a different reading"
+  }
+ ]
+}
