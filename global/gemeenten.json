@@ -1,32 +1,18 @@
 {
- "_comment": "Gemeente acquisition exceptions (src/acquire.py). Default for any gemeente: street network from the outline of its own CBS/PDOK buurten, buurten fetched under the same name. Listed here only where that fails.",
+ "_comment": "Gemeente acquisition exceptions (src/acquire.py). Default for any gemeente: street network from the outline of its own CBS/PDOK buurten, buurten fetched under the same name. Listed here only where that fails. Rule (core#136): the map follows today's official gemeenten; when gemeenten merge they become one entry. An alias `pdok` list names the areas in the published boundary data that today's gemeente is made of.",
  "aliases": {
-  "Hengelo": {"pdok": "Hengelo (O.)"},
+  "Hengelo": {
+   "pdok": "Hengelo (O.)"
+  },
   "Nuenen": {
    "pdok": "Nuenen, Gerwen en Nederwetten",
    "place": "Nuenen, North Brabant, Netherlands"
-  }
- },
- "merged": {
-  "Sint-Oedenrode": {
-   "pdok": "Meierijstad",
-   "buurt_prefix": "BU194803"
   },
-  "Uden": {
-   "pdok": "Maashorst",
-   "buurt_prefix": "BU199101,BU199102"
-  },
-  "Schijndel": {
-   "pdok": "Meierijstad",
-   "buurt_prefix": "BU194802"
-  },
-  "Veghel": {
-   "pdok": "Meierijstad",
-   "buurt_prefix": "BU194801,BU194804"
-  },
-  "Landerd": {
-   "pdok": "Maashorst",
-   "buurt_prefix": "BU199103,BU199104,BU199105,BU199106"
+  "Hilversum": {
+   "pdok": [
+    "Hilversum",
+    "Wijdemeren"
+   ]
   }
  },
  "early_place_polygon": "Eindhoven, Helmond and the other first-wave gemeenten were fetched from the OSM place polygon, not the CBS outline; they are in the data already."
