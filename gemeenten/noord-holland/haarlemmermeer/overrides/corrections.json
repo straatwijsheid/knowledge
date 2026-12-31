@@ -39,6 +39,18 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Ballon Nadarstraat",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": "Ballon Nadar",
+   "entity_description": "farm named after the French balloonist Nadar, who landed there in 1865",
+   "confidence": 0.8,
+   "source": "claude_knowledge",
+   "source_url": "https://www.schiphol.nl/en/blog/whats-in-a-name-all-about-our-street-names/",
+   "notes": "Reviewed correction: Schiphol explains this street name on its website. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Banne",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -147,6 +159,30 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "E.L.T.A. straat",
+   "category": "thing",
+   "subcategory": "other",
+   "entity_label": "E.L.T.A.",
+   "entity_description": "first aviation exhibition in Amsterdam, 1919",
+   "confidence": 0.8,
+   "source": "claude_knowledge",
+   "source_url": "https://www.schiphol.nl/en/blog/whats-in-a-name-all-about-our-street-names/",
+   "notes": "Reviewed correction: Schiphol explains this street name on its website. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Evert van de Beekstraat",
+   "category": "person",
+   "subcategory": "aviation_pioneer",
+   "entity_label": "Evert van de Beek",
+   "entity_description": "deputy director of Schiphol from 1926",
+   "confidence": 0.8,
+   "source": "claude_knowledge",
+   "source_url": "https://www.schiphol.nl/en/blog/whats-in-a-name-all-about-our-street-names/",
+   "notes": "Reviewed correction: Schiphol explains this street name on its website. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Fokkerstraat",
    "category": "person",
    "subcategory": "engineer",
@@ -156,6 +192,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: an aviation or technology pioneer"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Fokkerweg",
+   "category": "thing",
+   "subcategory": "organization",
+   "entity_label": "Fokker",
+   "entity_description": "Dutch aircraft manufacturer",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: No source states this: it rests on local knowledge and on the neighbouring streets, named after aircraft makers such as Airbus and Boeing. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
@@ -264,6 +312,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: a thing, not the faraway place of the same name"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Jan Plezierweg",
+   "category": "thing",
+   "subcategory": "other",
+   "entity_label": "jan plezier",
+   "entity_description": "open carriage for outings; day-trip buses later parked here",
+   "confidence": 0.8,
+   "source": "claude_knowledge",
+   "source_url": "https://www.schiphol.nl/en/blog/whats-in-a-name-all-about-our-street-names/",
+   "notes": "Reviewed correction: Schiphol explains this street name on its website. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
@@ -567,6 +627,18 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Piet Guilonardweg",
+   "category": "person",
+   "subcategory": "aviation_pioneer",
+   "entity_label": "Piet Guilonard",
+   "entity_description": "head of KLM's technical department and later deputy director",
+   "confidence": 0.8,
+   "source": "claude_knowledge",
+   "source_url": "https://www.schiphol.nl/en/blog/whats-in-a-name-all-about-our-street-names/",
+   "notes": "Reviewed correction: Schiphol explains this street name on its website. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "René Jansenpad",
    "category": "person",
    "subcategory": "unspecified_individual",
@@ -576,6 +648,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Rinse Hofstraweg",
+   "category": "person",
+   "subcategory": "aviation_pioneer",
+   "entity_label": "Rinse Hofstra",
+   "entity_description": "early KLM pilot, later chief officer at Schiphol",
+   "confidence": 0.8,
+   "source": "claude_knowledge",
+   "source_url": "https://www.schiphol.nl/en/blog/whats-in-a-name-all-about-our-street-names/",
+   "notes": "Reviewed correction: Schiphol explains this street name on its website. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
@@ -744,6 +828,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Reviewed correction: an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Walaardt Sacréstraat",
+   "category": "person",
+   "subcategory": "aviation_pioneer",
+   "entity_label": "Hendrik Walaardt Sacré",
+   "entity_description": "commander of the army aviation division, who bought the land for the Schiphol air base",
+   "confidence": 0.8,
+   "source": "claude_knowledge",
+   "source_url": "https://www.schiphol.nl/en/blog/whats-in-a-name-all-about-our-street-names/",
+   "notes": "Reviewed correction: Schiphol explains this street name on its website. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
