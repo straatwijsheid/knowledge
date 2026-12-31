@@ -795,6 +795,18 @@
   },
   {
    "gemeente": "Dordrecht",
+   "street": "Pluvierstraat",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Charadriidae",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.708, margin 0.249)"
+  },
+  {
+   "gemeente": "Dordrecht",
    "street": "Polder Oudendijk",
    "category": "place",
    "subcategory": "local_landscape_feature",

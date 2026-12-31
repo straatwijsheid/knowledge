@@ -291,6 +291,18 @@
   },
   {
    "gemeente": "Wijchen",
+   "street": "Kanariestraat",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Canary",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 5 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.721, margin 0.221)"
+  },
+  {
+   "gemeente": "Wijchen",
    "street": "Karekietstraat",
    "category": "thing",
    "subcategory": "fauna",
@@ -456,6 +468,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.599, margin 0.449)"
+  },
+  {
+   "gemeente": "Wijchen",
+   "street": "Pluvierstraat",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Charadriidae",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.721, margin 0.221)"
   },
   {
    "gemeente": "Wijchen",

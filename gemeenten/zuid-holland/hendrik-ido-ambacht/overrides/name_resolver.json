@@ -75,6 +75,18 @@
   },
   {
    "gemeente": "Hendrik-Ido-Ambacht",
+   "street": "Biezenweide",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Rushes",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.572, margin 0.202)"
+  },
+  {
+   "gemeente": "Hendrik-Ido-Ambacht",
    "street": "De Hoge Bogerd",
    "category": "place",
    "subcategory": "local_landscape_feature",

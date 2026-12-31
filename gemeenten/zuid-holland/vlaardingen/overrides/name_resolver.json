@@ -159,6 +159,18 @@
   },
   {
    "gemeente": "Vlaardingen",
+   "street": "Christoffelkruid",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Actaea spicata",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.655, margin 0.342)"
+  },
+  {
+   "gemeente": "Vlaardingen",
    "street": "Columbusstraat",
    "category": "person",
    "subcategory": "explorer",

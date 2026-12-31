@@ -303,6 +303,18 @@
   },
   {
    "gemeente": "Sittard-Geleen",
+   "street": "Kanariestraat",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Canary",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 5 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.496, margin 0.232)"
+  },
+  {
+   "gemeente": "Sittard-Geleen",
    "street": "Kleine Dries",
    "category": "place",
    "subcategory": "local_landscape_feature",

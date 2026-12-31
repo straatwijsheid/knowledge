@@ -159,6 +159,18 @@
   },
   {
    "gemeente": "Ermelo",
+   "street": "Kanariehof",
+   "category": "thing",
+   "subcategory": "fauna",
+   "entity_label": "Canary",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'fauna' backed by 5 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.723, margin 0.229)"
+  },
+  {
+   "gemeente": "Ermelo",
    "street": "Kerkbrink",
    "category": "place",
    "subcategory": "local_landscape_feature",
