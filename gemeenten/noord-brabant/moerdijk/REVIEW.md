@@ -184,11 +184,9 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Diamant | Bosselaar | thing: mineral | Mostly mineral | |
 | Ioliet | Bosselaar | thing: mineral | Mostly mineral | |
 | Kiss & Ride | Lindonk | thing: flora flower | Mostly flowers | |
-| Kwarts | Bosselaar | thing: mineral | Mostly mineral | |
 | Lazuriet | Bosselaar | thing: mineral | Mostly mineral | |
 | Nefriet | Bosselaar | thing: mineral | Mostly mineral | |
 | Opaal | Bosselaar | thing: mineral | Mostly mineral | |
-| Pyriet | Bosselaar | thing: mineral | Mostly mineral | |
 | Regenboogstraat | Lindonk | thing: flora flower | Mostly flowers | |
 | Sodaliet | Bosselaar | thing: mineral | Mostly mineral | |
 | Topaas | Bosselaar | thing: mineral | Mostly mineral | |

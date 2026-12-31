@@ -111,8 +111,8 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | J C Hoevenaarstraat | other | 3 |  | |
 
-### Wagenberg noordwest (Drimmelen)
-*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, trades, guilds and offices and unspecified_individual
+### Wagenberg zuidoost (Drimmelen)
+*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and trees and plants
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -129,6 +129,7 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Ecomastraat | Stuivezand | place: mountain (Écoma) | |
 | Hezelaar | Zeggepolder-oost | place: human settlement (Hezelaar) | |
 | Liedekerkestraat | Molenpolder | place: village (Liedekerke) | |
+| Liesveld | Terheijden centrum | place: village (Lies) | |
 | Lignestraat | Stuivezand | place: river (Ligne) | |
 | Schotenstraat | Molenpolder | place: village (Schoten) | |
 | Zeggelaan | Zeggepolder-oost | place: village (Zegge) | |

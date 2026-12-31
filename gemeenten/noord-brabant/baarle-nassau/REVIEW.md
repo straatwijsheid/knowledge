@@ -9,7 +9,7 @@ Welkom! Dit blad vraagt om uw lokale kennis. Waar we een straatnaam niet kunnen 
 Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was weten we niet. Per buurt: het naamgevingsthema dat we zagen. *We read these as a kind of person but have not identified who; per buurt, the naming theme we detected.*
 
 ### Centrumgebied Baarle-Nassau (Baarle-Nassau)
-*8 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and saints and clergy
+*7 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and saints and clergy
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -19,7 +19,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | De La Sallestraat | religious | 4 |  | |
 | Desiree Geeraertstraat | other | 3 |  | |
 | Pastoor Vekemanshof | other | 3 |  | |
-| Pastoor de Katerstraat | other | 3 |  | |
 | Rector van den Broekstraat | other | 3 |  | |
 
 ### Hoogbraak (Baarle-Nassau)
@@ -38,6 +37,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Bernardusstraat | unspecified individual | 3 |  | |
 | Hof van Bernardus | other | 3 |  | |
 
+### (no buurt) (Baarle-Nassau)
+*1 straat (streets). Buurtthema (Buurt theme):* (none)
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Pastoor de Katerstraat | other | 3 |  | |
+
 ### Dorp Noord (Baarle-Nassau)
 *1 straat (streets). Buurtthema (Buurt theme):* royals and nobility, Dutch regions and unspecified_individual
 
@@ -45,13 +51,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Kempenstraat | monarch statesman | 4 |  | |
 
-## Achternaam of gewoon woord? (Surname or ordinary word?)
+## Is dit wel een plaats? (Is this really a place?)
 
-Deze naam staat in Wikidata als achternaam, maar is ook een gewoon woord. Ons voorstel is nog niet toegepast. *These names are in Wikidata as a family name but are also ordinary words; our proposal is not applied yet. Which is it, and who if a person?*
+Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend. Ons voorstel is nog niet toegepast. *Wikidata matched these names to a place that looks wrong or misleading; our proposal is not applied yet. Is the street named after a place, and which?*
 
 | Straat (Street) | Nu (Now) | Voorstel (Proposal) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Tommel | person: unspecified individual (Tommel) | place: local landscape feature | Single word in a buurt where few streets are named after people; likely a place/field name rather than a surname; no namesake identified | |
+| Heidepad | place: town (Heide) | place: foreign town (Heide) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
 
 ## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
 
@@ -60,6 +66,7 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
 |---|---|---|---|
 | Goorweg | Buitengebied Baarle-Nassau | place: human settlement (Goor) | |
+| Hertenlaan | Buitengebied Baarle-Nassau | place: village (Herten) | |
 | Koloniebaan | Buitengebied Baarle-Nassau | place: human settlement (Kolonie) | |
 | Maria Reginastraat | Centrumgebied Baarle-Nassau | person: other (Maria Regina) | |
 | Maria Verhoevenstraat |  | person: other (Maria Verhoeven) | |

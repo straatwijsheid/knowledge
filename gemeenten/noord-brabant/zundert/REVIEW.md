@@ -9,7 +9,7 @@ Welkom! Dit blad vraagt om uw lokale kennis. Waar we een straatnaam niet kunnen 
 Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was weten we niet. Per buurt: het naamgevingsthema dat we zagen. *We read these as a kind of person but have not identified who; per buurt, the naming theme we detected.*
 
 ### Rijsbergen (Zundert)
-*25 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
+*24 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -35,17 +35,15 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Raaijmakersstraat | monarch statesman | 4 |  | |
 | Rubertstraat | monarch statesman | 4 |  | |
 | Sofiastraat | other | 3 |  | |
-| Warmoeshof | unspecified individual | 3 |  | |
 | Wilhelminastraat | monarch statesman | 3 |  | |
 | van Oosterhoutstraat | monarch statesman | 4 |  | |
 
 ### Wernhout (Zundert)
-*6 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, flowers and local people
+*5 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, flowers and local people
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Antoon Jurriënsplein | other | 3 |  | |
-| Diepstraat | unspecified individual | 3 |  | |
 | Pastoor Bielarsstraat | unspecified individual | 3 |  | |
 | Pomponstraat | unspecified individual | 3 |  | |
 | Rietbergen | unspecified individual | 3 |  | |
@@ -70,14 +68,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Frans Baantje | other | 3 |  | |
 | Juul deKortere | other | 3 |  | |
 | Waaijenbergstraat | other | 3 |  | |
-
-### Achtmaal (Zundert)
-*2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and saints and clergy
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Pastoor de Bakkerstraat | other | 3 |  | |
-| van den Berghstraat | unspecified individual | 3 |  | |
 
 ### Klein-Zundert (Zundert)
 *2 straten (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
@@ -110,6 +100,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Montenslaan | other | 3 |  | |
 
+### Achtmaal (Zundert)
+*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and saints and clergy
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Pastoor de Bakkerstraat | other | 3 |  | |
+
 ### Verspreide huizen in het Westen (Zundert)
 *1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
 
@@ -140,7 +137,6 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Parkietstraat | Verspreide huizen Zundert | place: village (Parkietenbos) | |
 | Paul Windhausenstraat | Rijsbergen | person: artist visual (Paul Windhausen) | |
 | Wildert | Verspreide huizen in het Westen | place: village (Wildert) | |
-| Wildertstraat | Verspreide huizen Wernhout | place: village (Wildert) | |
 | Willem Passtoorsstraat | Zundert | person: politician statesman (Willem Passtoors) | |
 | van Lanschotstraat | Verspreide huizen Achtmaal | person: politician statesman (Frans Johan van Lanschot) | |
 

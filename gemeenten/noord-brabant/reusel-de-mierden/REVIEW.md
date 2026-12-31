@@ -67,6 +67,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Burgemeester Willekenslaan | other | 3 |  | |
 
+### Verspreide huizen Lage Mierde (Reusel-De Mierden)
+*1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Louiselaan | other | 3 |  | |
+
 ## Is dit wel een plaats? (Is this really a place?)
 
 Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend. Ons voorstel is nog niet toegepast. *Wikidata matched these names to a place that looks wrong or misleading; our proposal is not applied yet. Is the street named after a place, and which?*

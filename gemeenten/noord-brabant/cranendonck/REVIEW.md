@@ -9,7 +9,7 @@ Welkom! Dit blad vraagt om uw lokale kennis. Waar we een straatnaam niet kunnen 
 Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was weten we niet. Per buurt: het naamgevingsthema dat we zagen. *We read these as a kind of person but have not identified who; per buurt, the naming theme we detected.*
 
 ### Budel (Cranendonck)
-*33 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and birds
+*32 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and birds
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -41,19 +41,17 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Louis Rooijmansstraat | other | 3 |  | |
 | Monseigneur Bekkersstraat | other | 3 |  | |
 | Monseigneur Zwijsenlaan | other | 3 |  | |
-| Pelterpad | other | 3 |  | |
 | Poelderstraat | other | 3 |  | |
 | Treurenburgstraat | other | 3 |  | |
 | Wethouder Van Hunselstraat | other | 3 |  | |
 | Wollenhoekstraat | other | 3 |  | |
 
 ### Budel-Schoot (Cranendonck)
-*14 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and birds
+*13 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and birds
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Adam van Moorselstraat | other | 3 |  | |
-| Dwarsstraat | unspecified individual | 3 |  | |
 | Hein Smeetsstraat | other | 3 |  | |
 | Jacob Clementstraat | other | 3 |  | |
 | Jan Zandvlietstraat | other | 3 |  | |
@@ -124,6 +122,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Mulkstraat | unspecified individual | 3 |  | |
+
+### Verspreide huizen Berg en Toom (Cranendonck)
+*1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Pelterpad | other | 3 |  | |
 
 ### Verspreide huizen Soerendonk (Cranendonck)
 *1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and birds

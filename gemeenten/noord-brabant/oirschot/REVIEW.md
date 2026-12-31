@@ -27,7 +27,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | van den Laeckstraat | other | 3 |  | |
 
 ### Spoordonk (Oirschot)
-*7 straten (streets). Buurtthema (Buurt theme):* Mostly local people
+*6 straten (streets). Buurtthema (Buurt theme):* Mostly local people
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -36,7 +36,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Merodelaan | other | 3 |  | |
 | Ridder Daniëlstraat | other | 3 |  | |
 | Sweerts de Landasstraat | other | 3 |  | |
-| Van Leefdaelstraat | other | 4 |  | |
 | Van Petershemstraat | other | 3 |  | |
 
 ### Oirschot-Centrum (Oirschot)
@@ -120,5 +119,6 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Agnes van Kleefstraat | Oirschot-Centrum | person: other (Agnes von Kleve) | |
 | Hulte | Oirschot-Centrum | place: village (Hulten) | |
 | Leeuwenakker | Verspreide huizen Middelbeers | place: village (Leeuwen) | |
+| Liesdijk | Verspreide huizen Westelbeers | place: village (Lies) | |
 | Westerlohof | Oirschot-Centrum | place: village (Westerlo) | |
 

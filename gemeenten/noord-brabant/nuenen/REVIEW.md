@@ -9,7 +9,7 @@ Welkom! Dit blad vraagt om uw lokale kennis. Waar we een straatnaam niet kunnen 
 Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was weten we niet. Per buurt: het naamgevingsthema dat we zagen. *We read these as a kind of person but have not identified who; per buurt, the naming theme we detected.*
 
 ### Nuenen-Oost (Nuenen)
-*100 straten (streets). Buurtthema (Buurt theme):* Medieval local office-holders (schout, schepen, jonker) and old field names
+*99 straten (streets). Buurtthema (Buurt theme):* Medieval local office-holders (schout, schepen, jonker) and old field names
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -66,7 +66,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Oude Landen | other | 4 |  | |
 | Oudenstein | other | 4 |  | |
 | Ouwlandsedijk | other | 4 |  | |
-| Papenvoortsedijk | other | 4 |  | |
 | Raupplaan | other | 4 |  | |
 | Schepen Maaslaan | other | 4 |  | |
 | Schepen Smitslaan | other | 4 |  | |
@@ -115,7 +114,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Zwanenstuck | other | 4 |  | |
 
 ### Nuenen-Noord (Nuenen)
-*71 straten (streets). Buurtthema (Buurt theme):* Orange-Nassau royals, trees, Dutch/Flemish writers and painters, and local medieval notables
+*68 straten (streets). Buurtthema (Buurt theme):* Orange-Nassau royals, trees, Dutch/Flemish writers and painters, and local medieval notables
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -126,7 +125,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Andriesplein | other | 4 |  | |
 | Antoon Kerssemakersstraat | other | 4 |  | |
 | Boordseweg | other | 4 |  | |
-| Braakweg | other | 4 |  | |
 | Clemensakker | other | 4 |  | |
 | Daniel Eyndhoutsgaarde | other | 4 |  | |
 | De Luistruik | other | 4 |  | |
@@ -163,14 +161,12 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Maaskantpad | other | 4 |  | |
 | Monseigneur Cuytenlaan | monarch statesman | 3 |  | |
 | Noorstraatje | other | 4 |  | |
-| Paaihurken | other | 4 |  | |
 | Papenvoort | other | 4 |  | |
 | Pastoor Aldenhuijsenstraat | monarch statesman | 3 |  | |
 | Piet van Wijkgaarde | other | 4 |  | |
 | Pieter Dekkersstraat | other | 4 |  | |
 | Plankenhof | other | 4 |  | |
 | Raessenshof | other | 4 |  | |
-| Remise | other | 4 |  | |
 | Repelakker | other | 4 |  | |
 | Roosdonken | other | 4 |  | |
 | Rutger van Erplaan | other | 4 |  | |
@@ -274,7 +270,6 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Jo van Dijkhof | Nuenen-Zuid | thing: fauna | Birds and wildflowers/herbs (-hof streets) | |
 | Kalvariepad | Nuenen-Zuid | thing: fauna | Birds and wildflowers/herbs (-hof streets) | |
 | Kempkespad | Nuenen-Zuid | thing: fauna | Birds and wildflowers/herbs (-hof streets) | |
-| Kikkerpad | Nuenen-Zuid | thing: fauna | Birds and wildflowers/herbs (-hof streets) | |
 | Klamperlaan | Nuenen-Zuid | thing: fauna | Birds and wildflowers/herbs (-hof streets) | |
 | Klompenpad | Nuenen-Zuid | thing: fauna | Birds and wildflowers/herbs (-hof streets) | |
 | Molkerspad | Nuenen-Zuid | thing: fauna | Birds and wildflowers/herbs (-hof streets) | |

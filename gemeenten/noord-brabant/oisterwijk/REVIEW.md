@@ -34,7 +34,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Wethouder Pijnenborgstraat | other | 3 |  | |
 
 ### Omg. Levenskerk/Boomgaard (Oisterwijk)
-*17 straten (streets). Buurtthema (Buurt theme):* Local people, royals and nobility and saints and clergy
+*16 straten (streets). Buurtthema (Buurt theme):* Local people, royals and nobility and saints and clergy
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -46,7 +46,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Doctor Bolsiuslaan | other | 3 |  | |
 | Doctor Desainlaan | other | 3 |  | |
 | Doctor Schräderlaan | other | 3 |  | |
-| Hertog Janlaan | other | 3 |  | |
 | Hertoginnelaan | monarch statesman | 3 |  | |
 | Le Sage ten Broekstraat | other | 3 |  | |
 | Meester van Sonstraat | other | 3 |  | |
@@ -57,7 +56,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Zwijsenstraat | religious | 3 |  | |
 
 ### Omg. Prinsessenbuurt (Oisterwijk)
-*14 straten (streets). Buurtthema (Buurt theme):* Local people, saints and clergy and local field, farm and road names
+*13 straten (streets). Buurtthema (Buurt theme):* Local people, saints and clergy and local field, farm and road names
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -67,7 +66,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Burgemeester van Heeswijkstraat | other | 3 |  | |
 | Hippelpad | unspecified individual | 3 |  | |
 | Janus Rooijakkersstraat | other | 3 |  | |
-| Korenstraat | unspecified individual | 3 |  | |
 | Mary Muskensstraat | other | 3 |  | |
 | Pastoor Janssenstraat | religious | 3 |  | |
 | Pastoor Müskenshof | religious | 3 |  | |
@@ -108,19 +106,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van Swinderenlaan | other | 3 |  | |
 | Van Tienhovenlaan | other | 3 |  | |
 
-### omg. Burghtweide (Oisterwijk)
-*7 straten (streets). Buurtthema (Buurt theme):* Mostly local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Deken Swaensstraat | religious | 3 |  | |
-| Schout Beyhartsstraat | other | 3 |  | |
-| Schout Colffstraat | other | 3 |  | |
-| Schout Coomansstraat | other | 3 |  | |
-| Schout de Walestraat | other | 3 |  | |
-| Schout van Engelenstraat | other | 3 |  | |
-| Waterborgh | other | 4 |  | |
-
 ### omg. Waterhoef (Oisterwijk)
 *7 straten (streets). Buurtthema (Buurt theme):* Trades, guilds and offices, local field, farm and road names and local people
 
@@ -133,6 +118,18 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Nicolaas van Eschstraat | other | 3 |  | |
 | Renata | other | 3 |  | |
 | Secretaris van den Hoevelstraat | other | 3 |  | |
+
+### omg. Burghtweide (Oisterwijk)
+*6 straten (streets). Buurtthema (Buurt theme):* Mostly local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Deken Swaensstraat | religious | 3 |  | |
+| Schout Beyhartsstraat | other | 3 |  | |
+| Schout Colffstraat | other | 3 |  | |
+| Schout Coomansstraat | other | 3 |  | |
+| Schout de Walestraat | other | 3 |  | |
+| Schout van Engelenstraat | other | 3 |  | |
 
 ### Omg. Klein Bungalowpark (Oisterwijk)
 *5 straten (streets). Buurtthema (Buurt theme):* Local field, farm and road names, local people and unspecified_individual

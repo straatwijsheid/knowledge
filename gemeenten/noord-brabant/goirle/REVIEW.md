@@ -70,15 +70,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Aarnout Drostdreef | other | 3 |  | |
 | Carel Vosmaerdreef | other | 3 |  | |
-| Hélène Swarthdreef | other | 3 |  | |
-
-### Goirle-Centrum (Goirle)
-*2 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, royals and nobility and local field, farm and road names
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Dwarsstraat | unspecified individual | 3 |  | |
-| Kloosterplein | unspecified individual | 3 |  | |
+| Hélène Swarthdreef | writer poet | 3 |  | |
 
 ### Herstallen (Goirle)
 *2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, trades, guilds and offices and local people
@@ -108,6 +100,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Jos Bedeauxpad | other | 3 |  | |
+
+### Goirle-Centrum (Goirle)
+*1 straat (streets). Buurtthema (Buurt theme):* unspecified_individual, royals and nobility and local field, farm and road names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Kloosterplein | unspecified individual | 3 |  | |
 
 ### Hoogeind (Goirle)
 *1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and royals and nobility

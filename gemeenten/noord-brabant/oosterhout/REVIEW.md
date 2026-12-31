@@ -144,7 +144,15 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Balmerstraat | scientist | 4 |  | |
-| Van Leeuwenhoeklaan | other | 3 |  | |
+| Van Leeuwenhoeklaan | scientist | 3 |  | |
+
+### Schildersbuurt (Oosterhout)
+*2 straten (streets). Buurtthema (Buurt theme):* Mostly painters
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Burgemeester Elkhuizenlaan | artist visual | 3 |  | |
+| Sluijtershof | artist visual | 4 |  | |
 
 ### Slotjes-West (Oosterhout)
 *2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and trades, guilds and offices
@@ -189,26 +197,12 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Pastoor den Rondenstraat | unspecified individual | 3 |  | |
 
-### Kruidenbuurt (Oosterhout)
-*1 straat (streets). Buurtthema (Buurt theme):* flowers, herbs and spices and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Burgemeester Elkhuizenlaan | other | 3 |  | |
-
 ### Oranjepolder (Oosterhout)
 *1 straat (streets). Buurtthema (Buurt theme):* unspecified_individual, local landmarks and institutions and mammals
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Metsersweg | unspecified individual | 3 |  | |
-
-### Schildersbuurt (Oosterhout)
-*1 straat (streets). Buurtthema (Buurt theme):* Mostly painters
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Sluijtershof | artist visual | 4 |  | |
 
 ## Is dit wel een plaats? (Is this really a place?)
 

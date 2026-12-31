@@ -147,14 +147,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van Rijswijkstraat | other | 3 |  | |
 | Van de Goorstraat | other | 3 |  | |
 
-### Verspr huizen Helvoirtse Heide (Vught)
-*2 straten (streets). Buurtthema (Buurt theme):* Rural or scattered streets; generic names
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Margrietpad | unspecified individual | 3 |  | |
-| Margrietweg | unspecified individual | 3 |  | |
-
 ### Villapark (Vught)
 *1 straat (streets). Buurtthema (Buurt theme):* Birds and trees
 
@@ -193,7 +185,6 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Bongerdpad | De Vughtse Hoeven | thing: flora | Wildflowers and herbs, plus farm (-hoeve) names | |
 | Brouwerijlaan | Vijverhof | thing: fauna | Birds, plus Indonesian birds and Moluccan names | |
 | De Visélaan | Villapark | thing: fauna | Birds and trees | |
-| Driesepad | De Vughtse Hoeven | thing: flora | Wildflowers and herbs, plus farm (-hoeve) names | |
 | Druivenkas | De Vughtse Hoeven | thing: flora | Wildflowers and herbs, plus farm (-hoeve) names | |
 | Elzenburgpad | De Vughtse Hoeven | thing: flora | Wildflowers and herbs, plus farm (-hoeve) names | |
 | Grote Bogert | De Vughtse Hoeven | thing: flora | Wildflowers and herbs, plus farm (-hoeve) names | |

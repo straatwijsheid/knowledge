@@ -111,14 +111,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Koos Veraartstraat | other | 3 |  | |
 | Pieter Quiststraat | other | 3 |  | |
 
-### Verspreide huizen in het Westen (Steenbergen)
-*2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Kleinedijk | unspecified individual | 3 |  | |
-| Schenkeldijk | unspecified individual | 3 |  | |
-
 ### Verspreide huizen waaronder Pelsendijk en Rolaf (Steenbergen)
 *2 straten (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
 
@@ -162,6 +154,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Dam Bustersstraat | other | 3 |  | |
 
+### Verspreide huizen in het Westen (Steenbergen)
+*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Schenkeldijk | unspecified individual | 3 |  | |
+
 ### Westelijke polders (Steenbergen)
 *1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
 
@@ -186,10 +185,10 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Piet Stoffelenstraat | Steenbergen-Noord | person: other (Piet Stoffelen) | |
 | Reginahof | Steenbergen-Centrum | place: city (Regina) | |
 | Renessestraat | Steenbergen-Centrum | place: human settlement (Renesse) | |
-| Stoofdijk | Verspreide huizen in het Westen | place: human settlement (Stoof) | |
+| Stoofdijk | Boompjesdijk | place: human settlement (Stoof) | |
 | Stoofweg | Kruislandse polders | place: human settlement (Stoof) | |
 | Van der Hulststraat | Dinteloord | person: other (Van der Hulst) | |
 | Vianden | Steenbergen-Zuid | place: city (Vianden) | |
-| West-Havendijk | Steenbergen-Centrum | place: human settlement (West Haven) | |
+| West-Havendijk | Steenbergen-Noord | place: human settlement (West Haven) | |
 | Willem de Rooverstraat | Steenbergen-Centrum | person: other (Willem De Roover) | |
 

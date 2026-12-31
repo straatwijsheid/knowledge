@@ -73,12 +73,11 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pater M. Wolffstraat | religious | 3 |  | |
 
 ### Naastenbest (Best)
-*14 straten (streets). Buurtthema (Buurt theme):* Dutch Golden Age admirals, explorers and painters, plus House of Orange
+*13 straten (streets). Buurtthema (Buurt theme):* Dutch Golden Age admirals, explorers and painters, plus House of Orange
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Gildekoning | military naval or politician | 4 |  | |
-| Gildelaan | military naval or politician | 4 |  | |
 | Helfrichstraat | military naval or politician | 4 |  | |
 | Hopman | military naval or politician | 4 |  | |
 | Ketelbraken | military naval or politician | 4 |  | |
@@ -92,19 +91,20 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Voetboog | military naval or politician | 4 |  | |
 | van Lumeystraat | military naval or politician | 4 |  | |
 
+### Centrum (Best)
+*2 straten (streets). Buurtthema (Buurt theme):* Old village centre; generic names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Odulphuspad | religious | 3 |  | |
+| Secretaris L. Jansenstraat | other | 3 |  | |
+
 ### 't Zand (Best)
 *1 straat (streets). Buurtthema (Buurt theme):* Industrial estate roads
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Handelsweg | musician composer | 3 |  | |
-
-### Centrum (Best)
-*1 straat (streets). Buurtthema (Buurt theme):* Old village centre; generic names
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Secretaris L. Jansenstraat | other | 3 |  | |
 
 ### De Leeuwerik (Best)
 *1 straat (streets). Buurtthema (Buurt theme):* Traditional trades and crafts

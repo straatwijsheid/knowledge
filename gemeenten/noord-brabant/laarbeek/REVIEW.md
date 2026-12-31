@@ -31,7 +31,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van Roijstraat | other | 3 |  | |
 
 ### Lieshout (Laarbeek)
-*14 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and technology and tools
+*13 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and technology and tools
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -39,7 +39,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Balduinstraat | other | 3 |  | |
 | Baverdestraat | other | 3 |  | |
 | Burgemeester Mostermanslaan | other | 3 |  | |
-| Burgemeester van den Heuvelstraat | other | 3 |  | |
 | Franciscushof | religious | 3 |  | |
 | Hendrik van Herenthalslaan | other | 3 |  | |
 | Hopveld | other | 3 |  | |
@@ -56,8 +55,8 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Baron van Leefdaelstraat | other | 3 |  | |
-| Burgemeester Seelenlaan | other | 3 |  | |
-| Burgemeester van der Weidenlaan | other | 3 |  | |
+| Burgemeester Seelenlaan | mayor local | 3 |  | |
+| Burgemeester van der Weidenlaan | mayor local | 3 |  | |
 | Dorus van den Elsenhof | other | 3 |  | |
 | Hamelijnckhof | other | 3 |  | |
 | Leonardusplein | religious | 3 |  | |
@@ -107,6 +106,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Duikerpad | unspecified individual | 3 |  | |
+
+### Industrieterrein Bavaria (Laarbeek)
+*1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Burgemeester van den Heuvelstraat | mayor local | 3 |  | |
 
 ### Verspreide huizen Heikant (Laarbeek)
 *1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names

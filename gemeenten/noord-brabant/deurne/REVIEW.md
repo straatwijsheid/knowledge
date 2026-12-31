@@ -22,18 +22,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Swinkelslaan | other | 3 |  | |
 | Thijssestraat | other | 3 |  | |
 
-### Deurne Centrum (Deurne)
-*6 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Aaltje Reddingiusstraat | other | 3 |  | |
-| Burgemeester van Beekstraat | unspecified individual | 3 |  | |
-| De Martinet | unspecified individual | 3 |  | |
-| Pastoor Roespark | unspecified individual | 3 |  | |
-| Torenstraat | unspecified individual | 3 |  | |
-| Van Gilsstraat | other | 3 |  | |
-
 ### Helenaveen kern (Deurne)
 *6 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and royals and nobility
 
@@ -45,6 +33,17 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pastoor Bijnenstraat | other | 3 |  | |
 | Pastoor Kerssemakersstraat | other | 3 |  | |
 | Pastoor van Haarenstraat | other | 3 |  | |
+
+### Deurne Centrum (Deurne)
+*5 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Aaltje Reddingiusstraat | other | 3 |  | |
+| Burgemeester van Beekstraat | unspecified individual | 3 |  | |
+| De Martinet | unspecified individual | 3 |  | |
+| Pastoor Roespark | unspecified individual | 3 |  | |
+| Van Gilsstraat | other | 3 |  | |
 
 ### Neerkant kern (Deurne)
 *4 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and mammals
@@ -107,6 +106,14 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Klinkerhof | artist visual | 4 |  | |
 | Tasveld | artist visual | 4 |  | |
 
+### Sint Jozefparochie-West (Deurne)
+*2 straten (streets). Buurtthema (Buurt theme):* trees and plants, local field, farm and road names and saints and clergy
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Burgemeester Roefslaan | religious | 3 |  | |
+| Schutsakker | unspecified individual | 3 |  | |
+
 ### Verspreide woningen bij Helenaveen (Deurne)
 *2 straten (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
 
@@ -137,13 +144,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Doctor Huub van Doorneweg | other | 3 |  | |
-
-### Sint Jozefparochie-West (Deurne)
-*1 straat (streets). Buurtthema (Buurt theme):* trees and plants, local field, farm and road names and saints and clergy
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Burgemeester Roefslaan | religious | 3 |  | |
 
 ### Stationsbuurt (Deurne)
 *1 straat (streets). Buurtthema (Buurt theme):* royals and nobility, local landmarks and institutions and local field, farm and road names
@@ -190,7 +190,7 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Rogier van Leefdaelstraat | Vlier-Noord | person: politician statesman (Rogier van Leefdael) | |
 | Sloe | Koolhof-Zuid | place: lake (Sloe) | |
 | Suezdreef | Verspreide woningen bij Deurne | place: city (Suez) | |
-| Suezlaan | Walsberg | place: city (Suez) | |
+| Suezlaan | Verspreide woningen bij Deurne | place: city (Suez) | |
 | Theodorus de Smethstraat | Vlier-Noord | person: politician statesman (Theodorus de Smeth) | |
 | Willem Wijnenlaan | Sint Jozefparochie-West | person: politician statesman (Willem Wijnen) | |
 
@@ -201,7 +201,6 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Straat (Street) | Buurt | Wij lezen het als (We read it as) | Buurtthema (Buurt theme) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Krammer | Koolhof-Zuid | place: river | Mostly rivers | |
-| Wielingen | Koolhof-Zuid | place: river | Mostly rivers | |
 | Zuiderdiep | Koolhof-Zuid | place: river | Mostly rivers | |
 | Zwin | Koolhof-Zuid | place: river | Mostly rivers | |
 

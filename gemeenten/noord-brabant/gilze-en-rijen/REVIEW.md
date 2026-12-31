@@ -34,7 +34,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | van Slingelandthof | unspecified individual | 3 |  | |
 
 ### Steenakkers (Gilze en Rijen)
-*10 straten (streets). Buurtthema (Buurt theme):* local people, trades, guilds and offices and local field, farm and road names
+*9 straten (streets). Buurtthema (Buurt theme):* local people, trades, guilds and offices and local field, farm and road names
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -42,7 +42,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Architect van Beijsterveldthof | other | 3 |  | |
 | Burgemeester Molstraat | other | 3 |  | |
 | Burgemeester van Poppelstraat | other | 3 |  | |
-| Burgemeester van Steenselpad | other | 3 |  | |
 | Jagilstraat | other | 3 |  | |
 | Meester Schrauwenstraat | other | 3 |  | |
 | P. Paulussenstraat | other | 3 |  | |
@@ -118,6 +117,14 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pastoor Gillisstraat | artist visual | 3 |  | |
 | Polanenhof | artist visual | 4 |  | |
 
+### Bedrijventerrein Broekakkers (Gilze en Rijen)
+*2 straten (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Burgemeester Krollaan | other | 3 |  | |
+| Burgemeester van Steenselpad | other | 3 |  | |
+
 ### Centrumgebied West Rijen (Gilze en Rijen)
 *2 straten (streets). Buurtthema (Buurt theme):* local landmarks and institutions, local people and local field, farm and road names
 
@@ -134,12 +141,12 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Geren | unspecified individual | 3 |  | |
 | Hengelstraat | unspecified individual | 3 |  | |
 
-### Bedrijventerrein Broekakkers (Gilze en Rijen)
+### Buitengebied Zuid Rijen (Gilze en Rijen)
 *1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Burgemeester Krollaan | other | 3 |  | |
+| Burgemeester Ballingsweg | other | 3 |  | |
 
 ### Grote Spie (Gilze en Rijen)
 *1 straat (streets). Buurtthema (Buurt theme):* fauna_butterfly, local field, farm and road names and roads named after nearby places
@@ -147,13 +154,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Generaal van Geenstraat | other | 3 |  | |
-
-### Kern Hulten (Gilze en Rijen)
-*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and trees and plants
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Burgemeester Ballingsweg | other | 3 |  | |
 
 ### Paarse Strook (Gilze en Rijen)
 *1 straat (streets). Buurtthema (Buurt theme):* writers and poets, local people and unspecified_individual

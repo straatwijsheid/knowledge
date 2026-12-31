@@ -29,7 +29,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Wouter Berthoutlaan | other | 3 |  | |
 
 ### Centrum Oost 1 (Etten-Leur)
-*9 straten (streets). Buurtthema (Buurt theme):* local people, unspecified_individual and local field, farm and road names
+*10 straten (streets). Buurtthema (Buurt theme):* local people, unspecified_individual and local field, farm and road names
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -42,6 +42,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Oderkerkpark | monarch statesman | 4 |  | |
 | Poelsstraat | monarch statesman | 4 |  | |
 | Schonckweg | monarch statesman | 4 |  | |
+| Van den Elsenstraat | other | 3 |  | |
 
 ### Baai 2 (Etten-Leur)
 *7 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local people and foreign towns
@@ -57,7 +58,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van Rooylaan | unspecified individual | 3 |  | |
 
 ### Centrum Oost 2 (Etten-Leur)
-*6 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
+*5 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -66,7 +67,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Lambertusstraat | other | 3 |  | |
 | Nobelaerstraat | other | 3 |  | |
 | Pastoor van Weesstraat | other | 3 |  | |
-| Van den Elsenstraat | other | 3 |  | |
 
 ### Baai 1 (Etten-Leur)
 *4 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and unspecified_individual

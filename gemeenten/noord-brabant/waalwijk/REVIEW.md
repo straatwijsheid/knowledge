@@ -14,7 +14,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Ambrosiusweg | other | 4 |  | |
-| Bergansiusstraat | other | 4 |  | |
 | Diederikhof | unspecified individual | 3 |  | |
 | Doctor Colijnstraat | other | 3 |  | |
 | Doctor Donker Curtiusstraat | other | 3 |  | |
@@ -51,6 +50,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Professor Treubstraat | other | 3 |  | |
 | Professor de Savornin Lohmanpark | other | 3 |  | |
 | Talmastraat | politician statesman | 3 |  | |
+| Van Lovenlaan | other | 3 |  | |
 
 ### Besoyen (Waalwijk)
 *20 straten (streets). Buurtthema (Buurt theme):* local people, unspecified_individual and local field, farm and road names
@@ -78,29 +78,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van Berckenrodelaan | monarch statesman | 4 |  | |
 | Van der Hammenstraat | other | 3 |  | |
 
-### Baardwijk (Waalwijk)
-*17 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Boekelaerstraat | other | 3 |  | |
-| Burgemeester Florisstraat | other | 3 |  | |
-| Burgemeester de Goeylaan | other | 3 |  | |
-| Burgemeester van Heystlaan | other | 3 |  | |
-| Cowahof | unspecified individual | 3 |  | |
-| De Jonghestraat | unspecified individual | 3 |  | |
-| Heermanslaan | unspecified individual | 3 |  | |
-| Loeffstraat | unspecified individual | 3 |  | |
-| Teisterbantlaan | other | 3 |  | |
-| Van Lovenlaan | other | 3 |  | |
-| Van Overschiestraat | other | 3 |  | |
-| Van Renesse van Baarstraat | other | 3 |  | |
-| Van Vessemstraat | unspecified individual | 3 |  | |
-| Van Voorststraat | unspecified individual | 3 |  | |
-| Van Wielesteinstraat | other | 3 |  | |
-| Van de Werkenstraat | other | 3 |  | |
-| Van der Merwedelaan | other | 3 |  | |
-
 ### Waspik beneden (Waalwijk)
 *17 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
 
@@ -123,6 +100,28 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | V.C.J. Smitsstraat | other | 3 |  | |
 | Van Gentstraat | other | 3 |  | |
 | Wagenaarstraat | other | 3 |  | |
+
+### Baardwijk (Waalwijk)
+*16 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Boekelaerstraat | other | 3 |  | |
+| Burgemeester Florisstraat | other | 3 |  | |
+| Burgemeester de Goeylaan | other | 3 |  | |
+| Burgemeester van Heystlaan | other | 3 |  | |
+| Cowahof | unspecified individual | 3 |  | |
+| De Jonghestraat | unspecified individual | 3 |  | |
+| Heermanslaan | unspecified individual | 3 |  | |
+| Loeffstraat | unspecified individual | 3 |  | |
+| Teisterbantlaan | other | 3 |  | |
+| Van Overschiestraat | other | 3 |  | |
+| Van Renesse van Baarstraat | other | 3 |  | |
+| Van Vessemstraat | unspecified individual | 3 |  | |
+| Van Voorststraat | unspecified individual | 3 |  | |
+| Van Wielesteinstraat | other | 3 |  | |
+| Van de Werkenstraat | other | 3 |  | |
+| Van der Merwedelaan | other | 3 |  | |
 
 ### Landgoed Driessen (Waalwijk)
 *15 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and writers and poets
@@ -162,7 +161,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Professor van der Waalsweg | other | 3 |  | |
 
 ### Sprang (Waalwijk)
-*10 straten (streets). Buurtthema (Buurt theme):* local people, painters and trees and plants
+*9 straten (streets). Buurtthema (Buurt theme):* local people, painters and trees and plants
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -171,7 +170,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Burgemeester van Dijkstraat | other | 3 |  | |
 | Dick Flemmingstraat | other | 3 |  | |
 | Jan Jannenstraat | other | 3 |  | |
-| Molenplein | unspecified individual | 3 |  | |
 | Nies van der Schansstraat | other | 3 |  | |
 | Tinus van der Sijdestraat | other | 3 |  | |
 | Van Ruijsdaelstraat | other | 3 |  | |

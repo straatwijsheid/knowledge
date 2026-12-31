@@ -31,7 +31,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Walravenstraat | other | 3 |  | |
 
 ### Berghem-Noord (Oss)
-*15 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and royals and nobility
+*14 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and royals and nobility
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -46,7 +46,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Nelissenstraat | other | 3 |  | |
 | Parlevlietstraat | other | 3 |  | |
 | Pastoor van Teteringstraat | other | 3 |  | |
-| Spaanderstraat | other | 3 |  | |
 | Toxopeusstraat | other | 3 |  | |
 | Van den Heuvelstraat | monarch statesman | 4 |  | |
 | Zuster Hermenegildahof | religious | 3 |  | |
@@ -99,20 +98,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Rutgerstraat | unspecified individual | 3 |  | |
 | Teekenhof | other | 3 |  | |
 
-### Megen (Oss)
-*8 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Broeder Everardusplein | religious | 3 |  | |
-| Burgemeester Busstraat | other | 3 |  | |
-| Burgemeester van den Ackerstraat | other | 3 |  | |
-| Doctor Baptiststraat | other | 3 |  | |
-| Dwarsstraat | unspecified individual | 3 |  | |
-| Graaf Alardstraat | other | 3 |  | |
-| Wielenstraat | unspecified individual | 3 |  | |
-| Willem Kippstraat | other | 3 |  | |
-
 ### Geffen (Oss)
 *7 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and trees and plants
 
@@ -126,18 +111,18 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Thijmstraat | other | 3 |  | |
 | Van Coothstraat | other | 3 |  | |
 
-### Macharen (Oss)
-*7 straten (streets). Buurtthema (Buurt theme):* Mostly local people
+### Megen (Oss)
+*7 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Caspar Boshartstraat | other | 3 |  | |
-| Eusselingstraat | other | 3 |  | |
-| Kasteeldijk | other | 4 |  | |
-| Marcellis Gremmenstraat | other | 3 |  | |
-| Meester Teunissenstraat | other | 3 |  | |
-| Odradastraat | other | 3 |  | |
-| Pastoor van Horrikstraat | other | 3 |  | |
+| Broeder Everardusplein | religious | 3 |  | |
+| Burgemeester Busstraat | other | 3 |  | |
+| Burgemeester van den Ackerstraat | other | 3 |  | |
+| Doctor Baptiststraat | other | 3 |  | |
+| Graaf Alardstraat | other | 3 |  | |
+| Wielenstraat | unspecified individual | 3 |  | |
+| Willem Kippstraat | other | 3 |  | |
 
 ### Oijen (Oss)
 *7 straten (streets). Buurtthema (Buurt theme):* Mostly local people
@@ -151,6 +136,18 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Smits van Oijenweg | other | 3 |  | |
 | Wethouder Smitsstraat | other | 3 |  | |
 | Zuster Mechelinastraat | religious | 3 |  | |
+
+### Macharen (Oss)
+*6 straten (streets). Buurtthema (Buurt theme):* Mostly local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Caspar Boshartstraat | other | 3 |  | |
+| Eusselingstraat | other | 3 |  | |
+| Marcellis Gremmenstraat | other | 3 |  | |
+| Meester Teunissenstraat | other | 3 |  | |
+| Odradastraat | other | 3 |  | |
+| Pastoor van Horrikstraat | other | 3 |  | |
 
 ### Verzetsheldenbuurt II (Oss)
 *6 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and writers and poets
@@ -185,16 +182,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Doctor Hermanslaan | other | 3 |  | |
 | Doctor van der Steenlaan | other | 3 |  | |
 
-### Buitengebied Lithoijen (Oss)
-*4 straten (streets). Buurtthema (Buurt theme):* Mostly unspecified_individual
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Lithoijensebrug | unspecified individual | 4 |  | |
-| Lutterstraat | unspecified individual | 4 |  | |
-| Martenshoefstraat | unspecified individual | 4 |  | |
-| Palkenhoefstraat | unspecified individual | 4 |  | |
-
 ### Buitengebied Oijen (Oss)
 *4 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and royals and nobility
 
@@ -215,33 +202,14 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van Sonsbeeckstraat | politician statesman | 4 |  | |
 | Van der Brugghenstraat | politician statesman | 4 |  | |
 
-### Vlashoek (Oss)
-*4 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, trades, guilds and offices and local people
+### Centrum-West (Oss)
+*3 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and saints and clergy
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Burgemeester Ploegmakerslaan | other | 3 |  | |
-| Pastoor Bloemstraat | other | 3 |  | |
-| Pastoor Elsenstraat | other | 3 |  | |
-| Pastoor van Ierlandstraat | other | 3 |  | |
-
-### De Tillaard en De Elzen (Oss)
-*3 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local people and local field, farm and road names
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Amelsestraat | unspecified individual | 3 |  | |
-| Koningsweg | unspecified individual | 3 |  | |
-| Nicolapad | unspecified individual | 3 |  | |
-
-### Deursen en Dennenburg (Oss)
-*3 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Burgemeester van de Puttenstraat | unspecified individual | 3 |  | |
-| Rector Nuijensweg | unspecified individual | 3 |  | |
-| Zwarteweg | unspecified individual | 3 |  | |
+| Dorus Hoeksplantsoen | other | 3 |  | |
+| Driek van Erpstraat | other | 3 |  | |
+| Pastoor Bloemstraat | unspecified individual | 3 |  | |
 
 ### Hertogenbuurt (Oss)
 *3 straten (streets). Buurtthema (Buurt theme):* royals and nobility, local people and local field, farm and road names
@@ -252,32 +220,23 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Orseleindstraat | other | 3 |  | |
 | Philips van Sint Polstraat | other | 3 |  | |
 
-### Oranjebuurt I en Ruivert (Oss)
-*3 straten (streets). Buurtthema (Buurt theme):* royals and nobility, local field, farm and road names and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Doctor Poelsstraat | monarch statesman | 3 |  | |
-| Hescheweg | monarch statesman | 4 |  | |
-| Monseigneur van den Boerpark | monarch statesman | 3 |  | |
-
-### Overlangel (Oss)
-*3 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Brink | unspecified individual | 3 |  | |
-| Doctor Ruijsstraat | unspecified individual | 3 |  | |
-| Pastoor Blommaertstraat | unspecified individual | 3 |  | |
-
 ### Vierwinden (Oss)
 *3 straten (streets). Buurtthema (Buurt theme):* Mostly local people
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
+| Aengelbertlaan | other | 3 |  | |
 | Docfalaan | other | 3 |  | |
-| Germanenweg | other | 4 |  | |
 | Munlaan | other | 3 |  | |
+
+### Vlashoek (Oss)
+*3 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, trades, guilds and offices and local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Burgemeester Ploegmakerslaan | other | 3 |  | |
+| Pastoor Elsenstraat | other | 3 |  | |
+| Pastoor van Ierlandstraat | other | 3 |  | |
 
 ### Zeeheldenbuurt II (Oss)
 *3 straten (streets). Buurtthema (Buurt theme):* Mostly admirals and naval heroes
@@ -288,13 +247,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Helfrichstraat | military naval or politician | 4 |  | |
 | Van der Zaanstraat | military naval or politician | 4 |  | |
 
-### Buitengebied De Tuinlangel (Oss)
-*2 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local field, farm and road names and roads named after nearby places
+### Beethovengaarde en Lisztgaarde (Oss)
+*2 straten (streets). Buurtthema (Buurt theme):* technology and tools, composers and local people
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Korenstraat | unspecified individual | 3 |  | |
-| Rottenstraat | unspecified individual | 3 |  | |
+| Doctor Poelsstraat | musician composer | 3 |  | |
+| Doctor Saal van Zwanenbergsingel | musician composer | 3 |  | |
 
 ### Buitengebied Lith (Oss)
 *2 straten (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
@@ -304,21 +263,37 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Meester Huismansstraat | other | 3 |  | |
 | Meester van Coothstraat | other | 3 |  | |
 
-### Centrum-West (Oss)
-*2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and saints and clergy
+### De Tillaard en De Elzen (Oss)
+*2 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local people and local field, farm and road names
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Dorus Hoeksplantsoen | other | 3 |  | |
-| Driek van Erpstraat | other | 3 |  | |
+| Amelsestraat | unspecified individual | 3 |  | |
+| Nicolapad | unspecified individual | 3 |  | |
 
-### Runrot en Papendijk (Oss)
-*2 straten (streets). Buurtthema (Buurt theme):* Mostly unspecified_individual
+### Deursen en Dennenburg (Oss)
+*2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Dokter Jansenhof | unspecified individual | 3 |  | |
-| Sassendreef | unspecified individual | 4 |  | |
+| Burgemeester van de Puttenstraat | unspecified individual | 3 |  | |
+| Rector Nuijensweg | unspecified individual | 3 |  | |
+
+### Oranjebuurt I en Ruivert (Oss)
+*2 straten (streets). Buurtthema (Buurt theme):* royals and nobility, local field, farm and road names and local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Hescheweg | monarch statesman | 4 |  | |
+| Monseigneur van den Boerpark | monarch statesman | 3 |  | |
+
+### Overlangel (Oss)
+*2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Doctor Ruijsstraat | unspecified individual | 3 |  | |
+| Pastoor Blommaertstraat | unspecified individual | 3 |  | |
 
 ### Wagenaarstraat en omgeving (Oss)
 *2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, composers and local people
@@ -328,12 +303,12 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van Anrooijstraat | other | 3 |  | |
 | Wagenaarstraat | musician composer | 3 |  | |
 
-### Beethovengaarde en Lisztgaarde (Oss)
-*1 straat (streets). Buurtthema (Buurt theme):* technology and tools, composers and local people
+### Buitengebied De Tuinlangel (Oss)
+*1 straat (streets). Buurtthema (Buurt theme):* unspecified_individual, local field, farm and road names and roads named after nearby places
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Doctor Saal van Zwanenbergsingel | musician composer | 3 |  | |
+| Rottenstraat | unspecified individual | 3 |  | |
 
 ### Buitengebied Duurendseind (Oss)
 *1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, roads named after nearby places and unspecified_individual
@@ -341,6 +316,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Monseigneur Zwijsenstraat | unspecified individual | 3 |  | |
+
+### Buitengebied Lithoijen (Oss)
+*1 straat (streets). Buurtthema (Buurt theme):* Mostly unspecified_individual
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Lutterstraat | unspecified individual | 4 |  | |
 
 ### Buitengebied Ravenstein en Huisseling (Oss)
 *1 straat (streets). Buurtthema (Buurt theme):* unspecified_individual, local field, farm and road names and birds
@@ -377,12 +359,12 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Meijer van Leeuwenstraat | other | 3 |  | |
 
-### Danenhoef (Oss)
-*1 straat (streets). Buurtthema (Buurt theme):* Mostly archaeology_term
+### De Geer (Oss)
+*1 straat (streets). Buurtthema (Buurt theme):* Mostly lakes
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Aengelbertlaan | other | 3 |  | |
+| Spaanderstraat | other | 3 |  | |
 
 ### Demen (Oss)
 *1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and lakes
@@ -432,6 +414,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Prelaat van de Bergplein | other | 3 |  | |
+
+### Runrot en Papendijk (Oss)
+*1 straat (streets). Buurtthema (Buurt theme):* Mostly unspecified_individual
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Dokter Jansenhof | unspecified individual | 3 |  | |
 
 ### Staatsliedenbuurt (Oss)
 *1 straat (streets). Buurtthema (Buurt theme):* Mostly politicians
@@ -497,7 +486,6 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Straat (Street) | Buurt | Wij lezen het als (We read it as) | Buurtthema (Buurt theme) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Geerd Visserlaan | Vogelbuurt | thing: fauna | Mostly birds | |
-| Markermeer | De Geer | place: lake | Mostly lakes | |
 | Vuursteen | Amsteleind | thing: mineral | Mostly mineral | |
 | Waterput | De Horzak | thing: archaeology term | Mostly archaeology_term | |
 

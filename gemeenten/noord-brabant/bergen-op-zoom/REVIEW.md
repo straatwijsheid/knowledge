@@ -30,8 +30,8 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
+| Arnoldus Asselbergsstraat | other | 3 |  | |
 | Burgemeester Mathonstraat | other | 3 |  | |
-| Burgemeester Stulemeijerlaan | other | 3 |  | |
 | Burgemeester Vergroesenstraat | other | 3 |  | |
 | Coelgenenstraat | other | 3 |  | |
 | Drabbestraat | unspecified individual | 3 |  | |
@@ -56,21 +56,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Rheastraat | mythological figure | 4 |  | |
 | Van Heelulaan | other | 3 |  | |
 | Van Swietenlaan | other | 3 |  | |
-
-### Centrum (Bergen op Zoom)
-*9 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Arnoldus Asselbergsstraat | other | 3 |  | |
-| Boutershemstraat | other | 3 |  | |
-| Cromwielstraat | other | 3 |  | |
-| Dumontsdreef | other | 3 |  | |
-| Glymesstraat | other | 3 |  | |
-| Pastoor Joorenplein | unspecified individual | 3 |  | |
-| Pastoor Lancrietstraat | unspecified individual | 3 |  | |
-| Van Dedemstraat | other | 3 |  | |
-| Van der Rijtstraat | other | 3 |  | |
 
 ### De Schans en Oude Molen (Bergen op Zoom)
 *9 straten (streets). Buurtthema (Buurt theme):* trees and plants, local people and technology and tools
@@ -116,6 +101,20 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van de Spiegelstraat | other | 3 |  | |
 | Van der Goesstraat | unspecified individual | 3 |  | |
 | Van der Heimstraat | unspecified individual | 3 |  | |
+
+### Centrum (Bergen op Zoom)
+*8 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Boutershemstraat | other | 3 |  | |
+| Cromwielstraat | other | 3 |  | |
+| Dumontsdreef | other | 3 |  | |
+| Glymesstraat | other | 3 |  | |
+| Pastoor Joorenplein | unspecified individual | 3 |  | |
+| Pastoor Lancrietstraat | unspecified individual | 3 |  | |
+| Van Dedemstraat | other | 3 |  | |
+| Van der Rijtstraat | other | 3 |  | |
 
 ### De Beek (Bergen op Zoom)
 *8 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, composers and local people
@@ -187,6 +186,16 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Talmastraat | politician statesman | 3 |  | |
 | Van Houtenstraat | other | 3 |  | |
 
+### Schelde Vesting (Bergen op Zoom)
+*4 straten (streets). Buurtthema (Buurt theme):* local landmarks and institutions, unspecified_individual and local field, farm and road names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Burgemeester Van de Laarstraat | unspecified individual | 3 |  | |
+| Burgemeester van de Laarstraat | unspecified individual | 3 |  | |
+| Doctor Ingenieur Van Veenweg | unspecified individual | 3 |  | |
+| Doctor Ingenieur van Veenweg | unspecified individual | 3 |  | |
+
 ### Lepelstraat (Bergen op Zoom)
 *3 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
 
@@ -205,6 +214,14 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Burgemeester Van Hasseltstraat | other | 3 |  | |
 | Meeussenstraat | other | 3 |  | |
 
+### Havenkwartier (Bergen op Zoom)
+*2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, technology and tools and trades, guilds and offices
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Burgemeester Stulemeijerlaan | other | 3 |  | |
+| Wilhelminaveld | monarch statesman | 3 |  | |
+
 ### Nieuw Borgvliet (Bergen op Zoom)
 *2 straten (streets). Buurtthema (Buurt theme):* painters, local field, farm and road names and local people
 
@@ -212,14 +229,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Kastorstraat | artist visual | 4 |  | |
 | Pastoor Kuijpersstraat | artist visual | 3 |  | |
-
-### Schelde Vesting (Bergen op Zoom)
-*2 straten (streets). Buurtthema (Buurt theme):* local landmarks and institutions, unspecified_individual and local field, farm and road names
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Burgemeester Van de Laarstraat | unspecified individual | 3 |  | |
-| Doctor Ingenieur Van Veenweg | unspecified individual | 3 |  | |
 
 ### Verspreide huizen Vrederust (Bergen op Zoom)
 *2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, birds and local landmarks and institutions
@@ -243,13 +252,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Sint-Jakobsschelp | religious | 3 |  | |
 
-### Havenkwartier (Bergen op Zoom)
-*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, technology and tools and trades, guilds and offices
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Wilhelminaveld | monarch statesman | 3 |  | |
-
 ### Lage Meren (Bergen op Zoom)
 *1 straat (streets). Buurtthema (Buurt theme):* scientists, unspecified_individual and local field, farm and road names
 
@@ -257,12 +259,12 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Joulehof | scientist | 4 |  | |
 
-### Noordgeest (Bergen op Zoom)
-*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, countries and regions and roads named after nearby places
+### Meilust Noord (Bergen op Zoom)
+*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and technology and tools
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Burgemeester Wittelaan | other | 3 |  | |
+| Burgemeester Wittelaan | unspecified individual | 3 |  | |
 
 ### Verspreide huizen Oud Glymespolder (Bergen op Zoom)
 *1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people

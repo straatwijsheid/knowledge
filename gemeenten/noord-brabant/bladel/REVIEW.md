@@ -54,15 +54,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Sjef Seuntiënsstraat | other | 3 |  | |
 | Valensplein | unspecified individual | 3 |  | |
 
-### Netersel (Bladel)
-*3 straten (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Cornelis Brogelmansstraat | other | 3 |  | |
-| Fons van der Heijdenstraat | other | 3 |  | |
-| Pastoor van Moorseldreef | other | 3 |  | |
-
 ### Hapert Noord (Bladel)
 *2 straten (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
 
@@ -79,6 +70,14 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Antoon Schildersstraat | other | 3 |  | |
 | Joseph van Dingenenstraat | other | 3 |  | |
 
+### Netersel (Bladel)
+*2 straten (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Cornelis Brogelmansstraat | other | 3 |  | |
+| Pastoor van Moorseldreef | other | 3 |  | |
+
 ### Verspreide huizen Hapert (Bladel)
 *2 straten (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
 
@@ -86,6 +85,14 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Burgemeester Gremstraat | other | 3 |  | |
 | Burgemeester Van Woenseldreef | other | 3 |  | |
+
+### Verspreide huizen Hoogeloon (Bladel)
+*2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Ingenieur Mettropweg | unspecified individual | 3 |  | |
+| Meester van Hasseltweg | unspecified individual | 3 |  | |
 
 ### Bladel Heeleind (Bladel)
 *1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, flowers and unspecified_individual
@@ -108,19 +115,12 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Burgemeester Swachtenstraat | mythological figure | 3 |  | |
 
-### Verspreide huizen Casteren (Bladel)
+### Verspreide huizen Netersel (Bladel)
 *1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Meester van Hasseltweg | other | 3 |  | |
-
-### Verspreide huizen Hoogeloon (Bladel)
-*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Ingenieur Mettropweg | unspecified individual | 3 |  | |
+| Fons van der Heijdenstraat | other | 3 |  | |
 
 ## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
 
@@ -130,5 +130,6 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 |---|---|---|---|
 | Gerard Bruninglaan | Bladel Wilhelminalaan | person: artist visual (Gerard Bruning) | |
 | Jacob Meijerweg | Bladel Heeleind | person: musician composer (Jacob Meijer) | |
+| Liesdijk |  | place: village (Lies) | |
 | Victor de Bucklaan | Bladel Centrum | person: writer poet (Victor De Buck) | |
 

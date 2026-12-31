@@ -9,7 +9,7 @@ Welkom! Dit blad vraagt om uw lokale kennis. Waar we een straatnaam niet kunnen 
 Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was weten we niet. Per buurt: het naamgevingsthema dat we zagen. *We read these as a kind of person but have not identified who; per buurt, the naming theme we detected.*
 
 ### Andel (Altena)
-*17 straten (streets). Buurtthema (Buurt theme):* local people, unspecified_individual and trees and plants
+*16 straten (streets). Buurtthema (Buurt theme):* local people, unspecified_individual and trees and plants
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -29,7 +29,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Roem van Altena | other | 3 |  | |
 | Romboutsplein | unspecified individual | 3 |  | |
 | Romboutstraat | unspecified individual | 3 |  | |
-| Wingerd | unspecified individual | 3 |  | |
 
 ### Bedrijventerrein Werkendam (Altena)
 *13 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local people and technology and tools
@@ -97,20 +96,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Wethouder Viveenstraat | other | 3 |  | |
 | Wethouder de Joodestraat | other | 3 |  | |
 
-### Almkerk oost (Altena)
-*8 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, flowers and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Burgemeester H. Blokstraat | other | 3 |  | |
-| Meester L.A. Donkerstraat | other | 3 |  | |
-| Van Hogendorpstraat | other | 3 |  | |
-| Van Limburg Stirumstraat | other | 3 |  | |
-| Van der Duyn van Maasdamstraat | other | 3 |  | |
-| Wethouder Raamsstraat | other | 3 |  | |
-| de Borchgravestraat | other | 3 |  | |
-| de Ridderstraat | other | 3 |  | |
-
 ### Burchtpolder (Altena)
 *8 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
 
@@ -125,12 +110,26 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | van Randwijklaan | other | 3 |  | |
 | van der Elststraat | unspecified individual | 3 |  | |
 
+### Almkerk oost (Altena)
+*7 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, flowers and local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Meester L.A. Donkerstraat | other | 3 |  | |
+| Van Hogendorpstraat | other | 3 |  | |
+| Van Limburg Stirumstraat | other | 3 |  | |
+| Van der Duyn van Maasdamstraat | other | 3 |  | |
+| Wethouder Raamsstraat | other | 3 |  | |
+| de Borchgravestraat | other | 3 |  | |
+| de Ridderstraat | other | 3 |  | |
+
 ### Almkerk west (Altena)
-*5 straten (streets). Buurtthema (Buurt theme):* technology and tools, local field, farm and road names and local people
+*6 straten (streets). Buurtthema (Buurt theme):* technology and tools, local field, farm and road names and local people
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Antonialaan | unspecified individual | 3 |  | |
+| Burgemeester H. Blokstraat | other | 3 |  | |
 | Dirk van Clevestraat | other | 3 |  | |
 | Fabriciusstraat | other | 3 |  | |
 | Graaf van Nieuwenaarstraat | other | 3 |  | |
@@ -166,24 +165,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Vervoornestraat | other | 3 |  | |
 | van Tienhoven van de Boogaardstraat | other | 3 |  | |
 
-### Buitengebied Uitwijk (Altena)
-*3 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local field, farm and road names and roads named after nearby places
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Almweg | unspecified individual | 3 |  | |
-| Mottepad | unspecified individual | 3 |  | |
-| Pelseweg | unspecified individual | 3 |  | |
-
-### Buitengebied Wijk en Aalburg oost (Altena)
-*3 straten (streets). Buurtthema (Buurt theme):* roads named after nearby places, local field, farm and road names and unspecified_individual
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Kattendijk | unspecified individual | 3 |  | |
-| Rivelstraat | unspecified individual | 3 |  | |
-| Robberdestraat | other | 3 |  | |
-
 ### Nieuwendijk (Altena)
 *3 straten (streets). Buurtthema (Buurt theme):* flowers, local field, farm and road names and unspecified_individual
 
@@ -218,6 +199,22 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Groensteeg | unspecified individual | 3 |  | |
 | Notendijk | unspecified individual | 3 |  | |
 
+### Buitengebied Uitwijk (Altena)
+*2 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local field, farm and road names and roads named after nearby places
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Mottepad | unspecified individual | 3 |  | |
+| Pelseweg | unspecified individual | 3 |  | |
+
+### Buitengebied Wijk en Aalburg oost (Altena)
+*2 straten (streets). Buurtthema (Buurt theme):* roads named after nearby places, local field, farm and road names and unspecified_individual
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Rivelstraat | unspecified individual | 3 |  | |
+| Robberdestraat | other | 3 |  | |
+
 ### Eethen (Altena)
 *2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, trees and plants and local people
 
@@ -241,14 +238,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Frans Hanegraafstraat | other | 3 |  | |
 | Pastoor Lipsplantsoen | unspecified individual | 3 |  | |
-
-### Rijswijk (NB) (Altena)
-*2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, birds and technology and tools
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Meester. J.N. Scholtenplein | other | 3 |  | |
-| Van Ballegooijenhof | other | 3 |  | |
 
 ### Spijk (Altena)
 *2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and historic coins
@@ -274,6 +263,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Kapitein H. van der Maadenstraat | unspecified individual | 3 |  | |
 | Vroonhoeve | other | 3 |  | |
 
+### Buitengebied Almkerk noord (Altena)
+*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and roads named after nearby places
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Graaf van Hornestraat | unspecified individual | 3 |  | |
+
 ### Buitengebied Babyloniënbroek (Altena)
 *1 straat (streets). Buurtthema (Buurt theme):* unspecified_individual, local field, farm and road names and rivers
 
@@ -288,12 +284,12 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Hagoort | other | 3 |  | |
 
-### Buitengebied Hank oost (Altena)
-*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and royals and nobility
+### Buitengebied Giessen (Altena)
+*1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Schenkeldijk | unspecified individual | 3 |  | |
+| Van Ballegooijenhof | other | 3 |  | |
 
 ### Buitengebied Nieuwendijk zuid (Altena)
 *1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and lakes
@@ -309,19 +305,19 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Biesheuvelweg | other | 3 |  | |
 
-### Buitengebied Woudrichem (Altena)
-*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, trees and plants and roads named after nearby places
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Graaf van Hornestraat | other | 3 |  | |
-
 ### Drongelen (Altena)
 *1 straat (streets). Buurtthema (Buurt theme):* Too few named streets to identify a theme
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Burgemeester D.A. van der Schansstraat | other | 3 |  | |
+
+### Rijswijk (NB) (Altena)
+*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, birds and technology and tools
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Meester. J.N. Scholtenplein | other | 3 |  | |
 
 ### Uitwijk (Altena)
 *1 straat (streets). Buurtthema (Buurt theme):* unspecified_individual, local field, farm and road names and local landmarks and institutions
