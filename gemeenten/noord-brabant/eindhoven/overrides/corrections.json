@@ -279,6 +279,18 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Groot Paradijs",
+   "category": "place",
+   "subcategory": "castle_estate",
+   "entity_label": "Het Paradijs",
+   "entity_description": "Former estate by the Dommel; the name Paradijs appears from 1656",
+   "confidence": 0.8,
+   "source": "claude_knowledge",
+   "source_url": "https://zichtopeindhoven.nl/spoorenberg/STRAATNAMEN%201920-2024.pdf",
+   "notes": "Reviewed correction: Named after the estate's main house, which stood about here (city street-name list 1920-2024, decision of 22 December 1987). Looked into after form submission https://github.com/straatwijsheid/knowledge/issues/87"
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Hectorlaan",
    "category": "person",
    "subcategory": "mythological_figure",
@@ -483,6 +495,18 @@
   },
   {
    "gemeente": "Eindhoven",
+   "street": "Paradijslaan",
+   "category": "place",
+   "subcategory": "castle_estate",
+   "entity_label": "Het Paradijs",
+   "entity_description": "Former estate by the Dommel; the name Paradijs appears from 1656",
+   "confidence": 0.8,
+   "source": "claude_knowledge",
+   "source_url": "https://nl.wikipedia.org/wiki/Paradijslaan_(Eindhoven)",
+   "notes": "Reviewed correction: Named for the former estate Het Paradijs (Dutch Wikipedia article on the street). Looked into after form submission https://github.com/straatwijsheid/knowledge/issues/87"
+  },
+  {
+   "gemeente": "Eindhoven",
    "street": "Pieter Breughelstraat",
    "category": "person",
    "subcategory": "artist_visual",
@@ -564,6 +588,18 @@
    "source": "osm_etymology",
    "source_url": "https://www.wikidata.org/wiki/Q8016",
    "notes": "Reviewed correction: Churchill is honoured as the wartime prime minister, not as a painter or soldier (the occupation priority picked those); OSM supplies the namesake"
+  },
+  {
+   "gemeente": "Eindhoven",
+   "street": "Zwembadweg",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": "bathing and swimming baths",
+   "entity_description": "The bathing and swimming establishment that lay here by the Dommel in 1920",
+   "confidence": 0.8,
+   "source": "claude_knowledge",
+   "source_url": "https://www.ihesm.com/eindhoven/1917-7.html",
+   "notes": "Reviewed correction: Named in 1920 after the bathing and swimming establishment laid out there (1917 street survey of De Bergen). Looked into after form submission https://github.com/straatwijsheid/knowledge/issues/87"
   }
  ]
 }
