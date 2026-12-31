@@ -2,6 +2,16 @@
  "corrections": [
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Airbuslaan",
+   "category": "thing",
+   "subcategory": "organization",
+   "entity_label": "Airbus",
+   "entity_description": "European aircraft maker",
+   "confidence": 0.7,
+   "reason": "No source states this: it lies among streets at Schiphol-Rijk named after aircraft makers. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Allegondahoeve",
    "category": "person",
    "subcategory": "unspecified_individual",
@@ -22,6 +32,26 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Amsterdam-Bataviaweg",
+   "category": "thing",
+   "subcategory": "other",
+   "entity_label": "Amsterdam–Batavia route",
+   "entity_description": "KLM air route to the Dutch East Indies",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol with the name of the KLM route. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Anchoragelaan",
+   "category": "thing",
+   "subcategory": "infrastructure",
+   "entity_label": "Anchorage Airport",
+   "entity_description": "stopover on the polar route, Alaska",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol with the name of a long-haul stopover airport. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Annie Mankes-Zernikestraat",
    "category": "person",
    "subcategory": "unspecified_individual",
@@ -29,6 +59,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": "a woman named in the street; which one is not confirmed"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Aviolanda",
+   "category": "thing",
+   "subcategory": "organization",
+   "entity_label": "Aviolanda",
+   "entity_description": "Dutch aircraft factory in Papendrecht",
+   "confidence": 0.7,
+   "reason": "No source states this: it lies among streets at Schiphol-Rijk named after aircraft makers. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
@@ -53,6 +93,16 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Beechavenue",
+   "category": "thing",
+   "subcategory": "organization",
+   "entity_label": "Beech Aircraft",
+   "entity_description": "American aircraft maker",
+   "confidence": 0.7,
+   "reason": "No source states this: it lies among streets at Schiphol-Rijk named after aircraft makers. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Beekhof",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -60,6 +110,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": "an ordinary word for a landscape feature; not the place of the same name"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Bellsingel",
+   "category": "thing",
+   "subcategory": "organization",
+   "entity_label": "Bell Aircraft",
+   "entity_description": "American maker of aircraft and helicopters",
+   "confidence": 0.7,
+   "reason": "No source states this: it lies among streets at Schiphol-Rijk named after aircraft makers. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
@@ -83,6 +143,26 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Boeingavenue",
+   "category": "thing",
+   "subcategory": "organization",
+   "entity_label": "Boeing",
+   "entity_description": "American aircraft maker",
+   "confidence": 0.7,
+   "reason": "No source states this: it lies among streets at Schiphol-Rijk named after aircraft makers. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Breguetlaan",
+   "category": "thing",
+   "subcategory": "organization",
+   "entity_label": "Breguet",
+   "entity_description": "French aircraft maker",
+   "confidence": 0.7,
+   "reason": "No source states this: it lies among streets at Schiphol-Rijk named after aircraft makers. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Brugstraat",
    "category": "thing",
    "subcategory": null,
@@ -103,13 +183,33 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Capronilaan",
+   "category": "thing",
+   "subcategory": "organization",
+   "entity_label": "Caproni",
+   "entity_description": "Italian aircraft maker",
+   "confidence": 0.7,
+   "reason": "No source states this: it lies among streets at Schiphol-Rijk named after aircraft makers. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Cessnalaan",
+   "category": "thing",
+   "subcategory": "organization",
+   "entity_label": "Cessna",
+   "entity_description": "American aircraft maker",
+   "confidence": 0.7,
+   "reason": "No source states this: it lies among streets at Schiphol-Rijk named after aircraft makers. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Changiweg",
-   "category": "place",
-   "subcategory": null,
-   "entity_label": "Changi",
-   "entity_description": "district of Singapore, home of its airport",
-   "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "category": "thing",
+   "subcategory": "infrastructure",
+   "entity_label": "Changi Airport",
+   "entity_description": "airport of Singapore",
+   "confidence": 0.7,
+   "reason": "No source states this: it lies among streets named after Asian airports. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
@@ -123,6 +223,16 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Dakotaweg",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "Douglas Dakota",
+   "entity_description": "transport aircraft",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol with the name of an aircraft or aircraft engine. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Dartmoorlaan",
    "category": "place",
    "subcategory": "region",
@@ -130,6 +240,26 @@
    "entity_description": "moorland in south-west England",
    "confidence": 0.45,
    "reason": "the automatic match was a different place or thing of the same name"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Dassaultlaan",
+   "category": "thing",
+   "subcategory": "organization",
+   "entity_label": "Dassault",
+   "entity_description": "French aircraft maker",
+   "confidence": 0.7,
+   "reason": "No source states this: it lies among streets at Schiphol-Rijk named after aircraft makers. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Douglassingel",
+   "category": "thing",
+   "subcategory": "organization",
+   "entity_label": "Douglas Aircraft",
+   "entity_description": "American aircraft maker",
+   "confidence": 0.7,
+   "reason": "No source states this: it lies among streets at Schiphol-Rijk named after aircraft makers. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
@@ -215,6 +345,16 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Ganderweg",
+   "category": "thing",
+   "subcategory": "infrastructure",
+   "entity_label": "Gander Airport",
+   "entity_description": "transatlantic stopover, Newfoundland",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol with the name of a long-haul stopover airport. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Guldenpad",
    "category": "thing",
    "subcategory": "currency",
@@ -235,6 +375,16 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Halim P.K. straat",
+   "category": "thing",
+   "subcategory": "infrastructure",
+   "entity_label": "Halim Perdanakusuma Airport",
+   "entity_description": "airport of Jakarta",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol with the name of an airport on KLM's former or West Indies routes. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Handelskade",
    "category": "thing",
    "subcategory": null,
@@ -245,6 +395,26 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Hanedaweg",
+   "category": "thing",
+   "subcategory": "infrastructure",
+   "entity_label": "Haneda Airport",
+   "entity_description": "airport of Tokyo",
+   "confidence": 0.7,
+   "reason": "No source states this: it lies among streets named after Asian airports. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Hatostraat",
+   "category": "thing",
+   "subcategory": "infrastructure",
+   "entity_label": "Hato Airport",
+   "entity_description": "airport of Curaçao",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol with the name of an airport on KLM's former or West Indies routes. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Heideveld",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -252,6 +422,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Incheonweg",
+   "category": "thing",
+   "subcategory": "infrastructure",
+   "entity_label": "Incheon Airport",
+   "entity_description": "airport of Seoul",
+   "confidence": 0.7,
+   "reason": "No source states this: it lies among streets named after Asian airports. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
@@ -296,6 +476,16 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Jetplein",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "jet aircraft",
+   "entity_description": "aircraft with jet engines",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol with the name of an aircraft or aircraft engine. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Johannastraat",
    "category": "person",
    "subcategory": "unspecified_individual",
@@ -316,6 +506,16 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Jumboweg",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "Boeing 747",
+   "entity_description": "the jumbo jet",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol with the name of an aircraft or aircraft engine. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Jupiterstraat",
    "category": "thing",
    "subcategory": "astronomy",
@@ -323,6 +523,26 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": "planet names"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Kemajoranstraat",
+   "category": "thing",
+   "subcategory": "infrastructure",
+   "entity_label": "Kemayoran Airport",
+   "entity_description": "former airport of Jakarta",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol with the name of an airport on KLM's former or West Indies routes. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Koolhovenlaan",
+   "category": "thing",
+   "subcategory": "organization",
+   "entity_label": "Koolhoven",
+   "entity_description": "Dutch aircraft maker",
+   "confidence": 0.7,
+   "reason": "No source states this: it lies among streets at Schiphol-Rijk named after aircraft makers. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
@@ -396,6 +616,16 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Mactanweg",
+   "category": "thing",
+   "subcategory": "infrastructure",
+   "entity_label": "Mactan-Cebu Airport",
+   "entity_description": "airport of Cebu",
+   "confidence": 0.7,
+   "reason": "No source states this: it lies among streets named after Asian airports. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Margaretahoeve",
    "category": "person",
    "subcategory": "unspecified_individual",
@@ -453,6 +683,16 @@
    "entity_description": "city in Canada",
    "confidence": 0.45,
    "reason": "the automatic match was a smaller or different place of the same name"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Naritaweg",
+   "category": "thing",
+   "subcategory": "infrastructure",
+   "entity_label": "Narita Airport",
+   "entity_description": "airport of Tokyo",
+   "confidence": 0.7,
+   "reason": "No source states this: it lies among streets named after Asian airports. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
@@ -547,6 +787,26 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Prestwickweg",
+   "category": "thing",
+   "subcategory": "infrastructure",
+   "entity_label": "Prestwick Airport",
+   "entity_description": "transatlantic airport in Scotland",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol with the name of a long-haul stopover airport. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Pudongweg",
+   "category": "thing",
+   "subcategory": "infrastructure",
+   "entity_label": "Shanghai Pudong Airport",
+   "entity_description": "airport of Shanghai",
+   "confidence": 0.7,
+   "reason": "No source states this: it lies among streets named after Asian airports. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "René Jansenpad",
    "category": "person",
    "subcategory": "unspecified_individual",
@@ -554,6 +814,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Reykjavikweg",
+   "category": "thing",
+   "subcategory": "infrastructure",
+   "entity_label": "Reykjavik Airport",
+   "entity_description": "airport in Iceland",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol with the name of a long-haul stopover airport. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
@@ -595,6 +865,26 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": "a thing, not the place or person of the automatic match"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Shannonweg",
+   "category": "thing",
+   "subcategory": "infrastructure",
+   "entity_label": "Shannon Airport",
+   "entity_description": "transatlantic stopover in the west of Ireland",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol with the name of a long-haul stopover airport. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Sikorskylaan",
+   "category": "thing",
+   "subcategory": "organization",
+   "entity_label": "Sikorsky",
+   "entity_description": "American helicopter and aircraft maker",
+   "confidence": 0.7,
+   "reason": "No source states this: it lies among streets at Schiphol-Rijk named after aircraft makers. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
@@ -665,6 +955,26 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": "a statesman"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Tupolevlaan",
+   "category": "thing",
+   "subcategory": "organization",
+   "entity_label": "Tupolev",
+   "entity_description": "Russian aircraft maker",
+   "confidence": 0.7,
+   "reason": "No source states this: it lies among streets at Schiphol-Rijk named after aircraft makers. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Turbineweg",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "turbine engine",
+   "entity_description": "the engine of jet aircraft",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol with the name of an aircraft or aircraft engine. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
@@ -766,6 +1076,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": "Wikidata matched an obscure place abroad; in context this is a local field, farm or road name"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Zanderijstraat",
+   "category": "thing",
+   "subcategory": "infrastructure",
+   "entity_label": "Zanderij Airport",
+   "entity_description": "airport of Paramaribo",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol with the name of an airport on KLM's former or West Indies routes. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
