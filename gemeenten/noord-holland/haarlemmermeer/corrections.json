@@ -2,6 +2,16 @@
  "corrections": [
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Aankomstpassage",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "arrivals",
+   "entity_description": "where arriving passengers come through",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol named with a word from running an airport or flying. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Airbuslaan",
    "category": "thing",
    "subcategory": "organization",
@@ -193,6 +203,26 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Cargo Entrance",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "cargo",
+   "entity_description": "entrance for freight",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol named with a word from running an airport or flying. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Cateringweg",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "catering",
+   "entity_description": "meals for flights",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol named with a word from running an airport or flying. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Cessnalaan",
    "category": "thing",
    "subcategory": "organization",
@@ -282,6 +312,16 @@
    "confidence": 0.8,
    "reason": "Schiphol explains this street name on its website. https://github.com/straatwijsheid/knowledge/issues/102",
    "source_url": "https://www.schiphol.nl/en/blog/whats-in-a-name-all-about-our-street-names/"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Flamingoweg",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "KLM aircraft Flamingo",
+   "entity_description": "Douglas DC-2",
+   "confidence": 0.6,
+   "reason": "No source states this: KLM flew an aircraft of this name, and the street is at Schiphol among others that carry KLM aircraft names. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
@@ -415,6 +455,16 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Havenmeesterweg",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": "airport manager",
+   "entity_description": "havenmeester: the post Jan Dellaert first held at Schiphol",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol named with a word from running an airport or flying. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Heideveld",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -432,6 +482,16 @@
    "entity_description": "airport of Seoul",
    "confidence": 0.7,
    "reason": "No source states this: it lies among streets named after Asian airports. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Instrumentenweg",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "instruments",
+   "entity_description": "flight instruments",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol named with a word from running an airport or flying. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
@@ -526,6 +586,16 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Kajuitstraat",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "cabin",
+   "entity_description": "the passenger cabin",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol named with a word from running an airport or flying. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Kemajoranstraat",
    "category": "thing",
    "subcategory": "infrastructure",
@@ -533,6 +603,16 @@
    "entity_description": "former airport of Jakarta",
    "confidence": 0.7,
    "reason": "No source states this: a street at Schiphol with the name of an airport on KLM's former or West Indies routes. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Kompaspad",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "compass",
+   "entity_description": "navigation instrument",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol named with a word from running an airport or flying. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
@@ -573,6 +653,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": "a statesman"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Landing",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "landing",
+   "entity_description": "the landing of an aircraft",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol named with a word from running an airport or flying. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
@@ -623,6 +713,16 @@
    "entity_description": "airport of Cebu",
    "confidence": 0.7,
    "reason": "No source states this: it lies among streets named after Asian airports. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Maraboeweg",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "KLM aircraft Maraboe",
+   "entity_description": "Douglas DC-2",
+   "confidence": 0.6,
+   "reason": "No source states this: KLM flew an aircraft of this name, and the street is at Schiphol among others that carry KLM aircraft names. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
@@ -696,6 +796,16 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Navigatorstraat",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "navigator",
+   "entity_description": "the crew member who plots the course",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol named with a word from running an airport or flying. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Navona",
    "category": "place",
    "subcategory": null,
@@ -733,6 +843,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": "a statesman"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Octaanstraat",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "octane",
+   "entity_description": "a measure of fuel quality",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol named with a word from running an airport or flying. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
@@ -776,6 +896,16 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Pelikaanweg",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "KLM aircraft Pelikaan",
+   "entity_description": "Fokker F.XVIII that flew the 1933 Christmas mail to Batavia",
+   "confidence": 0.6,
+   "reason": "No source states this: KLM flew an aircraft of this name, and the street is at Schiphol among others that carry KLM aircraft names. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Piet Guilonardweg",
    "category": "person",
    "subcategory": "aviation_pioneer",
@@ -797,6 +927,16 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Proefdraaiweg",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "engine test run",
+   "entity_description": "running aircraft engines to test them",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol named with a word from running an airport or flying. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Pudongweg",
    "category": "thing",
    "subcategory": "infrastructure",
@@ -814,6 +954,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Revisiestraat",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "overhaul",
+   "entity_description": "overhaul of aircraft and engines",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol named with a word from running an airport or flying. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
@@ -898,6 +1048,36 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Sneeuwploegstraat",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "snowplough",
+   "entity_description": "clearing snow from the airport",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol named with a word from running an airport or flying. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Sneeuwvlootweg",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "snow fleet",
+   "entity_description": "the airport's snow-clearing vehicles",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol named with a word from running an airport or flying. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Snipweg",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "KLM aircraft Snip",
+   "entity_description": "Fokker F.XVIII that made KLM's first flight to Curaçao in 1934",
+   "confidence": 0.6,
+   "reason": "No source states this: KLM flew an aircraft of this name, and the street is at Schiphol among others that carry KLM aircraft names. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Stevinstraat",
    "category": "person",
    "subcategory": "scientist",
@@ -918,6 +1098,16 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Thermiekstraat",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "thermals",
+   "entity_description": "rising air used in flying",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol named with a word from running an airport or flying. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Thorbeckestraat",
    "category": "person",
    "subcategory": "politician_statesman",
@@ -930,11 +1120,11 @@
    "gemeente": "Haarlemmermeer",
    "street": "Toekanweg",
    "category": "thing",
-   "subcategory": "fauna_bird",
-   "entity_label": "Toucan",
-   "entity_description": null,
-   "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "subcategory": "technology_term",
+   "entity_label": "KLM aircraft Toekan",
+   "entity_description": "Douglas DC-2",
+   "confidence": 0.6,
+   "reason": "No source states this: KLM flew an aircraft of this name, and the street is at Schiphol among others that carry KLM aircraft names. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
@@ -945,6 +1135,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": "the neighbourhood is named after scientists"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Transportstraat",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "transport",
+   "entity_description": "carrying people and freight",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol named with a word from running an airport or flying. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
@@ -978,6 +1178,16 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Uiverweg",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "KLM aircraft Uiver",
+   "entity_description": "Douglas DC-2 known from the 1934 London–Melbourne race",
+   "confidence": 0.6,
+   "reason": "No source states this: KLM flew an aircraft of this name, and the street is at Schiphol among others that carry KLM aircraft names. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Vagerveld",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -985,6 +1195,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": "an ordinary word, not the faraway place or person of the automatic match"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Valkweg",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "KLM aircraft Valk",
+   "entity_description": "Fokker F.XII",
+   "confidence": 0.6,
+   "reason": "No source states this: KLM flew an aircraft of this name, and the street is at Schiphol among others that carry KLM aircraft names. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
@@ -1005,6 +1225,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": "the microscopist"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
+   "street": "Vertrekpassage",
+   "category": "thing",
+   "subcategory": "technology_term",
+   "entity_label": "departures",
+   "entity_description": "where departing passengers go through",
+   "confidence": 0.7,
+   "reason": "No source states this: a street at Schiphol named with a word from running an airport or flying. https://github.com/straatwijsheid/knowledge/issues/102"
   },
   {
    "gemeente": "Haarlemmermeer",
