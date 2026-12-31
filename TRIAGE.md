@@ -89,6 +89,20 @@ gh workflow run "post triage analysis" --repo straatwijsheid/knowledge -f issue=
   they do not find other personal data.
 - Each run adds a new comment. To fix one, edit it on GitHub. Check the result with `gh run watch --repo straatwijsheid/knowledge`.
 
+## A source that explains many streets
+
+A page or document that explains several street names (a company's history page, a municipal list) is one piece of evidence to read once and apply as a batch.
+The website form takes one claim at a time, so open an issue here yourself instead.
+
+1. **One issue per source**, labelled [`source`](../../issues?q=label%3Asource) and titled `[source] <publisher or place>: <what it explains>`.
+   It gives the link (and an archived copy if there is one), the publisher, the date of the page and the date it was read.
+2. **One table row per street:** what the source says, the map's current answer, and a verdict: *adds*, *confirms*, *conflicts* or *not on the map*.
+   Summarise in your own words; do not paste the source's text.
+3. **Apply the accepted rows in one pull request**, as in step 3 above: each correction gets the source in `source_url` and links the issue in `reason`.
+4. **Close the issue** once it is merged, saying which rows were not applied and why. The `source_url` finds every street that rests on the source.
+
+Steps 4 and 5 above apply too: compare same-named streets elsewhere before changing any of them, and keep the reasoning on the issue.
+
 ## Contact on file
 
 An issue that says "contact on file" has an email address in Cloudflare Workers KV, under `email:<issue number>`. It is deleted automatically 90 days
