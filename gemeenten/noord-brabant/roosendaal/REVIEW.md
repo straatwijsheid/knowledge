@@ -8,28 +8,6 @@ Welkom! Dit blad vraagt om uw lokale kennis. Waar we een straatnaam niet kunnen 
 
 Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was weten we niet. Per buurt: het naamgevingsthema dat we zagen. *We read these as a kind of person but have not identified who; per buurt, the naming theme we detected.*
 
-### Langdonk-Oost (Roosendaal)
-*16 straten (streets). Buurtthema (Buurt theme):* Mostly local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Abeliadonk | other | 4 |  | |
-| Agathadonk | other | 3 |  | |
-| Albertdonk | other | 3 |  | |
-| Alexanderdonk | other | 3 |  | |
-| Boudewijndonk | other | 3 |  | |
-| Brigittadonk | other | 3 |  | |
-| Clovisdonk | other | 3 |  | |
-| Dingenadonk | other | 3 |  | |
-| Egbertdonk | other | 3 |  | |
-| Elisadonk | other | 3 |  | |
-| Flaviadonk | other | 3 |  | |
-| Florisdonk | other | 3 |  | |
-| Frisodonk | other | 3 |  | |
-| Isabelladonk | other | 3 |  | |
-| Luciadonk | other | 3 |  | |
-| Vierhoevenpad | other | 4 |  | |
-
 ### Fatima-villapark (Roosendaal)
 *15 straten (streets). Buurtthema (Buurt theme):* composers, local people and unspecified_individual
 
@@ -50,6 +28,26 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Professor Aalbersestraat | musician composer | 3 |  | |
 | Van Anrooylaan | other | 3 |  | |
 | Van Beethovenlaan | musician composer | 3 |  | |
+
+### Langdonk-Oost (Roosendaal)
+*14 straten (streets). Buurtthema (Buurt theme):* Mostly local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Agathadonk | other | 3 |  | |
+| Albertdonk | other | 3 |  | |
+| Alexanderdonk | other | 3 |  | |
+| Boudewijndonk | other | 3 |  | |
+| Brigittadonk | other | 3 |  | |
+| Clovisdonk | other | 3 |  | |
+| Dingenadonk | other | 3 |  | |
+| Egbertdonk | other | 3 |  | |
+| Elisadonk | other | 3 |  | |
+| Flaviadonk | other | 3 |  | |
+| Florisdonk | other | 3 |  | |
+| Frisodonk | other | 3 |  | |
+| Isabelladonk | other | 3 |  | |
+| Luciadonk | other | 3 |  | |
 
 ### Langdonk-West (Roosendaal)
 *13 straten (streets). Buurtthema (Buurt theme):* Mostly local people
@@ -80,8 +78,8 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Heijermanslaan | writer poet | 4 |  | |
 | Klooslaan | writer poet | 4 |  | |
 | Pootlaan | writer poet | 4 |  | |
-| Van Eedenlaan | other | 3 |  | |
-| Van Lenneplaan | other | 3 |  | |
+| Van Eedenlaan | writer poet | 3 |  | |
+| Van Lenneplaan | writer poet | 3 |  | |
 | Van Schendellaan | writer poet | 4 |  | |
 | Verweylaan | writer poet | 4 |  | |
 
@@ -148,17 +146,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Vlietsteeg | unspecified individual | 3 |  | |
 | Wethouder Lanenstraat | artist visual | 3 |  | |
 
-### Centrum-Oud (Roosendaal)
-*5 straten (streets). Buurtthema (Buurt theme):* royals and nobility, unspecified_individual and local landmarks and institutions
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Burgemeester Prinsensingel | monarch statesman | 3 |  | |
-| Damstraat | monarch statesman | 4 |  | |
-| Gertrudisstede | religious | 3 |  | |
-| Kuiperstraat | unspecified individual | 3 |  | |
-| Van Oranje Nassauhof | unspecified individual | 3 |  | |
-
 ### Kroeven-Noordwest (Roosendaal)
 *5 straten (streets). Buurtthema (Buurt theme):* writers and poets, unspecified_individual and flowers
 
@@ -170,6 +157,16 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van Manderlaan | unspecified individual | 3 |  | |
 | Van Veldekelaan | other | 3 |  | |
 
+### Centrum-Oud (Roosendaal)
+*4 straten (streets). Buurtthema (Buurt theme):* royals and nobility, unspecified_individual and local landmarks and institutions
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Burgemeester Prinsensingel | monarch statesman | 3 |  | |
+| Damstraat | monarch statesman | 4 |  | |
+| Gertrudisstede | religious | 3 |  | |
+| Van Oranje Nassauhof | unspecified individual | 3 |  | |
+
 ### Centrum-Nieuw (Roosendaal)
 *3 straten (streets). Buurtthema (Buurt theme):* local people, Dutch regions and countries and regions
 
@@ -178,15 +175,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Doctor van Dregtstraat | other | 3 |  | |
 | Dokter Brabersstraat | other | 3 |  | |
 | Hendrik Gerard Dirckxstraat | other | 3 |  | |
-
-### Sint Josephbuurt (Roosendaal)
-*3 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and royals and nobility
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Burgerhoutsestraat | other | 3 |  | |
-| Maxburgh | other | 3 |  | |
-| Van Gilselaan | other | 3 |  | |
 
 ### Spoorstraat-Van Coothlaan (Roosendaal)
 *3 straten (streets). Buurtthema (Buurt theme):* local people, unspecified_individual and writers and poets
@@ -230,6 +218,14 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Meirestraat | unspecified individual | 3 |  | |
 | Spiekestraat | unspecified individual | 3 |  | |
 
+### Sint Josephbuurt (Roosendaal)
+*2 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and royals and nobility
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Maxburgh | other | 3 |  | |
+| Van Gilselaan | other | 3 |  | |
+
 ### Vrouwenhof (Roosendaal)
 *2 straten (streets). Buurtthema (Buurt theme):* Dutch regions, local field, farm and road names and local people
 
@@ -265,6 +261,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Van Leeuwenhoeklaan | other | 3 |  | |
+
+### Keijenburg (Roosendaal)
+*1 straat (streets). Buurtthema (Buurt theme):* Mostly flowers
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Burgerhoutsestraat | other | 3 |  | |
 
 ### Majoppeveld-Noord (Roosendaal)
 *1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and roads named after nearby places
@@ -350,7 +353,6 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 
 | Straat (Street) | Buurt | Wij lezen het als (We read it as) | Buurtthema (Buurt theme) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Aquamarijnpad | Kortendijk A | thing: mineral | Mostly mineral | |
 | Bosbesstraat | Wouwse Plantage | thing: flora flower | Mostly flowers | |
 | Bronkhorstdreef | Landerije | place: castle estate | Mostly noble houses and estates | |
 | Ganzerikstraat | Wouwse Plantage | thing: flora flower | Mostly flowers | |

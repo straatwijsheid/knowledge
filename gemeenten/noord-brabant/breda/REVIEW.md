@@ -130,22 +130,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | de Wetstraat | boer war figure | 3 |  | |
 | de la Reijweg | boer war figure | 3 |  | |
 
-### City (Breda)
-*10 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and saints and clergy
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Cingelstraat | religious | 4 |  | |
-| Grote Markt | unspecified individual | 3 |  | |
-| Havermarkt | unspecified individual | 3 |  | |
-| Houtmarkt | unspecified individual | 3 |  | |
-| Karrestraat | unspecified individual | 3 |  | |
-| Kasteelplein | unspecified individual | 3 |  | |
-| Koevoet | unspecified individual | 3 |  | |
-| Mendozaweg | unspecified individual | 3 |  | |
-| Potkanstraat | unspecified individual | 3 |  | |
-| Torenstraat | unspecified individual | 3 |  | |
-
 ### Nieuw Wolfslaar (Breda)
 *10 straten (streets). Buurtthema (Buurt theme):* local people, birds and local field, farm and road names
 
@@ -194,21 +178,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Wethouder van der Westenplein | unspecified individual | 3 |  | |
 | Witte Baan | other | 3 |  | |
 
-### Geeren-noord (Breda)
-*9 straten (streets). Buurtthema (Buurt theme):* Mostly local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Gilbert van Zinnikstraat | other | 3 |  | |
-| Jan Anneessensstraat | other | 3 |  | |
-| Jan van den Domstraat | other | 3 |  | |
-| Joris Nempestraat | other | 3 |  | |
-| Leon van Heilstraat | other | 3 |  | |
-| Octave van Rijsselberghestraat | other | 3 |  | |
-| Philips Lammekensstraat | other | 3 |  | |
-| Tilman Suysstraat | other | 3 |  | |
-| Tussen de Dijken | other | 4 |  | |
-
 ### Kesteren (Breda)
 *9 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and writers and poets
 
@@ -235,8 +204,8 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Doctor Batenburglaan | musician composer | 3 |  | |
 | Doctor Schaepmanlaan | musician composer | 3 |  | |
 | Graaf Engelbertlaan | musician composer | 3 |  | |
-| Schipperspad | unspecified individual | 3 |  | |
 | Schrauwenhof | musician composer | 4 |  | |
+| Schönbergstraat | musician composer | 3 |  | |
 | Valeriusstraat | unspecified individual | 3 |  | |
 
 ### Ulvenhout (Breda)
@@ -267,6 +236,34 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Florisstraat | writer poet | 4 |  | |
 | Generaal van der Plaatstraat | writer poet | 3 |  | |
 | van Gentlaan | writer poet | 4 |  | |
+
+### City (Breda)
+*8 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and saints and clergy
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Cingelstraat | religious | 4 |  | |
+| Havermarkt | unspecified individual | 3 |  | |
+| Houtmarkt | unspecified individual | 3 |  | |
+| Karrestraat | unspecified individual | 3 |  | |
+| Kasteelplein | unspecified individual | 3 |  | |
+| Koevoet | unspecified individual | 3 |  | |
+| Mendozaweg | unspecified individual | 3 |  | |
+| Potkanstraat | unspecified individual | 3 |  | |
+
+### Geeren-noord (Breda)
+*8 straten (streets). Buurtthema (Buurt theme):* Mostly local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Gilbert van Zinnikstraat | other | 3 |  | |
+| Jan Anneessensstraat | other | 3 |  | |
+| Jan van den Domstraat | other | 3 |  | |
+| Joris Nempestraat | other | 3 |  | |
+| Leon van Heilstraat | other | 3 |  | |
+| Octave van Rijsselberghestraat | other | 3 |  | |
+| Philips Lammekensstraat | other | 3 |  | |
+| Tilman Suysstraat | other | 3 |  | |
 
 ### Bavel (Breda)
 *7 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
@@ -372,6 +369,15 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | van Hegelsomstraat | other | 3 |  | |
 | van Meterenstraat | other | 3 |  | |
 
+### Buitengebied Teteringen (Breda)
+*3 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, birds and local field, farm and road names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Haenenpad | unspecified individual | 3 |  | |
+| Maria Rabbonistraat | other | 3 |  | |
+| Peter Paulplein | other | 3 |  | |
+
 ### Belcrum (Breda)
 *2 straten (streets). Buurtthema (Buurt theme):* birds, local field, farm and road names and local landmarks and institutions
 
@@ -379,14 +385,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Minister Kanstraat | unspecified individual | 3 |  | |
 | Pastoor Pottersplein | unspecified individual | 3 |  | |
-
-### Buitengebied Teteringen (Breda)
-*2 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, birds and local field, farm and road names
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Haenenpad | unspecified individual | 3 |  | |
-| Maria Rabbonistraat | other | 3 |  | |
 
 ### Effen-Rith (Breda)
 *2 straten (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
@@ -536,6 +534,7 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Leeuwenhof | Brabantpark | place: village (Leeuwen) | |
 | Lichterveldestraat | Wisselaar | place: village (Lichtervelde) | |
 | Lieferingestraat | Wisselaar | place: river (Lieferingebeek) | |
+| Liesdreef | Liesbos | place: village (Lies) | |
 | Loo-akker | Bavel | place: village (Loo) | |
 | Maarten de Vriesstraat | Heuvel | person: other (Maarten de Vries) | |
 | Maaseikstraat | Biesdonk | place: town (Maaseik) | |
@@ -558,7 +557,6 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Oosterzelestraat | Wisselaar | place: village (Oosterzele) | |
 | Overpeltstraat | Wisselaar | place: village (Overpelt) | |
 | Paul Windhausenweg | Sportpark | person: artist visual (Paul Windhausen) | |
-| Peter Paulplein | Buitengebied Teteringen | person: other (Peter Paul) | |
 | Poperingestraat | Wisselaar | place: town (Poperinge) | |
 | Princenhagelaan | Princenhage | place: human settlement (Princenhage) | |
 | Rakehof | Prinsenbeek | place: human settlement (Rake) | |

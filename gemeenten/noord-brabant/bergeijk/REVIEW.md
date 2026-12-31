@@ -17,7 +17,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Jan Roeststraat | other | 3 |  | |
 | Mollenstraat | other | 4 |  | |
 | Pieter Willemsstraat | other | 3 |  | |
-| Van Galenstraat | other | 3 |  | |
+| Van Galenstraat | military | 3 |  | |
 | Van den Valgaetstraat | other | 3 |  | |
 
 ### Hasselsestraat e.o. (Bergeijk)
@@ -66,22 +66,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Dokter Rauppstraat | other | 3 |  | |
 | Paulussenhof | other | 3 |  | |
 
-### Kerkstraat e.o. (Bergeijk)
-*2 straten (streets). Buurtthema (Buurt theme):* Mostly unspecified_individual
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Doolhof | unspecified individual | 4 |  | |
-| Gestelplaetse | unspecified individual | 4 |  | |
-
-### Van den Tillaartstraat e.o. (Bergeijk)
-*2 straten (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Burgemeester Magneestraat | other | 3 |  | |
-| Van den Tillaartstraat | other | 3 |  | |
-
 ### Bucht e.o. (Bergeijk)
 *1 straat (streets). Buurtthema (Buurt theme):* unspecified_individual, local field, farm and road names and local people
 
@@ -102,6 +86,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Johan van der Heidendreef | other | 3 |  | |
+
+### Buitengebied Zuid 1 (Bergeijk)
+*1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Burgemeester Magneestraat | other | 3 |  | |
 
 ### Buitengebied Zuid 2 (Bergeijk)
 *1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
@@ -158,6 +149,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Ridder van Dinterstraat | other | 3 |  | |
+
+### Van den Tillaartstraat e.o. (Bergeijk)
+*1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Van den Tillaartstraat | other | 3 |  | |
 
 ## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
 

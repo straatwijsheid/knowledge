@@ -67,12 +67,11 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Stalmansweg | other | 3 |  | |
 
 ### Hoeven (Someren)
-*2 straten (streets). Buurtthema (Buurt theme):* Mostly unspecified_individual
+*1 straat (streets). Buurtthema (Buurt theme):* Mostly unspecified_individual
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Dellerweg | unspecified individual | 4 |  | |
-| Ruiter | unspecified individual | 4 |  | |
 
 ### Loove (Someren)
 *1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local landmarks and institutions

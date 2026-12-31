@@ -41,15 +41,17 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Willem Bonnaertsstraat | other | 3 |  | |
 
 ### Diessen (Hilvarenbeek)
-*17 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and fruit and crops
+*18 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and fruit and crops
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Deusonelaan | other | 3 |  | |
 | Docfastraat | other | 3 |  | |
+| Gulden Akker | architect or historian | 3 |  | |
 | Hesterboldstraat | other | 3 |  | |
 | Heuvelmansstraat | other | 3 |  | |
 | Jan de Vriesstraat | other | 3 |  | |
+| Lombartsstraat | other | 3 |  | |
 | Maternusstraat | religious | 3 |  | |
 | Meester Jacobsstraat | other | 3 |  | |
 | Van Brechtstraat | other | 3 |  | |
@@ -60,7 +62,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van der Lindenstraat | other | 3 |  | |
 | Veltackerstraat | other | 3 |  | |
 | Wethouder Roozenstraat | other | 3 |  | |
-| Willekensdreef | other | 3 |  | |
 | Willibrordusstraat | religious | 3 |  | |
 
 ### Haghorst (Hilvarenbeek)
@@ -76,6 +77,17 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van Bijsterveldtstraat | other | 3 |  | |
 | Van Oosterwijkstraotje | other | 3 |  | |
 
+### Verspreide huizen Haghorst (Hilvarenbeek)
+*5 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and royals and nobility
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Koppestraat | unspecified individual | 3 |  | |
+| Nijssenstraat | other | 3 |  | |
+| Stalpaertsweg | other | 3 |  | |
+| Wijnhovenstraat | other | 3 |  | |
+| Willekensdreef | other | 3 |  | |
+
 ### Biest-Houtakker (Hilvarenbeek)
 *4 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
 
@@ -86,25 +98,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pastoor Boelaarsstraat | other | 3 |  | |
 | Piet Leermakersstraat | other | 3 |  | |
 
-### Verspreide huizen Haghorst (Hilvarenbeek)
-*4 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and royals and nobility
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Koppestraat | unspecified individual | 3 |  | |
-| Nijssenstraat | other | 3 |  | |
-| Stalpaertsweg | other | 3 |  | |
-| Wijnhovenstraat | other | 3 |  | |
-
-### Verspreide huizen Baarschot (Hilvarenbeek)
-*3 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and roads named after nearby places
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Ansbaldweg | other | 3 |  | |
-| Lombartsstraat | other | 3 |  | |
-| Van de Veldenweg | other | 3 |  | |
-
 ### Esbeek (Hilvarenbeek)
 *2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and birds
 
@@ -112,6 +105,14 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Meester Lauwersstraat | unspecified individual | 3 |  | |
 | Pastoor Jurgensstraat | unspecified individual | 3 |  | |
+
+### Verspreide huizen Baarschot (Hilvarenbeek)
+*2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and roads named after nearby places
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Ansbaldweg | other | 3 |  | |
+| Van de Veldenweg | other | 3 |  | |
 
 ### Verspreide huizen Hilvarenbeek (Hilvarenbeek)
 *1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
@@ -127,4 +128,12 @@ Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend
 | Straat (Street) | Nu (Now) | Voorstel (Proposal) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Roseval | place: town (Rosevale) | place: foreign town (Rosevale) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
+
+## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
+
+Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
+
+| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
+|---|---|---|---|
+| Liesdijk | Verspreide huizen Esbeek | place: village (Lies) | |
 

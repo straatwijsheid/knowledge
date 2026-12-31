@@ -33,20 +33,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van der Dilftstraat | other | 3 |  | |
 | Van der Meulenplein | scientist | 4 |  | |
 
-### Verspreide huizen Putte (Woensdrecht)
-*8 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local field, farm and road names and human settlement
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Baron de Pretlaan | unspecified individual | 3 |  | |
-| Breestraat | unspecified individual | 3 |  | |
-| Emmahoeve | unspecified individual | 3 |  | |
-| Kolonel Greterweg | unspecified individual | 3 |  | |
-| Krommeweg | unspecified individual | 3 |  | |
-| Lindekensdreef | unspecified individual | 3 |  | |
-| Parklaan | unspecified individual | 3 |  | |
-| Steenlandlaan | unspecified individual | 3 |  | |
-
 ### Putte (Woensdrecht)
 *7 straten (streets). Buurtthema (Buurt theme):* flowers, local field, farm and road names and local people
 
@@ -59,6 +45,19 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pastoor de Witstraat | other | 3 |  | |
 | Van Niftrikstraat | other | 3 |  | |
 | Zuster Will van Hooijdonkstraat | religious | 3 |  | |
+
+### Verspreide huizen Putte (Woensdrecht)
+*7 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local field, farm and road names and human settlement
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Baron de Pretlaan | unspecified individual | 3 |  | |
+| Breestraat | unspecified individual | 3 |  | |
+| Emmahoeve | unspecified individual | 3 |  | |
+| Kolonel Greterweg | unspecified individual | 3 |  | |
+| Krommeweg | unspecified individual | 3 |  | |
+| Lindekensdreef | unspecified individual | 3 |  | |
+| Steenlandlaan | unspecified individual | 3 |  | |
 
 ### Woensdrecht (Woensdrecht)
 *6 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local field, farm and road names and local people

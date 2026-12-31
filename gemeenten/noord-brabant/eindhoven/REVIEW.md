@@ -145,21 +145,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Wapperslaan | artist visual | 4 |  | |
 | van Renesseweg | artist visual | 4 |  | |
 
-### Puttense Dreef (Eindhoven)
-*9 straten (streets). Buurtthema (Buurt theme):* Dutch & Flemish painters
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| D'Hondecoeterstraat | artist visual | 4 |  | |
-| Dujardinstraat | artist visual | 4 |  | |
-| Neushoornstraat | artist visual | 4 |  | |
-| Poggenbeekstraat | artist visual | 4 |  | |
-| Roelofspad | artist visual | 4 |  | |
-| Roghmanpad | artist visual | 4 |  | |
-| Spilmanstraat | artist visual | 4 |  | |
-| Witven | artist visual | 4 |  | |
-| van Reespad | artist visual | 4 |  | |
-
 ### Roosten (Eindhoven)
 *9 straten (streets). Buurtthema (Buurt theme):* Physicians & medical scientists (matches Eikenburg)
 
@@ -188,6 +173,20 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Rijstenweg | legal scholar | 4 |  | |
 | Speelheuvelweg | legal scholar | 4 |  | |
 | Zeelsterstraat | legal scholar | 4 |  | |
+
+### Puttense Dreef (Eindhoven)
+*8 straten (streets). Buurtthema (Buurt theme):* Dutch & Flemish painters
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| D'Hondecoeterstraat | artist visual | 4 |  | |
+| Dujardinstraat | artist visual | 4 |  | |
+| Poggenbeekstraat | artist visual | 4 |  | |
+| Roelofspad | artist visual | 4 |  | |
+| Roghmanpad | artist visual | 4 |  | |
+| Spilmanstraat | artist visual | 4 |  | |
+| Witven | artist visual | 4 |  | |
+| van Reespad | artist visual | 4 |  | |
 
 ### Rochusbuurt (Eindhoven)
 *8 straten (streets). Buurtthema (Buurt theme):* Medieval Brabant nobility and saints
@@ -238,7 +237,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Jacobus Deckersstraat | monarch statesman | 4 |  | |
 | Merovingersweg | monarch statesman | 4 |  | |
 | Pastoor van Griensvenpad | monarch statesman | 3 |  | |
-| Prinsenhof | monarch statesman | 4 |  | |
+| Prinsenhof | monarch statesman | 3 |  | |
 
 ### Elzent-Noord (Eindhoven)
 *6 straten (streets). Buurtthema (Buurt theme):* Dutch poets & writers
@@ -345,6 +344,16 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Jan van Boonenstraat | artist visual sculptor | 4 |  | |
 | van Logterenpad | artist visual sculptor | 4 |  | |
 
+### Koudenhoven (Eindhoven)
+*4 straten (streets). Buurtthema (Buurt theme):* Dutch WWII-era ministers/statesmen
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Ministerlaan | politician statesman | 4 |  | |
+| Oude Muschbergweg | politician statesman | 4 |  | |
+| Wasvenpad | politician statesman | 4 |  | |
+| Wolvendijk | politician statesman | 4 |  | |
+
 ### Bennekel-Oost (Eindhoven)
 *3 straten (streets). Buurtthema (Buurt theme):* Renaissance & Baroque composers (Muziekkwartier)
 
@@ -362,15 +371,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Dirck van Hornelaan | other | 3 |  | |
 | Professor Holstlaan | other | 3 |  | |
 | Wim van Tuijllaan | other | 3 |  | |
-
-### Koudenhoven (Eindhoven)
-*3 straten (streets). Buurtthema (Buurt theme):* Dutch WWII-era ministers/statesmen
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Ministerlaan | politician statesman | 4 |  | |
-| Oude Muschbergweg | politician statesman | 4 |  | |
-| Wasvenpad | politician statesman | 4 |  | |
 
 ### Lakerlopen (Eindhoven)
 *3 straten (streets). Buurtthema (Buurt theme):* Dutch & Flemish Golden Age painters
@@ -399,14 +399,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Binnewiertzstraat | writer poet | 4 |  | |
 | Burgemeester van Gennippad | writer poet | 3 |  | |
 
-### Bergen (Eindhoven)
-*2 straten (streets). Buurtthema (Buurt theme):* Organic historic city-center names, weak House-of-Orange sub-cluster
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Deken van Somerenstraat | monarch statesman | 3 |  | |
-| Waagstraat | unspecified individual | 3 |  | |
-
 ### Blaarthem (Eindhoven)
 *2 straten (streets). Buurtthema (Buurt theme):* Composers (Muziekkwartier, continued)
 
@@ -414,14 +406,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Bernsteinstraat | musician composer | 4 |  | |
 | M.G. van den Hurkpad | musician composer | 4 |  | |
-
-### Fellenoord (Eindhoven)
-*2 straten (streets). Buurtthema (Buurt theme):* Transit-hub infrastructure (single-letter bus platforms), one WWII-liberator plein
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Erik Vos Busplein | other | 3 |  | |
-| Pastoor Petersstraat | other | 3 |  | |
 
 ### Flight Forum (Eindhoven)
 *2 straten (streets). Buurtthema (Buurt theme):* Early Dutch aviation pioneers
@@ -455,14 +439,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Anna Walravenpad | activist | 4 |  | |
 | Kabelstraat | activist | 4 |  | |
 
-### Oude Gracht-West (Eindhoven)
-*2 straten (streets). Buurtthema (Buurt theme):* Greek mythology (matches Oude Gracht-Oost)
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Adonispad | unspecified individual | 3 |  | |
-| Melpomenestraat | mythological figure | 4 |  | |
-
 ### Oude Toren (Eindhoven)
 *2 straten (streets). Buurtthema (Buurt theme):* Polar and maritime explorers
 
@@ -487,12 +463,26 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Doctor Poletlaan | other | 3 |  | |
 | Joseph Alexis Kerfflaan | other | 3 |  | |
 
+### Bergen (Eindhoven)
+*1 straat (streets). Buurtthema (Buurt theme):* Organic historic city-center names, weak House-of-Orange sub-cluster
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Deken van Somerenstraat | monarch statesman | 3 |  | |
+
 ### Eckartdal (Eindhoven)
 *1 straat (streets). Buurtthema (Buurt theme):* Historic Eckart estate (castle, coach house, avenue)
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Frans Starkpad | other | 3 |  | |
+
+### Fellenoord (Eindhoven)
+*1 straat (streets). Buurtthema (Buurt theme):* Transit-hub infrastructure (single-letter bus platforms), one WWII-liberator plein
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Pastoor Petersstraat | other | 3 |  | |
 
 ### Grasrijk (Eindhoven)
 *1 straat (streets). Buurtthema (Buurt theme):* "Gras" (grass)-prefixed nature branding for a modern development
@@ -529,6 +519,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Hofdijkstraat | unspecified individual | 3 |  | |
 
+### Oude Gracht-West (Eindhoven)
+*1 straat (streets). Buurtthema (Buurt theme):* Greek mythology (matches Oude Gracht-Oost)
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Melpomenestraat | mythological figure | 4 |  | |
+
 ### Sintenbuurt (Eindhoven)
 *1 straat (streets). Buurtthema (Buurt theme):* Catholic saints and clergy
 
@@ -556,13 +553,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Mathildelaan | unspecified individual | 3 |  | |
-
-### Woensel-West (Eindhoven)
-*1 straat (streets). Buurtthema (Buurt theme):* Physicists, inventors, and engineers, plus a small timber-type sub-cluster (Douglashout, Grenenhout, Loofhout, Naaldhout)
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Loper | scientist engineer | 4 |  | |
 
 ## Is dit wel een plaats? (Is this really a place?)
 
@@ -630,7 +620,7 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Jan Weenixlaan | Doornakkers-Oost | person: artist visual (Jan Weenix) | |
 | Jan van Hooffstraat | Binnenstad | person: scientist (Jan van Hooff) | |
 | Jan van Lieshoutstraat | Binnenstad | person: politician statesman (Jan van Lieshout) | |
-| Jan van den Eyndestraat | Barrier | person: other (Jan van den Eynde) | |
+| Jan van den Eyndestraat | Mensfort | person: other (Jan van den Eynde) | |
 | Joris Minnestraat | Rapenland | person: artist visual (Joris Minne) | |
 | Jozef Eliasweg | Eliasterrein, Vonderkwartier | person: scientist (Jozef Eliáš) | |
 | Laarstraat | Gennep | place: village (Laar) | |
@@ -726,7 +716,7 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Borgerhoutlaan | Tempel | place: foreign town | Belgian towns | |
 | Brabis | 't Hofke | thing: fauna butterfly | Butterflies, plus a Dutch East Indies place-name sub-cluster and one WWII libera | |
 | Broodberglaan | Woenselse Heide | place: dutch region | Dutch regions & islands | |
-| Cahorslaan | Achtse Barrier-Spaaihoef | place: foreign town | French towns/regions, broader France geography | |
+| Cahorslaan | Achtse Barrier-Gunterslaer | place: foreign town | French towns/regions (part of the wider Achtse Molen France cluster) | |
 | Cantalpad | Achtse Barrier-Spaaihoef | place: foreign town | French towns/regions, broader France geography | |
 | Cevenneshof | Achtse Barrier-Spaaihoef | place: foreign town | French towns/regions, broader France geography | |
 | Châteaurouxhof | Achtse Barrier-Spaaihoef | place: foreign town | French towns/regions, broader France geography | |
@@ -753,7 +743,7 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Ernani | Blixembosch-Oost | thing: fiction title or motif | Culture cluster: opera titles, jazz musicians, classic literature, fairy tales | |
 | Falstaff | Blixembosch-Oost | thing: fiction title or motif | Culture cluster: opera titles, jazz musicians, classic literature, fairy tales | |
 | Fietstunnel Waalstraat | Kerkdorp Acht | place: river | Dutch rivers, plus a distinct sub-cluster of local WWII resistance/war victims f | |
-| Floraplein | Kruidenbuurt | thing: flora herb | Herbs and flowers | |
+| Floraplein | Kerstroosplein | thing: flora flower | Flowers, mostly rose varieties | |
 | Fransebaan | Achtse Barrier-Spaaihoef | place: foreign town | French towns/regions, broader France geography | |
 | Fréjushof | Achtse Barrier-Spaaihoef | place: foreign town | French towns/regions, broader France geography | |
 | Gelaarsde Kat | Blixembosch-Oost | thing: fiction title or motif | Culture cluster: opera titles, jazz musicians, classic literature, fairy tales | |
@@ -807,6 +797,7 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Nabucco | Blixembosch-Oost | thing: fiction title or motif | Culture cluster: opera titles, jazz musicians, classic literature, fairy tales | |
 | Nanteslaan | Achtse Barrier-Spaaihoef | place: foreign town | French towns/regions, broader France geography | |
 | Neercanne | Hanevoet | place: castle estate | Dutch castles & country estates (matches Genderbeemd) | |
+| Neushoornstraat | Tivoli | thing: fauna | Wild/exotic animals (zoo theme) | |
 | Novapad | Luytelaer | thing: astronomy | Astronomy: constellations (matches Eckart) | |
 | Ondernemingenweg | Achtse Barrier-Gunterslaer | place: foreign town | French towns/regions (part of the wider Achtse Molen France cluster) | |
 | Ontginningweg | Ooievaarsnest | place: castle estate | Dutch castles & country estates (matches Hanevoet/Genderbeemd) | |
@@ -816,10 +807,8 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Ouverture | Blixembosch-Oost | thing: fiction title or motif | Culture cluster: opera titles, jazz musicians, classic literature, fairy tales | |
 | Pagelaan | 't Hofke | thing: fauna butterfly | Butterflies, plus a Dutch East Indies place-name sub-cluster and one WWII libera | |
 | Pampusweg | Woenselse Heide | place: dutch region | Dutch regions & islands | |
-| Parijslaan | Achtse Barrier-Spaaihoef | place: foreign town | French towns/regions, broader France geography | |
 | Périgordlaan | Achtse Barrier-Spaaihoef | place: foreign town | French towns/regions, broader France geography | |
 | Raamstraat | Kerkdorp Acht | place: river | Dutch rivers, plus a distinct sub-cluster of local WWII resistance/war victims f | |
-| Reimslaan | Achtse Barrier-Spaaihoef | place: foreign town | French towns/regions, broader France geography | |
 | Rein Keizerpad | Kerkdorp Acht | place: river | Dutch rivers, plus a distinct sub-cluster of local WWII resistance/war victims f | |
 | Rensumaborg | Hanevoet | place: castle estate | Dutch castles & country estates (matches Genderbeemd) | |
 | Rietputten | Schoot | thing: flora | Tree species | |
@@ -854,6 +843,5 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Wamberg | Genderbeemd | place: castle estate | Dutch castles & country estates, plus a global human-rights icons sub-cluster | |
 | Wickenburg | Genderbeemd | place: castle estate | Dutch castles & country estates, plus a global human-rights icons sub-cluster | |
 | Wilrijkstraat | Tempel | place: foreign town | Belgian towns | |
-| Wolvendijk | 't Hofke | thing: fauna butterfly | Butterflies, plus a Dutch East Indies place-name sub-cluster and one WWII libera | |
 | Zwaluwstaartweg | 't Hofke | thing: fauna butterfly | Butterflies, plus a Dutch East Indies place-name sub-cluster and one WWII libera | |
 

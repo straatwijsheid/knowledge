@@ -9,7 +9,7 @@ Welkom! Dit blad vraagt om uw lokale kennis. Waar we een straatnaam niet kunnen 
 Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was weten we niet. Per buurt: het naamgevingsthema dat we zagen. *We read these as a kind of person but have not identified who; per buurt, the naming theme we detected.*
 
 ### Vlijmen-Dorp (Heusden)
-*21 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and birds
+*20 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and birds
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -21,7 +21,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Burgemeester van der Venstraat | other | 3 |  | |
 | Ekelaarlaan | other | 3 |  | |
 | Kees Klerxstraat | other | 3 |  | |
-| Kloosterpad | unspecified individual | 3 |  | |
 | Meester van Houtstraat | other | 3 |  | |
 | Meliepark | other | 3 |  | |
 | Meliestraat | other | 3 |  | |
@@ -36,7 +35,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van Cronenburgstraat | other | 3 |  | |
 
 ### Oudheusden (Heusden)
-*15 straten (streets). Buurtthema (Buurt theme):* local people, royals and nobility and local field, farm and road names
+*14 straten (streets). Buurtthema (Buurt theme):* local people, royals and nobility and local field, farm and road names
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -47,7 +46,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Gerard van Oostromstraat | other | 3 |  | |
 | Hamelpark | other | 3 |  | |
 | Jagershof | monarch statesman | 4 |  | |
-| Kooilaan | unspecified individual | 3 |  | |
 | Malingréstraat | unspecified individual | 3 |  | |
 | Suitbertusstraat | religious | 3 |  | |
 | Tullensstraat | other | 3 |  | |
@@ -111,7 +109,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Willy van den Berkstraat | other | 3 |  | |
 
 ### Venne-Oost (Heusden)
-*10 straten (streets). Buurtthema (Buurt theme):* composers, painters and admirals and naval heroes
+*8 straten (streets). Buurtthema (Buurt theme):* composers, painters and admirals and naval heroes
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -120,8 +118,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Heinsiuspad | unspecified individual | 3 |  | |
 | Houtmanplantsoen | unspecified individual | 3 |  | |
 | Klinkert | musician composer | 4 |  | |
-| Margriet | unspecified individual | 3 |  | |
-| Margrietweg | unspecified individual | 3 |  | |
 | Steegerf | unspecified individual | 3 |  | |
 | Van Nesstraat | other | 3 |  | |
 | Van Ruijsdaelstraat | other | 3 |  | |

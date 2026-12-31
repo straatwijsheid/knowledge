@@ -67,14 +67,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pastoor Kampstraat | other | 3 |  | |
 | St. Annapadje | religious | 3 |  | |
 
-### Molenwijk (noord) (Loon op Zand)
-*2 straten (streets). Buurtthema (Buurt theme):* astronomy, unspecified_individual and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Collinsstraat | unspecified individual | 3 |  | |
-| Virgo | unspecified individual | 3 |  | |
-
 ### Pannenhoef (oost) (Loon op Zand)
 *2 straten (streets). Buurtthema (Buurt theme):* painters, local people and unspecified_individual
 
@@ -111,6 +103,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | van Haestrechtstraat | other | 3 |  | |
+
+### Molenwijk (noord) (Loon op Zand)
+*1 straat (streets). Buurtthema (Buurt theme):* astronomy, unspecified_individual and local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Collinsstraat | unspecified individual | 3 |  | |
 
 ### Rooi Dorp (Loon op Zand)
 *1 straat (streets). Buurtthema (Buurt theme):* royals and nobility, saints and clergy and politicians
@@ -180,7 +179,6 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Flaas | Draaiboom | place: river | Mostly rivers | |
 | Grift | Draaiboom | place: river | Mostly rivers | |
 | Hammen | Hil (zuid) | place: river | Mostly rivers | |
-| Ierlandstraat | De Kets (industrieterrein) | place: country | Mostly countries and regions | |
 | Keeten | Hil (zuid) | place: river | Mostly rivers | |
 | Krammer | Draaiboom | place: river | Mostly rivers | |
 | Oosterwijklaan | Hil (noord) | place: dutch region | Mostly Dutch regions | |

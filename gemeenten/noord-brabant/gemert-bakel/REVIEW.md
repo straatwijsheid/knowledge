@@ -99,7 +99,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Weversstraat | other | 3 |  | |
 
 ### Verspreide huizen Rips (Gemert-Bakel)
-*10 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
+*11 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -110,6 +110,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Jan Berendweg | other | 3 |  | |
 | Landmeter van Beurdenweg | other | 3 |  | |
 | Ledeboerlaan | unspecified individual | 3 |  | |
+| Marialaan | religious | 3 |  | |
 | Minister Rommedreef | other | 3 |  | |
 | Petruslaan | unspecified individual | 3 |  | |
 | Roelvinklaan | unspecified individual | 3 |  | |
@@ -130,29 +131,16 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Rector van de Laarschotstraat | religious | 3 |  | |
 
 ### De Rips (Gemert-Bakel)
-*7 straten (streets). Buurtthema (Buurt theme):* birds, local people and saints and clergy
+*6 straten (streets). Buurtthema (Buurt theme):* birds, local people and saints and clergy
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Bellemakersstraat | other | 3 |  | |
 | Doctor Houtzagerslaan | other | 3 |  | |
-| Kerkhofpad | unspecified individual | 3 |  | |
 | Meester Hertsigstraat | other | 3 |  | |
 | Pastoor Trinesstraat | religious | 3 |  | |
 | Paterslaan | religious | 3 |  | |
 | Van Deursenplein | other | 3 |  | |
-
-### De Mortel (Gemert-Bakel)
-*6 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and saints and clergy
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Abtshof | other | 3 |  | |
-| Meester Derksstraat | other | 3 |  | |
-| Pastoor van de Eindestraat | religious | 3 |  | |
-| Rector de Vethstraat | other | 3 |  | |
-| Sprenksteeg | unspecified individual | 3 |  | |
-| Sprenkstraat | unspecified individual | 3 |  | |
 
 ### Verspreide huizen Kampen-Esdonk (Gemert-Bakel)
 *6 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and flowers
@@ -166,6 +154,17 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Vroede Vrouwenlaan | other | 3 |  | |
 | Zuster Gertrudastraat | religious | 3 |  | |
 
+### De Mortel (Gemert-Bakel)
+*5 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and saints and clergy
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Abtshof | other | 3 |  | |
+| Meester Derksstraat | other | 3 |  | |
+| Pastoor van de Eindestraat | religious | 3 |  | |
+| Rector de Vethstraat | other | 3 |  | |
+| Sprenkstraat | unspecified individual | 3 |  | |
+
 ### Elsendorp (Gemert-Bakel)
 *5 straten (streets). Buurtthema (Buurt theme):* saints and clergy, local people and local field, farm and road names
 
@@ -177,16 +176,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pater Rossaertstraat | religious | 3 |  | |
 | Rector Busscherstraat | religious | 3 |  | |
 
-### Milheeze (Gemert-Bakel)
-*4 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local landmarks and institutions
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Antoniusstraat | religious | 3 |  | |
-| Marialaan | religious | 3 |  | |
-| Pastoor Boeijenstraat | religious | 3 |  | |
-| Pastoor Simonisplein | unspecified individual | 3 |  | |
-
 ### Bakel (Gemert-Bakel)
 *3 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, royals and nobility and flowers
 
@@ -195,6 +184,15 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Burgemeester Diepstratenlaan | mayor local | 3 |  | |
 | Van de Poelstraat | other | 3 |  | |
 | Vlomanshof | other | 3 |  | |
+
+### Milheeze (Gemert-Bakel)
+*3 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local landmarks and institutions
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Antoniusstraat | religious | 3 |  | |
+| Pastoor Boeijenstraat | religious | 3 |  | |
+| Pastoor Simonisplein | unspecified individual | 3 |  | |
 
 ### Verspreide huizen Elsendorp (Gemert-Bakel)
 *1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
@@ -223,6 +221,7 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 
 | Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
 |---|---|---|---|
+| Doonakker | Verspreide huizen Verreheide | place: human settlement (Doon) | |
 | Geldropstraat | Handel | place: village (Geldrop) | |
 | Goorweg | Verspreide huizen Groote Peel | place: human settlement (Goor) | |
 | Jan van Gemertpad | Verspreide huizen Kampen-Esdonk | person: artist visual (Jan van Gemert) | |
@@ -235,4 +234,5 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Straat (Street) | Buurt | Wij lezen het als (We read it as) | Buurtthema (Buurt theme) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Heipad | Doonheide | thing: flora flower | Mostly flowers | |
+| Heivlinder | Doonheide | thing: flora flower | Mostly flowers | |
 

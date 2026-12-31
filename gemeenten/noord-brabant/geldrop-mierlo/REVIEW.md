@@ -9,7 +9,7 @@ Welkom! Dit blad vraagt om uw lokale kennis. Waar we een straatnaam niet kunnen 
 Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was weten we niet. Per buurt: het naamgevingsthema dat we zagen. *We read these as a kind of person but have not identified who; per buurt, the naming theme we detected.*
 
 ### Zesgehuchten (Geldrop-Mierlo)
-*21 straten (streets). Buurtthema (Buurt theme):* Medieval court, nobility and chivalry titles, plus '-land' crop/field names
+*20 straten (streets). Buurtthema (Buurt theme):* Medieval court, nobility and chivalry titles, plus '-land' crop/field names
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -22,7 +22,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Hoeveland | monarch statesman | 4 |  | |
 | Jonkheer | monarch statesman | 4 |  | |
 | Laag Geldrop | monarch statesman | 4 |  | |
-| Losweg | monarch statesman | 4 |  | |
 | Morgenland | monarch statesman | 4 |  | |
 | P J Zweegersplein | monarch statesman | 4 |  | |
 | Pastoor van Hooffstraat | monarch statesman | 3 |  | |
@@ -56,11 +55,10 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Writsaarthof | explorer | 4 |  | |
 
 ### Kerkakkers (Geldrop-Mierlo)
-*13 straten (streets). Buurtthema (Buurt theme):* Historic field ('-akker') names, lords of Mierlo, and local clergy/mayors
+*12 straten (streets). Buurtthema (Buurt theme):* Historic field ('-akker') names, lords of Mierlo, and local clergy/mayors
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Bijlakker | unspecified individual | 3 |  | |
 | Dorenbos | unspecified individual | 3 |  | |
 | Heer Dickbierweg | other | 3 |  | |
 | Heer van Grevenbroeckweg | other | 3 |  | |
@@ -105,25 +103,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Ori | literary mythical figure | 4 |  | |
 | Zilverlei | literary mythical figure | 4 |  | |
 
-### Centrum (Geldrop-Mierlo)
-*4 straten (streets). Buurtthema (Buurt theme):* Orange-Nassau royalty, fortification terms, and local/religious names
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Bolwerk | unspecified individual | 3 |  | |
-| Dokter Kochstraat | monarch statesman | 3 |  | |
-| Donjon | unspecified individual | 3 |  | |
-| Heggestraat | unspecified individual | 3 |  | |
-
-### Mierlo-Dorp (Geldrop-Mierlo)
-*3 straten (streets). Buurtthema (Buurt theme):* Orange-Nassau royalty, fruit cultivars, and village street names
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| De Haesweg | unspecified individual | 3 |  | |
-| Eikenhorst | unspecified individual | 3 |  | |
-| Molenplein | unspecified individual | 3 |  | |
-
 ### Braakhuizen-Noord (Geldrop-Mierlo)
 *2 straten (streets). Buurtthema (Buurt theme):* Textile trades and machinery, dye/herb plants, and waterbirds
 
@@ -131,6 +110,14 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Harrie van Gestelstraat | other | 3 |  | |
 | Jan Heurkensstraat | other | 3 |  | |
+
+### Centrum (Geldrop-Mierlo)
+*2 straten (streets). Buurtthema (Buurt theme):* Orange-Nassau royalty, fortification terms, and local/religious names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Dokter Kochstraat | monarch statesman | 3 |  | |
+| Heggestraat | unspecified individual | 3 |  | |
 
 ### Neerakkers (Geldrop-Mierlo)
 *2 straten (streets). Buurtthema (Buurt theme):* Owls, grains, trees and wild plants, plus local mayors and lords
@@ -146,6 +133,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Heer de Heuschweg | other | 3 |  | |
+
+### Mierlo-Dorp (Geldrop-Mierlo)
+*1 straat (streets). Buurtthema (Buurt theme):* Orange-Nassau royalty, fruit cultivars, and village street names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| De Haesweg | unspecified individual | 3 |  | |
 
 ## Is dit wel een plaats? (Is this really a place?)
 

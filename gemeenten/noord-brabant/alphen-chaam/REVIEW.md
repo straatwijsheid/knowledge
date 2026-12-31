@@ -67,7 +67,7 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Gilzeweg | Buitengebied Chaam | place: village (Gilze) | |
 | Goorstraat | Buitengebied Alphen | place: human settlement (Goor) | |
 | Heikant | Ulvenhout AC | place: human settlement (Heikant) | |
-| Hofstade | Zuidwest Alphen | place: village (Hofstade) | |
+| Hofstade | Buitengebied Alphen | place: village (Hofstade) | |
 | Horst | Roode Beek | place: village (Horst) | |
 | Liedekerkestraat | Zuidoost Alphen | place: village (Liedekerke) | |
 | Wildertstraat | Buitengebied Chaam | place: village (Wildert) | |

@@ -67,22 +67,8 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Monseigneur Poelsstraat | other | 3 |  | |
 | Pater Rijkenstraat | religious | 3 |  | |
 
-### Geenhoven (Valkenswaard)
-*8 straten (streets). Buurtthema (Buurt theme):* Local field, farm and road names, royals and nobility and unspecified_individual
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Bonifaciusstraat | religious | 3 |  | |
-| Dokter Dagevosstraat | other | 3 |  | |
-| Haagsteeg | unspecified individual | 3 |  | |
-| Haagstraat | monarch statesman | 4 |  | |
-| Hanenberg | monarch statesman | 4 |  | |
-| Holleweg | unspecified individual | 3 |  | |
-| Karel Mollenstraat Noord | other | 3 |  | |
-| Klinkerstraat | monarch statesman | 4 |  | |
-
 ### Centrum (Valkenswaard)
-*7 straten (streets). Buurtthema (Buurt theme):* Local field, farm and road names, local landmarks and institutions and unspecified_individual
+*8 straten (streets). Buurtthema (Buurt theme):* Local field, farm and road names, local landmarks and institutions and unspecified_individual
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -92,6 +78,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Deken Mandersplein | unspecified individual | 3 |  | |
 | Frans van Beststraat | other | 3 |  | |
 | Karel Mollenstraat Zuid | other | 3 |  | |
+| Klappermanstraat | other | 3 |  | |
 | Pastoor van Vroonhovenstraat | unspecified individual | 3 |  | |
 
 ### Dommelen (Valkenswaard)
@@ -107,18 +94,18 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pastoor Vereeptstraat | other | 3 |  | |
 | Pater Staessenspad | other | 3 |  | |
 
-### Turfberg-Noord (Valkenswaard)
-*7 straten (streets). Buurtthema (Buurt theme):* Trees and plants, local people and local field, farm and road names
+### Geenhoven (Valkenswaard)
+*7 straten (streets). Buurtthema (Buurt theme):* Local field, farm and road names, royals and nobility and unspecified_individual
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Burgemeester Kuijperlaan | other | 3 |  | |
-| Repelaerstraat | other | 3 |  | |
-| Schotelmansstraat | other | 3 |  | |
-| Swaenstraat | other | 3 |  | |
-| Unseltstraat | other | 3 |  | |
-| Van Herlaerhof | other | 3 |  | |
-| Van der Clusenstraat | other | 3 |  | |
+| Bonifaciusstraat | religious | 3 |  | |
+| Dokter Dagevosstraat | other | 3 |  | |
+| Haagsteeg | unspecified individual | 3 |  | |
+| Haagstraat | monarch statesman | 4 |  | |
+| Hanenberg | monarch statesman | 4 |  | |
+| Karel Mollenstraat Noord | other | 3 |  | |
+| Klinkerstraat | monarch statesman | 4 |  | |
 
 ### De Belleman (Valkenswaard)
 *6 straten (streets). Buurtthema (Buurt theme):* Mostly saints and clergy
@@ -131,6 +118,18 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Rudolfusdal | religious | 3 |  | |
 | Van Bruhezedal | religious | 3 |  | |
 | Van Heinsbergdal | religious | 3 |  | |
+
+### Turfberg-Noord (Valkenswaard)
+*6 straten (streets). Buurtthema (Buurt theme):* Trees and plants, local people and local field, farm and road names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Repelaerstraat | other | 3 |  | |
+| Schotelmansstraat | other | 3 |  | |
+| Swaenstraat | other | 3 |  | |
+| Unseltstraat | other | 3 |  | |
+| Van Herlaerhof | other | 3 |  | |
+| Van der Clusenstraat | other | 3 |  | |
 
 ### Turfberg-Zuid (Valkenswaard)
 *5 straten (streets). Buurtthema (Buurt theme):* Local field, farm and road names, mammals and local people
@@ -151,6 +150,14 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Monseigneur Kuijpersplein | other | 3 |  | |
 | Pastoor Dobbelsteenstraat | unspecified individual | 3 |  | |
 
+### Verspreide huizen Turfbergse Heide Nederheide (Valkenswaard)
+*2 straten (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Burgemeester Kuijperlaan | other | 3 |  | |
+| Victoriedijk | writer poet | 3 |  | |
+
 ### Het Gegraaf (Valkenswaard)
 *1 straat (streets). Buurtthema (Buurt theme):* Trees and plants, flowers and local field, farm and road names
 
@@ -158,26 +165,12 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Pastoor Heerkensdreef | other | 3 |  | |
 
-### Hoge Akkers (Valkenswaard)
-*1 straat (streets). Buurtthema (Buurt theme):* Local field, farm and road names, birds and royals and nobility
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Klappermanstraat | other | 3 |  | |
-
 ### Verspreide huizen Malpiebergse- en Opperheide (Valkenswaard)
 *1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Pater Aartslaan | other | 3 |  | |
-
-### Verspreide huizen Turfbergse Heide Nederheide (Valkenswaard)
-*1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Victoriedijk | writer poet | 3 |  | |
 
 ## Is dit wel een plaats? (Is this really a place?)
 

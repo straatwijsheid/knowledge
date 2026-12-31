@@ -24,14 +24,6 @@ Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend
 | Beeklaan | place: village (Beek) | place: local landscape feature | Ordinary Dutch word / field name; Wikidata matched an unrelated place of the same name | |
 | Lindenstraat | place: town (Linden) | place: foreign town (Linden) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
 
-## Naam afgeleid, graag bevestigen (Name inferred: please confirm)
-
-Hier noemt de kaart een naamgever die we alleen hebben afgeleid, bijvoorbeeld uit de straten eromheen of een onzekere overeenkomst. Klopt dat? *The map names a namesake here that we have only inferred, for example from the surrounding streets or an uncertain match. Is it right?*
-
-| Straat (Street) | Buurt | Wij lezen het als (We read it as) | Uw antwoord (Your answer) |
-|---|---|---|---|
-| Thermaelaan |  | thing: (thermae) | |
-
 ## Gelezen via het buurtthema (Read from the buurt's theme only)
 
 Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de naam zelf. Klopt het? *The kind here follows from the buurt's theme alone, not from the name itself. Is it right?*
@@ -49,11 +41,8 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Dresdenlaan | Son | thing: flora | Flowers, animals, Dutch writers, painters and composers, plus House of Orange | |
 | Dutmellapad | Verspreide huizen Son | thing: fauna | Dragonflies and beetles | |
 | Ganzebloemlaan | Son | thing: flora | Flowers, animals, Dutch writers, painters and composers, plus House of Orange | |
-| Glanslibel | Verspreide huizen Son | thing: fauna | Dragonflies and beetles | |
 | Heidelibel | Verspreide huizen Son | thing: fauna | Dragonflies and beetles | |
 | Hoplaan | Son | thing: flora | Flowers, animals, Dutch writers, painters and composers, plus House of Orange | |
-| Karekietlaan | Son | thing: flora | Flowers, animals, Dutch writers, painters and composers, plus House of Orange | |
-| Keizerlibel | Verspreide huizen Son | thing: fauna | Dragonflies and beetles | |
 | Kerkepad | Son | thing: flora | Flowers, animals, Dutch writers, painters and composers, plus House of Orange | |
 | Keverlaan | Verspreide huizen Son | thing: fauna | Dragonflies and beetles | |
 | Krophollerstraat | Son | thing: flora | Flowers, animals, Dutch writers, painters and composers, plus House of Orange | |
@@ -61,7 +50,6 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Libellenlaan | Verspreide huizen Son | thing: fauna | Dragonflies and beetles | |
 | Maanvlinderlaan | 't Zand | thing: fauna butterfly | Butterflies | |
 | Meikever | Verspreide huizen Son | thing: fauna | Dragonflies and beetles | |
-| Oeverlibel | Verspreide huizen Son | thing: fauna | Dragonflies and beetles | |
 | Penseelkever | Verspreide huizen Son | thing: fauna | Dragonflies and beetles | |
 | Rietlaan | Son | thing: flora | Flowers, animals, Dutch writers, painters and composers, plus House of Orange | |
 | Rolstoel pad | Verspreide huizen Son | thing: fauna | Dragonflies and beetles | |
@@ -69,7 +57,6 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Satijnvlinderlaan | 't Zand | thing: fauna butterfly | Butterflies | |
 | Schietbaan | Son | thing: flora | Flowers, animals, Dutch writers, painters and composers, plus House of Orange | |
 | Simonszandlaan | De Gentiaan | place: dutch region | Dutch and world geography: rivers, regions, islands, mountain ranges | |
-| Smaragdlibel | Verspreide huizen Son | thing: fauna | Dragonflies and beetles | |
 | Snuitlibel | Verspreide huizen Son | thing: fauna | Dragonflies and beetles | |
 | Spanvlinderlaan | 't Zand | thing: fauna butterfly | Butterflies | |
 | Spiegelkever | Verspreide huizen Son | thing: fauna | Dragonflies and beetles | |

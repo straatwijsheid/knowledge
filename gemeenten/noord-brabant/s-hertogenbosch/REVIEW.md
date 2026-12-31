@@ -44,11 +44,10 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Spaanse Matplein | other | 4 |  | |
 
 ### Het Zilverpark ('s-Hertogenbosch)
-*23 straten (streets). Buurtthema (Buurt theme):* Historic 'Meester' office-holders, plus silver-prefixed plants
+*22 straten (streets). Buurtthema (Buurt theme):* Historic 'Meester' office-holders, plus silver-prefixed plants
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Goulmy en Baarplein | other | 4 |  | |
 | Lugteren | other | 4 |  | |
 | Meester Bierkuslaan | other | 3 |  | |
 | Meester Coelbornerhof | other | 3 |  | |
@@ -73,12 +72,11 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Zilverpark | other | 4 |  | |
 
 ### Hondsberg ('s-Hertogenbosch)
-*21 straten (streets). Buurtthema (Buurt theme):* Greek myth heroes, plus mayors, priests and doctors
+*20 straten (streets). Buurtthema (Buurt theme):* Greek myth heroes, plus mayors, priests and doctors
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Bruggen | other | 4 |  | |
-| Bruggensestraat | other | 4 |  | |
 | Burgemeester van Erpstraat | mayor local | 3 |  | |
 | Deken Fritsenstraat | mythological figure | 3 |  | |
 | Dokter Andereggstraat | mythological figure | 3 |  | |
@@ -100,7 +98,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Wethouder Tilboschplein | mythological figure | 3 |  | |
 
 ### De Muntel ('s-Hertogenbosch)
-*18 straten (streets). Buurtthema (Buurt theme):* Medieval and 16th-century local notables
+*17 straten (streets). Buurtthema (Buurt theme):* Medieval and 16th-century local notables
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -121,29 +119,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van der Venstraat | other | 4 |  | |
 | Van der Weeghensingel | other | 4 |  | |
 | Willem Mariastraat | other | 3 |  | |
-| van Berckelstraat | other | 3 |  | |
-
-### Aawijk noord ('s-Hertogenbosch)
-*16 straten (streets). Buurtthema (Buurt theme):* Local notables and artists
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Bowierstraat | other | 4 |  | |
-| Crolliusstraat | other | 4 |  | |
-| Frater Celestinusstraat | other | 4 |  | |
-| Hertoglaan | other | 4 |  | |
-| Hertogpark | other | 4 |  | |
-| Hesselsstraat | other | 4 |  | |
-| Johan van de Veldestraat | other | 3 |  | |
-| Loekemanstraat | other | 4 |  | |
-| Martinipad | other | 4 |  | |
-| Monseigneur Van Roosmalenplein | other | 3 |  | |
-| Moorstraat | other | 4 |  | |
-| Niehoffstraat | other | 4 |  | |
-| Oreliostraat | other | 4 |  | |
-| Pater Dobbestraat | other | 3 |  | |
-| van Beresteynstraat | other | 4 |  | |
-| van Reysstraat | other | 4 |  | |
 
 ### De Kruiskamp ('s-Hertogenbosch)
 *16 straten (streets). Buurtthema (Buurt theme):* Dutch/Belgian cities, admirals, aviation pioneers, commissioners and mayors
@@ -167,8 +142,29 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Wethouder Van Soestbergenstraat | military naval or politician | 3 |  | |
 | Wilhelmus Kervelstraat | other | 3 |  | |
 
+### Aawijk noord ('s-Hertogenbosch)
+*15 straten (streets). Buurtthema (Buurt theme):* Local notables and artists
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Bowierstraat | other | 4 |  | |
+| Crolliusstraat | other | 4 |  | |
+| Frater Celestinusstraat | other | 4 |  | |
+| Hertoglaan | other | 4 |  | |
+| Hertogpark | other | 4 |  | |
+| Hesselsstraat | other | 4 |  | |
+| Johan van de Veldestraat | other | 3 |  | |
+| Loekemanstraat | other | 4 |  | |
+| Martinipad | other | 4 |  | |
+| Moorstraat | other | 4 |  | |
+| Niehoffstraat | other | 4 |  | |
+| Oreliostraat | other | 4 |  | |
+| Pater Dobbestraat | other | 3 |  | |
+| van Beresteynstraat | other | 4 |  | |
+| van Reysstraat | other | 4 |  | |
+
 ### De Overlaet west ('s-Hertogenbosch)
-*15 straten (streets). Buurtthema (Buurt theme):* Dutch prime ministers and politicians, religious orders, gemstones, planets (-borch)
+*14 straten (streets). Buurtthema (Buurt theme):* Dutch prime ministers and politicians, religious orders, gemstones, planets (-borch)
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -180,34 +176,12 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Jagersingel | politician statesman | 4 |  | |
 | Klaroenstraat | politician statesman | 4 |  | |
 | Kooikerstraat | politician statesman | 4 |  | |
-| Laaghemaal | politician statesman | 4 |  | |
 | Rietbeemdenborch | politician statesman | 4 |  | |
 | Rodenborchweg | politician statesman | 4 |  | |
 | Rooskensborch | politician statesman | 4 |  | |
 | Terpeborch | politician statesman | 4 |  | |
 | Valkeniersingel | politician statesman | 4 |  | |
 | Wildstraat | politician statesman | 4 |  | |
-
-### Molenhoek ('s-Hertogenbosch)
-*15 straten (streets). Buurtthema (Buurt theme):* Composers, writers, admirals and local mayors
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Bisschop-Bekkerslaan | religious | 3 |  | |
-| Burgemeester Mazairaclaan | musician composer | 3 |  | |
-| Burgemeester Siepkenslaan | musician composer | 3 |  | |
-| Burgemeester Woltersstraat | musician composer | 3 |  | |
-| Gele Hoevelaan | other | 4 |  | |
-| Heirust | other | 4 |  | |
-| Het Blazoen | other | 4 |  | |
-| Jkvr. de la Courtlaan | other | 4 |  | |
-| Lodeizenstraat | other | 4 |  | |
-| Molenhoekpassage | other | 4 |  | |
-| Notaris van de Mortellaan | other | 4 |  | |
-| P C Hooftstraat | other | 4 |  | |
-| Rector Zwijsenlaan | musician composer | 3 |  | |
-| Sasseltberg | other | 4 |  | |
-| van der Leeuwstraat | other | 4 |  | |
 
 ### De Vliert ('s-Hertogenbosch)
 *14 straten (streets). Buurtthema (Buurt theme):* Painters, plus priests and local notables
@@ -229,6 +203,26 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Wulfinghstraat | artist visual | 4 |  | |
 | van Rijckevorsel van Kessellaan | artist visual | 4 |  | |
 
+### Molenhoek ('s-Hertogenbosch)
+*14 straten (streets). Buurtthema (Buurt theme):* Composers, writers, admirals and local mayors
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Bisschop-Bekkerslaan | religious | 3 |  | |
+| Burgemeester Mazairaclaan | musician composer | 3 |  | |
+| Burgemeester Siepkenslaan | musician composer | 3 |  | |
+| Gele Hoevelaan | other | 4 |  | |
+| Heirust | other | 4 |  | |
+| Het Blazoen | other | 4 |  | |
+| Jkvr. de la Courtlaan | other | 4 |  | |
+| Lodeizenstraat | other | 4 |  | |
+| Molenhoekpassage | other | 4 |  | |
+| Notaris van de Mortellaan | other | 4 |  | |
+| P C Hooftstraat | architect or historian | 3 |  | |
+| Rector Zwijsenlaan | musician composer | 3 |  | |
+| Sasseltberg | other | 4 |  | |
+| van der Leeuwstraat | other | 4 |  | |
+
 ### De Schutskamp ('s-Hertogenbosch)
 *12 straten (streets). Buurtthema (Buurt theme):* Explorers and colonial governors
 
@@ -247,22 +241,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Rijzertlaan | explorer | 4 |  | |
 | Schutskampstraat | explorer | 4 |  | |
 
-### Boschveld ('s-Hertogenbosch)
-*10 straten (streets). Buurtthema (Buurt theme):* Scientists and Nobel laureates
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Concordialaan | scientist | 4 |  | |
-| Ossenstraat | scientist | 4 |  | |
-| Oude Vlijmenseweg | scientist | 4 |  | |
-| Paardskerkhofweg | scientist | 4 |  | |
-| Spoor 6a | scientist | 4 |  | |
-| Spoor 7a | scientist | 4 |  | |
-| Stationstunnel | scientist | 4 |  | |
-| Vaars | scientist | 4 |  | |
-| Veemarktweg | scientist | 4 |  | |
-| van Coehoornplein | scientist | 4 |  | |
-
 ### De Staatsliedenbuurt ('s-Hertogenbosch)
 *10 straten (streets). Buurtthema (Buurt theme):* Dutch statesmen and social reformers
 
@@ -278,6 +256,21 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Jan Mosmanslaan | other | 3 |  | |
 | To Janssenstraat | politician statesman | 4 |  | |
 | Vorrinklaan | politician statesman | 4 |  | |
+
+### Boschveld ('s-Hertogenbosch)
+*9 straten (streets). Buurtthema (Buurt theme):* Scientists and Nobel laureates
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Concordialaan | scientist | 4 |  | |
+| Ossenstraat | scientist | 4 |  | |
+| Oude Vlijmenseweg | scientist | 4 |  | |
+| Paardskerkhofweg | scientist | 4 |  | |
+| Spoor 6a | scientist | 4 |  | |
+| Spoor 7a | scientist | 4 |  | |
+| Vaars | scientist | 4 |  | |
+| Veemarktweg | scientist | 4 |  | |
+| van Coehoornplein | scientist | 4 |  | |
 
 ### Hintham zuid ('s-Hertogenbosch)
 *9 straten (streets). Buurtthema (Buurt theme):* Too small, rural or generic to classify
@@ -322,19 +315,19 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Zuster Hilkerstraat | religious | 3 |  | |
 | Zuster van Scheijndelstraat | religious | 3 |  | |
 
-### Orthen ('s-Hertogenbosch)
-*8 straten (streets). Buurtthema (Buurt theme):* Village names, fort, and local priests
+### Zuid ('s-Hertogenbosch)
+*8 straten (streets). Buurtthema (Buurt theme):* Classical composers, ancient authors, Burgundian dukes
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Caroluslaan | unspecified individual | 3 |  | |
-| Groenendaallaan | unspecified individual | 3 |  | |
-| Mgr. Zwijssenlaan | religious | 3 |  | |
-| Pastoor Schoutenstraat | religious | 3 |  | |
-| Pastoor Schutjesstraat | religious | 3 |  | |
-| St. Janslaan | religious | 3 |  | |
-| St. Rochusstraat | religious | 3 |  | |
-| Van der Griendtstraat | other | 3 |  | |
+| Arezzostraat | musician composer | 4 |  | |
+| Gregoriussingel | musician composer | 4 |  | |
+| Hertog Hendrikpad | musician composer | 3 |  | |
+| Limietlaan | musician composer | 4 |  | |
+| Oude Gestelseweg | musician composer | 4 |  | |
+| Pettelaarseweg | musician composer | 4 |  | |
+| Vonk en Vlamlaantje | musician composer | 4 |  | |
+| Zuiderstrandweg | musician composer | 4 |  | |
 
 ### Binnenstad centrum ('s-Hertogenbosch)
 *7 straten (streets). Buurtthema (Buurt theme):* Medieval city: gates, harbours, religious houses, guild streets
@@ -349,18 +342,18 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pastoor de Kroonstraat | religious | 3 |  | |
 | Snellestraat | other | 3 |  | |
 
-### Zuid ('s-Hertogenbosch)
-*7 straten (streets). Buurtthema (Buurt theme):* Classical composers, ancient authors, Burgundian dukes
+### Orthen ('s-Hertogenbosch)
+*7 straten (streets). Buurtthema (Buurt theme):* Village names, fort, and local priests
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Arezzostraat | musician composer | 4 |  | |
-| Gregoriussingel | musician composer | 4 |  | |
-| Hertog Hendrikpad | musician composer | 3 |  | |
-| Oude Gestelseweg | musician composer | 4 |  | |
-| Pettelaarseweg | musician composer | 4 |  | |
-| Vonk en Vlamlaantje | musician composer | 4 |  | |
-| Zuiderstrandweg | musician composer | 4 |  | |
+| Caroluslaan | unspecified individual | 3 |  | |
+| Mgr. Zwijssenlaan | religious | 3 |  | |
+| Pastoor Schoutenstraat | religious | 3 |  | |
+| Pastoor Schutjesstraat | religious | 3 |  | |
+| St. Janslaan | religious | 3 |  | |
+| St. Rochusstraat | religious | 3 |  | |
+| Van der Griendtstraat | other | 3 |  | |
 
 ### Graafsebuurt noord ('s-Hertogenbosch)
 *6 straten (streets). Buurtthema (Buurt theme):* Flemish and Dutch painters, plus shrubs
@@ -368,11 +361,11 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | 53RD Welsh Divisionplein | artist visual | 4 |  | |
+| Monseigneur Van Roosmalenplein | artist visual | 3 |  | |
 | Plein Oost | artist visual | 4 |  | |
 | Sportpark De Vliert | artist visual | 4 |  | |
 | Stadionlaan | artist visual | 4 |  | |
 | Van Grobbendoncklaan | artist visual | 4 |  | |
-| Vliertsesteeg | artist visual | 4 |  | |
 
 ### Kom Empel ('s-Hertogenbosch)
 *6 straten (streets). Buurtthema (Buurt theme):* Mayors, priests and historical offices
@@ -419,16 +412,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pater Werenfriedstraat | monarch statesman | 3 |  | |
 | Van Wandelenstraat | other | 3 |  | |
 
-### Binnenstad oost ('s-Hertogenbosch)
-*4 straten (streets). Buurtthema (Buurt theme):* Religious orders and old city places
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Cavaleriestraat | unspecified individual | 3 |  | |
-| Louis Aartsstraat | other | 3 |  | |
-| Mgr. Prinsenstraat | religious | 3 |  | |
-| Schilderstraat | unspecified individual | 3 |  | |
-
 ### De Hinthamerpoort ('s-Hertogenbosch)
 *4 straten (streets). Buurtthema (Buurt theme):* City bastions, generals and trees
 
@@ -449,14 +432,33 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pastoor Hoekx-singel | other | 3 |  | |
 | Pastoor de Leijerstraat | other | 3 |  | |
 
-### Bazeldonk ('s-Hertogenbosch)
-*3 straten (streets). Buurtthema (Buurt theme):* Medieval and Renaissance Dutch/Flemish writers
+### Rosmalen centrum ('s-Hertogenbosch)
+*4 straten (streets). Buurtthema (Buurt theme):* Too small, rural or generic to classify
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Brugmanstraat | writer poet | 4 |  | |
-| Limietlaan | writer poet | 4 |  | |
-| Zuiderpassage | writer poet | 4 |  | |
+| Burgemeester Nieuwenhuijzenstraat | other | 3 |  | |
+| Burgemeester Woltersstraat | other | 3 |  | |
+| Harry Coppensstraat | other | 3 |  | |
+| Wethouder van der Valkstraat | other | 3 |  | |
+
+### Binnenstad noord ('s-Hertogenbosch)
+*3 straten (streets). Buurtthema (Buurt theme):* Too small, rural or generic to classify
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Rouppe van der Voortplein | other | 3 |  | |
+| Van Aarleplein | other | 3 |  | |
+| van Berckelstraat | other | 3 |  | |
+
+### Binnenstad oost ('s-Hertogenbosch)
+*3 straten (streets). Buurtthema (Buurt theme):* Religious orders and old city places
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Cavaleriestraat | unspecified individual | 3 |  | |
+| Louis Aartsstraat | other | 3 |  | |
+| Mgr. Prinsenstraat | religious | 3 |  | |
 
 ### Paleiskwartier ('s-Hertogenbosch)
 *3 straten (streets). Buurtthema (Buurt theme):* Inventors and scholars, plus city offices
@@ -466,15 +468,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Bordeslaan | scientist | 4 |  | |
 | Hofmeesterstraat | unspecified individual | 3 |  | |
 | Jonkerstraat | scientist | 4 |  | |
-
-### Rosmalen centrum ('s-Hertogenbosch)
-*3 straten (streets). Buurtthema (Buurt theme):* Too small, rural or generic to classify
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Burgemeester Nieuwenhuijzenstraat | other | 3 |  | |
-| Harry Coppensstraat | other | 3 |  | |
-| Wethouder van der Valkstraat | other | 3 |  | |
 
 ### Sparrenburg ('s-Hertogenbosch)
 *3 straten (streets). Buurtthema (Buurt theme):* Brabant regions (-hoeven) and farm names
@@ -493,13 +486,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Burgemeester Jonkheer von Heijdenlaan | other | 3 |  | |
 | Heer en Beekstraat | other | 3 |  | |
 
-### Binnenstad noord ('s-Hertogenbosch)
-*2 straten (streets). Buurtthema (Buurt theme):* Too small, rural or generic to classify
+### Bazeldonk ('s-Hertogenbosch)
+*2 straten (streets). Buurtthema (Buurt theme):* Medieval and Renaissance Dutch/Flemish writers
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Rouppe van der Voortplein | other | 3 |  | |
-| Van Aarleplein | other | 3 |  | |
+| Brugmanstraat | writer poet | 4 |  | |
+| Zuiderpassage | writer poet | 4 |  | |
 
 ### De Bossche Pad ('s-Hertogenbosch)
 *2 straten (streets). Buurtthema (Buurt theme):* Too small, rural or generic to classify
@@ -596,6 +589,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Pastoor Vogelsplein | other | 3 |  | |
 
+### Landelijk gebied De Groote Wielen ('s-Hertogenbosch)
+*1 straat (streets). Buurtthema (Buurt theme):* Too small, rural or generic to classify
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Maria Meuwesehof | other | 3 |  | |
+
 ### Landelijk gebied Vinkel ('s-Hertogenbosch)
 *1 straat (streets). Buurtthema (Buurt theme):* Too small, rural or generic to classify
 
@@ -670,7 +670,7 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Kortenbergstraat | De Kruiskamp | place: village (Kortenberg) | |
 | Lucas Gasselstraat | Hintham zuid | person: artist visual (Lucas Gassel) | |
 | Mariënburg | Orthen | place: village (Mariënburg) | |
-| Oude Dieze | Binnenstad oost | place: river (Oude Dieze) | |
+| Oude Dieze | Binnenstad centrum | place: river (Oude Dieze) | |
 | Pedro Cabralstraat | De Schutskamp | person: other (Pedro Cabral) | |
 | Piet Slagerstraat | Aawijk noord | person: artist visual (Piet Slager) | |
 | Pieter Borstraat | De Vliert | person: other (Pieter Bor) | |
@@ -688,7 +688,6 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 
 | Straat (Street) | Buurt | Wij lezen het als (We read it as) | Buurtthema (Buurt theme) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| 's-Gravenhagestraat | De Kruiskamp | place: dutch town | Dutch/Belgian cities, admirals, aviation pioneers, commissioners and mayors | |
 | 29 oktoberplein | Kom Engelen | thing: fauna | Water and wading birds, plus local people | |
 | Abdijenlaan | Abdijenbuurt | place: local landmark | Abbeys and monastic places | |
 | Admiraliteitslaan | De Kruiskamp | place: dutch town | Dutch/Belgian cities, admirals, aviation pioneers, commissioners and mayors | |
@@ -727,6 +726,7 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Fort Alexanderstraat | t Ven | thing: flora flower | Garden flowers | |
 | Frees | Empel oost | thing: flora | Wild herbs and water plants, old farm tools, a few animals | |
 | Genhoes | Abdijenbuurt | place: local landmark | Abbeys and monastic places | |
+| Goulmy en Baarplein | Maasvallei | thing: flora flower | Flowers (-vallei) and ship types | |
 | Halvezolenlijntje | De Moerputten | thing: flora | Wildflowers | |
 | Helfrichlaan | De Kruiskamp | place: dutch town | Dutch/Belgian cities, admirals, aviation pioneers, commissioners and mayors | |
 | Henkenshage | Maasdal | place: castle estate | Dutch castles and country houses | |

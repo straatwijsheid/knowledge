@@ -9,14 +9,18 @@ Welkom! Dit blad vraagt om uw lokale kennis. Waar we een straatnaam niet kunnen 
 Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was weten we niet. Per buurt: het naamgevingsthema dat we zagen. *We read these as a kind of person but have not identified who; per buurt, the naming theme we detected.*
 
 ### De Beemd (Bernheze)
-*9 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, trees and plants and unspecified_individual
+*13 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, trees and plants and unspecified_individual
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Burg Woltersstraat | mayor local | 3 |  | |
 | Burgemeester van Hulstlaan | unspecified individual | 3 |  | |
+| Van Bakel-erf | other | 3 |  | |
 | Van Grunsven-erf | other | 3 |  | |
+| Van Herpen-erf | other | 3 |  | |
+| Van Nistelrooij-erf | other | 3 |  | |
 | Van Uden-erf | other | 3 |  | |
+| Van Venrooij-erf | other | 3 |  | |
 | Van de Ven-erf | other | 3 |  | |
 | Van de Wetering-erf | other | 3 |  | |
 | Van den Akker-erf | other | 3 |  | |

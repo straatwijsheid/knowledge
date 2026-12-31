@@ -9,7 +9,7 @@ Welkom! Dit blad vraagt om uw lokale kennis. Waar we een straatnaam niet kunnen 
 Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was weten we niet. Per buurt: het naamgevingsthema dat we zagen. *We read these as a kind of person but have not identified who; per buurt, the naming theme we detected.*
 
 ### Waalre (Waalre)
-*23 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and mammals
+*22 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and mammals
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -20,7 +20,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Bleeckhof | other | 3 |  | |
 | Burgemeester Uijenstraat | mayor local | 3 |  | |
 | De Bleeck | other | 3 |  | |
-| Dirck van Hornelaan | other | 3 |  | |
 | Doctorandus Hein Mandosplaats | other | 3 |  | |
 | Dokter Wachterslaan | other | 3 |  | |
 | Engelmondstraat | other | 3 |  | |
@@ -38,11 +37,10 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van Gastelhof | other | 3 |  | |
 
 ### Ekenrooi (Waalre)
-*14 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, composers and royals and nobility
+*13 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, composers and royals and nobility
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Dianestraat | musician composer | 4 |  | |
 | Doctor Hein Hoebenlaan | other | 3 |  | |
 | F. van Thoorlaan | other | 3 |  | |
 | Frank van Bijnenlaan | other | 3 |  | |
@@ -77,6 +75,14 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Burgemeester Mollaan | other | 3 |  | |
 | Juliana de Lannoylaan | other | 3 |  | |
 | Laan van Diepenvoorde | other | 3 |  | |
+
+### Verspreide huizen (Waalre)
+*2 straten (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Dianestraat | musician composer | 4 |  | |
+| Dirck van Hornelaan | other | 3 |  | |
 
 ## Gelezen via het buurtthema (Read from the buurt's theme only)
 

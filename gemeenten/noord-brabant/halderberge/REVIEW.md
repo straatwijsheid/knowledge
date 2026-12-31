@@ -9,11 +9,10 @@ Welkom! Dit blad vraagt om uw lokale kennis. Waar we een straatnaam niet kunnen 
 Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was weten we niet. Per buurt: het naamgevingsthema dat we zagen. *We read these as a kind of person but have not identified who; per buurt, the naming theme we detected.*
 
 ### Oudenbosch-Centrum (Halderberge)
-*20 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local field, farm and road names and local people
+*19 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local field, farm and road names and local people
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Ankerstraat | unspecified individual | 3 |  | |
 | Boogaertshof | unspecified individual | 3 |  | |
 | Burgemeester Teijssenstraat | unspecified individual | 3 |  | |
 | Doctor Huijsmansplantsoen | unspecified individual | 3 |  | |

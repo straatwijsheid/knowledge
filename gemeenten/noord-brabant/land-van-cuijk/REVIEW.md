@@ -35,11 +35,12 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Wim Verschurenstraat | other | 3 |  | |
 
 ### Esterveld (Land van Cuijk)
-*18 straten (streets). Buurtthema (Buurt theme):* local people, unspecified_individual and local field, farm and road names
+*19 straten (streets). Buurtthema (Buurt theme):* local people, unspecified_individual and local field, farm and road names
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Burgemeester Raijmakerslaan | other | 3 |  | |
+| Coeberghlaan | other | 3 |  | |
 | De Haenstraat | monarch statesman | 4 |  | |
 | Deken Goossenslaan | other | 3 |  | |
 | Dokter Kanterslaan | other | 3 |  | |
@@ -80,7 +81,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Zittertstraat | other | 3 |  | |
 
 ### Cuijk kern (Land van Cuijk)
-*12 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
+*13 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -91,6 +92,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Doctor van de Broekstraat | other | 3 |  | |
 | Elisabethstraat | other | 3 |  | |
 | Florisstraat | other | 3 |  | |
+| Godfriedstraat | other | 3 |  | |
 | Graaf Hermanstraat | monarch statesman | 3 |  | |
 | Helwigstraat | other | 3 |  | |
 | Hertog Karellaan | other | 3 |  | |
@@ -113,21 +115,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Professor Asserstraat | other | 3 |  | |
 | Snejerspad | unspecified individual | 3 |  | |
 
-### Boxmeer Centrum (Land van Cuijk)
-*9 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Althof | unspecified individual | 3 |  | |
-| Burgemeester Hengstplein | unspecified individual | 3 |  | |
-| Burgemeester Verkuijlstraat | unspecified individual | 3 |  | |
-| Carmelhof | unspecified individual | 3 |  | |
-| Julie Postelsingel | other | 3 |  | |
-| Van Coothstraat | other | 3 |  | |
-| Van Sasse van Ysseltstraat | other | 3 |  | |
-| Weijerplein | unspecified individual | 3 |  | |
-| Weijerstraat | unspecified individual | 3 |  | |
-
 ### Vierlingsbeek Centrum (Land van Cuijk)
 *9 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
 
@@ -142,6 +129,20 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Vierling | unspecified individual | 3 |  | |
 | Vierlingh | unspecified individual | 3 |  | |
 | Willem I straat | other | 3 |  | |
+
+### Boxmeer Centrum (Land van Cuijk)
+*8 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Althof | unspecified individual | 3 |  | |
+| Burgemeester Hengstplein | unspecified individual | 3 |  | |
+| Burgemeester Verkuijlstraat | unspecified individual | 3 |  | |
+| Julie Postelsingel | other | 3 |  | |
+| Van Coothstraat | other | 3 |  | |
+| Van Sasse van Ysseltstraat | other | 3 |  | |
+| Weijerplein | unspecified individual | 3 |  | |
+| Weijerstraat | unspecified individual | 3 |  | |
 
 ### Villapark 't Zand (Land van Cuijk)
 *8 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and unspecified_individual
@@ -183,19 +184,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pastoor Pompestraat | other | 3 |  | |
 | Vivellihof | other | 3 |  | |
 
-### Maashees Centrum (Land van Cuijk)
-*7 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Antoniusstraat | unspecified individual | 3 |  | |
-| De Goeijstraat | unspecified individual | 3 |  | |
-| Jo de Kuperstraat | other | 3 |  | |
-| Köpkeshof | other | 3 |  | |
-| Monseigneur Geurtsstraat | unspecified individual | 3 |  | |
-| Pastoor Swinkelsstraat | unspecified individual | 3 |  | |
-| de Goeijstraat | unspecified individual | 3 |  | |
-
 ### Sambeek Centrum (Land van Cuijk)
 *7 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and unspecified_individual
 
@@ -208,6 +196,18 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pastoor van Berkelstraat | other | 3 |  | |
 | Pater Bunsstraat | other | 3 |  | |
 | Stevenshof | unspecified individual | 3 |  | |
+
+### Maashees Centrum (Land van Cuijk)
+*6 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Antoniusstraat | unspecified individual | 3 |  | |
+| De Goeijstraat | unspecified individual | 3 |  | |
+| Jo de Kuperstraat | other | 3 |  | |
+| Köpkeshof | other | 3 |  | |
+| Pastoor Swinkelsstraat | unspecified individual | 3 |  | |
+| de Goeijstraat | unspecified individual | 3 |  | |
 
 ### Beers kern (Land van Cuijk)
 *5 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and technology and tools
@@ -241,17 +241,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Doctor Arntzstraat | unspecified individual | 3 |  | |
 | Doctor Moonsstraat | unspecified individual | 3 |  | |
 | Pastoor Maasstraat | unspecified individual | 3 |  | |
-
-### Oploo (Land van Cuijk)
-*5 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Deken Schmerlingstraat | other | 3 |  | |
-| Mulderserf | other | 3 |  | |
-| Van Hoevelwijckstraat | other | 3 |  | |
-| Van Stalbergenstraat | other | 3 |  | |
-| Van Steenhuijsstraat | other | 3 |  | |
 
 ### Bakelgeert-Noord (Land van Cuijk)
 *4 straten (streets). Buurtthema (Buurt theme):* Mostly painters
@@ -293,6 +282,16 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Le Sage ten Broekstraat | other | 3 |  | |
 | Lommerstraat | unspecified individual | 3 |  | |
 
+### Oploo (Land van Cuijk)
+*4 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Deken Schmerlingstraat | other | 3 |  | |
+| Mulderserf | other | 3 |  | |
+| Van Hoevelwijckstraat | other | 3 |  | |
+| Van Stalbergenstraat | other | 3 |  | |
+
 ### Oud Velp (Land van Cuijk)
 *4 straten (streets). Buurtthema (Buurt theme):* local people, unspecified_individual and local field, farm and road names
 
@@ -312,24 +311,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Meester Bongaardsweg | other | 3 |  | |
 | Willem van Esterenweg | other | 3 |  | |
 
-### Groeningen  buitengebied (Land van Cuijk)
-*3 straten (streets). Buurtthema (Buurt theme):* Mostly unspecified_individual
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Gildestraat | unspecified individual | 4 |  | |
-| Hoeijmakerstraat | unspecified individual | 4 |  | |
-| Voortweg | unspecified individual | 4 |  | |
-
-### Holthees Centrum (Land van Cuijk)
-*3 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local field, farm and road names and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Meester Theo Plein | unspecified individual | 3 |  | |
-| Peelweg | unspecified individual | 3 |  | |
-| Rodermansstraat | other | 3 |  | |
-
 ### Overloon buitengebied (Land van Cuijk)
 *3 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, roads named after nearby places and unspecified_individual
 
@@ -338,15 +319,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Baltussenweg | other | 3 |  | |
 | Crooijmansweg | other | 3 |  | |
 | Rieterdreef | other | 3 |  | |
-
-### Sint Hubert buitengebied (Land van Cuijk)
-*3 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and birds
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Boersestraat | other | 3 |  | |
-| Petersweg | other | 3 |  | |
-| Waggelmanweg | other | 3 |  | |
 
 ### Wilbertoord (Land van Cuijk)
 *3 straten (streets). Buurtthema (Buurt theme):* mammals, local people and unspecified_individual
@@ -398,6 +370,22 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Majoor de Grosstraat | other | 3 |  | |
 | Maximiliaan de Manstraat | other | 3 |  | |
 
+### Holthees Centrum (Land van Cuijk)
+*2 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local field, farm and road names and local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Meester Theo Plein | unspecified individual | 3 |  | |
+| Rodermansstraat | other | 3 |  | |
+
+### Maashees buitengebied (Land van Cuijk)
+*2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and village
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Monseigneur Geurtsstraat | unspecified individual | 3 |  | |
+| Rieterweg | other | 3 |  | |
+
 ### Mill-Zuid (Land van Cuijk)
 *2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, countries and regions and unspecified_individual
 
@@ -414,14 +402,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Joop Thijssenstraat | other | 3 |  | |
 | Meester van den Bergplein | unspecified individual | 3 |  | |
 
-### Sint Agatha kern (Land van Cuijk)
-*2 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, fruit and crops and local people
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Harry Kepserplein | other | 3 |  | |
-| Van den Boschweg | unspecified individual | 3 |  | |
-
 ### Sint Hubert (Land van Cuijk)
 *2 straten (streets). Buurtthema (Buurt theme):* trades, guilds and offices, birds and local field, farm and road names
 
@@ -429,6 +409,14 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Pastoor Jacobsstraat | other | 3 |  | |
 | Wethouder Lemmenstraat | other | 3 |  | |
+
+### Sint Hubert buitengebied (Land van Cuijk)
+*2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and birds
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Petersweg | other | 3 |  | |
+| Waggelmanweg | other | 3 |  | |
 
 ### Westerbeek (Land van Cuijk)
 *2 straten (streets). Buurtthema (Buurt theme):* Too few named streets to identify a theme
@@ -445,12 +433,12 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Doctor Moonsweg | monarch statesman | 3 |  | |
 
-### Escharen buitengebied-Oost (Land van Cuijk)
-*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and birds
+### Binnenstad-Grave (Land van Cuijk)
+*1 straat (streets). Buurtthema (Buurt theme):* local landmarks and institutions, local field, farm and road names and unspecified_individual
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Coeberghlaan | other | 3 |  | |
+| Koninginnedijk | monarch statesman | 3 |  | |
 
 ### Gassel buitengebied (Land van Cuijk)
 *1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and roads named after nearby places
@@ -466,12 +454,12 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Hogenakker | unspecified individual | 3 |  | |
 
-### Industrieterrein Wisseveld (Land van Cuijk)
-*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, royals and nobility and local people
+### Groeningen  buitengebied (Land van Cuijk)
+*1 straat (streets). Buurtthema (Buurt theme):* Mostly unspecified_individual
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
-| Koninginnedijk | monarch statesman | 3 |  | |
+| Hoeijmakerstraat | unspecified individual | 4 |  | |
 
 ### Katwijk kern (Land van Cuijk)
 *1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names
@@ -508,19 +496,19 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Monseigneur Bekkersstraat | unspecified individual | 3 |  | |
 
-### Maashees buitengebied (Land van Cuijk)
-*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and village
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Rieterweg | other | 3 |  | |
-
-### Meren-De Gagel buitengebied (Land van Cuijk)
-*1 straat (streets). Buurtthema (Buurt theme):* birds, unspecified_individual and local field, farm and road names
+### Mill-West (Land van Cuijk)
+*1 straat (streets). Buurtthema (Buurt theme):* Mostly birds
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Weemhofweg | other | 3 |  | |
+
+### Oploo buitengebied (Land van Cuijk)
+*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, roads named after nearby places and unspecified_individual
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Van Steenhuijsstraat | other | 3 |  | |
 
 ### Sambeek buitengebied (Land van Cuijk)
 *1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and saints and clergy
@@ -535,6 +523,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Odiliadijk | unspecified individual | 3 |  | |
+
+### Sint Agatha kern (Land van Cuijk)
+*1 straat (streets). Buurtthema (Buurt theme):* unspecified_individual, fruit and crops and local people
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Harry Kepserplein | other | 3 |  | |
 
 ### Stevensbeek (Land van Cuijk)
 *1 straat (streets). Buurtthema (Buurt theme):* mythological figures, local field, farm and road names and village
@@ -613,7 +608,7 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 | Kruishout | Cuijk kern | place: village (Kruishoutem) | |
 | Louis Jansenplein | Cuijk kern | person: politician statesman (Louis Jansen) | |
 | Maurikstraat | Langenboom buitengebied | place: village (Maurik) | |
-| Molenveldweg | Sint Anthonis buitengebied | place: human settlement (Molenveld) | |
+| Molenveldweg | Boxmeer buitengebied West | place: human settlement (Molenveld) | |
 | Oostermeerweg | Linden buitengebied | place: lake (Oostermeer) | |
 | Parkietstraat | Mill-West | place: village (Parkietenbos) | |
 | Rodenweg | Achterdijk-Roijendijk buitengebied | place: village (Roden) | |

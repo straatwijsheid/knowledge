@@ -113,6 +113,23 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van der Weidenstraat | unspecified individual | 3 |  | |
 | Wingerdpad | unspecified individual | 3 |  | |
 
+### Straakven (Helmond)
+*11 straten (streets). Buurtthema (Buurt theme):* Aviation pioneers and airports
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Braakse Bosdijk | aviation pioneer | 4 |  | |
+| De Lambertstraat | aviation pioneer | 4 |  | |
+| Goorkesdijk | aviation pioneer | 4 |  | |
+| Hopmanstraat | other | 3 |  | |
+| Piet van Bokhovenpad | other | 3 |  | |
+| Straakvense Bosdijk | aviation pioneer | 4 |  | |
+| Van Graftstraat | aviation pioneer | 4 |  | |
+| Van Meelstraat | aviation pioneer | 4 |  | |
+| Van Tijenstraat | aviation pioneer | 4 |  | |
+| Van Weerden Poelmanstraat | aviation pioneer | 4 |  | |
+| Welschapplein | aviation pioneer | 4 |  | |
+
 ### Kroon (Helmond)
 *10 straten (streets). Buurtthema (Buurt theme):* Professors, doctors, mayors and politicians
 
@@ -128,22 +145,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Monseigneur Nolensstraat | scientist | 3 |  | |
 | Van Someren Downer Laan | scientist | 4 |  | |
 | Van Someren-Downerlaan | scientist | 4 |  | |
-
-### Straakven (Helmond)
-*10 straten (streets). Buurtthema (Buurt theme):* Aviation pioneers and airports
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Braakse Bosdijk | aviation pioneer | 4 |  | |
-| De Lambertstraat | aviation pioneer | 4 |  | |
-| Goorkesdijk | aviation pioneer | 4 |  | |
-| Hopmanstraat | other | 3 |  | |
-| Straakvense Bosdijk | aviation pioneer | 4 |  | |
-| Van Graftstraat | aviation pioneer | 4 |  | |
-| Van Meelstraat | aviation pioneer | 4 |  | |
-| Van Tijenstraat | aviation pioneer | 4 |  | |
-| Van Weerden Poelmanstraat | aviation pioneer | 4 |  | |
-| Welschapplein | aviation pioneer | 4 |  | |
 
 ### Houtsdonk (Helmond)
 *8 straten (streets). Buurtthema (Buurt theme):* Mayors and aldermen, plus canal/local names
@@ -247,14 +248,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pater Govaartpad | other | 3 |  | |
 | Rector Heuvelsstraat | other | 3 |  | |
 
-### Hoogeind (Helmond)
-*2 straten (streets). Buurtthema (Buurt theme):* Dike and meadow names, plus WWII generals
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Generaal Robertsstraat | military | 3 |  | |
-| Piet van Bokhovenpad | other | 3 |  | |
-
 ### Steenweg en omgeving (Helmond)
 *2 straten (streets). Buurtthema (Buurt theme):* House of Orange-Nassau
 
@@ -277,6 +270,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Jonker Karellaan | other | 3 |  | |
 
+### Hoogeind (Helmond)
+*1 straat (streets). Buurtthema (Buurt theme):* Dike and meadow names, plus WWII generals
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Generaal Robertsstraat | military | 3 |  | |
+
 ### Zwanenbeemd (Helmond)
 *1 straat (streets). Buurtthema (Buurt theme):* Classical composers, plus trees
 
@@ -292,6 +292,7 @@ Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets 
 |---|---|---|---|
 | Convent | Binderen | place: mountain (Convent) | |
 | Doornpad | Centrum | place: village (Doorn) | |
+| Goorloopweg | Overbrug | place: river (Goorloop) | |
 | Lucas Gasselstraat | Leonardus | person: artist visual (Lucas Gassel) | |
 | Markesingel | De Marke | place: village (Marke) | |
 
@@ -319,7 +320,6 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Buurserzandweide | Kern Dierdonk | place: castle estate | Dutch country estates, plus wildflowers and water plants | |
 | De Bergen | Gansenwinkel | place: alpine geography | Mountain ranges | |
 | De Elzas | Centrum | place: local landmark | Canal, harbour and castle terms, plus a few local notables | |
-| De Groote Scheerelaan | Kern Dierdonk | place: castle estate | Dutch country estates, plus wildflowers and water plants | |
 | De IJsbaan | Binderen | thing: fauna | Birds, plus medieval Dutch writers and poets | |
 | De Kegelbaan | Centrum | place: local landmark | Canal, harbour and castle terms, plus a few local notables | |
 | De Leuken | Geeneind | thing: fauna butterfly | Butterflies, plus local road names | |
@@ -343,7 +343,6 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Ir. Gerrit Dusseldorp Pad | Geeneind | thing: fauna butterfly | Butterflies, plus local road names | |
 | Jet Witteveenstraat | Centrum | place: local landmark | Canal, harbour and castle terms, plus a few local notables | |
 | Kamstraat | Centrum | place: local landmark | Canal, harbour and castle terms, plus a few local notables | |
-| Kanaaldijk Noord West | Centrum | place: local landmark | Canal, harbour and castle terms, plus a few local notables | |
 | Kasteelplein | Centrum | place: local landmark | Canal, harbour and castle terms, plus a few local notables | |
 | Keepstraat | Binderen | thing: fauna | Birds, plus medieval Dutch writers and poets | |
 | Keizerin Marialaan | Binderen | thing: fauna | Birds, plus medieval Dutch writers and poets | |
@@ -361,7 +360,6 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Kruidhofweide | Kern Dierdonk | place: castle estate | Dutch country estates, plus wildflowers and water plants | |
 | Lambertushof | Centrum | place: local landmark | Canal, harbour and castle terms, plus a few local notables | |
 | Markt | Centrum | place: local landmark | Canal, harbour and castle terms, plus a few local notables | |
-| Marktstraat | Centrum | place: local landmark | Canal, harbour and castle terms, plus a few local notables | |
 | Marmotstraat | Vossenberg | thing: fauna mammal | Small wild mammals | |
 | Meanderlaan | Brouwhuis-Oost | place: river | Rivers and streams (Dutch and European) | |
 | Meenweg | Geeneind | thing: fauna butterfly | Butterflies, plus local road names | |
@@ -376,6 +374,7 @@ Het soort naamgever volgt hier alleen uit het thema van de buurt, niet uit de na
 | Rijpelbergseweg | Rijpelberg-West | place: dutch region | Dutch regions, castles/estates, and tree names (-rode) | |
 | Rijpelplein | Rijpelberg-West | place: dutch region | Dutch regions, castles/estates, and tree names (-rode) | |
 | Rivierensingel | Brouwhuis-West | place: river | Dutch rivers and waters | |
+| Rochadeweg | B.Z.O.B. | thing: flora food | Grains and crops (-dijk) | |
 | Scheerderhof | Rijpelberg-West | place: dutch region | Dutch regions, castles/estates, and tree names (-rode) | |
 | Schepenstraat | West | thing: occupation guild | Medieval chivalry and nobility titles, plus local notables and place names | |
 | Schrevenhofdreef | Kern Dierdonk | place: castle estate | Dutch country estates, plus wildflowers and water plants | |
