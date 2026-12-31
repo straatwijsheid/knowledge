@@ -327,6 +327,18 @@
   },
   {
    "gemeente": "Haarlemmermeer",
+   "street": "Jan van Gentstraat",
+   "category": "thing",
+   "subcategory": "fauna_bird",
+   "entity_label": "Northern gannet",
+   "entity_description": "seabird (Dutch: jan-van-gent)",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: The neighbouring streets are named after birds, and jan-van-gent is Dutch for the gannet; John of Gaunt does not fit. https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Haarlemmermeer",
    "street": "Jane Seymourlaan",
    "category": "person",
    "subcategory": "monarch_statesman",

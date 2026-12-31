@@ -87,6 +87,18 @@
   },
   {
    "gemeente": "Beverwijk",
+   "street": "Dellaertlaan",
+   "category": "person",
+   "subcategory": "aviation_pioneer",
+   "entity_label": "Jan Dellaert",
+   "entity_description": "aviator and first station master of Schiphol",
+   "confidence": 0.7,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Reviewed correction: No source states this: the neighbouring streets honour aviation figures (Plesman, Lindbergh, Smirnoff, De Lambert). https://github.com/straatwijsheid/knowledge/issues/102"
+  },
+  {
+   "gemeente": "Beverwijk",
    "street": "Eduard Jacobslaan",
    "category": "person",
    "subcategory": "other",
