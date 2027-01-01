@@ -20,4 +20,10 @@ the description of the *openbare ruimte*, as CC0 1.0 (https://data.overheid.nl, 
 Amsterdam, id `d2f986f1-05a1-4b24-994d-42d746a9ae40`). That record is from 2022 and describes the older API; the current API documentation names no
 licence and calls the data public. CC0 does not require credit; we give it, and ask you to credit Gemeente Amsterdam when you reuse these entries.
 
+Leeuwarden entries with `"source": "gemeente_data"` are taken from Gemeente Leeuwarden's street name register
+(https://www.leeuwarden.nl/wp-content/uploads/2025/07/Straatnamenregister.pdf, updated to 15 June 2025). The description in the register's language
+(`source_lang`: Frisian or Dutch) is our short rendering of its explanation and uses the register's wording in places; the other languages are our
+translations. No licence or reuse statement was found on the register or on the gemeente's disclaimer page (checked 1 January 2027), and the gemeente
+has not been asked. Credit Gemeente Leeuwarden when you reuse these entries.
+
 Contributors agree that their pull requests are released under CC-BY 4.0.
