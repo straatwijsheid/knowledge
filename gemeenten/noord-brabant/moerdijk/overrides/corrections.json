@@ -11,7 +11,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: The Wikidata match on a person named Aleid does not fit. A person may be meant; which one is not established"
+   "notes": {
+    "en": "Reviewed correction: The Wikidata match on a person named Aleid does not fit. A person may be meant; which one is not established",
+    "nl": "Reviewed correction: De Wikidata-match met een persoon die Aleid heet past niet. Mogelijk is een persoon bedoeld; welke staat niet vast"
+   }
   },
   {
    "gemeente": "Moerdijk",
@@ -23,7 +26,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: The Wikidata match on a person named Beatrijs does not fit. A person may be meant; which one is not established"
+   "notes": {
+    "en": "Reviewed correction: The Wikidata match on a person named Beatrijs does not fit. A person may be meant; which one is not established",
+    "nl": "Reviewed correction: De Wikidata-match met een persoon die Beatrijs heet past niet. Mogelijk is een persoon bedoeld; welke staat niet vast"
+   }
   },
   {
    "gemeente": "Moerdijk",
@@ -32,12 +38,16 @@
    "subcategory": "technology_term",
    "entity_label": "Dynamo",
    "entity_description": {
-    "en": "Electrical generator"
+    "en": "Electrical generator",
+    "nl": "Elektrische generator"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; industrial estate. The Wikidata match on a person named Dynamo does not fit."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; industrial estate. The Wikidata match on a person named Dynamo does not fit.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; industrieterrein. De Wikidata-match met een persoon die Dynamo heet past niet."
+   }
   },
   {
    "gemeente": "Moerdijk",
@@ -46,12 +56,16 @@
    "subcategory": "monarch_statesman",
    "entity_label": "King Haakon VII",
    "entity_description": {
-    "en": "King of Norway (1872-1957)"
+    "en": "King of Norway (1872-1957)",
+    "nl": "Koning van Noorwegen (1872-1957)"
    },
    "confidence": 0.65,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins a street named after Count Bernadotte"
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; adjoins a street named after Count Bernadotte",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; grenst aan een straat die naar graaf Bernadotte is vernoemd"
+   }
   },
   {
    "gemeente": "Moerdijk",
@@ -60,12 +74,16 @@
    "subcategory": "monarch_statesman",
    "entity_label": "Prince Friso of Orange-Nassau",
    "entity_description": {
-    "en": "Dutch prince (1968-2013)"
+    "en": "Dutch prince (1968-2013)",
+    "nl": "Nederlandse prins (1968-2013)"
    },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins streets named after other members of the royal family"
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; adjoins streets named after other members of the royal family",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; grenst aan straten die naar andere leden van de koninklijke familie zijn vernoemd"
+   }
   },
   {
    "gemeente": "Moerdijk",
@@ -74,12 +92,16 @@
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Catharina-Amalia",
    "entity_description": {
-    "en": "Princess of Orange (born 2003)"
+    "en": "Princess of Orange (born 2003)",
+    "nl": "Prinses van Oranje (geboren in 2003)"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; streets named after Maxima and her daughters adjoin or share the neighbourhood"
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; streets named after Maxima and her daughters adjoin or share the neighbourhood",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; straten die naar Máxima en haar dochters zijn vernoemd grenzen eraan of liggen in dezelfde buurt"
+   }
   },
   {
    "gemeente": "Moerdijk",
@@ -88,12 +110,16 @@
    "subcategory": "religious",
    "entity_label": "Saint John",
    "entity_description": {
-    "en": "Christian saint; which John is not established"
+    "en": "Christian saint; which John is not established",
+    "nl": "Christelijke heilige; welke Johannes staat niet vast"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; replaces the painter Geertgen tot Sint Jans; in 's-Hertogenbosch the adjoining Sint Janssingel is named after the saint"
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; replaces the painter Geertgen tot Sint Jans; in 's-Hertogenbosch the adjoining Sint Janssingel is named after the saint",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; vervangt de schilder Geertgen tot Sint Jans; in 's-Hertogenbosch is de aangrenzende Sint Janssingel naar de heilige vernoemd"
+   }
   }
  ]
 }

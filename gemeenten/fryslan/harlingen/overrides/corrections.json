@@ -11,7 +11,10 @@
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: the automatic match is a different person with a similar name; which person is meant is not established"
+   "notes": {
+    "en": "Reviewed correction: the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "Reviewed correction: de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   }
   },
   {
    "gemeente": "Harlingen",
@@ -20,12 +23,16 @@
    "subcategory": "scientist",
    "entity_label": "Anders Celsius",
    "entity_description": {
-    "en": "Swedish astronomer"
+    "en": "Swedish astronomer",
+    "nl": "Zweedse astronoom"
    },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: the automatic match named the wrong person or a place"
+   "notes": {
+    "en": "Reviewed correction: the automatic match named the wrong person or a place",
+    "nl": "Reviewed correction: de automatische match noemde de verkeerde persoon of een plaats"
+   }
   },
   {
    "gemeente": "Harlingen",
@@ -37,7 +44,10 @@
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: an industrial estate; not a place named Industrie"
+   "notes": {
+    "en": "Reviewed correction: an industrial estate; not a place named Industrie",
+    "nl": "Reviewed correction: een industrieterrein; niet een plaats die Industrie heet"
+   }
   },
   {
    "gemeente": "Harlingen",
@@ -49,7 +59,10 @@
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: the automatic match is a different person with a similar name; which person is meant is not established"
+   "notes": {
+    "en": "Reviewed correction: the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "Reviewed correction: de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   }
   },
   {
    "gemeente": "Harlingen",
@@ -58,12 +71,16 @@
    "subcategory": "city",
    "entity_label": "Rome",
    "entity_description": {
-    "en": "capital of Italy"
+    "en": "capital of Italy",
+    "nl": "hoofdstad van Italië"
    },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: the automatic match was a smaller or different place of the same name"
+   "notes": {
+    "en": "Reviewed correction: the automatic match was a smaller or different place of the same name",
+    "nl": "Reviewed correction: de automatische match was een kleinere of andere plaats met dezelfde naam"
+   }
   },
   {
    "gemeente": "Harlingen",
@@ -75,7 +92,10 @@
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: what the name refers to is not established; the automatic match does not fit"
+   "notes": {
+    "en": "Reviewed correction: what the name refers to is not established; the automatic match does not fit",
+    "nl": "Reviewed correction: waar de naam naar verwijst staat niet vast; de automatische match past niet"
+   }
   },
   {
    "gemeente": "Harlingen",
@@ -87,7 +107,10 @@
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: what the name refers to is not established; the automatic match does not fit"
+   "notes": {
+    "en": "Reviewed correction: what the name refers to is not established; the automatic match does not fit",
+    "nl": "Reviewed correction: waar de naam naar verwijst staat niet vast; de automatische match past niet"
+   }
   }
  ]
 }

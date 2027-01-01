@@ -7,11 +7,27 @@
    "subcategory": "dutch_region",
    "entity_label": "Waterland",
    "entity_description": {
-    "en": "region north of Amsterdam"
+    "en": "region north of Amsterdam",
+    "nl": "streek ten noorden van Amsterdam"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match was a different place or thing of the same name"
+    "en": "the automatic match was a different place or thing of the same name",
+    "nl": "de automatische match was een andere plaats of zaak met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "3c9b926c"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "d7adbd73"
+     }
+    }
    }
   },
   {
@@ -23,7 +39,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a thing, not the place or person of the automatic match"
+    "en": "a thing, not the place or person of the automatic match",
+    "nl": "een zaak, niet de plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "806f2d8d"
+     }
+    }
    }
   }
  ]

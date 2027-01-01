@@ -8,12 +8,16 @@
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Alexia",
    "entity_description": {
-    "en": "Dutch princess (born 2005)"
+    "en": "Dutch princess (born 2005)",
+    "nl": "Nederlandse prinses (geboren in 2005)"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; royal buurten; one adjoins her sisters. The Wikidata match on a person named Alexia does not fit."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; royal buurten; one adjoins her sisters. The Wikidata match on a person named Alexia does not fit.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; koninklijke buurten; een ervan grenst aan haar zussen. De Wikidata-match met een persoon die Alexia heet past niet."
+   }
   },
   {
    "gemeente": "Halderberge",
@@ -22,12 +26,16 @@
    "subcategory": null,
    "entity_label": "Burgemeester",
    "entity_description": {
-    "en": "The office of mayor, not a particular person"
+    "en": "The office of mayor, not a particular person",
+    "nl": "Het ambt van burgemeester, niet een bepaalde persoon"
    },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: the maintainer's note from the accuracy audit (2026-11-30)"
+   "notes": {
+    "en": "Reviewed correction: the maintainer's note from the accuracy audit (2026-11-30)",
+    "nl": "Reviewed correction: de aantekening van de beheerder bij de nauwkeurigheidscontrole (30-11-2026)"
+   }
   },
   {
    "gemeente": "Halderberge",
@@ -39,7 +47,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: The Wikidata match on a person named Karolina does not fit. A person may be meant; which one is not established"
+   "notes": {
+    "en": "Reviewed correction: The Wikidata match on a person named Karolina does not fit. A person may be meant; which one is not established",
+    "nl": "Reviewed correction: De Wikidata-match met een persoon die Karolina heet past niet. Mogelijk is een persoon bedoeld; welke staat niet vast"
+   }
   },
   {
    "gemeente": "Halderberge",
@@ -48,12 +59,16 @@
    "subcategory": "religious",
    "entity_label": "Saint Martin",
    "entity_description": {
-    "en": "Martin of Tours, 4th-century bishop and saint"
+    "en": "Martin of Tours, 4th-century bishop and saint",
+    "nl": "Martinus van Tours, bisschop en heilige uit de 4e eeuw"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; a Sint street named after the saint"
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; a Sint street named after the saint",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; een Sint-straat, vernoemd naar de heilige"
+   }
   },
   {
    "gemeente": "Halderberge",
@@ -65,7 +80,10 @@
    "confidence": 0.3,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: Wikidata matched an obscure place abroad; in context this is a local field, farm or road name"
+   "notes": {
+    "en": "Reviewed correction: Wikidata matched an obscure place abroad; in context this is a local field, farm or road name",
+    "nl": "Reviewed correction: Wikidata matchte een onbekende plaats in het buitenland; in deze context is het een plaatselijke veld-, boerderij- of wegnaam"
+   }
   }
  ]
 }

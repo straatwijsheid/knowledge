@@ -13,7 +13,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: Wikidata matched a Norwegian city; the street leads to Bergen op Zoom"
+   "notes": {
+    "en": "Reviewed correction: Wikidata matched a Norwegian city; the street leads to Bergen op Zoom",
+    "nl": "Reviewed correction: Wikidata matchte een Noorse stad; de straat loopt naar Bergen op Zoom"
+   }
   },
   {
    "gemeente": "Drimmelen",
@@ -25,7 +28,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: The Wikidata match on a person named Kuipershoek does not fit. The word reads as a local name with no namesake"
+   "notes": {
+    "en": "Reviewed correction: The Wikidata match on a person named Kuipershoek does not fit. The word reads as a local name with no namesake",
+    "nl": "Reviewed correction: De Wikidata-match met een persoon die Kuipershoek heet past niet. Het woord lijkt een plaatselijke naam zonder naamgever"
+   }
   },
   {
    "gemeente": "Drimmelen",
@@ -37,7 +43,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: The Wikidata match on a person named Schimmer does not fit. The word reads as a local name with no namesake"
+   "notes": {
+    "en": "Reviewed correction: The Wikidata match on a person named Schimmer does not fit. The word reads as a local name with no namesake",
+    "nl": "Reviewed correction: De Wikidata-match met een persoon die Schimmer heet past niet. Het woord lijkt een plaatselijke naam zonder naamgever"
+   }
   }
  ]
 }

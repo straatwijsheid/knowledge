@@ -7,11 +7,27 @@
    "subcategory": "flora",
    "entity_label": "St John's wort",
    "entity_description": {
-    "en": "Flowering plant (Hypericum perforatum)"
+    "en": "Flowering plant (Hypericum perforatum)",
+    "nl": "Bloeiende plant (Hypericum perforatum)"
    },
    "confidence": 0.85,
    "reason": {
-    "en": "general knowledge, not checked against a naming record; a plant name; the adjoining streets are named after plants and shrubs"
+    "en": "general knowledge, not checked against a naming record; a plant name; the adjoining streets are named after plants and shrubs",
+    "nl": "algemene kennis, niet nagekeken in een naamgevingsbron; een plantennaam; de aangrenzende straten zijn naar planten en struiken vernoemd"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "901989db"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "d0e38e11"
+     }
+    }
    }
   },
   {
@@ -23,7 +39,16 @@
    "entity_description": null,
    "confidence": 0.4,
    "reason": {
-    "en": "The Wikidata match on a person named Santvliet does not fit. The word reads as a local name with no namesake"
+    "en": "The Wikidata match on a person named Santvliet does not fit. The word reads as a local name with no namesake",
+    "nl": "De Wikidata-match met een persoon die Santvliet heet past niet. Het woord lijkt een plaatselijke naam zonder naamgever"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "1a82d0cf"
+     }
+    }
    }
   }
  ]

@@ -11,7 +11,16 @@
    },
    "confidence": 0.45,
    "reason": {
-    "en": "a business-park word (bedrijven = businesses), a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+    "en": "a business-park word (bedrijven = businesses), a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place",
+    "nl": "een bedrijventerreinwoord (bedrijven), een zaak; met de hand vastgelegd, zodat de meerderheid bij gelijke namen er geen onbekende plaatselijke plek van kan maken"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "83bfe61e"
+     }
+    }
    }
   },
   {
@@ -23,7 +32,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a flower garden, not the South African town"
+    "en": "a flower garden, not the South African town",
+    "nl": "een bloementuin, niet de Zuid-Afrikaanse plaats"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "f2e28a91"
+     }
+    }
    }
   },
   {
@@ -35,7 +53,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a thing, not the faraway place of the same name"
+    "en": "a thing, not the faraway place of the same name",
+    "nl": "een zaak, niet de verre plaats met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "400e1934"
+     }
+    }
    }
   },
   {
@@ -47,7 +74,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "Erica is heather; the match with a village is wrong"
+    "en": "Erica is heather; the match with a village is wrong",
+    "nl": "Erica is heide; de match met een dorp is onjuist"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "ef4bb719"
+     }
+    }
    }
   },
   {
@@ -59,7 +95,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the tree, not the German town"
+    "en": "the tree, not the German town",
+    "nl": "de boom, niet de Duitse plaats"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "ef31d8cc"
+     }
+    }
    }
   },
   {
@@ -69,11 +114,27 @@
    "subcategory": "musician_composer",
    "entity_label": "Hans Vonk",
    "entity_description": {
-    "en": "Dutch conductor"
+    "en": "Dutch conductor",
+    "nl": "Nederlandse dirigent"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match named the wrong person or a place"
+    "en": "the automatic match named the wrong person or a place",
+    "nl": "de automatische match noemde de verkeerde persoon of een plaats"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "770a040f"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "d1e87dbe"
+     }
+    }
    }
   },
   {
@@ -85,7 +146,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "what the name refers to is not established; the automatic match does not fit"
+    "en": "what the name refers to is not established; the automatic match does not fit",
+    "nl": "waar de naam naar verwijst staat niet vast; de automatische match past niet"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "ff64a3dd"
+     }
+    }
    }
   },
   {
@@ -95,11 +165,27 @@
    "subcategory": "monarch_statesman",
    "entity_label": "Mary of Hungary",
    "entity_description": {
-    "en": "16th-century governor of the Netherlands"
+    "en": "16th-century governor of the Netherlands",
+    "nl": "landvoogd van de Nederlanden uit de 16e eeuw"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match named the wrong person or a place"
+    "en": "the automatic match named the wrong person or a place",
+    "nl": "de automatische match noemde de verkeerde persoon of een plaats"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "770a040f"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "97c8d5ab"
+     }
+    }
    }
   },
   {
@@ -111,7 +197,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "mythological groups are filed as person/mythological_figure everywhere else; OSM supplies the namesake"
+    "en": "mythological groups are filed as person/mythological_figure everywhere else; OSM supplies the namesake",
+    "nl": "mythologische groepen worden overal als persoon/mythologische figuur ingedeeld; OpenStreetMap levert de naamgever"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "68b52524"
+     }
+    }
    }
   },
   {
@@ -123,7 +218,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word, not the faraway place or person of the automatic match"
+    "en": "an ordinary word, not the faraway place or person of the automatic match",
+    "nl": "een gewoon woord, niet de verre plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "8a03cbe4"
+     }
+    }
    }
   },
   {
@@ -135,7 +239,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word, not a place"
+    "en": "an ordinary word, not a place",
+    "nl": "een gewoon woord, geen plaats"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "64355def"
+     }
+    }
    }
   },
   {
@@ -147,7 +260,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37b857dc"
+     }
+    }
    }
   },
   {
@@ -159,7 +281,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37b857dc"
+     }
+    }
    }
   },
   {
@@ -171,7 +302,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word, not the faraway place or person of the automatic match"
+    "en": "an ordinary word, not the faraway place or person of the automatic match",
+    "nl": "een gewoon woord, niet de verre plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "8a03cbe4"
+     }
+    }
    }
   }
  ]

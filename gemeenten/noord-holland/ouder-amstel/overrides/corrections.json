@@ -11,7 +11,10 @@
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: a street by a bridge; not Bruges"
+   "notes": {
+    "en": "Reviewed correction: a street by a bridge; not Bruges",
+    "nl": "Reviewed correction: een straat bij een brug; niet Brugge"
+   }
   },
   {
    "gemeente": "Ouder-Amstel",
@@ -23,7 +26,10 @@
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: an industrial estate; not a place named Industrie"
+   "notes": {
+    "en": "Reviewed correction: an industrial estate; not a place named Industrie",
+    "nl": "Reviewed correction: een industrieterrein; niet een plaats die Industrie heet"
+   }
   },
   {
    "gemeente": "Ouder-Amstel",
@@ -32,12 +38,16 @@
    "subcategory": "village",
    "entity_label": "Ouderkerk aan de Amstel",
    "entity_description": {
-    "en": "village on the Amstel"
+    "en": "village on the Amstel",
+    "nl": "dorp aan de Amstel"
    },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: the automatic match was a different place or thing of the same name"
+   "notes": {
+    "en": "Reviewed correction: the automatic match was a different place or thing of the same name",
+    "nl": "Reviewed correction: de automatische match was een andere plaats of zaak met dezelfde naam"
+   }
   },
   {
    "gemeente": "Ouder-Amstel",
@@ -49,7 +59,10 @@
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   "notes": {
+    "en": "Reviewed correction: an ordinary word or local name for a landscape feature; not the far-away place or person of the same name",
+    "nl": "Reviewed correction: een gewoon woord of plaatselijke naam voor een landschapselement; niet de verre plaats of persoon met dezelfde naam"
+   }
   },
   {
    "gemeente": "Ouder-Amstel",
@@ -61,7 +74,10 @@
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: a thing, not the place or person of the automatic match"
+   "notes": {
+    "en": "Reviewed correction: a thing, not the place or person of the automatic match",
+    "nl": "Reviewed correction: een zaak, niet de plaats of persoon van de automatische match"
+   }
   },
   {
    "gemeente": "Ouder-Amstel",
@@ -73,7 +89,10 @@
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: an ordinary word, not the faraway place or person of the automatic match"
+   "notes": {
+    "en": "Reviewed correction: an ordinary word, not the faraway place or person of the automatic match",
+    "nl": "Reviewed correction: een gewoon woord, niet de verre plaats of persoon van de automatische match"
+   }
   },
   {
    "gemeente": "Ouder-Amstel",
@@ -85,7 +104,10 @@
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: an ordinary word, not the faraway place or person of the automatic match"
+   "notes": {
+    "en": "Reviewed correction: an ordinary word, not the faraway place or person of the automatic match",
+    "nl": "Reviewed correction: een gewoon woord, niet de verre plaats of persoon van de automatische match"
+   }
   },
   {
    "gemeente": "Ouder-Amstel",
@@ -97,7 +119,10 @@
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: the Dutch poet and playwright"
+   "notes": {
+    "en": "Reviewed correction: the Dutch poet and playwright",
+    "nl": "Reviewed correction: de Nederlandse dichter en toneelschrijver"
+   }
   },
   {
    "gemeente": "Ouder-Amstel",
@@ -109,7 +134,10 @@
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: the Dutch poet and playwright"
+   "notes": {
+    "en": "Reviewed correction: the Dutch poet and playwright",
+    "nl": "Reviewed correction: de Nederlandse dichter en toneelschrijver"
+   }
   },
   {
    "gemeente": "Ouder-Amstel",
@@ -121,7 +149,10 @@
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: an ordinary word for a landscape feature; not the place of the same name"
+   "notes": {
+    "en": "Reviewed correction: an ordinary word for a landscape feature; not the place of the same name",
+    "nl": "Reviewed correction: een gewoon woord voor een landschapselement; niet de plaats met dezelfde naam"
+   }
   },
   {
    "gemeente": "Ouder-Amstel",
@@ -130,12 +161,16 @@
    "subcategory": "river",
    "entity_label": "Winkel",
    "entity_description": {
-    "en": "small river in the Amstel area"
+    "en": "small river in the Amstel area",
+    "nl": "riviertje in Amstelland"
    },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: the automatic match was a different place or thing of the same name"
+   "notes": {
+    "en": "Reviewed correction: the automatic match was a different place or thing of the same name",
+    "nl": "Reviewed correction: de automatische match was een andere plaats of zaak met dezelfde naam"
+   }
   }
  ]
 }

@@ -7,11 +7,27 @@
    "subcategory": "occupation_guild",
    "entity_label": "Butchery",
    "entity_description": {
-    "en": "Old Dutch word for a butcher's trade or shop"
+    "en": "Old Dutch word for a butcher's trade or shop",
+    "nl": "Oud Nederlands woord voor het slagersambacht of de slagerij"
    },
    "confidence": 0.7,
    "reason": {
-    "en": "the maintainer's note from the accuracy audit (2026-11-30)"
+    "en": "the maintainer's note from the accuracy audit (2026-11-30)",
+    "nl": "de aantekening van de beheerder bij de nauwkeurigheidscontrole (30-11-2026)"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "4632331b"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "416272c4"
+     }
+    }
    }
   },
   {
@@ -21,11 +37,27 @@
    "subcategory": "politician_statesman",
    "entity_label": "Winston Churchill",
    "entity_description": {
-    "en": "British statesman and wartime prime minister (1874-1965)"
+    "en": "British statesman and wartime prime minister (1874-1965)",
+    "nl": "Britse staatsman en premier in oorlogstijd (1874-1965)"
    },
    "confidence": 0.55,
    "reason": {
-    "en": "Churchill is filed as a statesman with a description, following the maintainer's note from the accuracy audit (2026-11-30) and the Winston Churchilllaan correction"
+    "en": "Churchill is filed as a statesman with a description, following the maintainer's note from the accuracy audit (2026-11-30) and the Winston Churchilllaan correction",
+    "nl": "Churchill is als staatsman ingedeeld met een omschrijving, volgens de aantekening van de beheerder bij de nauwkeurigheidscontrole (30-11-2026) en de correctie van de Winston Churchilllaan"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "ad6cd372"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "9e19dfc7"
+     }
+    }
    }
   },
   {
@@ -35,11 +67,27 @@
    "subcategory": "artist_visual",
    "entity_label": "Pieter Bruegel the Elder",
    "entity_description": {
-    "en": "Flemish painter (about 1525-1569)"
+    "en": "Flemish painter (about 1525-1569)",
+    "nl": "Vlaamse schilder (ongeveer 1525-1569)"
    },
    "confidence": 0.7,
    "reason": {
-    "en": "general knowledge, not checked against a naming record; adjoins or shares a buurt with other painters; his son Pieter is also possible. Replaces a Wikidata match on Pieter Brueghel III."
+    "en": "general knowledge, not checked against a naming record; adjoins or shares a buurt with other painters; his son Pieter is also possible. Replaces a Wikidata match on Pieter Brueghel III.",
+    "nl": "algemene kennis, niet nagekeken in een naamgevingsbron; grenst aan of ligt in een buurt met andere schilders; ook zijn zoon Pieter is mogelijk. Vervangt een Wikidata-match met Pieter Brueghel III."
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "a860b5d9"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "841b5ee2"
+     }
+    }
    }
   }
  ]

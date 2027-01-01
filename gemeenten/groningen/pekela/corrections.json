@@ -9,7 +9,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a street by a bridge; not Bruges"
+    "en": "a street by a bridge; not Bruges",
+    "nl": "een straat bij een brug; niet Brugge"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "68c85b9f"
+     }
+    }
    }
   },
   {
@@ -21,7 +30,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "what the name refers to is not established; the automatic match does not fit"
+    "en": "what the name refers to is not established; the automatic match does not fit",
+    "nl": "waar de naam naar verwijst staat niet vast; de automatische match past niet"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "ff64a3dd"
+     }
+    }
    }
   },
   {
@@ -33,7 +51,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "Erica is heather; the match with a village is wrong"
+    "en": "Erica is heather; the match with a village is wrong",
+    "nl": "Erica is heide; de match met een dorp is onjuist"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "ef4bb719"
+     }
+    }
    }
   },
   {
@@ -45,7 +72,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "what the name refers to is not established; the automatic match does not fit"
+    "en": "what the name refers to is not established; the automatic match does not fit",
+    "nl": "waar de naam naar verwijst staat niet vast; de automatische match past niet"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "ff64a3dd"
+     }
+    }
    }
   },
   {
@@ -57,7 +93,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a bird; the match with a river is wrong"
+    "en": "a bird; the match with a river is wrong",
+    "nl": "een vogel; de match met een rivier is onjuist"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "b7fdac6f"
+     }
+    }
    }
   },
   {
@@ -67,11 +112,27 @@
    "subcategory": "region",
    "entity_label": "Ommelanden",
    "entity_description": {
-    "en": "the countryside around the city of Groningen"
+    "en": "the countryside around the city of Groningen",
+    "nl": "het platteland rond de stad Groningen"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match was a different place or thing of the same name"
+    "en": "the automatic match was a different place or thing of the same name",
+    "nl": "de automatische match was een andere plaats of zaak met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "3c9b926c"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "b2bc494b"
+     }
+    }
    }
   },
   {
@@ -83,7 +144,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word, not the faraway place or person of the automatic match"
+    "en": "an ordinary word, not the faraway place or person of the automatic match",
+    "nl": "een gewoon woord, niet de verre plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "8a03cbe4"
+     }
+    }
    }
   },
   {
@@ -95,7 +165,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a statesman"
+    "en": "a statesman",
+    "nl": "een staatsman"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "de9efda4"
+     }
+    }
    }
   },
   {
@@ -107,7 +186,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "named after the liberation in 1944-1945"
+    "en": "named after the liberation in 1944-1945",
+    "nl": "vernoemd naar de bevrijding in 1944-1945"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "f5412461"
+     }
+    }
    }
   }
  ]

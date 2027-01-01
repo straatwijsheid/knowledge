@@ -7,11 +7,27 @@
    "subcategory": "dutch_region",
    "entity_label": "Land van Altena",
    "entity_description": {
-    "en": "Historic region in North Brabant, now the gemeente Altena"
+    "en": "Historic region in North Brabant, now the gemeente Altena",
+    "nl": "Historische streek in Noord-Brabant, nu de gemeente Altena"
    },
    "confidence": 0.4,
    "reason": {
-    "en": "Wikidata matched a German town; the street names the Dutch Altena"
+    "en": "Wikidata matched a German town; the street names the Dutch Altena",
+    "nl": "Wikidata matchte een Duitse plaats; de straat noemt het Nederlandse Altena"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "efa601f5"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "749397bd"
+     }
+    }
    }
   },
   {
@@ -23,7 +39,16 @@
    "entity_description": null,
    "confidence": 0.4,
    "reason": {
-    "en": "The Wikidata match on a person named Erika does not fit. What the name refers to is not established"
+    "en": "The Wikidata match on a person named Erika does not fit. What the name refers to is not established",
+    "nl": "De Wikidata-match met een persoon die Erika heet past niet. Waar de naam naar verwijst staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "dda4de33"
+     }
+    }
    }
   },
   {
@@ -33,11 +58,27 @@
    "subcategory": null,
    "entity_label": "Peat",
    "entity_description": {
-    "en": "Peat, cut from the bog for fuel"
+    "en": "Peat, cut from the bog for fuel",
+    "nl": "Turf, uit het veen gestoken als brandstof"
    },
    "confidence": 0.75,
    "reason": {
-    "en": "general knowledge, not checked against a naming record; the Dutch word; rural peat roads. The Wikidata match on a person named Turf does not fit."
+    "en": "general knowledge, not checked against a naming record; the Dutch word; rural peat roads. The Wikidata match on a person named Turf does not fit.",
+    "nl": "algemene kennis, niet nagekeken in een naamgevingsbron; het Nederlandse woord; landelijke turfwegen. De Wikidata-match met een persoon die Turf heet past niet."
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "6e3cb2b4"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "33161dca"
+     }
+    }
    }
   }
  ]

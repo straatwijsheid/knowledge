@@ -9,7 +9,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "'ae' is an old northern word for a stream, not the village in Scotland"
+    "en": "'ae' is an old northern word for a stream, not the village in Scotland",
+    "nl": "'ae' is een oud noordelijk woord voor een waterloop, niet het dorp in Schotland"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "59de5496"
+     }
+    }
    }
   },
   {
@@ -21,7 +30,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "'ae' is an old northern word for a stream, not the village in Scotland"
+    "en": "'ae' is an old northern word for a stream, not the village in Scotland",
+    "nl": "'ae' is een oud noordelijk woord voor een waterloop, niet het dorp in Schotland"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "59de5496"
+     }
+    }
    }
   },
   {
@@ -33,7 +51,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the Groningen starch cooperative, not the village in Cameroon"
+    "en": "the Groningen starch cooperative, not the village in Cameroon",
+    "nl": "de Groningse zetmeelcoöperatie, niet het dorp in Kameroen"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "cc63273f"
+     }
+    }
    }
   },
   {
@@ -47,7 +74,16 @@
    },
    "confidence": 0.45,
    "reason": {
-    "en": "an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+    "en": "an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place",
+    "nl": "een ambachtsweg is een weg voor ambacht en handel, een zaak; met de hand vastgelegd, zodat de meerderheid bij gelijke namen er geen onbekende plaatselijke plek van kan maken"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "4ba4326a"
+     }
+    }
    }
   },
   {
@@ -59,7 +95,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word, not the faraway place or person of the automatic match"
+    "en": "an ordinary word, not the faraway place or person of the automatic match",
+    "nl": "een gewoon woord, niet de verre plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "8a03cbe4"
+     }
+    }
    }
   },
   {
@@ -71,7 +116,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word, not the faraway place or person of the automatic match"
+    "en": "an ordinary word, not the faraway place or person of the automatic match",
+    "nl": "een gewoon woord, niet de verre plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "8a03cbe4"
+     }
+    }
    }
   },
   {
@@ -81,11 +135,27 @@
    "subcategory": "mythological_figure",
    "entity_label": "Castor",
    "entity_description": {
-    "en": "twin of Pollux in Greek myth"
+    "en": "twin of Pollux in Greek myth",
+    "nl": "tweelingbroer van Pollux in de Griekse mythologie"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match named the wrong person or a place"
+    "en": "the automatic match named the wrong person or a place",
+    "nl": "de automatische match noemde de verkeerde persoon of een plaats"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "770a040f"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "7ec5af20"
+     }
+    }
    }
   },
   {
@@ -97,7 +167,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "Erica is heather; the match with a village is wrong"
+    "en": "Erica is heather; the match with a village is wrong",
+    "nl": "Erica is heide; de match met een dorp is onjuist"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "ef4bb719"
+     }
+    }
    }
   },
   {
@@ -107,11 +186,27 @@
    "subcategory": "writer_poet",
    "entity_label": "Geert Teis",
    "entity_description": {
-    "en": "pen name of the Groningen writer G.W. Spitzen"
+    "en": "pen name of the Groningen writer G.W. Spitzen",
+    "nl": "schrijversnaam van de Groningse schrijver G.W. Spitzen"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match named the wrong person or a place"
+    "en": "the automatic match named the wrong person or a place",
+    "nl": "de automatische match noemde de verkeerde persoon of een plaats"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "770a040f"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "11238ba1"
+     }
+    }
    }
   },
   {
@@ -121,11 +216,27 @@
    "subcategory": "artist_visual",
    "entity_label": "George Martens",
    "entity_description": {
-    "en": "Groningen painter of De Ploeg"
+    "en": "Groningen painter of De Ploeg",
+    "nl": "Groningse schilder van De Ploeg"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match named the wrong person or a place"
+    "en": "the automatic match named the wrong person or a place",
+    "nl": "de automatische match noemde de verkeerde persoon of een plaats"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "770a040f"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "4b48404a"
+     }
+    }
    }
   },
   {
@@ -137,7 +248,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37b857dc"
+     }
+    }
    }
   },
   {
@@ -149,7 +269,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word for a landscape feature; not the place of the same name"
+    "en": "an ordinary word for a landscape feature; not the place of the same name",
+    "nl": "een gewoon woord voor een landschapselement; niet de plaats met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "18cb08f6"
+     }
+    }
    }
   },
   {
@@ -161,7 +290,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an industrial estate; not a place named Industrie"
+    "en": "an industrial estate; not a place named Industrie",
+    "nl": "een industrieterrein; niet een plaats die Industrie heet"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "31f21ae3"
+     }
+    }
    }
   },
   {
@@ -173,7 +311,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "what the name refers to is not established; the automatic match does not fit"
+    "en": "what the name refers to is not established; the automatic match does not fit",
+    "nl": "waar de naam naar verwijst staat niet vast; de automatische match past niet"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "ff64a3dd"
+     }
+    }
    }
   },
   {
@@ -185,7 +332,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "what the name refers to is not established; the automatic match does not fit"
+    "en": "what the name refers to is not established; the automatic match does not fit",
+    "nl": "waar de naam naar verwijst staat niet vast; de automatische match past niet"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "ff64a3dd"
+     }
+    }
    }
   },
   {
@@ -197,7 +353,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a statesman"
+    "en": "a statesman",
+    "nl": "een staatsman"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "de9efda4"
+     }
+    }
    }
   },
   {
@@ -209,7 +374,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a tree"
+    "en": "a tree",
+    "nl": "een boom"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "3772490f"
+     }
+    }
    }
   },
   {
@@ -221,7 +395,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word for a landscape feature; not the place of the same name"
+    "en": "an ordinary word for a landscape feature; not the place of the same name",
+    "nl": "een gewoon woord voor een landschapselement; niet de plaats met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "18cb08f6"
+     }
+    }
    }
   },
   {
@@ -233,7 +416,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a thing, not the place or person of the automatic match"
+    "en": "a thing, not the place or person of the automatic match",
+    "nl": "een zaak, niet de plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "806f2d8d"
+     }
+    }
    }
   },
   {
@@ -243,11 +435,27 @@
    "subcategory": "other",
    "entity_label": "Jan Albert Sichterman",
    "entity_description": {
-    "en": "Groningen merchant of the Dutch East India Company"
+    "en": "Groningen merchant of the Dutch East India Company",
+    "nl": "Groningse koopman van de Oost-Indische Compagnie"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match named the wrong person or a place"
+    "en": "the automatic match named the wrong person or a place",
+    "nl": "de automatische match noemde de verkeerde persoon of een plaats"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "770a040f"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "6c2127c6"
+     }
+    }
    }
   },
   {
@@ -259,7 +467,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a statesman"
+    "en": "a statesman",
+    "nl": "een staatsman"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "de9efda4"
+     }
+    }
    }
   },
   {
@@ -271,7 +488,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a statesman"
+    "en": "a statesman",
+    "nl": "een staatsman"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "de9efda4"
+     }
+    }
    }
   },
   {
@@ -283,7 +509,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word for a landscape feature; not the place of the same name"
+    "en": "an ordinary word for a landscape feature; not the place of the same name",
+    "nl": "een gewoon woord voor een landschapselement; niet de plaats met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "18cb08f6"
+     }
+    }
    }
   },
   {
@@ -293,11 +528,27 @@
    "subcategory": "region",
    "entity_label": "Westerwolde",
    "entity_description": {
-    "en": "region in the south-east of Groningen"
+    "en": "region in the south-east of Groningen",
+    "nl": "streek in het zuidoosten van Groningen"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match was a different place or thing of the same name"
+    "en": "the automatic match was a different place or thing of the same name",
+    "nl": "de automatische match was een andere plaats of zaak met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "3c9b926c"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "157c8ba7"
+     }
+    }
    }
   },
   {
@@ -309,7 +560,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37b857dc"
+     }
+    }
    }
   }
  ]
