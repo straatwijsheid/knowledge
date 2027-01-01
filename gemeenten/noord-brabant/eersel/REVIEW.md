@@ -121,7 +121,6 @@ Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend
 | Straat (Street) | Nu (Now) | Voorstel (Proposal) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | De Hoef | place: village (De Hoef) | place: local landscape feature | Ordinary Dutch word / field name; Wikidata matched an unrelated place of the same name | |
-| De Rijt | place: river (De Rijt) | place: local landscape feature | Ordinary Dutch word / field name; Wikidata matched an unrelated place of the same name | |
 
 ## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
 

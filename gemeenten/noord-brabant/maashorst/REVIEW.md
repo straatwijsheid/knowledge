@@ -169,7 +169,6 @@ Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend
 |---|---|---|---|---|
 | Heideweg | place: town (Heide) | place: local landscape feature | Ordinary Dutch word / field name; Wikidata matched an unrelated place of the same name | |
 | Keelweg | place: human settlement (Keel) | place: foreign town (Keel) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
-| Vogelenzang | place: village (Vogelenzang) | place: local landscape feature | Ordinary Dutch word / field name; Wikidata matched an unrelated place of the same name | |
 
 ## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
 
