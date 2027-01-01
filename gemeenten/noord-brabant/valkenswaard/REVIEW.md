@@ -94,19 +94,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pastoor Vereeptstraat | other | 3 |  | |
 | Pater Staessenspad | other | 3 |  | |
 
-### Geenhoven (Valkenswaard)
-*7 straten (streets). Buurtthema (Buurt theme):* Local field, farm and road names, royals and nobility and unspecified_individual
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Bonifaciusstraat | religious | 3 |  | |
-| Dokter Dagevosstraat | other | 3 |  | |
-| Haagsteeg | unspecified individual | 3 |  | |
-| Haagstraat | monarch statesman | 4 |  | |
-| Hanenberg | monarch statesman | 4 |  | |
-| Karel Mollenstraat Noord | other | 3 |  | |
-| Klinkerstraat | monarch statesman | 4 |  | |
-
 ### De Belleman (Valkenswaard)
 *6 straten (streets). Buurtthema (Buurt theme):* Mostly saints and clergy
 
@@ -118,6 +105,18 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Rudolfusdal | religious | 3 |  | |
 | Van Bruhezedal | religious | 3 |  | |
 | Van Heinsbergdal | religious | 3 |  | |
+
+### Geenhoven (Valkenswaard)
+*6 straten (streets). Buurtthema (Buurt theme):* Local field, farm and road names, royals and nobility and unspecified_individual
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Bonifaciusstraat | religious | 3 |  | |
+| Dokter Dagevosstraat | other | 3 |  | |
+| Haagstraat | monarch statesman | 4 |  | |
+| Hanenberg | monarch statesman | 4 |  | |
+| Karel Mollenstraat Noord | other | 3 |  | |
+| Klinkerstraat | monarch statesman | 4 |  | |
 
 ### Turfberg-Noord (Valkenswaard)
 *6 straten (streets). Buurtthema (Buurt theme):* Trees and plants, local people and local field, farm and road names

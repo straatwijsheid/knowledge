@@ -191,14 +191,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Katalijnestraat | other | 3 |  | |
 | Moorreesstraat | other | 3 |  | |
 
-### Buitengebied Genderen (Altena)
-*2 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and roads named after nearby places
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Groensteeg | unspecified individual | 3 |  | |
-| Notendijk | unspecified individual | 3 |  | |
-
 ### Buitengebied Uitwijk (Altena)
 *2 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local field, farm and road names and roads named after nearby places
 
@@ -283,6 +275,13 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Hagoort | other | 3 |  | |
+
+### Buitengebied Genderen (Altena)
+*1 straat (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and roads named after nearby places
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Notendijk | unspecified individual | 3 |  | |
 
 ### Buitengebied Giessen (Altena)
 *1 straat (streets). Buurtthema (Buurt theme):* Mostly local field, farm and road names

@@ -74,18 +74,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Versterplein | religious | 4 |  | |
 | Versterstraat | religious | 4 |  | |
 
-### Centrum (Vught)
-*6 straten (streets). Buurtthema (Buurt theme):* House of Orange, plus local mayors and notables
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Baron van Hövellplein | monarch statesman | 3 |  | |
-| Dokter Hillenlaan | monarch statesman | 3 |  | |
-| Secretaris van Rooijstraat | other | 3 |  | |
-| Steenpad | unspecified individual | 3 |  | |
-| Taterhof | monarch statesman | 4 |  | |
-| Willem van Beuningenlaan | other | 3 |  | |
-
 ### De Baarzen (Vught)
 *6 straten (streets). Buurtthema (Buurt theme):* Brabant regions and Renaissance composers
 
@@ -109,6 +97,17 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Sniedersstraat | writer poet | 4 |  | |
 | Van Beurdenstraat | writer poet | 4 |  | |
 | Van den Elsenstraat | writer poet | 4 |  | |
+
+### Centrum (Vught)
+*5 straten (streets). Buurtthema (Buurt theme):* House of Orange, plus local mayors and notables
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Baron van Hövellplein | monarch statesman | 3 |  | |
+| Dokter Hillenlaan | monarch statesman | 3 |  | |
+| Secretaris van Rooijstraat | other | 3 |  | |
+| Taterhof | monarch statesman | 4 |  | |
+| Willem van Beuningenlaan | other | 3 |  | |
 
 ### Loonsebaan (Vught)
 *4 straten (streets). Buurtthema (Buurt theme):* Local nobility, plus trees

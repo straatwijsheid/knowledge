@@ -108,20 +108,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Slegerslaan | other | 3 |  | |
 | Willy van den Berkstraat | other | 3 |  | |
 
-### Venne-Oost (Heusden)
-*8 straten (streets). Buurtthema (Buurt theme):* composers, painters and admirals and naval heroes
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Doctor Beelstraat | musician composer | 3 |  | |
-| Doctor Dreesstraat | musician composer | 3 |  | |
-| Heinsiuspad | unspecified individual | 3 |  | |
-| Houtmanplantsoen | unspecified individual | 3 |  | |
-| Klinkert | musician composer | 4 |  | |
-| Steegerf | unspecified individual | 3 |  | |
-| Van Nesstraat | other | 3 |  | |
-| Van Ruijsdaelstraat | other | 3 |  | |
-
 ### Braken-Oost (Heusden)
 *7 straten (streets). Buurtthema (Buurt theme):* flowers, royals and nobility and local field, farm and road names
 
@@ -134,6 +120,19 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van Arckelstraat | other | 3 |  | |
 | Van Haestrechtstraat | other | 3 |  | |
 | Van Malsenstraat | other | 3 |  | |
+
+### Venne-Oost (Heusden)
+*7 straten (streets). Buurtthema (Buurt theme):* composers, painters and admirals and naval heroes
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Doctor Beelstraat | musician composer | 3 |  | |
+| Doctor Dreesstraat | musician composer | 3 |  | |
+| Heinsiuspad | unspecified individual | 3 |  | |
+| Houtmanplantsoen | unspecified individual | 3 |  | |
+| Klinkert | musician composer | 4 |  | |
+| Van Nesstraat | other | 3 |  | |
+| Van Ruijsdaelstraat | other | 3 |  | |
 
 ### Braken-West (Heusden)
 *5 straten (streets). Buurtthema (Buurt theme):* trees and plants, flowers and local people

@@ -8,39 +8,6 @@ Welkom! Dit blad vraagt om uw lokale kennis. Waar we een straatnaam niet kunnen 
 
 Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was weten we niet. Per buurt: het naamgevingsthema dat we zagen. *We read these as a kind of person but have not identified who; per buurt, the naming theme we detected.*
 
-### Gemert-Oost (Gemert-Bakel)
-*27 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Borretstraat | unspecified individual | 3 |  | |
-| Burgemeester Rietmanstraat | other | 3 |  | |
-| Burgemeester de Bekkerlaan | other | 3 |  | |
-| Diederikstraat | other | 3 |  | |
-| Doctor Douvenstraat | other | 3 |  | |
-| Drossard Meijerstraat | other | 3 |  | |
-| Drossard de la Courtstraat | other | 3 |  | |
-| Ekker | unspecified individual | 3 |  | |
-| Gaarde | unspecified individual | 3 |  | |
-| Griffier Corstensstraat | other | 3 |  | |
-| Groesveld | unspecified individual | 3 |  | |
-| Imhof | unspecified individual | 3 |  | |
-| Kopse | unspecified individual | 3 |  | |
-| Maria Aertshof | other | 3 |  | |
-| Notaris van Kemenadestraat | other | 3 |  | |
-| President Gerartsstraat | other | 3 |  | |
-| President Verhofstadtstraat | other | 3 |  | |
-| President Verpoortenstraat | other | 3 |  | |
-| Prinzenstraat | unspecified individual | 3 |  | |
-| Rechter van Berckelstraat | other | 3 |  | |
-| Schout Brouwersstraat | other | 3 |  | |
-| Schout Coxstraat | other | 3 |  | |
-| Schout de Visscherestraat | other | 3 |  | |
-| Secretaris Aeldersstraat | other | 3 |  | |
-| Sester | unspecified individual | 3 |  | |
-| Town-Major Drakestraat | other | 3 |  | |
-| Wethouder Jaspershof | other | 3 |  | |
-
 ### Gemert-Noord (Gemert-Bakel)
 *26 straten (streets). Buurtthema (Buurt theme):* saints and clergy, writers and poets and local field, farm and road names
 
@@ -72,6 +39,38 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Torrentinusstraat | other | 3 |  | |
 | Vicaris van der Asdonckstraat | religious | 3 |  | |
 | Willem de Haasstraat | other | 3 |  | |
+
+### Gemert-Oost (Gemert-Bakel)
+*26 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and unspecified_individual
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Borretstraat | unspecified individual | 3 |  | |
+| Burgemeester Rietmanstraat | other | 3 |  | |
+| Burgemeester de Bekkerlaan | other | 3 |  | |
+| Diederikstraat | other | 3 |  | |
+| Doctor Douvenstraat | other | 3 |  | |
+| Drossard Meijerstraat | other | 3 |  | |
+| Drossard de la Courtstraat | other | 3 |  | |
+| Ekker | unspecified individual | 3 |  | |
+| Griffier Corstensstraat | other | 3 |  | |
+| Groesveld | unspecified individual | 3 |  | |
+| Imhof | unspecified individual | 3 |  | |
+| Kopse | unspecified individual | 3 |  | |
+| Maria Aertshof | other | 3 |  | |
+| Notaris van Kemenadestraat | other | 3 |  | |
+| President Gerartsstraat | other | 3 |  | |
+| President Verhofstadtstraat | other | 3 |  | |
+| President Verpoortenstraat | other | 3 |  | |
+| Prinzenstraat | unspecified individual | 3 |  | |
+| Rechter van Berckelstraat | other | 3 |  | |
+| Schout Brouwersstraat | other | 3 |  | |
+| Schout Coxstraat | other | 3 |  | |
+| Schout de Visscherestraat | other | 3 |  | |
+| Secretaris Aeldersstraat | other | 3 |  | |
+| Sester | unspecified individual | 3 |  | |
+| Town-Major Drakestraat | other | 3 |  | |
+| Wethouder Jaspershof | other | 3 |  | |
 
 ### Gemert-Centrum (Gemert-Bakel)
 *19 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and local landmarks and institutions

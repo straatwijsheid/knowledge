@@ -112,14 +112,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 |---|---|---|---|---|
 | Jacob Reutenlaan | other | 3 |  | |
 
-## Achternaam of gewoon woord? (Surname or ordinary word?)
-
-Deze naam staat in Wikidata als achternaam, maar is ook een gewoon woord. Ons voorstel is nog niet toegepast. *These names are in Wikidata as a family name but are also ordinary words; our proposal is not applied yet. Which is it, and who if a person?*
-
-| Straat (Street) | Nu (Now) | Voorstel (Proposal) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Groensteeg | person: unspecified individual (Groen) | place: local landscape feature | Ordinary Dutch word, not a surname (the Wikidata 'family name' match was spurious); no namesake identified | |
-
 ## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
 
 Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
