@@ -1491,6 +1491,18 @@
   },
   {
    "gemeente": "Groningen",
+   "street": "Maaspad",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Maas",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'river' backed by 16 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.733, margin 0.559)"
+  },
+  {
+   "gemeente": "Groningen",
    "street": "Maresiusstraat",
    "category": "person",
    "subcategory": "religious",
@@ -2244,6 +2256,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'musician_composer' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.617, margin 0.617)"
+  },
+  {
+   "gemeente": "Groningen",
+   "street": "Troelstralaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Jelles Troelstra",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 53 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.583, margin 0.261)"
   },
   {
    "gemeente": "Groningen",

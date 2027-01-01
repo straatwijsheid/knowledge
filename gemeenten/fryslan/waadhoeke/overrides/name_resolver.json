@@ -39,6 +39,18 @@
   },
   {
    "gemeente": "Waadhoeke",
+   "street": "Lemoenappel",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Orange apple",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.508, margin 0.258)"
+  },
+  {
+   "gemeente": "Waadhoeke",
    "street": "Linthorst Homanstraat",
    "category": "person",
    "subcategory": "politician_statesman",
@@ -132,6 +144,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'musician_composer' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.916, margin 0.916)"
+  },
+  {
+   "gemeente": "Waadhoeke",
+   "street": "Thorbeckestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johan Rudolph Thorbecke",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 78 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.573, margin 0.284)"
   },
   {
    "gemeente": "Waadhoeke",

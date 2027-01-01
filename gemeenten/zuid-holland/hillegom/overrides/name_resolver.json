@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Hillegom",
+   "street": "Aalberselaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Petrus Aalberse",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 18 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.499, margin 0.216)"
+  },
+  {
+   "gemeente": "Hillegom",
    "street": "Achter de watertoren",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -51,6 +63,18 @@
   },
   {
    "gemeente": "Hillegom",
+   "street": "Kuyperlaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Abraham Kuyper",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 22 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.514, margin 0.248)"
+  },
+  {
+   "gemeente": "Hillegom",
    "street": "Maerten Trompstraat",
    "category": "person",
    "subcategory": "military",
@@ -84,6 +108,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.46, margin 0.214)"
+  },
+  {
+   "gemeente": "Hillegom",
+   "street": "Thorbeckelaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johan Rudolph Thorbecke",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 78 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.494, margin 0.203)"
+  },
+  {
+   "gemeente": "Hillegom",
+   "street": "Troelstralaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Jelles Troelstra",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 53 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.53, margin 0.272)"
   },
   {
    "gemeente": "Hillegom",

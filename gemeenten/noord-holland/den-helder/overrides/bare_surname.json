@@ -1,0 +1,33 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Den Helder",
+   "street": "Bothastraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Louis Botha",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Van Galenbuurt' has 4 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Den Helder",
+   "street": "Cronjéstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Piet Cronjé",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Van Galenbuurt' has 4 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

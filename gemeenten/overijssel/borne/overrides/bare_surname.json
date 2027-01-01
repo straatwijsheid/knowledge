@@ -1,0 +1,33 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Borne",
+   "street": "Trompstraat",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Tromp family (Dutch admirals)",
+   "entity_description": {
+    "en": "Identified from the name; the buurt ''t Wensink Zuid' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Borne",
+   "street": "Zoutmanplein",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Johan Arnold Zoutman",
+   "entity_description": {
+    "en": "Identified from the name; the buurt ''t Wensink Zuid' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

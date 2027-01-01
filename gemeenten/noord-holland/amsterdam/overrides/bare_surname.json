@@ -1,0 +1,75 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Amsterdam",
+   "street": "Berlagehof",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "H.P. Berlage",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Van Tijenbuurt' has 5 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Amsterdam",
+   "street": "Mauvestraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Anton Mauve",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Burgemeester Tellegenbuurt-Oost' has 4 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Amsterdam",
+   "street": "Memlingstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Hans Memling",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Minervabuurt-Noord' has 3 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Amsterdam",
+   "street": "Mercatorplein",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Gerardus Mercator",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Balboaplein e.o.' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Amsterdam",
+   "street": "Morsestraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Samuel Morse",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Don Bosco' has 8 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

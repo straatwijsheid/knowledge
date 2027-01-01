@@ -183,6 +183,18 @@
   },
   {
    "gemeente": "Gorinchem",
+   "street": "Kortendijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.475, margin 0.33)"
+  },
+  {
+   "gemeente": "Gorinchem",
    "street": "Kruithoorn",
    "category": "thing",
    "subcategory": null,
@@ -252,6 +264,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.521, margin 0.521)"
+  },
+  {
+   "gemeente": "Gorinchem",
+   "street": "Pascalweg",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Blaise Pascal",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 24 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.674, margin 0.423)"
   },
   {
    "gemeente": "Gorinchem",

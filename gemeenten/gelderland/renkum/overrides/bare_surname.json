@@ -1,0 +1,33 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Renkum",
+   "street": "Bothaweg",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Louis Botha",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Transvaal' has 3 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Renkum",
+   "street": "Cronjéweg",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Piet Cronjé",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Transvaal' has 3 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

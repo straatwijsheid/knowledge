@@ -1,0 +1,33 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Beverwijk",
+   "street": "Blériotlaan",
+   "category": "person",
+   "subcategory": "aviation_pioneer",
+   "entity_label": "Louis Blériot",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Bleriotlaan' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Beverwijk",
+   "street": "Lindberghstraat",
+   "category": "person",
+   "subcategory": "aviation_pioneer",
+   "entity_label": "Charles Lindbergh",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Bleriotlaan' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

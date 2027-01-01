@@ -1,0 +1,33 @@
+{
+ "layer": "person_consensus",
+ "overrides": [
+  {
+   "gemeente": "Bunschoten",
+   "street": "Colijnstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Hendrikus Colijn",
+   "entity_description": {
+    "en": "Chosen because the buurt 'Spakenburg' has 2 other streets named after the same kind of person; other gemeenten' same-named streets agree"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Bunschoten",
+   "street": "Talmastraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Talma (Dutch politician)",
+   "entity_description": {
+    "en": "Chosen because the buurt 'Spakenburg' has 2 other streets named after the same kind of person; other gemeenten' same-named streets agree"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

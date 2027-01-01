@@ -183,6 +183,18 @@
   },
   {
    "gemeente": "Zwartewaterland",
+   "street": "Trompstraat",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Tromp family (Dutch admirals)",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military_naval_or_politician' backed by 59 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.507, margin 0.248)"
+  },
+  {
+   "gemeente": "Zwartewaterland",
    "street": "Valeriaan",
    "category": "thing",
    "subcategory": null,

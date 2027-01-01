@@ -243,6 +243,30 @@
   },
   {
    "gemeente": "Voorne aan Zee",
+   "street": "Dwarsdijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.538, margin 0.45)"
+  },
+  {
+   "gemeente": "Voorne aan Zee",
+   "street": "Dwarsweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.538, margin 0.45)"
+  },
+  {
+   "gemeente": "Voorne aan Zee",
    "street": "Eeweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -267,6 +291,18 @@
   },
   {
    "gemeente": "Voorne aan Zee",
+   "street": "Evertsenplein",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Evertsen family (Dutch admirals)",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military_naval_or_politician' backed by 50 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.578, margin 0.212)"
+  },
+  {
+   "gemeente": "Voorne aan Zee",
    "street": "Frambozenstraat",
    "category": "thing",
    "subcategory": "flora",
@@ -288,6 +324,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.721, margin 0.53)"
+  },
+  {
+   "gemeente": "Voorne aan Zee",
+   "street": "Gaarde",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.463, margin 0.264)"
   },
   {
    "gemeente": "Voorne aan Zee",
@@ -735,6 +783,18 @@
   },
   {
    "gemeente": "Voorne aan Zee",
+   "street": "Pascalweg",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Blaise Pascal",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 24 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.658, margin 0.373)"
+  },
+  {
+   "gemeente": "Voorne aan Zee",
    "street": "Pieter van der Wallendam",
    "category": "person",
    "subcategory": "other",
@@ -756,6 +816,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'fauna' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.693, margin 0.246)"
+  },
+  {
+   "gemeente": "Voorne aan Zee",
+   "street": "Polderweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.488, margin 0.303)"
   },
   {
    "gemeente": "Voorne aan Zee",
@@ -972,6 +1044,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'occupation_guild' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.461, margin 0.321)"
+  },
+  {
+   "gemeente": "Voorne aan Zee",
+   "street": "Tromp",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Tromp family (Dutch admirals)",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military_naval_or_politician' backed by 59 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.533, margin 0.229)"
   },
   {
    "gemeente": "Voorne aan Zee",

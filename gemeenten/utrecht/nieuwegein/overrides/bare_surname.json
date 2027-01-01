@@ -1,0 +1,75 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Nieuwegein",
+   "street": "Galvanibaan",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Luigi Galvani",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Plettenburg' has 8 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Nieuwegein",
+   "street": "Kelvinbaan",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Lord Kelvin",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Rijnhuizen' has 5 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Nieuwegein",
+   "street": "Morsebaan",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Samuel Morse",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Plettenburg' has 8 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Nieuwegein",
+   "street": "Pascalbaan",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Blaise Pascal",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Plettenburg' has 8 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Nieuwegein",
+   "street": "van Musschenbroekbaan",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Pieter van Musschenbroek",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Plettenburg' has 8 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

@@ -1011,6 +1011,18 @@
   },
   {
    "gemeente": "Rotterdam",
+   "street": "Dwarsdijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.535, margin 0.407)"
+  },
+  {
+   "gemeente": "Rotterdam",
    "street": "Dwarskleiweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -1020,6 +1032,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.554, margin 0.554)"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Dwarspad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.506, margin 0.403)"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Dwarsweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.506, margin 0.403)"
   },
   {
    "gemeente": "Rotterdam",
@@ -1176,6 +1212,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'fauna' backed by 8 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.546, margin 0.27)"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Gaarde",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.471, margin 0.351)"
   },
   {
    "gemeente": "Rotterdam",
@@ -1764,6 +1812,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.652, margin 0.358)"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Koninginnepageweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Swallowtail",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.533, margin 0.2)"
   },
   {
    "gemeente": "Rotterdam",
@@ -2847,6 +2907,30 @@
   },
   {
    "gemeente": "Rotterdam",
+   "street": "Polderlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.465, margin 0.25)"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Polderstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.465, margin 0.25)"
+  },
+  {
+   "gemeente": "Rotterdam",
    "street": "Polderweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -3360,6 +3444,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.503, margin 0.223)"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Thorbeckestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johan Rudolph Thorbecke",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 78 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.506, margin 0.248)"
   },
   {
    "gemeente": "Rotterdam",
@@ -4680,6 +4776,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.574, margin 0.28)"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Zilvervlekhof",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Silver-spotted skipper",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.533, margin 0.2)"
   },
   {
    "gemeente": "Rotterdam",

@@ -1,0 +1,61 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Midden-Groningen",
+   "street": "Barentszstraat",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Willem Barentsz",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Noorderpark' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Midden-Groningen",
+   "street": "Camphuysenstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Dirck Rafaelsz Camphuysen",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Spoorstraat en Kieldiep' has 14 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Midden-Groningen",
+   "street": "Roggeveenstraat",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Jacob Roggeveen",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Noorderpark' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Midden-Groningen",
+   "street": "Tasmanstraat",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Abel Tasman",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Noorderpark' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

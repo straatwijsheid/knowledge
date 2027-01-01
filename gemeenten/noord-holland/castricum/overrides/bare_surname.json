@@ -1,0 +1,33 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Castricum",
+   "street": "Weberstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Weber (composer)",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Kooiweg' has 10 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Castricum",
+   "street": "Zoutmanlaan",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Johan Arnold Zoutman",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Kooiweg' has 7 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

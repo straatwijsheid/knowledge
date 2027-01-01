@@ -1,0 +1,75 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Emmen",
+   "street": "Eisenhowerstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Dwight D. Eisenhower",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Veenoord' has 6 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Kennedystraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "John F. Kennedy",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Veenoord' has 6 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Thorbeckestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johan Rudolph Thorbecke",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Veenoord' has 6 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Troelstrastraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Jelles Troelstra",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Veenoord' has 6 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Emmen",
+   "street": "Wibautstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Floor Wibaut",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Veenoord' has 6 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

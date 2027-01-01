@@ -1,0 +1,47 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Dijk en Waard",
+   "street": "Bosboomstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Johannes Bosboom",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Schrijverswijk' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Dijk en Waard",
+   "street": "Kelvinstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Lord Kelvin",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Zandhorst I' has 8 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Dijk en Waard",
+   "street": "Pascalstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Blaise Pascal",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Zandhorst I' has 8 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

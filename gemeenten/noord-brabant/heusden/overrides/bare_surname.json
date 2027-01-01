@@ -1,0 +1,19 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Heusden",
+   "street": "Massenetstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Jules Massenet",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Venne-Oost' has 27 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

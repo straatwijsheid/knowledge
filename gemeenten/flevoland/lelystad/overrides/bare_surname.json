@@ -1,0 +1,47 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Lelystad",
+   "street": "Blériotpark",
+   "category": "person",
+   "subcategory": "aviation_pioneer",
+   "entity_label": "Louis Blériot",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Larservaartbos' has 3 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Lelystad",
+   "street": "Kelvinweg",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Lord Kelvin",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Bedrijvenpark Larserpoort' has 6 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Lelystad",
+   "street": "Pascallaan",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Blaise Pascal",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Bedrijvenpark Larserpoort' has 6 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

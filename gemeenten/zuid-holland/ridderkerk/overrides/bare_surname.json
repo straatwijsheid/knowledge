@@ -1,0 +1,61 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Ridderkerk",
+   "street": "Bothastraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Louis Botha",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Bolnes' has 3 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Ridderkerk",
+   "street": "Cronjéplein",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Piet Cronjé",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Bolnes' has 3 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Ridderkerk",
+   "street": "Perkstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Jacques Perk",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Oost' has 11 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Ridderkerk",
+   "street": "Van 't Hoffstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Jacobus van 't Hoff",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Het Zand' has 6 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

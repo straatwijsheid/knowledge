@@ -87,6 +87,18 @@
   },
   {
    "gemeente": "Wageningen",
+   "street": "Dudoklaan",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Willem Dudok",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'architect_or_historian' backed by 11 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.551, margin 0.218)"
+  },
+  {
+   "gemeente": "Wageningen",
    "street": "Floralaan",
    "category": "thing",
    "subcategory": null,
@@ -312,6 +324,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.66, margin 0.66)"
+  },
+  {
+   "gemeente": "Wageningen",
+   "street": "Westbergweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.493, margin 0.298)"
   },
   {
    "gemeente": "Wageningen",

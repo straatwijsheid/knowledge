@@ -27,6 +27,18 @@
   },
   {
    "gemeente": "Brunssum",
+   "street": "Cronjéstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Piet Cronjé",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military' backed by 17 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.599, margin 0.293)"
+  },
+  {
+   "gemeente": "Brunssum",
    "street": "Drossaard",
    "category": "thing",
    "subcategory": "occupation_guild",

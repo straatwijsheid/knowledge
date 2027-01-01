@@ -1,0 +1,103 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Dordrecht",
+   "street": "Aalbersestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Petrus Aalberse",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Crabbehof-Zuid' has 10 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Dordrecht",
+   "street": "Cronjéstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Piet Cronjé",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Transvaalstraat en omgeving' has 3 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Dordrecht",
+   "street": "Mauveplein",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Anton Mauve",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Breitnerstraat en omgeving' has 7 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Dordrecht",
+   "street": "Mauvestraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Anton Mauve",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Breitnerstraat en omgeving' has 7 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Dordrecht",
+   "street": "Troelstraweg",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Jelles Troelstra",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Crabbehof-Zuid' has 10 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Dordrecht",
+   "street": "Wibautstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Floor Wibaut",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Crabbehof-Zuid' has 10 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Dordrecht",
+   "street": "Zoutmanstraat",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Johan Arnold Zoutman",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Cornelis Evertsenstraat en omgeving' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

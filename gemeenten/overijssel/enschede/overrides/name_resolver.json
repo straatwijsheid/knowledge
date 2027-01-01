@@ -819,6 +819,18 @@
   },
   {
    "gemeente": "Enschede",
+   "street": "Van 't Hofflaan",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Jacobus van 't Hoff",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 16 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.635, margin 0.236)"
+  },
+  {
+   "gemeente": "Enschede",
    "street": "Van Musschenbroekstraat",
    "category": "person",
    "subcategory": "scientist",

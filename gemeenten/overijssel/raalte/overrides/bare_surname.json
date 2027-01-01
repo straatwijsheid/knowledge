@@ -1,0 +1,19 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Raalte",
+   "street": "Kelvinstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Lord Kelvin",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'De Hees' has 3 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

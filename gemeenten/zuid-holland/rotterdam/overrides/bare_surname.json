@@ -1,0 +1,341 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Rotterdam",
+   "street": "Berlagepad",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "H.P. Berlage",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Het Lage Land' has 11 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Berlagestraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "H.P. Berlage",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Het Lage Land' has 11 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Berninistraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Gian Lorenzo Bernini",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Prinsenland' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Bothastraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Louis Botha",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Afrikaanderwijk' has 6 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Cronjéstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Piet Cronjé",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Afrikaanderwijk' has 6 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Galvanistraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Luigi Galvani",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Nieuw Mathenesse' has 4 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Landrélaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Willem Landré",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Molenlaankwartier' has 29 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Mauvelaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Anton Mauve",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Molenlaankwartier' has 14 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Mercatorweg",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Gerardus Mercator",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Dorp' has 7 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Orteliuspad",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Abraham Ortelius",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Dorp' has 7 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Pascalweg",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Blaise Pascal",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Lombardijen' has 4 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Pergolesilaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Giovanni Battista Pergolesi",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Molenlaankwartier' has 29 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Rietveldpark",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Gerrit Rietveld",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Nesselande' has 7 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Roggeveenstraat",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Jacob Roggeveen",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Dorp' has 7 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Stuyvesantpad",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Peter Stuyvesant",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Dorp' has 7 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Tasmanhof",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Abel Tasman",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Dorp' has 7 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Tasmanpad",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Abel Tasman",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Dorp' has 7 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Tasmanweg",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Abel Tasman",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Dorp' has 7 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Tooroplaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan Toorop",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Molenlaankwartier' has 14 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Troelstrastraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Jelles Troelstra",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Bergpolder' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Verhulstlaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Johannes Verhulst",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Molenlaankwartier' has 29 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Von Weberlaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Carl Maria von Weber",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Molenlaankwartier' has 29 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Willaertpad",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Adrian Willaert",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Molenlaankwartier' has 29 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Zoutmanstraat",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Johan Arnold Zoutman",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Cool' has 7 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

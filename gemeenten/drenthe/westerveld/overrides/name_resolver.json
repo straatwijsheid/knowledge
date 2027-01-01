@@ -171,6 +171,18 @@
   },
   {
    "gemeente": "Westerveld",
+   "street": "Dwarsweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.649, margin 0.462)"
+  },
+  {
+   "gemeente": "Westerveld",
    "street": "Esweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -480,6 +492,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.551, margin 0.551)"
+  },
+  {
+   "gemeente": "Westerveld",
+   "street": "Polderweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.546, margin 0.367)"
   },
   {
    "gemeente": "Westerveld",

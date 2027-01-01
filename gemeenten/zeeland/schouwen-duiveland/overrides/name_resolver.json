@@ -315,6 +315,18 @@
   },
   {
    "gemeente": "Schouwen-Duiveland",
+   "street": "Evertsenstraat",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Evertsen family (Dutch admirals)",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military_naval_or_politician' backed by 50 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.511, margin 0.275)"
+  },
+  {
+   "gemeente": "Schouwen-Duiveland",
    "street": "Gasthuisboomgaard",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -576,6 +588,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.456, margin 0.333)"
+  },
+  {
+   "gemeente": "Schouwen-Duiveland",
+   "street": "Máximaplantsoen",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'monarch_statesman' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.604, margin 0.265)"
   },
   {
    "gemeente": "Schouwen-Duiveland",

@@ -219,6 +219,18 @@
   },
   {
    "gemeente": "Lisse",
+   "street": "Tasmanstraat",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Abel Tasman",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'explorer' backed by 12 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.589, margin 0.246)"
+  },
+  {
+   "gemeente": "Lisse",
    "street": "Waterhoenstraat",
    "category": "thing",
    "subcategory": "fauna",

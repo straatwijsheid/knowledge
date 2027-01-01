@@ -63,6 +63,30 @@
   },
   {
    "gemeente": "Wassenaar",
+   "street": "Dwarsweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.496, margin 0.335)"
+  },
+  {
+   "gemeente": "Wassenaar",
+   "street": "Fabritiuslaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Carel Fabritius",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'artist_visual' backed by 7 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.488, margin 0.242)"
+  },
+  {
+   "gemeente": "Wassenaar",
    "street": "Ganzenhoekweg",
    "category": "thing",
    "subcategory": null,

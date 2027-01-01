@@ -1,0 +1,47 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Heemstede",
+   "street": "Camphuysenlaan",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Dirck Rafaelsz Camphuysen",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Dichters- en Vogelbuurt' has 4 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Heemstede",
+   "street": "Tooropkade",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan Toorop",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Heemsteedse Dreef, Schildersbuurt en omgeving' has 23 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Heemstede",
+   "street": "Van 't Hofflaan",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Jacobus van 't Hoff",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Geleerdenbuurt' has 5 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

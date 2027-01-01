@@ -147,6 +147,18 @@
   },
   {
    "gemeente": "Gooise Meren",
+   "street": "Dwarsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.542, margin 0.431)"
+  },
+  {
+   "gemeente": "Gooise Meren",
    "street": "Eslaan",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -195,6 +207,18 @@
   },
   {
    "gemeente": "Gooise Meren",
+   "street": "Herengracht",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.686, margin 0.452)"
+  },
+  {
+   "gemeente": "Gooise Meren",
    "street": "Heuvellaan",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -240,6 +264,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'monarch_statesman' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.494, margin 0.276)"
+  },
+  {
+   "gemeente": "Gooise Meren",
+   "street": "Kuyperlaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Abraham Kuyper",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 22 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.558, margin 0.231)"
   },
   {
    "gemeente": "Gooise Meren",

@@ -1,0 +1,33 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Krimpen aan den IJssel",
+   "street": "Memlinghof",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Hans Memling",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Kortland-Zuid' has 28 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Krimpen aan den IJssel",
+   "street": "Memlingstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Hans Memling",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Kortland-Zuid' has 28 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

@@ -59,6 +59,20 @@
   },
   {
    "gemeente": "Dordrecht",
+   "street": "Groenmarkt",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "vegetable",
+   "entity_description": {
+    "en": "edible plant or part of a plant"
+   },
+   "confidence": 0.85,
+   "source": "osm_etymology",
+   "source_url": "https://www.wikidata.org/wiki/Q11004",
+   "notes": "OpenStreetMap name:etymology:wikidata: Q11004"
+  },
+  {
+   "gemeente": "Dordrecht",
    "street": "Kaspershof",
    "category": "person",
    "subcategory": "other",

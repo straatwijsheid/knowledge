@@ -63,6 +63,18 @@
   },
   {
    "gemeente": "Bunschoten",
+   "street": "Dwarskamp",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.55, margin 0.473)"
+  },
+  {
+   "gemeente": "Bunschoten",
    "street": "Fahrenheitweg",
    "category": "person",
    "subcategory": "scientist",
@@ -84,6 +96,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.586, margin 0.586)"
+  },
+  {
+   "gemeente": "Bunschoten",
+   "street": "Gerbrandysingel",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Sjoerds Gerbrandy",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 30 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.577, margin 0.359)"
   },
   {
    "gemeente": "Bunschoten",
@@ -120,6 +144,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.752, margin 0.25)"
+  },
+  {
+   "gemeente": "Bunschoten",
+   "street": "Polderhof",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.476, margin 0.226)"
   },
   {
    "gemeente": "Bunschoten",

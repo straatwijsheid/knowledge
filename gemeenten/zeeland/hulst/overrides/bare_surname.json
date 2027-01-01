@@ -1,0 +1,19 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Hulst",
+   "street": "Stuyvesantlaan",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Peter Stuyvesant",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Groote Kreek' has 6 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

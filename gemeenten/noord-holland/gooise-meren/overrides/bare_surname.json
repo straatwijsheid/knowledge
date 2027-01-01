@@ -1,0 +1,61 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Gooise Meren",
+   "street": "Parmentierstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Antoine Parmentier",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Midden Eng-Oost' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Gooise Meren",
+   "street": "Stuyvesantstraat",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Peter Stuyvesant",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Midden Eng-West' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Gooise Meren",
+   "street": "Tasmanstraat",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Abel Tasman",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Midden Eng-West' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Gooise Meren",
+   "street": "Tromplaan",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Tromp family (Dutch admirals)",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Midden Eng-Oost' has 4 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

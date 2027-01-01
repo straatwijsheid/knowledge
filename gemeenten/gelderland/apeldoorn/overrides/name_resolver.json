@@ -255,6 +255,18 @@
   },
   {
    "gemeente": "Apeldoorn",
+   "street": "Daendelsweg",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Herman Willem Daendels",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 5 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.517, margin 0.221)"
+  },
+  {
+   "gemeente": "Apeldoorn",
    "street": "De Beukenhaag",
    "category": "thing",
    "subcategory": null,
@@ -1704,6 +1716,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'scientist' backed by 2 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.648, margin 0.259)"
+  },
+  {
+   "gemeente": "Apeldoorn",
+   "street": "Trompstraat",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Tromp family (Dutch admirals)",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military_naval_or_politician' backed by 59 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.474, margin 0.206)"
   },
   {
    "gemeente": "Apeldoorn",

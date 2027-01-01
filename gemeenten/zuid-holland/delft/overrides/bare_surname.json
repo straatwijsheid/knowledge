@@ -1,0 +1,19 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Delft",
+   "street": "Fabritiusstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Carel Fabritius",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Koepoort' has 8 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

@@ -231,6 +231,18 @@
   },
   {
    "gemeente": "Lansingerland",
+   "street": "Bosland",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Forest (woodland)",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.481, margin 0.203)"
+  },
+  {
+   "gemeente": "Lansingerland",
    "street": "Carol van Herwijnenhoek",
    "category": "person",
    "subcategory": "other",
@@ -660,6 +672,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.806, margin 0.806)"
+  },
+  {
+   "gemeente": "Lansingerland",
+   "street": "Lunet",
+   "category": "thing",
+   "subcategory": "architecture_term",
+   "entity_label": "Lunet (lunette)",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'architecture_term' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.544, margin 0.413)"
   },
   {
    "gemeente": "Lansingerland",

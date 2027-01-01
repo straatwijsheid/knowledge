@@ -1,0 +1,33 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Stadskanaal",
+   "street": "Bosboomlaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Johannes Bosboom",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Musselkanaal Zuid' has 16 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Stadskanaal",
+   "street": "Semmelweislaan",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Ignaz Semmelweis",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Stadskanaal Noord Centrum' has 4 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

@@ -483,6 +483,18 @@
   },
   {
    "gemeente": "Capelle aan den IJssel",
+   "street": "Trompstraat",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Tromp family (Dutch admirals)",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military_naval_or_politician' backed by 59 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.557, margin 0.247)"
+  },
+  {
+   "gemeente": "Capelle aan den IJssel",
    "street": "Van Beethovenlaan",
    "category": "person",
    "subcategory": "musician_composer",

@@ -63,6 +63,18 @@
   },
   {
    "gemeente": "Het Hogeland",
+   "street": "Cronjéstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Piet Cronjé",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military' backed by 17 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.552, margin 0.29)"
+  },
+  {
+   "gemeente": "Het Hogeland",
    "street": "De Snik",
    "category": "person",
    "subcategory": "other",
@@ -72,6 +84,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'other' backed by 3 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.656, margin 0.656)"
+  },
+  {
+   "gemeente": "Het Hogeland",
+   "street": "Dwarsweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.498, margin 0.233)"
   },
   {
    "gemeente": "Het Hogeland",
@@ -132,6 +156,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'politician_statesman' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.663, margin 0.663)"
+  },
+  {
+   "gemeente": "Het Hogeland",
+   "street": "Kerkhofsweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.528, margin 0.307)"
   },
   {
    "gemeente": "Het Hogeland",

@@ -1,0 +1,33 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Veenendaal",
+   "street": "Camphuysenstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Dirck Rafaelsz Camphuysen",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Dichtersbuurt' has 8 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Veenendaal",
+   "street": "Thorbeckesingel",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johan Rudolph Thorbecke",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Franse Gat' has 3 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

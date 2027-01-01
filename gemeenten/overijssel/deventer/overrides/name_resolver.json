@@ -495,6 +495,18 @@
   },
   {
    "gemeente": "Deventer",
+   "street": "Lunet",
+   "category": "thing",
+   "subcategory": "architecture_term",
+   "entity_label": "Lunet (lunette)",
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'architecture_term' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.459, margin 0.326)"
+  },
+  {
+   "gemeente": "Deventer",
    "street": "Mathilde Wibautstraat",
    "category": "person",
    "subcategory": "politician_statesman",
@@ -600,6 +612,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'writer_poet' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.521, margin 0.251)"
+  },
+  {
+   "gemeente": "Deventer",
+   "street": "Paddensteeg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.55, margin 0.305)"
   },
   {
    "gemeente": "Deventer",
