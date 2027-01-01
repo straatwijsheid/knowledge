@@ -124,7 +124,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Van der Merwedelaan | other | 3 |  | |
 
 ### Landgoed Driessen (Waalwijk)
-*15 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and writers and poets
+*14 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, local people and writers and poets
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -133,7 +133,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Burgemeester van Casterenstraat | other | 3 |  | |
 | Burgemeester van Prooijenstraat | other | 3 |  | |
 | Driessenweg | writer poet | 4 |  | |
-| Gaardpad | unspecified individual | 3 |  | |
 | Gerben de Vriesstraat | other | 3 |  | |
 | Jan Witloxstraat | other | 3 |  | |
 | Jos van Wijlenstraat | other | 3 |  | |

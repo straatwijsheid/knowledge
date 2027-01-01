@@ -47,7 +47,7 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Wollenhoekstraat | other | 3 |  | |
 
 ### Budel-Schoot (Cranendonck)
-*13 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and birds
+*12 straten (streets). Buurtthema (Buurt theme):* local people, local field, farm and road names and birds
 
 | Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
@@ -60,7 +60,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pastoor Lemmensstraat | other | 3 |  | |
 | Pastoor Verbakelstraat | other | 3 |  | |
 | Pater Ullingsstraat | other | 3 |  | |
-| Poelpad | unspecified individual | 3 |  | |
 | Striboshof | other | 3 |  | |
 | Strickstraat | other | 3 |  | |
 | Wethouder Lammersplantsoen | other | 3 |  | |

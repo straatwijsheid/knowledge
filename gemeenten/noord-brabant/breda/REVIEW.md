@@ -146,22 +146,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Prinses van Lotharingenstraat | other | 3 |  | |
 | Prinses van Polenstraat | other | 3 |  | |
 
-### Overakker (Breda)
-*10 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local people and scientists
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Andreasstraat | scientist | 4 |  | |
-| Charlotte Cuypersdreef | other | 3 |  | |
-| Jacobusstraat | scientist | 4 |  | |
-| Jorisstraat | scientist | 4 |  | |
-| Lucasstraat | scientist | 4 |  | |
-| Paulusstraat | scientist | 4 |  | |
-| Petrusstraat | scientist | 4 |  | |
-| Struijshof | scientist | 4 |  | |
-| Valentijnlaan | unspecified individual | 3 |  | |
-| van 't Hoffstraat | unspecified individual | 3 |  | |
-
 ### Prinsenbeek (Breda)
 *10 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and village
 
@@ -192,6 +176,21 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Nelly Boudewijnsstraat | other | 3 |  | |
 | Nicoline Swijgmanstraat | other | 3 |  | |
 | Pieternel Koomansstraat | other | 3 |  | |
+
+### Overakker (Breda)
+*9 straten (streets). Buurtthema (Buurt theme):* unspecified_individual, local people and scientists
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Andreasstraat | scientist | 4 |  | |
+| Charlotte Cuypersdreef | other | 3 |  | |
+| Jacobusstraat | scientist | 4 |  | |
+| Jorisstraat | scientist | 4 |  | |
+| Lucasstraat | scientist | 4 |  | |
+| Paulusstraat | scientist | 4 |  | |
+| Petrusstraat | scientist | 4 |  | |
+| Struijshof | scientist | 4 |  | |
+| Valentijnlaan | unspecified individual | 3 |  | |
 
 ### Ruitersbos (Breda)
 *9 straten (streets). Buurtthema (Buurt theme):* composers, local people and unspecified_individual
@@ -237,20 +236,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Generaal van der Plaatstraat | writer poet | 3 |  | |
 | van Gentlaan | writer poet | 4 |  | |
 
-### City (Breda)
-*8 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and saints and clergy
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Cingelstraat | religious | 4 |  | |
-| Havermarkt | unspecified individual | 3 |  | |
-| Houtmarkt | unspecified individual | 3 |  | |
-| Karrestraat | unspecified individual | 3 |  | |
-| Kasteelplein | unspecified individual | 3 |  | |
-| Koevoet | unspecified individual | 3 |  | |
-| Mendozaweg | unspecified individual | 3 |  | |
-| Potkanstraat | unspecified individual | 3 |  | |
-
 ### Geeren-noord (Breda)
 *8 straten (streets). Buurtthema (Buurt theme):* Mostly local people
 
@@ -291,6 +276,19 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Monseigneur van Hooydonkstraat | unspecified individual | 3 |  | |
 | Pels Rijckenpark | other | 3 |  | |
 
+### City (Breda)
+*7 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and saints and clergy
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Cingelstraat | religious | 4 |  | |
+| Havermarkt | unspecified individual | 3 |  | |
+| Karrestraat | unspecified individual | 3 |  | |
+| Kasteelplein | unspecified individual | 3 |  | |
+| Koevoet | unspecified individual | 3 |  | |
+| Mendozaweg | unspecified individual | 3 |  | |
+| Potkanstraat | unspecified individual | 3 |  | |
+
 ### Zandberg (Breda)
 *7 straten (streets). Buurtthema (Buurt theme):* flowers, local field, farm and road names and village
 
@@ -327,17 +325,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Pelsakker | writer poet | 4 |  | |
 | Schrepelstraat | writer poet | 4 |  | |
 
-### Doornbos-Linie (Breda)
-*5 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, scientists and unspecified_individual
-
-| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Bulkpad | unspecified individual | 3 |  | |
-| Frankenthalerstraat | scientist | 4 |  | |
-| Jan Meijvisplein | other | 3 |  | |
-| Lachappellestraat | scientist | 4 |  | |
-| Lous van Beusekomlaan | other | 3 |  | |
-
 ### Teteringen (Breda)
 *5 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, unspecified_individual and local people
 
@@ -348,6 +335,16 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Doctor Hein Hoeben Laan | unspecified individual | 3 |  | |
 | Doctor Hein Hoeben laan | unspecified individual | 3 |  | |
 | Pieter van Ginnekenstraat | other | 3 |  | |
+
+### Doornbos-Linie (Breda)
+*4 straten (streets). Buurtthema (Buurt theme):* local field, farm and road names, scientists and unspecified_individual
+
+| Straat (Street) | Wij lezen het als (We read it as) | Niveau (Tier) | Onze notitie (Our note) | Uw antwoord (Your answer) |
+|---|---|---|---|---|
+| Frankenthalerstraat | scientist | 4 |  | |
+| Jan Meijvisplein | other | 3 |  | |
+| Lachappellestraat | scientist | 4 |  | |
+| Lous van Beusekomlaan | other | 3 |  | |
 
 ### Haagpoort (Breda)
 *4 straten (streets). Buurtthema (Buurt theme):* rivers, painters and unspecified_individual
