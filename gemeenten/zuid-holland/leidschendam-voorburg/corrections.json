@@ -554,6 +554,36 @@
      }
     }
    }
+  },
+  {
+   "gemeente": "Leidschendam-Voorburg",
+   "street": "Prinses Annalaan",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Anne of Hanover",
+   "entity_description": {
+    "en": "Princess of Orange (1709-1759), wife of stadholder William IV",
+    "nl": "Prinses van Oranje (1709-1759), echtgenote van stadhouder Willem IV"
+   },
+   "confidence": 0.85,
+   "reason": {
+    "en": "the streets around it name the 18th-century stadholder's family; the automatic match was a ferry",
+    "nl": "de straten eromheen noemen de familie van de stadhouder in de 18e eeuw; de automatische koppeling was een veerboot"
+   },
+   "text_from": {
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "ff959847"
+     }
+    },
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "31568d66"
+     }
+    }
+   }
   }
  ]
 }

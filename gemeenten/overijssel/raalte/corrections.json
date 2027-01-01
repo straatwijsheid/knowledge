@@ -503,6 +503,36 @@
      }
     }
    }
+  },
+  {
+   "gemeente": "Raalte",
+   "street": "Prinses Wilhelminastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Queen Wilhelmina",
+   "entity_description": {
+    "en": "Queen of the Netherlands from 1890 to 1948 (1880-1962)",
+    "nl": "Koningin der Nederlanden van 1890 tot 1948 (1880-1962)"
+   },
+   "confidence": 0.8,
+   "reason": {
+    "en": "a Princess Wilhelmina, most likely the later queen; the automatic match was a shipwreck of that name",
+    "nl": "een prinses Wilhelmina, waarschijnlijk de latere koningin; de automatische koppeling was een scheepswrak met die naam"
+   },
+   "text_from": {
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "b0b9a7b4"
+     }
+    },
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "56be03ed"
+     }
+    }
+   }
   }
  ]
 }

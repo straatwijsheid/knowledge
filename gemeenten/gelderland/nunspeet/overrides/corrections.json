@@ -216,6 +216,24 @@
   },
   {
    "gemeente": "Nunspeet",
+   "street": "Prinses Máxima-erf",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Queen Máxima",
+   "entity_description": {
+    "en": "Queen of the Netherlands (born 1971)",
+    "nl": "Koningin der Nederlanden (geboren in 1971)"
+   },
+   "confidence": 0.9,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": {
+    "en": "Reviewed correction: the street names Máxima as princess; the automatic match was a training ship called after her",
+    "nl": "Reviewed correction: de straat noemt Máxima als prinses; de automatische koppeling was een opleidingsschip dat naar haar heet"
+   }
+  },
+  {
+   "gemeente": "Nunspeet",
    "street": "Veenweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
