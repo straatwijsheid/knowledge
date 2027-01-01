@@ -9,7 +9,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "what the name refers to is not established; the automatic match does not fit"
+    "en": "what the name refers to is not established; the automatic match does not fit",
+    "nl": "waar de naam naar verwijst staat niet vast; de automatische match past niet"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "ff64a3dd"
+     }
+    }
    }
   },
   {
@@ -21,7 +30,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word, not the faraway place or person of the automatic match"
+    "en": "an ordinary word, not the faraway place or person of the automatic match",
+    "nl": "een gewoon woord, niet de verre plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "8a03cbe4"
+     }
+    }
    }
   },
   {
@@ -31,11 +49,27 @@
    "subcategory": "castle_estate",
    "entity_label": "Hampton Court",
    "entity_description": {
-    "en": "royal palace near London"
+    "en": "royal palace near London",
+    "nl": "koninklijk paleis bij Londen"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match was a different place or thing of the same name"
+    "en": "the automatic match was a different place or thing of the same name",
+    "nl": "de automatische match was een andere plaats of zaak met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "3c9b926c"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "c180e5ca"
+     }
+    }
    }
   },
   {
@@ -45,11 +79,27 @@
    "subcategory": "village",
    "entity_label": "Ouderkerk aan de Amstel",
    "entity_description": {
-    "en": "village on the Amstel"
+    "en": "village on the Amstel",
+    "nl": "dorp aan de Amstel"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match was a different place or thing of the same name"
+    "en": "the automatic match was a different place or thing of the same name",
+    "nl": "de automatische match was een andere plaats of zaak met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "3c9b926c"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "0ca08bcb"
+     }
+    }
    }
   },
   {
@@ -61,7 +111,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the humanitarian organisation"
+    "en": "the humanitarian organisation",
+    "nl": "de hulporganisatie"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "5e2d40b8"
+     }
+    }
    }
   },
   {
@@ -71,11 +130,27 @@
    "subcategory": "foreign_town",
    "entity_label": "Solferino",
    "entity_description": {
-    "en": "town in Italy, site of the 1859 battle"
+    "en": "town in Italy, site of the 1859 battle",
+    "nl": "plaats in Italië, van de veldslag van 1859"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match was a different place or thing of the same name"
+    "en": "the automatic match was a different place or thing of the same name",
+    "nl": "de automatische match was een andere plaats of zaak met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "3c9b926c"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "6b57957f"
+     }
+    }
    }
   },
   {
@@ -87,7 +162,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name",
+    "nl": "een gewoon woord of plaatselijke naam voor een landschapselement; niet de verre plaats of persoon met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "70873e43"
+     }
+    }
    }
   }
  ]

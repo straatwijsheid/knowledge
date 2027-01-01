@@ -9,7 +9,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name",
+    "nl": "een gewoon woord of plaatselijke naam voor een landschapselement; niet de verre plaats of persoon met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "70873e43"
+     }
+    }
    }
   },
   {
@@ -19,11 +28,27 @@
    "subcategory": "scientist",
    "entity_label": "Charles Darwin",
    "entity_description": {
-    "en": "British naturalist"
+    "en": "British naturalist",
+    "nl": "Britse natuuronderzoeker"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match named the wrong person or a place"
+    "en": "the automatic match named the wrong person or a place",
+    "nl": "de automatische match noemde de verkeerde persoon of een plaats"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "770a040f"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "47cba3a7"
+     }
+    }
    }
   },
   {
@@ -35,7 +60,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word, not the faraway place or person of the automatic match"
+    "en": "an ordinary word, not the faraway place or person of the automatic match",
+    "nl": "een gewoon woord, niet de verre plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "8a03cbe4"
+     }
+    }
    }
   },
   {
@@ -47,7 +81,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a Dutch naval officer"
+    "en": "a Dutch naval officer",
+    "nl": "een Nederlandse marineofficier"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "e7687aa7"
+     }
+    }
    }
   },
   {
@@ -57,11 +100,27 @@
    "subcategory": "other",
    "entity_label": "Heintje Davids",
    "entity_description": {
-    "en": "Dutch performer"
+    "en": "Dutch performer",
+    "nl": "Nederlandse artiest"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match named the wrong person or a place"
+    "en": "the automatic match named the wrong person or a place",
+    "nl": "de automatische match noemde de verkeerde persoon of een plaats"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "770a040f"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "e20cbcd1"
+     }
+    }
    }
   },
   {
@@ -73,7 +132,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the Milky Way, or a milk route; the label named the river Melk"
+    "en": "the Milky Way, or a milk route; the label named the river Melk",
+    "nl": "de Melkweg, of een melkroute; het label noemde de rivier de Melk"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "f489e8a5"
+     }
+    }
    }
   },
   {
@@ -85,7 +153,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a sign of the zodiac"
+    "en": "a sign of the zodiac",
+    "nl": "een teken van de dierenriem"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "1579a445"
+     }
+    }
    }
   },
   {
@@ -97,7 +174,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37b857dc"
+     }
+    }
    }
   },
   {
@@ -109,7 +195,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word for a landscape feature; not the place of the same name"
+    "en": "an ordinary word for a landscape feature; not the place of the same name",
+    "nl": "een gewoon woord voor een landschapselement; niet de plaats met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "18cb08f6"
+     }
+    }
    }
   }
  ]

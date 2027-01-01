@@ -7,11 +7,27 @@
    "subcategory": "river",
    "entity_label": "Berkel",
    "entity_description": {
-    "en": "river in Gelderland"
+    "en": "river in Gelderland",
+    "nl": "rivier in Gelderland"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match was a different place or thing of the same name"
+    "en": "the automatic match was a different place or thing of the same name",
+    "nl": "de automatische match was een andere plaats of zaak met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "3c9b926c"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "d9b68467"
+     }
+    }
    }
   },
   {
@@ -23,7 +39,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a thing, not the place or person of the automatic match"
+    "en": "a thing, not the place or person of the automatic match",
+    "nl": "een zaak, niet de plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "806f2d8d"
+     }
+    }
    }
   },
   {
@@ -35,7 +60,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37b857dc"
+     }
+    }
    }
   },
   {
@@ -47,7 +81,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an industrial estate; not a place named Industrie"
+    "en": "an industrial estate; not a place named Industrie",
+    "nl": "een industrieterrein; niet een plaats die Industrie heet"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "31f21ae3"
+     }
+    }
    }
   },
   {
@@ -59,7 +102,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a thing, not the place or person of the automatic match"
+    "en": "a thing, not the place or person of the automatic match",
+    "nl": "een zaak, niet de plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "806f2d8d"
+     }
+    }
    }
   },
   {
@@ -71,7 +123,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "what the name refers to is not established; the automatic match does not fit"
+    "en": "what the name refers to is not established; the automatic match does not fit",
+    "nl": "waar de naam naar verwijst staat niet vast; de automatische match past niet"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "ff64a3dd"
+     }
+    }
    }
   }
  ]

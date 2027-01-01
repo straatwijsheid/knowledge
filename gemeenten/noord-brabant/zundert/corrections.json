@@ -9,7 +9,16 @@
    "entity_description": null,
    "confidence": 0.3,
    "reason": {
-    "en": "Wikidata matched an obscure place abroad; in context this is a local field, farm or road name"
+    "en": "Wikidata matched an obscure place abroad; in context this is a local field, farm or road name",
+    "nl": "Wikidata matchte een onbekende plaats in het buitenland; in deze context is het een plaatselijke veld-, boerderij- of wegnaam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "29592473"
+     }
+    }
    }
   },
   {
@@ -19,11 +28,27 @@
    "subcategory": "religious",
    "entity_label": "Saint Amand",
    "entity_description": {
-    "en": "Missionary and bishop (7th century)"
+    "en": "Missionary and bishop (7th century)",
+    "nl": "Missionaris en bisschop (7e eeuw)"
    },
    "confidence": 0.55,
    "reason": {
-    "en": "general knowledge, not checked against a naming record; the usual saint of the name. The Wikidata match on a person named Amandus does not fit."
+    "en": "general knowledge, not checked against a naming record; the usual saint of the name. The Wikidata match on a person named Amandus does not fit.",
+    "nl": "algemene kennis, niet nagekeken in een naamgevingsbron; de gebruikelijke heilige met die naam. De Wikidata-match met een persoon die Amandus heet past niet."
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "8b2b0f04"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "369fe87d"
+     }
+    }
    }
   },
   {
@@ -35,7 +60,16 @@
    "entity_description": null,
    "confidence": 0.4,
    "reason": {
-    "en": "The Wikidata match on a person named Den does not fit. The word reads as a local name with no namesake"
+    "en": "The Wikidata match on a person named Den does not fit. The word reads as a local name with no namesake",
+    "nl": "De Wikidata-match met een persoon die Den heet past niet. Het woord lijkt een plaatselijke naam zonder naamgever"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "59d9fe3a"
+     }
+    }
    }
   },
   {
@@ -47,7 +81,16 @@
    "entity_description": null,
    "confidence": 0.4,
    "reason": {
-    "en": "The Wikidata match on a person named Mathilda does not fit. A person may be meant; which one is not established"
+    "en": "The Wikidata match on a person named Mathilda does not fit. A person may be meant; which one is not established",
+    "nl": "De Wikidata-match met een persoon die Mathilda heet past niet. Mogelijk is een persoon bedoeld; welke staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "881ac67b"
+     }
+    }
    }
   },
   {
@@ -57,11 +100,27 @@
    "subcategory": null,
    "entity_label": "Peat",
    "entity_description": {
-    "en": "Peat, cut from the bog for fuel"
+    "en": "Peat, cut from the bog for fuel",
+    "nl": "Turf, uit het veen gestoken als brandstof"
    },
    "confidence": 0.75,
    "reason": {
-    "en": "general knowledge, not checked against a naming record; the Dutch word; rural peat roads. The Wikidata match on a person named Turf does not fit."
+    "en": "general knowledge, not checked against a naming record; the Dutch word; rural peat roads. The Wikidata match on a person named Turf does not fit.",
+    "nl": "algemene kennis, niet nagekeken in een naamgevingsbron; het Nederlandse woord; landelijke turfwegen. De Wikidata-match met een persoon die Turf heet past niet."
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "6e3cb2b4"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "33161dca"
+     }
+    }
    }
   },
   {
@@ -71,12 +130,28 @@
    "subcategory": "local_landscape_feature",
    "entity_label": "Beemd",
    "entity_description": {
-    "en": "Dutch field-name word for grassland in a stream valley, used in Brabant, Limburg and Belgium"
+    "en": "Dutch field-name word for grassland in a stream valley, used in Brabant, Limburg and Belgium",
+    "nl": "Nederlands veldnaamwoord voor grasland in een beekdal, gebruikt in Brabant, Limburg en België"
    },
    "confidence": 0.75,
    "source_url": "https://nl.wikipedia.org/wiki/Beemd",
    "reason": {
-    "en": "same plain name as Eindhoven's Beemdstraat (form submission https://github.com/straatwijsheid/knowledge/issues/33). The linked page supports what the word means; no source states that this street is named for it; that rests on reading the name. The Aa of Weerijs is about 151 m away, there is some grassland nearby, and the street adjoins Stokbeemd. Water and land use as mapped in OpenStreetMap today."
+    "en": "same plain name as Eindhoven's Beemdstraat (form submission https://github.com/straatwijsheid/knowledge/issues/33). The linked page supports what the word means; no source states that this street is named for it; that rests on reading the name. The Aa of Weerijs is about 151 m away, there is some grassland nearby, and the street adjoins Stokbeemd. Water and land use as mapped in OpenStreetMap today.",
+    "nl": "dezelfde gewone naam als de Beemdstraat in Eindhoven (formulierinzending https://github.com/straatwijsheid/knowledge/issues/33). De gelinkte pagina onderbouwt wat het woord betekent; geen bron zegt dat deze straat ernaar is genoemd; dat berust op het lezen van de naam. De Aa of Weerijs ligt ongeveer 151 m verderop, er is wat grasland in de buurt en de straat grenst aan Stokbeemd. Water en grondgebruik zoals nu in OpenStreetMap ingetekend."
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "7c36b868"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "79a4141e"
+     }
+    }
    }
   }
  ]

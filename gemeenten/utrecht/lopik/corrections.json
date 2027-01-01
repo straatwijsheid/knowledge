@@ -11,7 +11,16 @@
    },
    "confidence": 0.45,
    "reason": {
-    "en": "an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+    "en": "an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place",
+    "nl": "een ambachtsweg is een weg voor ambacht en handel, een zaak; met de hand vastgelegd, zodat de meerderheid bij gelijke namen er geen onbekende plaatselijke plek van kan maken"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "4ba4326a"
+     }
+    }
    }
   },
   {
@@ -23,7 +32,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word; not a person or place"
+    "en": "an ordinary word; not a person or place",
+    "nl": "een gewoon woord; geen persoon of plaats"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "667deef8"
+     }
+    }
    }
   },
   {
@@ -35,7 +53,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37b857dc"
+     }
+    }
    }
   },
   {
@@ -47,7 +74,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37b857dc"
+     }
+    }
    }
   },
   {
@@ -57,11 +93,27 @@
    "subcategory": "artist_visual",
    "entity_label": "Rembrandt",
    "entity_description": {
-    "en": "Dutch painter"
+    "en": "Dutch painter",
+    "nl": "Nederlandse schilder"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match named the wrong person or a place"
+    "en": "the automatic match named the wrong person or a place",
+    "nl": "de automatische match noemde de verkeerde persoon of een plaats"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "770a040f"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "7be269bc"
+     }
+    }
    }
   },
   {
@@ -73,7 +125,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an uitweg is a way out; the rose tag in OpenStreetMap does not fit"
+    "en": "an uitweg is a way out; the rose tag in OpenStreetMap does not fit",
+    "nl": "een uitweg is een weg naar buiten; de rozentag in OpenStreetMap past niet"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "1cd811bb"
+     }
+    }
    }
   },
   {
@@ -85,7 +146,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37b857dc"
+     }
+    }
    }
   },
   {
@@ -97,7 +167,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "named after the liberation in 1944-1945"
+    "en": "named after the liberation in 1944-1945",
+    "nl": "vernoemd naar de bevrijding in 1944-1945"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "f5412461"
+     }
+    }
    }
   },
   {
@@ -109,7 +188,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a tree"
+    "en": "a tree",
+    "nl": "een boom"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "3772490f"
+     }
+    }
    }
   }
  ]

@@ -7,13 +7,29 @@
    "subcategory": "local_landmark",
    "entity_label": "town hall",
    "entity_description": {
-    "en": "The former town hall of Sevenum, on the adjoining Raadhuisplein"
+    "en": "The former town hall of Sevenum, on the adjoining Raadhuisplein",
+    "nl": "Het voormalige raadhuis van Sevenum, aan het aangrenzende Raadhuisplein"
    },
    "confidence": 0.8,
    "reason": {
-    "en": "From form submission https://github.com/straatwijsheid/knowledge/issues/70: raadhuis means town hall, and the street is taken to be named after it. It runs to the Raadhuisplein, where the former town hall of Sevenum stands (Nu Horst aan de Maas, 17 April 2024). No naming record was found"
+    "en": "From form submission https://github.com/straatwijsheid/knowledge/issues/70: raadhuis means town hall, and the street is taken to be named after it. It runs to the Raadhuisplein, where the former town hall of Sevenum stands (Nu Horst aan de Maas, 17 April 2024). No naming record was found",
+    "nl": "Uit formulierinzending https://github.com/straatwijsheid/knowledge/issues/70: raadhuis betekent gemeentehuis, en de straat zou daarnaar zijn genoemd. Ze loopt naar het Raadhuisplein, waar het voormalige gemeentehuis van Sevenum staat (Nu Horst aan de Maas, 17 april 2024). Een naamgevingsbesluit is niet gevonden"
    },
-   "source_url": "https://www.nuhorstaandemaas.nl/nieuws/oude-gemeentehuis-sevenum-voorlopig-leeg"
+   "source_url": "https://www.nuhorstaandemaas.nl/nieuws/oude-gemeentehuis-sevenum-voorlopig-leeg",
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "9c6b53a6"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "524729b0"
+     }
+    }
+   }
   }
  ]
 }

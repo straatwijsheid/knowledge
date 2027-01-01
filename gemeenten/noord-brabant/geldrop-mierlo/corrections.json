@@ -7,11 +7,27 @@
    "subcategory": "explorer",
    "entity_label": "Amerigo Vespucci",
    "entity_description": {
-    "en": "Italian explorer (1454-1512), after whom America is named"
+    "en": "Italian explorer (1454-1512), after whom America is named",
+    "nl": "Italiaanse ontdekkingsreiziger (1454-1512), naar wie Amerika is genoemd"
    },
    "confidence": 0.8,
    "reason": {
-    "en": "the maintainer's note from the accuracy audit (2026-11-30); the adjoining street is Vasco da Gamastraat"
+    "en": "the maintainer's note from the accuracy audit (2026-11-30); the adjoining street is Vasco da Gamastraat",
+    "nl": "de aantekening van de beheerder bij de nauwkeurigheidscontrole (30-11-2026); de aangrenzende straat is de Vasco da Gamastraat"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "f3541335"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "d1bc6208"
+     }
+    }
    }
   },
   {
@@ -23,7 +39,16 @@
    "entity_description": null,
    "confidence": 0.4,
    "reason": {
-    "en": "The Wikidata match on a person named Josephine does not fit. What the name refers to is not established"
+    "en": "The Wikidata match on a person named Josephine does not fit. What the name refers to is not established",
+    "nl": "De Wikidata-match met een persoon die Josephine heet past niet. Waar de naam naar verwijst staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "b2b6fe55"
+     }
+    }
    }
   },
   {
@@ -33,11 +58,27 @@
    "subcategory": "literary_mythical_figure",
    "entity_label": "Meriadoc Brandybuck",
    "entity_description": {
-    "en": "Hobbit in Tolkien's The Lord of the Rings"
+    "en": "Hobbit in Tolkien's The Lord of the Rings",
+    "nl": "Hobbit in In de ban van de ring van Tolkien"
    },
    "confidence": 0.75,
    "reason": {
-    "en": "general knowledge, not checked against a naming record; Tolkien buurt. The Wikidata match on a person named Meriasek does not fit."
+    "en": "general knowledge, not checked against a naming record; Tolkien buurt. The Wikidata match on a person named Meriasek does not fit.",
+    "nl": "algemene kennis, niet nagekeken in een naamgevingsbron; Tolkienbuurt. De Wikidata-match met een persoon die Meriasek heet past niet."
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "471d1f0e"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "719ccaf1"
+     }
+    }
    }
   },
   {
@@ -47,12 +88,28 @@
    "subcategory": "local_landscape_feature",
    "entity_label": "Beemd",
    "entity_description": {
-    "en": "Dutch field-name word for grassland in a stream valley, used in Brabant, Limburg and Belgium"
+    "en": "Dutch field-name word for grassland in a stream valley, used in Brabant, Limburg and Belgium",
+    "nl": "Nederlands veldnaamwoord voor grasland in een beekdal, gebruikt in Brabant, Limburg en België"
    },
    "confidence": 0.75,
    "source_url": "https://nl.wikipedia.org/wiki/Beemd",
    "reason": {
-    "en": "same plain name as Eindhoven's Beemdstraat (form submission https://github.com/straatwijsheid/knowledge/issues/33). The linked page supports what the word means; no source states that this street is named for it; that rests on reading the name. The Kleine Dommel is about 84 m away and neighbouring street names refer to reeds, sedges and wetland. Water and land use as mapped in OpenStreetMap today."
+    "en": "same plain name as Eindhoven's Beemdstraat (form submission https://github.com/straatwijsheid/knowledge/issues/33). The linked page supports what the word means; no source states that this street is named for it; that rests on reading the name. The Kleine Dommel is about 84 m away and neighbouring street names refer to reeds, sedges and wetland. Water and land use as mapped in OpenStreetMap today.",
+    "nl": "dezelfde gewone naam als de Beemdstraat in Eindhoven (formulierinzending https://github.com/straatwijsheid/knowledge/issues/33). De gelinkte pagina onderbouwt wat het woord betekent; geen bron zegt dat deze straat ernaar is genoemd; dat berust op het lezen van de naam. De Kleine Dommel ligt ongeveer 84 m verderop en de straatnamen in de buurt verwijzen naar riet, zegge en drassig land. Water en grondgebruik zoals nu in OpenStreetMap ingetekend."
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "1117192e"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "79a4141e"
+     }
+    }
    }
   }
  ]

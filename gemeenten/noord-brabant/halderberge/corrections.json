@@ -9,7 +9,16 @@
    "entity_description": null,
    "confidence": 0.3,
    "reason": {
-    "en": "Wikidata matched an obscure place abroad; in context this is a local field, farm or road name"
+    "en": "Wikidata matched an obscure place abroad; in context this is a local field, farm or road name",
+    "nl": "Wikidata matchte een onbekende plaats in het buitenland; in deze context is het een plaatselijke veld-, boerderij- of wegnaam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "29592473"
+     }
+    }
    }
   },
   {
@@ -19,11 +28,27 @@
    "subcategory": null,
    "entity_label": "Burgemeester",
    "entity_description": {
-    "en": "The office of mayor, not a particular person"
+    "en": "The office of mayor, not a particular person",
+    "nl": "Het ambt van burgemeester, niet een bepaalde persoon"
    },
    "confidence": 0.6,
    "reason": {
-    "en": "the maintainer's note from the accuracy audit (2026-11-30)"
+    "en": "the maintainer's note from the accuracy audit (2026-11-30)",
+    "nl": "de aantekening van de beheerder bij de nauwkeurigheidscontrole (30-11-2026)"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "4632331b"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "28de8eda"
+     }
+    }
    }
   },
   {
@@ -33,11 +58,27 @@
    "subcategory": "religious",
    "entity_label": "Saint Martin",
    "entity_description": {
-    "en": "Martin of Tours, 4th-century bishop and saint"
+    "en": "Martin of Tours, 4th-century bishop and saint",
+    "nl": "Martinus van Tours, bisschop en heilige uit de 4e eeuw"
    },
    "confidence": 0.75,
    "reason": {
-    "en": "general knowledge, not checked against a naming record; a Sint street named after the saint"
+    "en": "general knowledge, not checked against a naming record; a Sint street named after the saint",
+    "nl": "algemene kennis, niet nagekeken in een naamgevingsbron; een Sint-straat, vernoemd naar de heilige"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "f9f7c61b"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "c9c532ca"
+     }
+    }
    }
   },
   {
@@ -47,11 +88,27 @@
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Alexia",
    "entity_description": {
-    "en": "Dutch princess (born 2005)"
+    "en": "Dutch princess (born 2005)",
+    "nl": "Nederlandse prinses (geboren in 2005)"
    },
    "confidence": 0.75,
    "reason": {
-    "en": "general knowledge, not checked against a naming record; royal buurten; one adjoins her sisters. The Wikidata match on a person named Alexia does not fit."
+    "en": "general knowledge, not checked against a naming record; royal buurten; one adjoins her sisters. The Wikidata match on a person named Alexia does not fit.",
+    "nl": "algemene kennis, niet nagekeken in een naamgevingsbron; koninklijke buurten; een ervan grenst aan haar zussen. De Wikidata-match met een persoon die Alexia heet past niet."
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "10233eba"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "fba5b7de"
+     }
+    }
    }
   },
   {
@@ -63,7 +120,16 @@
    "entity_description": null,
    "confidence": 0.4,
    "reason": {
-    "en": "The Wikidata match on a person named Karolina does not fit. A person may be meant; which one is not established"
+    "en": "The Wikidata match on a person named Karolina does not fit. A person may be meant; which one is not established",
+    "nl": "De Wikidata-match met een persoon die Karolina heet past niet. Mogelijk is een persoon bedoeld; welke staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "5a202c08"
+     }
+    }
    }
   }
  ]

@@ -11,7 +11,10 @@
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: OpenStreetMap way 806930604 carries the Wikidata item of Raadhuisplein; the name itself is a quay road"
+   "notes": {
+    "en": "Reviewed correction: OpenStreetMap way 806930604 carries the Wikidata item of Raadhuisplein; the name itself is a quay road",
+    "nl": "Reviewed correction: OpenStreetMap-way 806930604 draagt het Wikidata-item van het Raadhuisplein; de naam zelf is een kadeweg"
+   }
   },
   {
    "gemeente": "Mook en Middelaar",
@@ -23,7 +26,10 @@
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: the Wikidata street item names the German 'Rathaus' item; the town hall is meant"
+   "notes": {
+    "en": "Reviewed correction: the Wikidata street item names the German 'Rathaus' item; the town hall is meant",
+    "nl": "Reviewed correction: het Wikidata-item van de straat noemt het Duitse item 'Rathaus'; bedoeld is het gemeentehuis"
+   }
   }
  ]
 }
