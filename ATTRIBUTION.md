@@ -9,7 +9,8 @@ OpenStreetMap (© OpenStreetMap contributors, ODbL) for street names and etymolo
 boundaries. 
 Rotterdam entries with `"source": "gemeente_data"` are taken from Gemeente Rotterdam's *Straatnamen dataset openbaar*
 (https://rotterdam.maps.arcgis.com/apps/instant/basic/index.html?appid=1adc2c33f8ad42b78073c7ec3e81b8cb), CC-BY 4.0: the names, years and roles are summarised
-and translated from its descriptions, and some were corrected against it. `buurt_themes.json` for Rotterdam holds its
+and translated from its descriptions, and some were corrected against it. Their Dutch text (`entity_description.nl`) is our short rendering of the
+same facts and uses the dataset's own Dutch wording for roles and terms in places. `buurt_themes.json` for Rotterdam holds its
 buurt themes (wijkthema's) as published there (`theme_nl`) and our English translation of them (`theme`). Credit Gemeente Rotterdam when you reuse them.
 
 Contributors agree that their pull requests are released under CC-BY 4.0.
