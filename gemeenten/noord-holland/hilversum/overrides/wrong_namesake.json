@@ -3,6 +3,20 @@
  "overrides": [
   {
    "gemeente": "Hilversum",
+   "street": "Anemonestraat",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Anemone",
+   "entity_description": {
+    "en": "Flowering plant"
+   },
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Anémone' rejected: the match is a French actress"
+  },
+  {
+   "gemeente": "Hilversum",
    "street": "Dotterstraat",
    "category": "person",
    "subcategory": "other",

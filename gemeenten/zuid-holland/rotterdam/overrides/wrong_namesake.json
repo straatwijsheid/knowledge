@@ -3,6 +3,20 @@
  "overrides": [
   {
    "gemeente": "Rotterdam",
+   "street": "Anemonelaan",
+   "category": "thing",
+   "subcategory": "flora_flower",
+   "entity_label": "Anemone",
+   "entity_description": {
+    "en": "Flowering plant"
+   },
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Anémone' rejected: the match is a French actress"
+  },
+  {
+   "gemeente": "Rotterdam",
    "street": "Asserweg",
    "category": "person",
    "subcategory": "legal_scholar",
@@ -24,6 +38,20 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Automatic match 'Axel' rejected: the match is a singer; Axel is a town here"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Aziëweg",
+   "category": "place",
+   "subcategory": "continent",
+   "entity_label": "Asia",
+   "entity_description": {
+    "en": "Continent"
+   },
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Azie' rejected: the match is a Malaysian singer"
   },
   {
    "gemeente": "Rotterdam",
@@ -119,6 +147,18 @@
   },
   {
    "gemeente": "Rotterdam",
+   "street": "Maracas",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Maracás' rejected: a performer or athlete who goes by the street's one word"
+  },
+  {
+   "gemeente": "Rotterdam",
    "street": "Pinkstraat",
    "category": "person",
    "subcategory": "other",
@@ -140,6 +180,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Automatic match 'Rimon' rejected: a performer or athlete who goes by the street's one word"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Rosaliastraat",
+   "category": "person",
+   "subcategory": "other",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.3,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Rosalía' rejected: a performer or athlete who goes by the street's one word"
   },
   {
    "gemeente": "Rotterdam",

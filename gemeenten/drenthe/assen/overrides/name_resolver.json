@@ -15,6 +15,18 @@
   },
   {
    "gemeente": "Assen",
+   "street": "Afrikaweg",
+   "category": "place",
+   "subcategory": "country",
+   "entity_label": "Africa",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'country' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.509, margin 0.215)"
+  },
+  {
+   "gemeente": "Assen",
    "street": "Agaatstoep",
    "category": "thing",
    "subcategory": "mineral",

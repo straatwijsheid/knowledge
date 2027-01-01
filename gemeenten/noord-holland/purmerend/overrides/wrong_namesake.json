@@ -3,6 +3,20 @@
  "overrides": [
   {
    "gemeente": "Purmerend",
+   "street": "Aziëlaan",
+   "category": "place",
+   "subcategory": "continent",
+   "entity_label": "Asia",
+   "entity_description": {
+    "en": "Continent"
+   },
+   "confidence": 0.75,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Automatic match 'Azie' rejected: the match is a Malaysian singer"
+  },
+  {
+   "gemeente": "Purmerend",
    "street": "Hortensiastraat",
    "category": "thing",
    "subcategory": "flora_flower",
