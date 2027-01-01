@@ -19,7 +19,9 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Beilen",
-   "entity_description": "village in Drenthe",
+   "entity_description": {
+    "en": "village in Drenthe"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -331,7 +333,9 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Wapse",
-   "entity_description": "village in Westerveld",
+   "entity_description": {
+    "en": "village in Westerveld"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

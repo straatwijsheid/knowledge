@@ -8,7 +8,9 @@
    "entity_label": "Babinga",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Harlingen",
@@ -16,9 +18,13 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Anders Celsius",
-   "entity_description": "Swedish astronomer",
+   "entity_description": {
+    "en": "Swedish astronomer"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Harlingen",
@@ -28,7 +34,9 @@
    "entity_label": "industry",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an industrial estate; not a place named Industrie"
+   "reason": {
+    "en": "an industrial estate; not a place named Industrie"
+   }
   },
   {
    "gemeente": "Harlingen",
@@ -38,7 +46,9 @@
    "entity_label": "Ludinga",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Harlingen",
@@ -46,9 +56,13 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Rome",
-   "entity_description": "capital of Italy",
+   "entity_description": {
+    "en": "capital of Italy"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a smaller or different place of the same name"
+   "reason": {
+    "en": "the automatic match was a smaller or different place of the same name"
+   }
   },
   {
    "gemeente": "Harlingen",
@@ -58,7 +72,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Harlingen",
@@ -68,7 +84,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   }
  ]
 }

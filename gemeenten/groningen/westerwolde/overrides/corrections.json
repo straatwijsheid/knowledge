@@ -19,7 +19,9 @@
    "category": "thing",
    "subcategory": "development_concept",
    "entity_label": null,
-   "entity_description": "Trade, industry or profession term",
+   "entity_description": {
+    "en": "Trade, industry or profession term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -223,7 +225,9 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Odoorn",
-   "entity_description": "village in Borger-Odoorn",
+   "entity_description": {
+    "en": "village in Borger-Odoorn"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -259,7 +263,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Triton",
-   "entity_description": "sea god of Greek myth",
+   "entity_description": {
+    "en": "sea god of Greek myth"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -271,7 +277,9 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Veele",
-   "entity_description": "village in Westerwolde",
+   "entity_description": {
+    "en": "village in Westerwolde"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -307,7 +315,9 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Vlagtwedde",
-   "entity_description": "village in Westerwolde",
+   "entity_description": {
+    "en": "village in Westerwolde"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

@@ -8,7 +8,9 @@
    "entity_label": "bridge",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a street by a bridge; not Bruges"
+   "reason": {
+    "en": "a street by a bridge; not Bruges"
+   }
   },
   {
    "gemeente": "Enkhuizen",
@@ -18,7 +20,9 @@
    "entity_label": "Cheese",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the market sold, not a person"
+   "reason": {
+    "en": "what the market sold, not a person"
+   }
   },
   {
    "gemeente": "Enkhuizen",
@@ -28,7 +32,9 @@
    "entity_label": "Paul Kruger",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a leader of the Boer republics, in a neighbourhood named for the Boer war"
+   "reason": {
+    "en": "a leader of the Boer republics, in a neighbourhood named for the Boer war"
+   }
   },
   {
    "gemeente": "Enkhuizen",
@@ -38,7 +44,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Enkhuizen",
@@ -48,7 +56,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Enkhuizen",
@@ -58,7 +68,9 @@
    "entity_label": "knight",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "knights; not a place"
+   "reason": {
+    "en": "knights; not a place"
+   }
   },
   {
    "gemeente": "Enkhuizen",
@@ -68,7 +80,9 @@
    "entity_label": "Seaweed",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   }
  ]
 }

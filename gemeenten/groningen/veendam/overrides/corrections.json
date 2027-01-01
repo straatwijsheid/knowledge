@@ -43,7 +43,9 @@
    "category": "thing",
    "subcategory": "development_concept",
    "entity_label": null,
-   "entity_description": "Trade, industry or profession term",
+   "entity_description": {
+    "en": "Trade, industry or profession term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -79,7 +81,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Castor",
-   "entity_description": "twin of Pollux in Greek myth",
+   "entity_description": {
+    "en": "twin of Pollux in Greek myth"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +107,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Geert Teis",
-   "entity_description": "pen name of the Groningen writer G.W. Spitzen",
+   "entity_description": {
+    "en": "pen name of the Groningen writer G.W. Spitzen"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +121,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "George Martens",
-   "entity_description": "Groningen painter of De Ploeg",
+   "entity_description": {
+    "en": "Groningen painter of De Ploeg"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -235,7 +243,9 @@
    "category": "person",
    "subcategory": "other",
    "entity_label": "Jan Albert Sichterman",
-   "entity_description": "Groningen merchant of the Dutch East India Company",
+   "entity_description": {
+    "en": "Groningen merchant of the Dutch East India Company"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -283,7 +293,9 @@
    "category": "place",
    "subcategory": "region",
    "entity_label": "Westerwolde",
-   "entity_description": "region in the south-east of Groningen",
+   "entity_description": {
+    "en": "region in the south-east of Groningen"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

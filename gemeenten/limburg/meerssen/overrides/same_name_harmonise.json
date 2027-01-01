@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "fauna_mammal",
    "entity_label": "Hare",
-   "entity_description": "Lepus europaeus; Dutch name 'hazen'",
+   "entity_description": {
+    "en": "Lepus europaeus; Dutch name 'hazen'"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,

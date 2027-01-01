@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "local_landmark",
    "entity_label": "Waag (weigh house)",
-   "entity_description": "Historic public weighing house",
+   "entity_description": {
+    "en": "Historic public weighing house"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,

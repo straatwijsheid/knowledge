@@ -8,7 +8,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Blaricum",
@@ -18,7 +20,9 @@
    "entity_label": "Boissevain",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Blaricum",
@@ -28,7 +32,9 @@
    "entity_label": "De Gooijer",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Blaricum",
@@ -38,7 +44,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   "reason": {
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   }
   },
   {
    "gemeente": "Blaricum",
@@ -48,7 +56,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a sunken road (holle weg)"
+   "reason": {
+    "en": "a sunken road (holle weg)"
+   }
   },
   {
    "gemeente": "Blaricum",
@@ -58,7 +68,9 @@
    "entity_label": "Milky Way",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the Milky Way, or a milk route; the label named the river Melk"
+   "reason": {
+    "en": "the Milky Way, or a milk route; the label named the river Melk"
+   }
   },
   {
    "gemeente": "Blaricum",
@@ -66,9 +78,13 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Naarden",
-   "entity_description": "town in the Gooi",
+   "entity_description": {
+    "en": "town in the Gooi"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Blaricum",
@@ -78,7 +94,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Blaricum",
@@ -88,7 +106,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Blaricum",
@@ -98,7 +118,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Blaricum",
@@ -106,9 +128,13 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "William Henry Singer",
-   "entity_description": "American painter who settled in Laren",
+   "entity_description": {
+    "en": "American painter who settled in Laren"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   }
  ]
 }

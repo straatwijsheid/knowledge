@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Buitenhof",
-   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "entity_description": {
+    "en": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/6615125377",
@@ -19,7 +21,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Does",
-   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "entity_description": {
+    "en": "canal (OpenStreetMap waterway=canal); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/632573627",
@@ -31,7 +35,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Doespolder",
-   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "entity_description": {
+    "en": "locality (OpenStreetMap place=locality); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/7345332845",
@@ -43,7 +49,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Voorhof",
-   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "entity_description": {
+    "en": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/6615082942",

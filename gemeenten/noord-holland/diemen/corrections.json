@@ -8,7 +8,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Diemen",
@@ -18,7 +20,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Diemen",
@@ -26,9 +30,13 @@
    "category": "place",
    "subcategory": "castle_estate",
    "entity_label": "Hampton Court",
-   "entity_description": "royal palace near London",
+   "entity_description": {
+    "en": "royal palace near London"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Diemen",
@@ -36,9 +44,13 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Ouderkerk aan de Amstel",
-   "entity_description": "village on the Amstel",
+   "entity_description": {
+    "en": "village on the Amstel"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Diemen",
@@ -48,7 +60,9 @@
    "entity_label": "Red Cross",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the humanitarian organisation"
+   "reason": {
+    "en": "the humanitarian organisation"
+   }
   },
   {
    "gemeente": "Diemen",
@@ -56,9 +70,13 @@
    "category": "place",
    "subcategory": "foreign_town",
    "entity_label": "Solferino",
-   "entity_description": "town in Italy, site of the 1859 battle",
+   "entity_description": {
+    "en": "town in Italy, site of the 1859 battle"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Diemen",
@@ -68,7 +86,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   "reason": {
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   }
   }
  ]
 }

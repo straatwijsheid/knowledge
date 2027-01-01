@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Midbuul",
-   "entity_description": "buurtschap (hamlet) just south of Budel, in the gemeente Cranendonck",
+   "entity_description": {
+    "en": "buurtschap (hamlet) just south of Budel, in the gemeente Cranendonck"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": "https://nl.wikipedia.org/wiki/Midbuul",
@@ -19,7 +21,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "House of Orange-Nassau",
-   "entity_description": "royal house of the Dutch royal family",
+   "entity_description": {
+    "en": "royal house of the Dutch royal family"
+   },
    "confidence": 0.85,
    "source": "osm_etymology",
    "source_url": "https://www.wikidata.org/wiki/Q155483",
@@ -31,7 +35,9 @@
    "category": "thing",
    "subcategory": "organization",
    "entity_label": "Koninklijke Philips NV",
-   "entity_description": "Dutch multinational conglomerate corporation",
+   "entity_description": {
+    "en": "Dutch multinational conglomerate corporation"
+   },
    "confidence": 0.5,
    "source": "osm_etymology",
    "source_url": "https://www.wikidata.org/wiki/Q170416",
@@ -43,7 +49,9 @@
    "category": "place",
    "subcategory": "foreign_town",
    "entity_label": "Rome",
-   "entity_description": "capital and largest city of Italy",
+   "entity_description": {
+    "en": "capital and largest city of Italy"
+   },
    "confidence": 0.85,
    "source": "osm_etymology",
    "source_url": "https://www.wikidata.org/wiki/Q220",

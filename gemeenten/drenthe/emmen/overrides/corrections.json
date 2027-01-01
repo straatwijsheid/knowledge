@@ -19,7 +19,9 @@
    "category": "thing",
    "subcategory": "development_concept",
    "entity_label": null,
-   "entity_description": "Trade, industry or profession term",
+   "entity_description": {
+    "en": "Trade, industry or profession term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -79,7 +81,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade or craft term",
+   "entity_description": {
+    "en": "Trade or craft term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -211,7 +215,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Emmen",
-   "entity_description": "town in Drenthe",
+   "entity_description": {
+    "en": "town in Drenthe"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -223,7 +229,9 @@
    "category": "place",
    "subcategory": "country",
    "entity_label": "France",
-   "entity_description": "country in Europe",
+   "entity_description": {
+    "en": "country in Europe"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -295,7 +303,9 @@
    "category": "person",
    "subcategory": "mythological_legendary",
    "entity_label": "Hillegonda",
-   "entity_description": "legendary founder of Hillegersberg",
+   "entity_description": {
+    "en": "legendary founder of Hillegersberg"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -487,7 +497,9 @@
    "category": "person",
    "subcategory": "literary_mythical_figure",
    "entity_label": "Michel Ardan",
-   "entity_description": "space traveller in Jules Verne's novels",
+   "entity_description": {
+    "en": "space traveller in Jules Verne's novels"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -547,7 +559,9 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Odoorn",
-   "entity_description": "village in Borger-Odoorn",
+   "entity_description": {
+    "en": "village in Borger-Odoorn"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -751,7 +765,9 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Zuidlaren",
-   "entity_description": "village in Tynaarlo",
+   "entity_description": {
+    "en": "village in Tynaarlo"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

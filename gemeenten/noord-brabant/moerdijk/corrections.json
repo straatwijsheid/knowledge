@@ -6,9 +6,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Catharina-Amalia",
-   "entity_description": "Princess of Orange (born 2003)",
+   "entity_description": {
+    "en": "Princess of Orange (born 2003)"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; streets named after Maxima and her daughters adjoin or share the neighbourhood"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; streets named after Maxima and her daughters adjoin or share the neighbourhood"
+   }
   },
   {
    "gemeente": "Moerdijk",
@@ -16,9 +20,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Prince Friso of Orange-Nassau",
-   "entity_description": "Dutch prince (1968-2013)",
+   "entity_description": {
+    "en": "Dutch prince (1968-2013)"
+   },
    "confidence": 0.85,
-   "reason": "general knowledge, not checked against a naming record; adjoins streets named after other members of the royal family"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins streets named after other members of the royal family"
+   }
   },
   {
    "gemeente": "Moerdijk",
@@ -26,9 +34,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "King Haakon VII",
-   "entity_description": "King of Norway (1872-1957)",
+   "entity_description": {
+    "en": "King of Norway (1872-1957)"
+   },
    "confidence": 0.65,
-   "reason": "general knowledge, not checked against a naming record; adjoins a street named after Count Bernadotte"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins a street named after Count Bernadotte"
+   }
   },
   {
    "gemeente": "Moerdijk",
@@ -36,9 +48,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint John",
-   "entity_description": "Christian saint; which John is not established",
+   "entity_description": {
+    "en": "Christian saint; which John is not established"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; replaces the painter Geertgen tot Sint Jans; in 's-Hertogenbosch the adjoining Sint Janssingel is named after the saint"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; replaces the painter Geertgen tot Sint Jans; in 's-Hertogenbosch the adjoining Sint Janssingel is named after the saint"
+   }
   },
   {
    "gemeente": "Moerdijk",
@@ -48,7 +64,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Aleid does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Aleid does not fit. A person may be meant; which one is not established"
+   }
   },
   {
    "gemeente": "Moerdijk",
@@ -58,7 +76,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Beatrijs does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Beatrijs does not fit. A person may be meant; which one is not established"
+   }
   },
   {
    "gemeente": "Moerdijk",
@@ -66,9 +86,13 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": "Dynamo",
-   "entity_description": "Electrical generator",
+   "entity_description": {
+    "en": "Electrical generator"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; industrial estate. The Wikidata match on a person named Dynamo does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; industrial estate. The Wikidata match on a person named Dynamo does not fit."
+   }
   }
  ]
 }

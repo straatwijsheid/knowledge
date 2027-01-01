@@ -103,7 +103,9 @@
    "category": "place",
    "subcategory": "castle_estate",
    "entity_label": "De Eese",
-   "entity_description": "estate near Steenwijk",
+   "entity_description": {
+    "en": "estate near Steenwijk"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +117,9 @@
    "category": "place",
    "subcategory": "castle_estate",
    "entity_label": "De Eese",
-   "entity_description": "estate near Steenwijk",
+   "entity_description": {
+    "en": "estate near Steenwijk"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -139,7 +143,9 @@
    "category": "person",
    "subcategory": "military_naval",
    "entity_label": "Georg Schenck van Toutenburg",
-   "entity_description": "stadtholder of Friesland",
+   "entity_description": {
+    "en": "stadtholder of Friesland"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Bernadette",
-   "entity_description": "Bernadette Soubirous, saint of Lourdes (1844-1879)",
+   "entity_description": {
+    "en": "Bernadette Soubirous, saint of Lourdes (1844-1879)"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +33,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Winston Churchill",
-   "entity_description": "British statesman, soldier and writer (1874–1965)",
+   "entity_description": {
+    "en": "British statesman, soldier and writer (1874–1965)"
+   },
    "confidence": 0.85,
    "source": "osm_etymology",
    "source_url": "https://www.wikidata.org/wiki/Q8016",
@@ -55,7 +59,9 @@
    "category": "thing",
    "subcategory": null,
    "entity_label": "Indigo (colour)",
-   "entity_description": "Deep blue colour and dye",
+   "entity_description": {
+    "en": "Deep blue colour and dye"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -91,7 +97,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint James",
-   "entity_description": "Apostle and saint",
+   "entity_description": {
+    "en": "Apostle and saint"
+   },
    "confidence": 0.65,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +111,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint John",
-   "entity_description": "Christian saint; which John is not established",
+   "entity_description": {
+    "en": "Christian saint; which John is not established"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,

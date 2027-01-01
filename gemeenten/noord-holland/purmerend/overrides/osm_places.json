@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Gorsebos",
-   "entity_description": "park (OpenStreetMap leisure=park); the street is named after this local place",
+   "entity_description": {
+    "en": "park (OpenStreetMap leisure=park); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/6316650",
@@ -19,7 +21,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Kwadijkerpark",
-   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "entity_description": {
+    "en": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/11639208036",
@@ -31,7 +35,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Purmerbos",
-   "entity_description": "forest (OpenStreetMap landuse=forest); the street is named after this local place",
+   "entity_description": {
+    "en": "forest (OpenStreetMap landuse=forest); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/relation/11334858",

@@ -19,7 +19,9 @@
    "category": "place",
    "subcategory": "mountain",
    "entity_label": "Andes",
-   "entity_description": "mountain range in South America",
+   "entity_description": {
+    "en": "mountain range in South America"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +117,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Winston Churchill",
-   "entity_description": "British statesman and wartime prime minister (1874-1965)",
+   "entity_description": {
+    "en": "British statesman and wartime prime minister (1874-1965)"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -127,7 +131,9 @@
    "category": "place",
    "subcategory": "region",
    "entity_label": "Cornwall",
-   "entity_description": "county in south-west England",
+   "entity_description": {
+    "en": "county in south-west England"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -283,7 +289,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Madeira",
-   "entity_description": "Portuguese island",
+   "entity_description": {
+    "en": "Portuguese island"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -307,7 +315,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Martinique",
-   "entity_description": "island in the Caribbean",
+   "entity_description": {
+    "en": "island in the Caribbean"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -439,7 +449,9 @@
    "category": "place",
    "subcategory": "local_landmark",
    "entity_label": "Parque del Retiro",
-   "entity_description": "park in Madrid",
+   "entity_description": {
+    "en": "park in Madrid"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -475,7 +487,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Trinidad",
-   "entity_description": "island in the Caribbean",
+   "entity_description": {
+    "en": "island in the Caribbean"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -487,7 +501,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Triton",
-   "entity_description": "sea god of Greek myth",
+   "entity_description": {
+    "en": "sea god of Greek myth"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -571,7 +587,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Wielingen",
-   "entity_description": "sea channel in the Scheldt estuary",
+   "entity_description": {
+    "en": "sea channel in the Scheldt estuary"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -595,7 +613,9 @@
    "category": "place",
    "subcategory": "region",
    "entity_label": "Yellowstone",
-   "entity_description": "national park in the United States",
+   "entity_description": {
+    "en": "national park in the United States"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

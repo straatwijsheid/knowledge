@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Common quail",
-   "entity_description": "Coturnix coturnix; Dutch name 'kwartel'",
+   "entity_description": {
+    "en": "Coturnix coturnix; Dutch name 'kwartel'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Tit",
-   "entity_description": "Paridae; Dutch name 'mees'",
+   "entity_description": {
+    "en": "Paridae; Dutch name 'mees'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +35,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Spruce",
-   "entity_description": "Picea abies; Dutch name 'sparren'",
+   "entity_description": {
+    "en": "Picea abies; Dutch name 'sparren'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +49,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Alphons Diepenbrock",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -79,7 +87,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Finch",
-   "entity_description": "Fringillidae; Dutch name 'vink'",
+   "entity_description": {
+    "en": "Fringillidae; Dutch name 'vink'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -91,7 +101,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Sundew",
-   "entity_description": "Drosera; Dutch name 'zonnedauw'",
+   "entity_description": {
+    "en": "Drosera; Dutch name 'zonnedauw'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,

@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Laarwoud",
-   "entity_description": "historic=castle (OpenStreetMap historic=castle); the street is named after this local place",
+   "entity_description": {
+    "en": "historic=castle (OpenStreetMap historic=castle); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/280087923",
@@ -19,7 +21,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Akenveen",
-   "entity_description": "forest (OpenStreetMap landuse=forest); the street is named after this local place",
+   "entity_description": {
+    "en": "forest (OpenStreetMap landuse=forest); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/97078630",
@@ -31,7 +35,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Bruilweering",
-   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "entity_description": {
+    "en": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/relation/10121306",
@@ -43,7 +49,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "De Duinen",
-   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "entity_description": {
+    "en": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/82310450",
@@ -55,7 +63,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Fledders",
-   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "entity_description": {
+    "en": "locality (OpenStreetMap place=locality); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/13507711201",
@@ -67,7 +77,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Diepsloot",
-   "entity_description": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place",
+   "entity_description": {
+    "en": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/1343585407",
@@ -79,7 +91,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Groote Veen",
-   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "entity_description": {
+    "en": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/28289591",
@@ -91,7 +105,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Kweeklust",
-   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "entity_description": {
+    "en": "locality (OpenStreetMap place=locality); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/13507711212",
@@ -103,7 +119,9 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "Leemdobbe",
-   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "entity_description": {
+    "en": "body of water (OpenStreetMap natural=water); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/263413430",
@@ -115,7 +133,9 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "Moerdobbe",
-   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "entity_description": {
+    "en": "body of water (OpenStreetMap natural=water); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/263407991",
@@ -127,7 +147,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Noordma",
-   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "entity_description": {
+    "en": "locality (OpenStreetMap place=locality); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/12745189259",
@@ -139,7 +161,9 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "Okkenveen",
-   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "entity_description": {
+    "en": "body of water (OpenStreetMap natural=water); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/96573942",
@@ -151,7 +175,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Oosterbroek",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/48014969",
@@ -163,7 +189,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Oude Tolweg",
-   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "entity_description": {
+    "en": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/494863081",
@@ -175,7 +203,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Roozand",
-   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "entity_description": {
+    "en": "locality (OpenStreetMap place=locality); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/13451236990",
@@ -187,7 +217,9 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "Steendobbe",
-   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "entity_description": {
+    "en": "body of water (OpenStreetMap natural=water); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/263413441",
@@ -199,7 +231,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Vennebroek",
-   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "entity_description": {
+    "en": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/9023895966",
@@ -211,7 +245,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Vijftig Bunder",
-   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "entity_description": {
+    "en": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/218606050",
@@ -223,7 +259,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Vosbergen",
-   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "entity_description": {
+    "en": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/144141338",
@@ -235,7 +273,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Zeijer Laar",
-   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "entity_description": {
+    "en": "locality (OpenStreetMap place=locality); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/13507592399",
@@ -247,7 +287,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Zuursche Landen",
-   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "entity_description": {
+    "en": "locality (OpenStreetMap place=locality); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/13507711204",

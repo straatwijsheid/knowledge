@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Anemone",
-   "entity_description": "Anemone; Dutch name 'anemoon'",
+   "entity_description": {
+    "en": "Anemone; Dutch name 'anemoon'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Carnation (pink)",
-   "entity_description": "Dianthus; Dutch name 'anjer'",
+   "entity_description": {
+    "en": "Dianthus; Dutch name 'anjer'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +35,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Aster",
-   "entity_description": "Aster; Dutch name 'aster'",
+   "entity_description": {
+    "en": "Aster; Dutch name 'aster'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +49,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Begonia",
-   "entity_description": "Begonia; Dutch name 'begonia'",
+   "entity_description": {
+    "en": "Begonia; Dutch name 'begonia'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +75,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Buttercup",
-   "entity_description": "Ranunculus; Dutch name 'boterbloem'",
+   "entity_description": {
+    "en": "Ranunculus; Dutch name 'boterbloem'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -79,7 +89,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Broom",
-   "entity_description": "Cytisus scoparius; Dutch name 'brem'",
+   "entity_description": {
+    "en": "Cytisus scoparius; Dutch name 'brem'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -91,7 +103,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Chrysanthemum",
-   "entity_description": "Chrysanthemum; Dutch name 'chrysant'",
+   "entity_description": {
+    "en": "Chrysanthemum; Dutch name 'chrysant'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +117,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Clematis",
-   "entity_description": "Clematis; Dutch name 'clematis'",
+   "entity_description": {
+    "en": "Clematis; Dutch name 'clematis'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +131,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Clivia",
-   "entity_description": "Clivia miniata; Dutch name 'clivia'",
+   "entity_description": {
+    "en": "Clivia miniata; Dutch name 'clivia'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -127,7 +145,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Crocus",
-   "entity_description": "Crocus; Dutch name 'crocus'",
+   "entity_description": {
+    "en": "Crocus; Dutch name 'crocus'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -139,7 +159,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Pine",
-   "entity_description": "Pinus; Dutch name 'den'",
+   "entity_description": {
+    "en": "Pinus; Dutch name 'den'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -151,7 +173,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Pine",
-   "entity_description": "Pinus; Dutch name 'den'",
+   "entity_description": {
+    "en": "Pinus; Dutch name 'den'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -163,7 +187,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Rudolf Diesel",
-   "entity_description": "Scientist or inventor",
+   "entity_description": {
+    "en": "Scientist or inventor"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -175,7 +201,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Henri Dunant",
-   "entity_description": "Scientist or inventor",
+   "entity_description": {
+    "en": "Scientist or inventor"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -187,7 +215,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Oak",
-   "entity_description": "Quercus; Dutch name 'eik'",
+   "entity_description": {
+    "en": "Quercus; Dutch name 'eik'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -199,7 +229,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Alder",
-   "entity_description": "Alnus glutinosa; Dutch name 'els'",
+   "entity_description": {
+    "en": "Alnus glutinosa; Dutch name 'els'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -211,7 +243,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Alder",
-   "entity_description": "Alnus glutinosa; Dutch name 'elzen'",
+   "entity_description": {
+    "en": "Alnus glutinosa; Dutch name 'elzen'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -223,7 +257,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Black-tailed godwit",
-   "entity_description": "Limosa limosa; Dutch name 'grutto'",
+   "entity_description": {
+    "en": "Limosa limosa; Dutch name 'grutto'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -235,7 +271,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Johan Barthold Jongkind",
-   "entity_description": "Painter",
+   "entity_description": {
+    "en": "Painter"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -247,7 +285,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Guglielmo Marconi",
-   "entity_description": "Scientist or inventor",
+   "entity_description": {
+    "en": "Scientist or inventor"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -259,7 +299,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "House of Orange",
-   "entity_description": "Name shared by several people; only the kind of namesake is asserted",
+   "entity_description": {
+    "en": "Name shared by several people; only the kind of namesake is asserted"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -295,7 +337,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Herman Schaepman",
-   "entity_description": "Writer or poet",
+   "entity_description": {
+    "en": "Writer or poet"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -319,7 +363,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Elder",
-   "entity_description": "Sambucus nigra; Dutch name 'vlier'",
+   "entity_description": {
+    "en": "Sambucus nigra; Dutch name 'vlier'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

@@ -19,7 +19,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Alexia",
-   "entity_description": "Dutch princess (born 2005)",
+   "entity_description": {
+    "en": "Dutch princess (born 2005)"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +33,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Ariane",
-   "entity_description": "Dutch princess (born 2007)",
+   "entity_description": {
+    "en": "Dutch princess (born 2007)"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +47,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Benedicta, first abbess of Thorn",
-   "entity_description": "Traditionally the daughter of Hilsondis and first abbess of Thorn; Dutch Wikipedia says the name Benedicta was supplied by a 13th-century chronicler",
+   "entity_description": {
+    "en": "Traditionally the daughter of Hilsondis and first abbess of Thorn; Dutch Wikipedia says the name Benedicta was supplied by a 13th-century chronicler"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": "https://nl.wikipedia.org/wiki/Hilsondis",
@@ -55,7 +61,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Our Lady of Fátima",
-   "entity_description": "The Virgin Mary as venerated at Fátima in Portugal",
+   "entity_description": {
+    "en": "The Virgin Mary as venerated at Fátima in Portugal"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -79,7 +87,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Anthony",
-   "entity_description": "Christian saint; which Anthony is not established",
+   "entity_description": {
+    "en": "Christian saint; which Anthony is not established"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -91,7 +101,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Martin",
-   "entity_description": "Martin of Tours, 4th-century bishop and saint",
+   "entity_description": {
+    "en": "Martin of Tours, 4th-century bishop and saint"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +127,9 @@
    "category": "thing",
    "subcategory": null,
    "entity_label": "Peat",
-   "entity_description": "Peat, cut from the bog for fuel",
+   "entity_description": {
+    "en": "Peat, cut from the bog for fuel"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,

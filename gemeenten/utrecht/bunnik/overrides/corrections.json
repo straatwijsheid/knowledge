@@ -79,7 +79,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Rhine",
-   "entity_description": "river; road towards it",
+   "entity_description": {
+    "en": "river; road towards it"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

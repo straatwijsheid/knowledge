@@ -19,7 +19,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": null,
-   "entity_description": "Probably named after a person; kind inferred from the buurt 'Hoge Akker', where 13 other streets are named after the same kind of person",
+   "entity_description": {
+    "en": "Probably named after a person; kind inferred from the buurt 'Hoge Akker', where 13 other streets are named after the same kind of person"
+   },
    "confidence": 0.3,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +33,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": null,
-   "entity_description": "Probably named after a person; kind inferred from the buurt 'West 2', where 16 other streets are named after the same kind of person",
+   "entity_description": {
+    "en": "Probably named after a person; kind inferred from the buurt 'West 2', where 16 other streets are named after the same kind of person"
+   },
    "confidence": 0.3,
    "source": "claude_knowledge",
    "source_url": null,
@@ -55,7 +59,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade or industry term",
+   "entity_description": {
+    "en": "Trade or industry term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,

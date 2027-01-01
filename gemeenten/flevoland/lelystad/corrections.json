@@ -8,7 +8,9 @@
    "entity_label": "Agora, a market square",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Lelystad",
@@ -18,7 +20,9 @@
    "entity_label": "Agora, a market square",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Lelystad",
@@ -28,7 +32,9 @@
    "entity_label": "Agora, a market square",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Lelystad",
@@ -38,7 +44,9 @@
    "entity_label": "Airport",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Lelystad",
@@ -48,7 +56,9 @@
    "entity_label": "Unity",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Lelystad",
@@ -58,7 +68,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Lelystad",
@@ -68,7 +80,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "'marke' is the old common land of a village, not the Belgian place"
+   "reason": {
+    "en": "'marke' is the old common land of a village, not the Belgian place"
+   }
   },
   {
    "gemeente": "Lelystad",
@@ -78,7 +92,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Lelystad",
@@ -88,7 +104,9 @@
    "entity_label": "Memel",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the river; the automatic match named something else"
+   "reason": {
+    "en": "the river; the automatic match named something else"
+   }
   },
   {
    "gemeente": "Lelystad",
@@ -98,7 +116,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Lelystad",
@@ -108,7 +128,9 @@
    "entity_label": "Pitch",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Lelystad",
@@ -118,7 +140,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Lelystad",
@@ -128,7 +152,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Lelystad",
@@ -136,9 +162,13 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Visby",
-   "entity_description": "town on Gotland, Sweden",
+   "entity_description": {
+    "en": "town on Gotland, Sweden"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a smaller or different place of the same name"
+   "reason": {
+    "en": "the automatic match was a smaller or different place of the same name"
+   }
   }
  ]
 }

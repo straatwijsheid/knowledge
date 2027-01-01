@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Historic office",
+   "entity_description": {
+    "en": "Historic office"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": "development_concept",
    "entity_label": null,
-   "entity_description": "Industry / logistics term",
+   "entity_description": {
+    "en": "Industry / logistics term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,

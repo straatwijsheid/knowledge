@@ -31,7 +31,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Charles Darwin",
-   "entity_description": "British naturalist",
+   "entity_description": {
+    "en": "British naturalist"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +45,9 @@
    "category": "person",
    "subcategory": "military",
    "entity_label": "Michiel de Ruyter",
-   "entity_description": "Dutch admiral",
+   "entity_description": {
+    "en": "Dutch admiral"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -235,7 +239,9 @@
    "category": "person",
    "subcategory": "military",
    "entity_label": "Piet Hein",
-   "entity_description": "Dutch admiral",
+   "entity_description": {
+    "en": "Dutch admiral"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

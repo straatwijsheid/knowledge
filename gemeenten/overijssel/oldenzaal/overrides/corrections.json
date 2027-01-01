@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Corfu",
-   "entity_description": "island in Greece",
+   "entity_description": {
+    "en": "island in Greece"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Elba",
-   "entity_description": "island in Italy",
+   "entity_description": {
+    "en": "island in Italy"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -79,7 +83,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Kos",
-   "entity_description": "island in Greece",
+   "entity_description": {
+    "en": "island in Greece"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +121,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Rhodes",
-   "entity_description": "island in Greece",
+   "entity_description": {
+    "en": "island in Greece"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -187,7 +195,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Water spider",
-   "entity_description": "Spider that lives under water (Argyroneta aquatica)",
+   "entity_description": {
+    "en": "Spider that lives under water (Argyroneta aquatica)"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

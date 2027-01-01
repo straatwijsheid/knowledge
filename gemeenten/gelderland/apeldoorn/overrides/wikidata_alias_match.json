@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Aristotle",
-   "entity_description": "Greek philosopher",
+   "entity_description": {
+    "en": "Greek philosopher"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": "https://www.wikidata.org/wiki/Q868",
@@ -19,7 +21,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Charles V, Holy Roman Emperor",
-   "entity_description": "Holy Roman Emperor from 1519 to 1556 (1500–1558)",
+   "entity_description": {
+    "en": "Holy Roman Emperor from 1519 to 1556 (1500–1558)"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": "https://www.wikidata.org/wiki/Q32500",
@@ -31,7 +35,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Juliana of the Netherlands",
-   "entity_description": "Queen of the Netherlands from 1948 to 1980 (1909-2004)",
+   "entity_description": {
+    "en": "Queen of the Netherlands from 1948 to 1980 (1909-2004)"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": "https://www.wikidata.org/wiki/Q154946",
@@ -43,7 +49,9 @@
    "category": "person",
    "subcategory": "other",
    "entity_label": "Ptolemy of Epirus",
-   "entity_description": "ruler of Ancient Epirus",
+   "entity_description": {
+    "en": "ruler of Ancient Epirus"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": "https://www.wikidata.org/wiki/Q2622061",

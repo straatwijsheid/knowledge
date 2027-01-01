@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "development_concept",
    "entity_label": null,
-   "entity_description": "Trade, industry or profession term",
+   "entity_description": {
+    "en": "Trade, industry or profession term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade or craft term",
+   "entity_description": {
+    "en": "Trade or craft term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -175,7 +179,9 @@
    "category": "person",
    "subcategory": "military_naval",
    "entity_label": "Piet Hein",
-   "entity_description": "Dutch admiral",
+   "entity_description": {
+    "en": "Dutch admiral"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -235,7 +241,9 @@
    "category": "person",
    "subcategory": "military_naval",
    "entity_label": "Michiel de Ruyter",
-   "entity_description": "Dutch admiral",
+   "entity_description": {
+    "en": "Dutch admiral"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

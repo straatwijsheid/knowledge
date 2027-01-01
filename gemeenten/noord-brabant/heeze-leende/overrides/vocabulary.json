@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Eagle",
-   "entity_description": "Aquila; Dutch name 'arend'",
+   "entity_description": {
+    "en": "Aquila; Dutch name 'arend'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Birch",
-   "entity_description": "Betula; Dutch name 'berk'",
+   "entity_description": {
+    "en": "Betula; Dutch name 'berk'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +35,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Magpie",
-   "entity_description": "Pica pica; Dutch name 'ekster'",
+   "entity_description": {
+    "en": "Pica pica; Dutch name 'ekster'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +49,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Maple",
-   "entity_description": "Acer; Dutch name 'esdoorn'",
+   "entity_description": {
+    "en": "Acer; Dutch name 'esdoorn'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -55,7 +63,9 @@
    "category": "thing",
    "subcategory": "astronomy",
    "entity_label": "Komeet",
-   "entity_description": "Astronomy term",
+   "entity_description": {
+    "en": "Astronomy term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -79,7 +89,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Nightingale",
-   "entity_description": "Luscinia megarhynchos; Dutch name 'nachtegaal'",
+   "entity_description": {
+    "en": "Luscinia megarhynchos; Dutch name 'nachtegaal'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +115,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Heron",
-   "entity_description": "Ardea; Dutch name 'reiger'",
+   "entity_description": {
+    "en": "Ardea; Dutch name 'reiger'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +129,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Eurasian bittern",
-   "entity_description": "Botaurus stellaris; Dutch name 'roerdomp'",
+   "entity_description": {
+    "en": "Botaurus stellaris; Dutch name 'roerdomp'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -175,7 +191,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Spruce",
-   "entity_description": "Picea abies; Dutch name 'spar'",
+   "entity_description": {
+    "en": "Picea abies; Dutch name 'spar'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -187,7 +205,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Bird",
-   "entity_description": "Aves; Dutch name 'vogel'",
+   "entity_description": {
+    "en": "Aves; Dutch name 'vogel'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -199,7 +219,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Swallow",
-   "entity_description": "Hirundinidae; Dutch name 'zwaluw'",
+   "entity_description": {
+    "en": "Hirundinidae; Dutch name 'zwaluw'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -211,7 +233,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Swallow",
-   "entity_description": "Hirundinidae; Dutch name 'zwaluw'",
+   "entity_description": {
+    "en": "Hirundinidae; Dutch name 'zwaluw'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,

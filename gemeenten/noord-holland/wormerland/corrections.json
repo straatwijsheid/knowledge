@@ -8,7 +8,9 @@
    "entity_label": "Almanac",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Wormerland",
@@ -18,7 +20,9 @@
    "entity_label": "Aris",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Wormerland",
@@ -28,7 +32,9 @@
    "entity_label": "Jan Allan",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Wormerland",
@@ -38,7 +44,9 @@
    "entity_label": "Jan Kamp",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Wormerland",
@@ -48,7 +56,9 @@
    "entity_label": "Jan Kuijper",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Wormerland",
@@ -58,7 +68,9 @@
    "entity_label": "Jan van Hinte",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Wormerland",
@@ -68,7 +80,9 @@
    "entity_label": "Jan Leeghwater",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the drainage engineer"
+   "reason": {
+    "en": "the drainage engineer"
+   }
   },
   {
    "gemeente": "Wormerland",
@@ -78,7 +92,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Wormerland",
@@ -88,7 +104,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Wormerland",
@@ -96,9 +114,13 @@
    "category": "person",
    "subcategory": "other",
    "entity_label": "Jan Houtman",
-   "entity_description": "Dutch resistance fighter",
+   "entity_description": {
+    "en": "Dutch resistance fighter"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   }
  ]
 }

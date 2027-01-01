@@ -19,7 +19,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Hop",
-   "entity_description": "Humulus lupulus; Dutch name 'hop'",
+   "entity_description": {
+    "en": "Humulus lupulus; Dutch name 'hop'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +117,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Josephus Alberdingk Thijm",
-   "entity_description": "Dutch writer and art historian (1820-1889)",
+   "entity_description": {
+    "en": "Dutch writer and art historian (1820-1889)"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -319,7 +323,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Birch",
-   "entity_description": "Betula; Dutch name 'berk'",
+   "entity_description": {
+    "en": "Betula; Dutch name 'berk'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -367,7 +373,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Beech",
-   "entity_description": "Fagus sylvatica; Dutch name 'beuken'",
+   "entity_description": {
+    "en": "Fagus sylvatica; Dutch name 'beuken'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -379,7 +387,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Rushes",
-   "entity_description": "Juncus; Dutch name 'biezen'",
+   "entity_description": {
+    "en": "Juncus; Dutch name 'biezen'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -391,7 +401,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Rushes",
-   "entity_description": "Juncus; Dutch name 'biezen'",
+   "entity_description": {
+    "en": "Juncus; Dutch name 'biezen'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -439,7 +451,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Buckwheat",
-   "entity_description": "Fagopyrum esculentum; Dutch name 'boekweit'",
+   "entity_description": {
+    "en": "Fagopyrum esculentum; Dutch name 'boekweit'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -499,7 +513,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Buttercup",
-   "entity_description": "Ranunculus; Dutch name 'boterbloem'",
+   "entity_description": {
+    "en": "Ranunculus; Dutch name 'boterbloem'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -511,7 +527,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or leather-industry term",
+   "entity_description": {
+    "en": "Trade, guild or leather-industry term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -535,7 +553,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Broom",
-   "entity_description": "Cytisus scoparius; Dutch name 'brem'",
+   "entity_description": {
+    "en": "Cytisus scoparius; Dutch name 'brem'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -547,7 +567,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Broom",
-   "entity_description": "Cytisus scoparius; Dutch name 'brem'",
+   "entity_description": {
+    "en": "Cytisus scoparius; Dutch name 'brem'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -847,7 +869,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Peter Canisius",
-   "entity_description": "Dutch Jesuit saint (1521-1597)",
+   "entity_description": {
+    "en": "Dutch Jesuit saint (1521-1597)"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1051,7 +1075,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Regge",
-   "entity_description": "River",
+   "entity_description": {
+    "en": "River"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1255,7 +1281,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Thistle",
-   "entity_description": "Cirsium; Dutch name 'distel'",
+   "entity_description": {
+    "en": "Cirsium; Dutch name 'distel'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1267,7 +1295,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Alphons Ariëns",
-   "entity_description": "Dutch priest and Catholic social reformer (1860-1928)",
+   "entity_description": {
+    "en": "Dutch priest and Catholic social reformer (1860-1928)"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1303,7 +1333,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Herman Schaepman",
-   "entity_description": "Dutch priest and Catholic politician (1844-1903)",
+   "entity_description": {
+    "en": "Dutch priest and Catholic politician (1844-1903)"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1399,7 +1431,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or leather-industry term",
+   "entity_description": {
+    "en": "Trade, guild or leather-industry term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1435,7 +1469,9 @@
    "category": "person",
    "subcategory": "literary_mythical_figure",
    "entity_label": "Durendal",
-   "entity_description": "Sword of the hero Roland",
+   "entity_description": {
+    "en": "Sword of the hero Roland"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1459,7 +1495,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Oak",
-   "entity_description": "Quercus; Dutch name 'eik'",
+   "entity_description": {
+    "en": "Quercus; Dutch name 'eik'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1483,7 +1521,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Queen Emma",
-   "entity_description": "Queen consort and regent (1858-1934)",
+   "entity_description": {
+    "en": "Queen consort and regent (1858-1934)"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1519,7 +1559,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Heather",
-   "entity_description": "Erica; Dutch name 'erica'",
+   "entity_description": {
+    "en": "Erica; Dutch name 'erica'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1531,7 +1573,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Maple",
-   "entity_description": "Acer; Dutch name 'esdoorn'",
+   "entity_description": {
+    "en": "Acer; Dutch name 'esdoorn'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1591,7 +1635,9 @@
    "category": "person",
    "subcategory": "aviation_pioneer",
    "entity_label": "Anthony Fokker",
-   "entity_description": "Dutch aviation pioneer (1890-1939)",
+   "entity_description": {
+    "en": "Dutch aviation pioneer (1890-1939)"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1615,7 +1661,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Bog myrtle",
-   "entity_description": "Myrica gale; Dutch name 'gagel'",
+   "entity_description": {
+    "en": "Myrica gale; Dutch name 'gagel'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1627,7 +1675,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Gorse",
-   "entity_description": "Ulex europaeus; Dutch name 'gaspeldoorn'",
+   "entity_description": {
+    "en": "Ulex europaeus; Dutch name 'gaspeldoorn'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1639,7 +1689,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or leather-industry term",
+   "entity_description": {
+    "en": "Trade, guild or leather-industry term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1735,7 +1787,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or leather-industry term",
+   "entity_description": {
+    "en": "Trade, guild or leather-industry term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1747,7 +1801,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or leather-industry term",
+   "entity_description": {
+    "en": "Trade, guild or leather-industry term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1771,7 +1827,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Folke Bernadotte",
-   "entity_description": "Swedish diplomat, UN mediator (1895-1948)",
+   "entity_description": {
+    "en": "Swedish diplomat, UN mediator (1895-1948)"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1891,7 +1949,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Hedge bindweed",
-   "entity_description": "Calystegia sepium; Dutch name 'haagwinde'",
+   "entity_description": {
+    "en": "Calystegia sepium; Dutch name 'haagwinde'"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1903,7 +1963,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or leather-industry term",
+   "entity_description": {
+    "en": "Trade, guild or leather-industry term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2095,7 +2157,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or leather-industry term",
+   "entity_description": {
+    "en": "Trade, guild or leather-industry term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2191,7 +2255,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Dog",
-   "entity_description": "Canis lupus familiaris; Dutch name 'hond'",
+   "entity_description": {
+    "en": "Canis lupus familiaris; Dutch name 'hond'"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2239,7 +2305,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Hop",
-   "entity_description": "Humulus lupulus; Dutch name 'hop'",
+   "entity_description": {
+    "en": "Humulus lupulus; Dutch name 'hop'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2251,7 +2319,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or leather-industry term",
+   "entity_description": {
+    "en": "Trade, guild or leather-industry term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2371,7 +2441,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Jan van Eyck",
-   "entity_description": "Flemish painter (c. 1390-1441)",
+   "entity_description": {
+    "en": "Flemish painter (c. 1390-1441)"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2395,7 +2467,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Hieronymus Bosch",
-   "entity_description": "Dutch painter (c. 1450-1516)",
+   "entity_description": {
+    "en": "Dutch painter (c. 1450-1516)"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2419,7 +2493,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Joanna, Duchess of Brabant",
-   "entity_description": "Duchess of Brabant (1322-1406)",
+   "entity_description": {
+    "en": "Duchess of Brabant (1322-1406)"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2455,7 +2531,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Queen Juliana",
-   "entity_description": "Queen of the Netherlands (1948-1980)",
+   "entity_description": {
+    "en": "Queen of the Netherlands (1948-1980)"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2515,7 +2593,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Chestnut",
-   "entity_description": "Castanea / Aesculus; Dutch name 'kastanje'",
+   "entity_description": {
+    "en": "Castanea / Aesculus; Dutch name 'kastanje'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2527,7 +2607,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Chestnut",
-   "entity_description": "Castanea / Aesculus; Dutch name 'kastanje'",
+   "entity_description": {
+    "en": "Castanea / Aesculus; Dutch name 'kastanje'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2647,7 +2729,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or leather-industry term",
+   "entity_description": {
+    "en": "Trade, guild or leather-industry term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2659,7 +2743,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Lapwing",
-   "entity_description": "Vanellus vanellus; Dutch name 'kievit'",
+   "entity_description": {
+    "en": "Vanellus vanellus; Dutch name 'kievit'"
+   },
    "confidence": 0.3,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2671,7 +2757,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Northern lapwing",
-   "entity_description": "Vanellus vanellus; Dutch name 'kivits'",
+   "entity_description": {
+    "en": "Vanellus vanellus; Dutch name 'kivits'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2695,7 +2783,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Clover",
-   "entity_description": "Trifolium; Dutch name 'klaver'",
+   "entity_description": {
+    "en": "Trifolium; Dutch name 'klaver'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2959,7 +3049,9 @@
    "category": "person",
    "subcategory": "aviation_pioneer",
    "entity_label": null,
-   "entity_description": "Probably named after a person; kind inferred from the buurt 'omg. 't Westend', where 3 other streets are named after the same kind of person",
+   "entity_description": {
+    "en": "Probably named after a person; kind inferred from the buurt 'omg. 't Westend', where 3 other streets are named after the same kind of person"
+   },
    "confidence": 0.3,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3055,7 +3147,9 @@
    "category": "thing",
    "subcategory": "flora_herb",
    "entity_label": "Lavender",
-   "entity_description": "Lavandula; Dutch name 'lavendel'",
+   "entity_description": {
+    "en": "Lavandula; Dutch name 'lavendel'"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3091,7 +3185,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Rowan",
-   "entity_description": "Sorbus aucuparia; Dutch name 'lijsterbes'",
+   "entity_description": {
+    "en": "Sorbus aucuparia; Dutch name 'lijsterbes'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3103,7 +3199,9 @@
    "category": "person",
    "subcategory": "aviation_pioneer",
    "entity_label": "Charles Lindbergh",
-   "entity_description": "American aviator (1902-1974)",
+   "entity_description": {
+    "en": "American aviator (1902-1974)"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3115,7 +3213,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Lime (linden)",
-   "entity_description": "Tilia; Dutch name 'linde'",
+   "entity_description": {
+    "en": "Tilia; Dutch name 'linde'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3163,7 +3263,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or leather-industry term",
+   "entity_description": {
+    "en": "Trade, guild or leather-industry term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3175,7 +3277,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Lupin",
-   "entity_description": "Lupinus; Dutch name 'lupine'",
+   "entity_description": {
+    "en": "Lupinus; Dutch name 'lupine'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3187,7 +3291,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Alfalfa (lucerne)",
-   "entity_description": "Medicago sativa; Dutch name 'luzerne'",
+   "entity_description": {
+    "en": "Medicago sativa; Dutch name 'luzerne'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3211,7 +3317,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Daisy",
-   "entity_description": "Bellis perennis; Dutch name 'madelief'",
+   "entity_description": {
+    "en": "Bellis perennis; Dutch name 'madelief'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3223,7 +3331,9 @@
    "category": "thing",
    "subcategory": "flora_herb",
    "entity_label": "Marjoram",
-   "entity_description": "Origanum majorana; Dutch name 'majoraan'",
+   "entity_description": {
+    "en": "Origanum majorana; Dutch name 'majoraan'"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3271,7 +3381,9 @@
    "category": "person",
    "subcategory": "aviation_pioneer",
    "entity_label": null,
-   "entity_description": "Probably named after a person; kind inferred from the buurt 'omg. 't Westend', where 3 other streets are named after the same kind of person",
+   "entity_description": {
+    "en": "Probably named after a person; kind inferred from the buurt 'omg. 't Westend', where 3 other streets are named after the same kind of person"
+   },
    "confidence": 0.3,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3307,7 +3419,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Hawthorn",
-   "entity_description": "Crataegus; Dutch name 'meidoorn'",
+   "entity_description": {
+    "en": "Crataegus; Dutch name 'meidoorn'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3343,7 +3457,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Medlar",
-   "entity_description": "Mespilus germanica; Dutch name 'mispel'",
+   "entity_description": {
+    "en": "Mespilus germanica; Dutch name 'mispel'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3427,7 +3543,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Willem Nolens",
-   "entity_description": "Dutch priest and politician (1860-1931)",
+   "entity_description": {
+    "en": "Dutch priest and politician (1860-1931)"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3583,7 +3701,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Elm",
-   "entity_description": "Ulmus; Dutch name 'olmen'",
+   "entity_description": {
+    "en": "Ulmus; Dutch name 'olmen'"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3859,7 +3979,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Grey partridge",
-   "entity_description": "Perdix perdix; Dutch name 'patrijs'",
+   "entity_description": {
+    "en": "Perdix perdix; Dutch name 'patrijs'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3907,7 +4029,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Pieter Bruegel",
-   "entity_description": "Flemish painter (c. 1525-1569)",
+   "entity_description": {
+    "en": "Flemish painter (c. 1525-1569)"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3931,7 +4055,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Plane tree",
-   "entity_description": "Platanus; Dutch name 'plataan'",
+   "entity_description": {
+    "en": "Platanus; Dutch name 'plataan'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3943,7 +4069,9 @@
    "category": "person",
    "subcategory": "aviation_pioneer",
    "entity_label": "Albert Plesman",
-   "entity_description": "Founder of KLM (1889-1953)",
+   "entity_description": {
+    "en": "Founder of KLM (1889-1953)"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3991,7 +4119,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Prunus (cherry/plum)",
-   "entity_description": "Prunus; Dutch name 'prunus'",
+   "entity_description": {
+    "en": "Prunus; Dutch name 'prunus'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4099,7 +4229,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Reed",
-   "entity_description": "Phragmites australis; Dutch name 'riet'",
+   "entity_description": {
+    "en": "Phragmites australis; Dutch name 'riet'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4159,7 +4291,9 @@
    "category": "thing",
    "subcategory": "flora_herb",
    "entity_label": "Rosemary",
-   "entity_description": "Salvia rosmarinus; Dutch name 'rozemarijn'",
+   "entity_description": {
+    "en": "Salvia rosmarinus; Dutch name 'rozemarijn'"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4207,7 +4341,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or leather-industry term",
+   "entity_description": {
+    "en": "Trade, guild or leather-industry term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4219,7 +4355,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": null,
-   "entity_description": "Probably named after a person; kind inferred from the buurt 'Omg. Levenskerk/Boomgaard', where 4 other streets are named after the same kind of person",
+   "entity_description": {
+    "en": "Probably named after a person; kind inferred from the buurt 'Omg. Levenskerk/Boomgaard', where 4 other streets are named after the same kind of person"
+   },
    "confidence": 0.3,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4447,7 +4585,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or leather-industry term",
+   "entity_description": {
+    "en": "Trade, guild or leather-industry term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4459,7 +4599,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": "Sputnik",
-   "entity_description": "First artificial satellite",
+   "entity_description": {
+    "en": "First artificial satellite"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4531,7 +4673,9 @@
    "category": "place",
    "subcategory": "foreign_town",
    "entity_label": "Sprendlingen",
-   "entity_description": "German partner town",
+   "entity_description": {
+    "en": "German partner town"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4543,7 +4687,9 @@
    "category": "place",
    "subcategory": "foreign_town",
    "entity_label": "Sprendlingen",
-   "entity_description": "German partner town",
+   "entity_description": {
+    "en": "German partner town"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4603,7 +4749,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": "Telstar",
-   "entity_description": "Communications satellite",
+   "entity_description": {
+    "en": "Communications satellite"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4771,7 +4919,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Fern",
-   "entity_description": "Pteridophyta; Dutch name 'varen'",
+   "entity_description": {
+    "en": "Pteridophyta; Dutch name 'varen'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4795,7 +4945,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or leather-industry term",
+   "entity_description": {
+    "en": "Trade, guild or leather-industry term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4819,7 +4971,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Finch",
-   "entity_description": "Fringillidae; Dutch name 'vinken'",
+   "entity_description": {
+    "en": "Fringillidae; Dutch name 'vinken'"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4843,7 +4997,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Flax",
-   "entity_description": "Linum usitatissimum; Dutch name 'vlas'",
+   "entity_description": {
+    "en": "Linum usitatissimum; Dutch name 'vlas'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4999,7 +5155,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Vetch",
-   "entity_description": "Vicia; Dutch name 'wikke'",
+   "entity_description": {
+    "en": "Vicia; Dutch name 'wikke'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -5023,7 +5181,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Willow",
-   "entity_description": "Salix; Dutch name 'wilgen'",
+   "entity_description": {
+    "en": "Salix; Dutch name 'wilgen'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -5047,7 +5207,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "William the Silent",
-   "entity_description": "Prince of Orange (1533-1584)",
+   "entity_description": {
+    "en": "Prince of Orange (1533-1584)"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -5131,7 +5293,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Sedge",
-   "entity_description": "Carex; Dutch name 'zegge'",
+   "entity_description": {
+    "en": "Carex; Dutch name 'zegge'"
+   },
    "confidence": 0.3,
    "source": "claude_knowledge",
    "source_url": null,
@@ -5143,7 +5307,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Zoom",
-   "entity_description": "Waterway",
+   "entity_description": {
+    "en": "Waterway"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,

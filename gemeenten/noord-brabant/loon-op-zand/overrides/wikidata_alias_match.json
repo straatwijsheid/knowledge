@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Adriaen Brouwer",
-   "entity_description": "Flemish painter (1605–1638)",
+   "entity_description": {
+    "en": "Flemish painter (1605–1638)"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": "https://www.wikidata.org/wiki/Q364139",
@@ -19,7 +21,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Johannes Vermeer",
-   "entity_description": "Dutch painter (1632–1675)",
+   "entity_description": {
+    "en": "Dutch painter (1632–1675)"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": "https://www.wikidata.org/wiki/Q41264",
@@ -31,7 +35,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Jacob van Es",
-   "entity_description": "Flemish painter (1596–1666)",
+   "entity_description": {
+    "en": "Flemish painter (1596–1666)"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": "https://www.wikidata.org/wiki/Q705902",

@@ -91,7 +91,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Niels Bohr",
-   "entity_description": "Danish physicist",
+   "entity_description": {
+    "en": "Danish physicist"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -535,7 +537,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Joost van den Vondel",
-   "entity_description": "Dutch poet and playwright",
+   "entity_description": {
+    "en": "Dutch poet and playwright"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

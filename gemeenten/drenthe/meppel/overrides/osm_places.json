@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Buitenhaven",
-   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "entity_description": {
+    "en": "canal (OpenStreetMap waterway=canal); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/206642319",
@@ -19,7 +21,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "De Kolk",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/47258808",
@@ -31,7 +35,9 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "Engelgaarde",
-   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "entity_description": {
+    "en": "body of water (OpenStreetMap natural=water); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/88901510",
@@ -43,7 +49,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Groenmarkt",
-   "entity_description": "square (OpenStreetMap place=square); the street is named after this local place",
+   "entity_description": {
+    "en": "square (OpenStreetMap place=square); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/1177865154",
@@ -55,7 +63,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Kolderveense Bovenboer",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/47338793",
@@ -67,7 +77,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Kraloo",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/47256452",
@@ -79,7 +91,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Leenders",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/47211390",
@@ -91,7 +105,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Nijeveense Bovenboer",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/47341336",
@@ -103,7 +119,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Prinsengracht",
-   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "entity_description": {
+    "en": "canal (OpenStreetMap waterway=canal); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/1135577839",
@@ -115,7 +133,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Reest",
-   "entity_description": "river (OpenStreetMap waterway=river); the street is named after this local place",
+   "entity_description": {
+    "en": "river (OpenStreetMap waterway=river); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/165309192",
@@ -127,7 +147,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Reest",
-   "entity_description": "river (OpenStreetMap waterway=river); the street is named after this local place",
+   "entity_description": {
+    "en": "river (OpenStreetMap waterway=river); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/165309192",
@@ -139,7 +161,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Reest",
-   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "entity_description": {
+    "en": "stream (OpenStreetMap waterway=stream); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/460779592",
@@ -151,7 +175,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Slingenberg",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/47175833",

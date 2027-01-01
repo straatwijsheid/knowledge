@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Maple",
-   "entity_description": "Acer; Dutch name 'esdoorn'",
+   "entity_description": {
+    "en": "Acer; Dutch name 'esdoorn'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": "flora_herb",
    "entity_label": "Rosemary",
-   "entity_description": "Salvia rosmarinus; Dutch name 'rozemarijn'",
+   "entity_description": {
+    "en": "Salvia rosmarinus; Dutch name 'rozemarijn'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -55,7 +59,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Golden oriole",
-   "entity_description": "Oriolus oriolus; Dutch name 'wielewaal'",
+   "entity_description": {
+    "en": "Oriolus oriolus; Dutch name 'wielewaal'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,

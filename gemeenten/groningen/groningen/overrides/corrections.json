@@ -55,7 +55,9 @@
    "category": "thing",
    "subcategory": "development_concept",
    "entity_label": null,
-   "entity_description": "Trade, industry or profession term",
+   "entity_description": {
+    "en": "Trade, industry or profession term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -127,7 +129,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade or craft term",
+   "entity_description": {
+    "en": "Trade or craft term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -607,7 +611,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Manado",
-   "entity_description": "city in Indonesia",
+   "entity_description": {
+    "en": "city in Indonesia"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -643,7 +649,9 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Middelbert",
-   "entity_description": "village in Groningen",
+   "entity_description": {
+    "en": "village in Groningen"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -679,7 +687,9 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Oldersum",
-   "entity_description": "village in East Frisia",
+   "entity_description": {
+    "en": "village in East Frisia"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -691,7 +701,9 @@
    "category": "place",
    "subcategory": "region",
    "entity_label": "Ommelanden",
-   "entity_description": "the countryside around the city of Groningen",
+   "entity_description": {
+    "en": "the countryside around the city of Groningen"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -727,7 +739,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Perseus",
-   "entity_description": "hero of Greek myth",
+   "entity_description": {
+    "en": "hero of Greek myth"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -787,7 +801,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Selwerd",
-   "entity_description": "district of the city of Groningen",
+   "entity_description": {
+    "en": "district of the city of Groningen"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -919,7 +935,9 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Waterloo",
-   "entity_description": "town in Belgium, site of the 1815 battle",
+   "entity_description": {
+    "en": "town in Belgium, site of the 1815 battle"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1003,7 +1021,9 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Zuidlaren",
-   "entity_description": "village in Tynaarlo",
+   "entity_description": {
+    "en": "village in Tynaarlo"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

@@ -31,7 +31,9 @@
    "category": "place",
    "subcategory": "dutch_east_indies",
    "entity_label": "Banten",
-   "entity_description": "city and region on Java, also called Bantam",
+   "entity_description": {
+    "en": "city and region on Java, also called Bantam"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -199,7 +201,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Marie of the Netherlands",
-   "entity_description": "daughter of Prince Frederick",
+   "entity_description": {
+    "en": "daughter of Prince Frederick"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

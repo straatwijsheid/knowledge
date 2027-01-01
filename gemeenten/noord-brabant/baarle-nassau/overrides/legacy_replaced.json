@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Alphen",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Breda",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +35,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Chaam",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +121,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Heikant",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -175,7 +183,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Cornflower",
-   "entity_description": "Centaurea cyanus; Dutch name 'korenbloem'",
+   "entity_description": {
+    "en": "Centaurea cyanus; Dutch name 'korenbloem'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -331,7 +341,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade term",
+   "entity_description": {
+    "en": "Trade term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -343,7 +355,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Wildert",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,

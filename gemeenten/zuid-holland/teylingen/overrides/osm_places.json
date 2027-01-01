@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "Klaas Hennepoelpolder",
-   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "entity_description": {
+    "en": "body of water (OpenStreetMap natural=water); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/relation/7400870",
@@ -19,7 +21,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Lakerpolder",
-   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "entity_description": {
+    "en": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/525591757",
@@ -31,7 +35,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Oude Haven",
-   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "entity_description": {
+    "en": "canal (OpenStreetMap waterway=canal); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/481547478",
@@ -43,7 +49,9 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "Watertuin",
-   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "entity_description": {
+    "en": "body of water (OpenStreetMap natural=water); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/97401090",
@@ -55,7 +63,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Zandsloot",
-   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "entity_description": {
+    "en": "canal (OpenStreetMap waterway=canal); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/97401164",

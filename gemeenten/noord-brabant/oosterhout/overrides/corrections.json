@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "dutch_region",
    "entity_label": "Land van Altena",
-   "entity_description": "Historic region in North Brabant, now the gemeente Altena",
+   "entity_description": {
+    "en": "Historic region in North Brabant, now the gemeente Altena"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": "fauna_butterfly",
    "entity_label": "Aurelia (a butterfly)",
-   "entity_description": "As in the Dutch gehakkelde aurelia, the comma butterfly",
+   "entity_description": {
+    "en": "As in the Dutch gehakkelde aurelia, the comma butterfly"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +35,9 @@
    "category": "person",
    "subcategory": "literary_mythical_figure",
    "entity_label": "Doctor Vlimmen",
-   "entity_description": "Veterinarian in Anton Roothaert's novel (1936)",
+   "entity_description": {
+    "en": "Veterinarian in Anton Roothaert's novel (1936)"
+   },
    "confidence": 0.8,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +49,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": "Fork or gaff",
-   "entity_description": "A tool or spar called gaffel",
+   "entity_description": {
+    "en": "A tool or spar called gaffel"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -55,7 +63,9 @@
    "category": "person",
    "subcategory": "military",
    "entity_label": "Stanisław Maczek",
-   "entity_description": "Polish general whose armoured division liberated Breda in 1944 (1892-1994)",
+   "entity_description": {
+    "en": "Polish general whose armoured division liberated Breda in 1944 (1892-1994)"
+   },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +77,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Hydrangea",
-   "entity_description": "Flowering shrub (hortensia in Dutch)",
+   "entity_description": {
+    "en": "Flowering shrub (hortensia in Dutch)"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -91,7 +103,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Jan van Eyck",
-   "entity_description": "Flemish painter (about 1390-1441)",
+   "entity_description": {
+    "en": "Flemish painter (about 1390-1441)"
+   },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +117,9 @@
    "category": "thing",
    "subcategory": "flora_herb",
    "entity_label": "Chamomile",
-   "entity_description": "Flowering herb",
+   "entity_description": {
+    "en": "Flowering herb"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -139,7 +155,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Queen Máxima",
-   "entity_description": "Queen of the Netherlands (born 1971)",
+   "entity_description": {
+    "en": "Queen of the Netherlands (born 1971)"
+   },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
@@ -151,7 +169,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Louis Bonaparte",
-   "entity_description": "King of Holland from 1806 to 1810 (1778-1846)",
+   "entity_description": {
+    "en": "King of Holland from 1806 to 1810 (1778-1846)"
+   },
    "confidence": 0.8,
    "source": "claude_knowledge",
    "source_url": null,
@@ -187,7 +207,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Catharina-Amalia",
-   "entity_description": "Princess of Orange (born 2003)",
+   "entity_description": {
+    "en": "Princess of Orange (born 2003)"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,

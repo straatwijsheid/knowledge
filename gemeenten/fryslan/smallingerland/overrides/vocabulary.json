@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "André-Marie Ampère",
-   "entity_description": "Scientist or inventor",
+   "entity_description": {
+    "en": "Scientist or inventor"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Apple",
-   "entity_description": "Malus domestica; Dutch name 'appel'",
+   "entity_description": {
+    "en": "Malus domestica; Dutch name 'appel'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +35,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Buckwheat",
-   "entity_description": "Fagopyrum esculentum; Dutch name 'boekweit'",
+   "entity_description": {
+    "en": "Fagopyrum esculentum; Dutch name 'boekweit'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +49,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Buttercup",
-   "entity_description": "Ranunculus; Dutch name 'boterbloem'",
+   "entity_description": {
+    "en": "Ranunculus; Dutch name 'boterbloem'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +75,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Honeysuckle",
-   "entity_description": "Lonicera; Dutch name 'kamperfoelie'",
+   "entity_description": {
+    "en": "Lonicera; Dutch name 'kamperfoelie'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -79,7 +89,9 @@
    "category": "thing",
    "subcategory": "astronomy",
    "entity_label": "Orion",
-   "entity_description": "Astronomy term",
+   "entity_description": {
+    "en": "Astronomy term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -91,7 +103,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Bird",
-   "entity_description": "Aves; Dutch name 'vogel'",
+   "entity_description": {
+    "en": "Aves; Dutch name 'vogel'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +117,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Cross-leaved heath",
-   "entity_description": "Erica tetralix; Dutch name 'dopheide'",
+   "entity_description": {
+    "en": "Erica tetralix; Dutch name 'dopheide'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +131,9 @@
    "category": "thing",
    "subcategory": "currency",
    "entity_label": "Dukaat",
-   "entity_description": "Coin or currency",
+   "entity_description": {
+    "en": "Coin or currency"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -127,7 +145,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Elze",
-   "entity_description": "Tree or plant",
+   "entity_description": {
+    "en": "Tree or plant"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -139,7 +159,9 @@
    "category": "thing",
    "subcategory": "currency",
    "entity_label": "Florijn",
-   "entity_description": "Coin or currency",
+   "entity_description": {
+    "en": "Coin or currency"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -151,7 +173,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Yellowhammer",
-   "entity_description": "Emberiza citrinella; Dutch name 'geelgors'",
+   "entity_description": {
+    "en": "Emberiza citrinella; Dutch name 'geelgors'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -163,7 +187,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Sweet flag",
-   "entity_description": "Acorus calamus; Dutch name 'kalmoes'",
+   "entity_description": {
+    "en": "Acorus calamus; Dutch name 'kalmoes'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -175,7 +201,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Chamomile",
-   "entity_description": "Matricaria chamomilla; Dutch name 'kamille'",
+   "entity_description": {
+    "en": "Matricaria chamomilla; Dutch name 'kamille'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -187,7 +215,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Northern lapwing",
-   "entity_description": "Vanellus vanellus; Dutch name 'kievit'",
+   "entity_description": {
+    "en": "Vanellus vanellus; Dutch name 'kievit'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -199,7 +229,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Clover",
-   "entity_description": "Trifolium; Dutch name 'klaver'",
+   "entity_description": {
+    "en": "Trifolium; Dutch name 'klaver'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -211,7 +243,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Common quail",
-   "entity_description": "Coturnix coturnix; Dutch name 'kwartel'",
+   "entity_description": {
+    "en": "Coturnix coturnix; Dutch name 'kwartel'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -223,7 +257,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Lavender heath",
-   "entity_description": "Erica; Dutch name 'lavendelheide'",
+   "entity_description": {
+    "en": "Erica; Dutch name 'lavendelheide'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -235,7 +271,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Skylark",
-   "entity_description": "Alauda arvensis; Dutch name 'leeuwerik'",
+   "entity_description": {
+    "en": "Alauda arvensis; Dutch name 'leeuwerik'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -247,7 +285,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Rowan",
-   "entity_description": "Sorbus aucuparia; Dutch name 'lijsterbes'",
+   "entity_description": {
+    "en": "Sorbus aucuparia; Dutch name 'lijsterbes'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -259,7 +299,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Thrush",
-   "entity_description": "Turdus; Dutch name 'lijster'",
+   "entity_description": {
+    "en": "Turdus; Dutch name 'lijster'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -271,7 +313,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Lime (linden)",
-   "entity_description": "Tilia; Dutch name 'linde'",
+   "entity_description": {
+    "en": "Tilia; Dutch name 'linde'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -283,7 +327,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Bulrush (cattail)",
-   "entity_description": "Typha; Dutch name 'lisdodde'",
+   "entity_description": {
+    "en": "Typha; Dutch name 'lisdodde'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -295,7 +341,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Guglielmo Marconi",
-   "entity_description": "Scientist or inventor",
+   "entity_description": {
+    "en": "Scientist or inventor"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -307,7 +355,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Eurasian coot",
-   "entity_description": "Fulica atra; Dutch name 'meerkoet'",
+   "entity_description": {
+    "en": "Fulica atra; Dutch name 'meerkoet'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -319,7 +369,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Nightingale",
-   "entity_description": "Luscinia megarhynchos; Dutch name 'nachtegaal'",
+   "entity_description": {
+    "en": "Luscinia megarhynchos; Dutch name 'nachtegaal'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -331,7 +383,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "White stork",
-   "entity_description": "Ciconia ciconia; Dutch name 'ooievaar'",
+   "entity_description": {
+    "en": "Ciconia ciconia; Dutch name 'ooievaar'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -343,7 +397,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Dandelion",
-   "entity_description": "Taraxacum officinale; Dutch name 'paardenbloem'",
+   "entity_description": {
+    "en": "Taraxacum officinale; Dutch name 'paardenbloem'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -355,7 +411,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Creeping Jenny",
-   "entity_description": "Lysimachia nummularia; Dutch name 'penningkruid'",
+   "entity_description": {
+    "en": "Lysimachia nummularia; Dutch name 'penningkruid'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -367,7 +425,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Blue tit",
-   "entity_description": "Cyanistes caeruleus; Dutch name 'pimpelmees'",
+   "entity_description": {
+    "en": "Cyanistes caeruleus; Dutch name 'pimpelmees'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -379,7 +439,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Eurasian bittern",
-   "entity_description": "Botaurus stellaris; Dutch name 'roerdomp'",
+   "entity_description": {
+    "en": "Botaurus stellaris; Dutch name 'roerdomp'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -391,7 +453,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Rye",
-   "entity_description": "Secale cereale; Dutch name 'rogge'",
+   "entity_description": {
+    "en": "Secale cereale; Dutch name 'rogge'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -403,7 +467,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Spruce",
-   "entity_description": "Picea abies; Dutch name 'sparre'",
+   "entity_description": {
+    "en": "Picea abies; Dutch name 'sparre'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -415,7 +481,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Lesser celandine",
-   "entity_description": "Ficaria verna; Dutch name 'speenkruid'",
+   "entity_description": {
+    "en": "Ficaria verna; Dutch name 'speenkruid'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -427,7 +495,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Falcon",
-   "entity_description": "Falco; Dutch name 'valk'",
+   "entity_description": {
+    "en": "Falco; Dutch name 'valk'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -439,7 +509,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Water lily",
-   "entity_description": "Nymphaea; Dutch name 'waterlelie'",
+   "entity_description": {
+    "en": "Nymphaea; Dutch name 'waterlelie'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -451,7 +523,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Plantain",
-   "entity_description": "Plantago; Dutch name 'weegbree'",
+   "entity_description": {
+    "en": "Plantago; Dutch name 'weegbree'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -463,7 +537,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Sundew",
-   "entity_description": "Drosera; Dutch name 'zonnedauw'",
+   "entity_description": {
+    "en": "Drosera; Dutch name 'zonnedauw'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -475,7 +551,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Flowering rush",
-   "entity_description": "Butomus umbellatus; Dutch name 'zwanenbloem'",
+   "entity_description": {
+    "en": "Butomus umbellatus; Dutch name 'zwanenbloem'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,

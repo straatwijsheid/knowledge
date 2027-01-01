@@ -6,9 +6,13 @@
    "category": "person",
    "subcategory": "military",
    "entity_label": "Robert Baden-Powell",
-   "entity_description": "British army officer and founder of the Scouts",
+   "entity_description": {
+    "en": "British army officer and founder of the Scouts"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Teylingen",
@@ -18,7 +22,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Teylingen",
@@ -26,9 +32,13 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Cayenne",
-   "entity_description": "capital of French Guiana",
+   "entity_description": {
+    "en": "capital of French Guiana"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Teylingen",
@@ -38,7 +48,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "Churchill is filed as a statesman with a description, as in Eindhoven; OSM supplies the namesake"
+   "reason": {
+    "en": "Churchill is filed as a statesman with a description, as in Eindhoven; OSM supplies the namesake"
+   }
   },
   {
    "gemeente": "Teylingen",
@@ -46,9 +58,13 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "Dieperpoel",
-   "entity_description": "lake near Warmond",
+   "entity_description": {
+    "en": "lake near Warmond"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Teylingen",
@@ -56,9 +72,13 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Elba",
-   "entity_description": "island in Italy",
+   "entity_description": {
+    "en": "island in Italy"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Teylingen",
@@ -68,7 +88,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+   "reason": {
+    "en": "an ordinary word for a landscape feature; not the place of the same name"
+   }
   },
   {
    "gemeente": "Teylingen",
@@ -76,9 +98,13 @@
    "category": "person",
    "subcategory": "aviation_pioneer",
    "entity_label": "Rinse Hofstra",
-   "entity_description": "early KLM pilot",
+   "entity_description": {
+    "en": "early KLM pilot"
+   },
    "confidence": 0.7,
-   "reason": "No source states this: the street lies in the Vliegeniersbuurt, beside streets named after early aviators, including Geyssendorffer, who joined KLM together with Hofstra. https://github.com/straatwijsheid/knowledge/issues/102"
+   "reason": {
+    "en": "No source states this: the street lies in the Vliegeniersbuurt, beside streets named after early aviators, including Geyssendorffer, who joined KLM together with Hofstra. https://github.com/straatwijsheid/knowledge/issues/102"
+   }
   },
   {
    "gemeente": "Teylingen",
@@ -88,7 +114,9 @@
    "entity_label": "Garden",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a garden (hortus), not a French mountain"
+   "reason": {
+    "en": "a garden (hortus), not a French mountain"
+   }
   },
   {
    "gemeente": "Teylingen",
@@ -98,7 +126,9 @@
    "entity_label": "Garden",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a garden (hortus), not a French mountain"
+   "reason": {
+    "en": "a garden (hortus), not a French mountain"
+   }
   },
   {
    "gemeente": "Teylingen",
@@ -108,7 +138,9 @@
    "entity_label": "Johan Dix",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Teylingen",
@@ -118,7 +150,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "planet names"
+   "reason": {
+    "en": "planet names"
+   }
   },
   {
    "gemeente": "Teylingen",
@@ -128,7 +162,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Teylingen",
@@ -138,7 +174,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Teylingen",
@@ -148,7 +186,9 @@
    "entity_label": "Leather",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the faraway place of the same name"
+   "reason": {
+    "en": "a thing, not the faraway place of the same name"
+   }
   },
   {
    "gemeente": "Teylingen",
@@ -158,7 +198,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Teylingen",
@@ -168,7 +210,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not a place"
+   "reason": {
+    "en": "an ordinary word, not a place"
+   }
   },
   {
    "gemeente": "Teylingen",
@@ -178,7 +222,9 @@
    "entity_label": "Franklin D. Roosevelt",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a US statesman of the Second World War era"
+   "reason": {
+    "en": "a US statesman of the Second World War era"
+   }
   },
   {
    "gemeente": "Teylingen",
@@ -188,7 +234,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Teylingen",
@@ -198,7 +246,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   }
  ]
 }

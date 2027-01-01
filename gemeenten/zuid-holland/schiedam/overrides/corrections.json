@@ -19,7 +19,9 @@
    "category": "person",
    "subcategory": "nobility_royalty",
    "entity_label": "Aleida of Holland",
-   "entity_description": "13th-century regent who gave Schiedam its town rights",
+   "entity_description": {
+    "en": "13th-century regent who gave Schiedam its town rights"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +45,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Ary Prins",
-   "entity_description": "writer born in Schiedam",
+   "entity_description": {
+    "en": "writer born in Schiedam"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -259,7 +263,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Louis Zimmermann",
-   "entity_description": "Dutch violinist",
+   "entity_description": {
+    "en": "Dutch violinist"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -343,7 +349,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Willem Schermerhorn",
-   "entity_description": "prime minister of the Netherlands",
+   "entity_description": {
+    "en": "prime minister of the Netherlands"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

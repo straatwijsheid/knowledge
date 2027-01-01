@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "fauna_mammal",
    "entity_label": "Beaver",
-   "entity_description": "Castor fiber; Dutch name 'bever'",
+   "entity_description": {
+    "en": "Castor fiber; Dutch name 'bever'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Broom",
-   "entity_description": "Cytisus scoparius; Dutch name 'brem'",
+   "entity_description": {
+    "en": "Cytisus scoparius; Dutch name 'brem'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +119,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Anthony van Dyck",
-   "entity_description": "Painter",
+   "entity_description": {
+    "en": "Painter"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,

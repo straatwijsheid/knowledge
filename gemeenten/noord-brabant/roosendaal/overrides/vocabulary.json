@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "fauna_mammal",
    "entity_label": "Hare",
-   "entity_description": "Lepus europaeus; Dutch name 'hazen'",
+   "entity_description": {
+    "en": "Lepus europaeus; Dutch name 'hazen'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Corn poppy",
-   "entity_description": "Papaver rhoeas; Dutch name 'klaproos'",
+   "entity_description": {
+    "en": "Papaver rhoeas; Dutch name 'klaproos'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +35,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Cuckoo",
-   "entity_description": "Cuculus canorus; Dutch name 'koekoek'",
+   "entity_description": {
+    "en": "Cuculus canorus; Dutch name 'koekoek'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +49,9 @@
    "category": "thing",
    "subcategory": "fauna_mammal",
    "entity_label": "Marten",
-   "entity_description": "Martes; Dutch name 'marter'",
+   "entity_description": {
+    "en": "Martes; Dutch name 'marter'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -55,7 +63,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Nightingale",
-   "entity_description": "Luscinia megarhynchos; Dutch name 'nachtegaal'",
+   "entity_description": {
+    "en": "Luscinia megarhynchos; Dutch name 'nachtegaal'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +77,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Plane tree",
-   "entity_description": "Platanus; Dutch name 'plataan'",
+   "entity_description": {
+    "en": "Platanus; Dutch name 'plataan'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -79,7 +91,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Rose",
-   "entity_description": "Rosa; Dutch name 'rozen'",
+   "entity_description": {
+    "en": "Rosa; Dutch name 'rozen'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +117,9 @@
    "category": "thing",
    "subcategory": "fauna_mammal",
    "entity_label": "Fox",
-   "entity_description": "Vulpes vulpes; Dutch name 'vossen'",
+   "entity_description": {
+    "en": "Vulpes vulpes; Dutch name 'vossen'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,

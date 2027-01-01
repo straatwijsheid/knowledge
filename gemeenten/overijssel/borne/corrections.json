@@ -8,7 +8,9 @@
    "entity_label": "Van Benthem",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Borne",
@@ -18,7 +20,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   "reason": {
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   }
   },
   {
    "gemeente": "Borne",
@@ -28,7 +32,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Borne",
@@ -38,7 +44,9 @@
    "entity_label": "Conrad Helfrich",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a Dutch naval officer"
+   "reason": {
+    "en": "a Dutch naval officer"
+   }
   },
   {
    "gemeente": "Borne",
@@ -48,7 +56,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   "reason": {
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   }
   },
   {
    "gemeente": "Borne",
@@ -58,7 +68,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "planet names"
+   "reason": {
+    "en": "planet names"
+   }
   },
   {
    "gemeente": "Borne",
@@ -68,7 +80,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+   "reason": {
+    "en": "an ordinary word for a landscape feature; not the place of the same name"
+   }
   },
   {
    "gemeente": "Borne",
@@ -78,7 +92,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   "reason": {
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   }
   },
   {
    "gemeente": "Borne",
@@ -88,7 +104,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "planet names"
+   "reason": {
+    "en": "planet names"
+   }
   },
   {
    "gemeente": "Borne",
@@ -98,7 +116,9 @@
    "entity_label": "Van Bemmel",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Borne",
@@ -106,9 +126,13 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Woolde",
-   "entity_description": "hamlet near Hengelo in Overijssel",
+   "entity_description": {
+    "en": "hamlet near Hengelo in Overijssel"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   }
  ]
 }

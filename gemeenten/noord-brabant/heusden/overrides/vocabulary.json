@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Strawberry",
-   "entity_description": "Fragaria; Dutch name 'aardbei'",
+   "entity_description": {
+    "en": "Fragaria; Dutch name 'aardbei'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Tawny owl",
-   "entity_description": "Strix aluco; Dutch name 'bosuil'",
+   "entity_description": {
+    "en": "Strix aluco; Dutch name 'bosuil'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +35,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Pine",
-   "entity_description": "Pinus; Dutch name 'denne'",
+   "entity_description": {
+    "en": "Pinus; Dutch name 'denne'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -55,7 +61,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Guglielmo Marconi",
-   "entity_description": "Scientist or inventor",
+   "entity_description": {
+    "en": "Scientist or inventor"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -91,7 +99,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Niccolò Paganini",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +113,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Plane tree",
-   "entity_description": "Platanus; Dutch name 'plataan'",
+   "entity_description": {
+    "en": "Platanus; Dutch name 'plataan'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

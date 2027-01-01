@@ -6,9 +6,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Ambrose",
-   "entity_description": "Bishop of Milan",
+   "entity_description": {
+    "en": "Bishop of Milan"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Nieuwkoop",
@@ -18,7 +22,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "Churchill is filed as a statesman with a description, as in Eindhoven; OSM supplies the namesake"
+   "reason": {
+    "en": "Churchill is filed as a statesman with a description, as in Eindhoven; OSM supplies the namesake"
+   }
   },
   {
    "gemeente": "Nieuwkoop",
@@ -28,7 +34,9 @@
    "entity_label": "G. van Dijk",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Nieuwkoop",
@@ -38,7 +46,9 @@
    "entity_label": "industry",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an industrial estate; not a place named Industrie"
+   "reason": {
+    "en": "an industrial estate; not a place named Industrie"
+   }
   },
   {
    "gemeente": "Nieuwkoop",
@@ -48,7 +58,9 @@
    "entity_label": "Jan Sasse",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Nieuwkoop",
@@ -58,7 +70,9 @@
    "entity_label": "Johannes",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Nieuwkoop",
@@ -68,7 +82,9 @@
    "entity_label": "Joost de Bruin",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Nieuwkoop",
@@ -78,7 +94,9 @@
    "entity_label": "John F. Kennedy",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a US president"
+   "reason": {
+    "en": "a US president"
+   }
   },
   {
    "gemeente": "Nieuwkoop",
@@ -88,7 +106,9 @@
    "entity_label": "Gull",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a bird, not a village"
+   "reason": {
+    "en": "a bird, not a village"
+   }
   },
   {
    "gemeente": "Nieuwkoop",
@@ -98,7 +118,9 @@
    "entity_label": "Gull",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a bird, not a village"
+   "reason": {
+    "en": "a bird, not a village"
+   }
   },
   {
    "gemeente": "Nieuwkoop",
@@ -108,7 +130,9 @@
    "entity_label": "Tit",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a bird; the match with a river is wrong"
+   "reason": {
+    "en": "a bird; the match with a river is wrong"
+   }
   },
   {
    "gemeente": "Nieuwkoop",
@@ -118,7 +142,9 @@
    "entity_label": "S. van Driel",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Nieuwkoop",
@@ -128,7 +154,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an uitweg is a way out; the rose tag in OpenStreetMap does not fit"
+   "reason": {
+    "en": "an uitweg is a way out; the rose tag in OpenStreetMap does not fit"
+   }
   },
   {
    "gemeente": "Nieuwkoop",
@@ -138,7 +166,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+   "reason": {
+    "en": "an ordinary word for a landscape feature; not the place of the same name"
+   }
   },
   {
    "gemeente": "Nieuwkoop",
@@ -148,7 +178,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   "reason": {
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   }
   },
   {
    "gemeente": "Nieuwkoop",
@@ -158,7 +190,9 @@
    "entity_label": "Van Brederode",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Nieuwkoop",
@@ -166,9 +200,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Ursula",
-   "entity_description": "Frankish saint",
+   "entity_description": {
+    "en": "Frankish saint"
+   },
    "confidence": 0.45,
-   "reason": "the saint; pinned so that regeneration gives the same answer"
+   "reason": {
+    "en": "the saint; pinned so that regeneration gives the same answer"
+   }
   },
   {
    "gemeente": "Nieuwkoop",
@@ -176,9 +214,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Ursula",
-   "entity_description": "Frankish saint",
+   "entity_description": {
+    "en": "Frankish saint"
+   },
    "confidence": 0.45,
-   "reason": "the saint; pinned so that regeneration gives the same answer"
+   "reason": {
+    "en": "the saint; pinned so that regeneration gives the same answer"
+   }
   }
  ]
 }

@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "other",
    "entity_label": "Robert Baden-Powell",
-   "entity_description": "British army officer and founder of the Scout movement (1857-1941)",
+   "entity_description": {
+    "en": "British army officer and founder of the Scout movement (1857-1941)"
+   },
    "confidence": 0.65,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +33,9 @@
    "category": "thing",
    "subcategory": "astronomy",
    "entity_label": "Columba (constellation)",
-   "entity_description": "The constellation of the Dove",
+   "entity_description": {
+    "en": "The constellation of the Dove"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +47,9 @@
    "category": "thing",
    "subcategory": "astronomy",
    "entity_label": "Delphinus (constellation)",
-   "entity_description": "The constellation of the Dolphin",
+   "entity_description": {
+    "en": "The constellation of the Dolphin"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -55,7 +61,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Gerlach",
-   "entity_description": "Hermit of Houthem (12th century)",
+   "entity_description": {
+    "en": "Hermit of Houthem (12th century)"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +75,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Constantijn Huygens",
-   "entity_description": "Dutch poet and composer (1596-1687)",
+   "entity_description": {
+    "en": "Dutch poet and composer (1596-1687)"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -91,7 +101,9 @@
    "category": "thing",
    "subcategory": "astronomy",
    "entity_label": "Perseus (constellation)",
-   "entity_description": "Constellation named after the Greek hero",
+   "entity_description": {
+    "en": "Constellation named after the Greek hero"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +127,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "John F. Kennedy",
-   "entity_description": "President of the United States (1917-1963)",
+   "entity_description": {
+    "en": "President of the United States (1917-1963)"
+   },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
@@ -127,7 +141,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Christina (Marijke)",
-   "entity_description": "Dutch princess (1947-2019), known as Marijke until 1963",
+   "entity_description": {
+    "en": "Dutch princess (1947-2019), known as Marijke until 1963"
+   },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,

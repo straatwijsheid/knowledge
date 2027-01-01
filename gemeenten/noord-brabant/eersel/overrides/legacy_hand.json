@@ -115,7 +115,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Birch",
-   "entity_description": "Betula; Dutch name 'berk'",
+   "entity_description": {
+    "en": "Betula; Dutch name 'berk'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -175,7 +177,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Buckwheat",
-   "entity_description": "Fagopyrum esculentum; Dutch name 'boekweit'",
+   "entity_description": {
+    "en": "Fagopyrum esculentum; Dutch name 'boekweit'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -283,7 +287,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Broom",
-   "entity_description": "Cytisus scoparius; Dutch name 'brem'",
+   "entity_description": {
+    "en": "Cytisus scoparius; Dutch name 'brem'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -379,7 +385,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade term",
+   "entity_description": {
+    "en": "Trade term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -727,7 +735,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Thistle",
-   "entity_description": "Cirsium; Dutch name 'distel'",
+   "entity_description": {
+    "en": "Cirsium; Dutch name 'distel'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -907,7 +917,9 @@
    "category": "thing",
    "subcategory": "currency",
    "entity_label": "Franken",
-   "entity_description": "Coin or currency",
+   "entity_description": {
+    "en": "Coin or currency"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -931,7 +943,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Bog myrtle",
-   "entity_description": "Myrica gale; Dutch name 'gagel'",
+   "entity_description": {
+    "en": "Myrica gale; Dutch name 'gagel'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -979,7 +993,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill or craft term",
+   "entity_description": {
+    "en": "Mill or craft term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1015,7 +1031,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Barley",
-   "entity_description": "Hordeum vulgare; Dutch name 'gerst'",
+   "entity_description": {
+    "en": "Hordeum vulgare; Dutch name 'gerst'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1159,7 +1177,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Oats",
-   "entity_description": "Avena sativa; Dutch name 'haver'",
+   "entity_description": {
+    "en": "Avena sativa; Dutch name 'haver'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1183,7 +1203,9 @@
    "category": "thing",
    "subcategory": "fauna_mammal",
    "entity_label": "Hare",
-   "entity_description": "Lepus europaeus; Dutch name 'hazen'",
+   "entity_description": {
+    "en": "Lepus europaeus; Dutch name 'hazen'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1291,7 +1313,9 @@
    "category": "thing",
    "subcategory": "fauna_mammal",
    "entity_label": "Deer",
-   "entity_description": "Cervus elaphus; Dutch name 'hert'",
+   "entity_description": {
+    "en": "Cervus elaphus; Dutch name 'hert'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1579,7 +1603,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill or craft term",
+   "entity_description": {
+    "en": "Mill or craft term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1735,7 +1761,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade term",
+   "entity_description": {
+    "en": "Trade term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1855,7 +1883,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Rapeseed",
-   "entity_description": "Brassica napus; Dutch name 'koolzaad'",
+   "entity_description": {
+    "en": "Brassica napus; Dutch name 'koolzaad'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1867,7 +1897,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade term",
+   "entity_description": {
+    "en": "Trade term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1903,7 +1935,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Cornflower",
-   "entity_description": "Centaurea cyanus; Dutch name 'korenbloem'",
+   "entity_description": {
+    "en": "Centaurea cyanus; Dutch name 'korenbloem'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1963,7 +1997,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Common crane",
-   "entity_description": "Grus grus; Dutch name 'kraanvogel'",
+   "entity_description": {
+    "en": "Grus grus; Dutch name 'kraanvogel'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2083,7 +2119,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Skylark",
-   "entity_description": "Alauda arvensis; Dutch name 'leeuwerik'",
+   "entity_description": {
+    "en": "Alauda arvensis; Dutch name 'leeuwerik'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2143,7 +2181,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Lime (linden)",
-   "entity_description": "Tilia; Dutch name 'linde'",
+   "entity_description": {
+    "en": "Tilia; Dutch name 'linde'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2155,7 +2195,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Lime (linden)",
-   "entity_description": "Tilia; Dutch name 'linde'",
+   "entity_description": {
+    "en": "Tilia; Dutch name 'linde'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2167,7 +2209,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Lupin",
-   "entity_description": "Lupinus; Dutch name 'lupine'",
+   "entity_description": {
+    "en": "Lupinus; Dutch name 'lupine'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2179,7 +2223,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill or craft term",
+   "entity_description": {
+    "en": "Mill or craft term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2275,7 +2321,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Blackbird",
-   "entity_description": "Turdus merula; Dutch name 'merel'",
+   "entity_description": {
+    "en": "Turdus merula; Dutch name 'merel'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2299,7 +2347,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Tit",
-   "entity_description": "Paridae; Dutch name 'mezen'",
+   "entity_description": {
+    "en": "Paridae; Dutch name 'mezen'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2359,7 +2409,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill or craft term",
+   "entity_description": {
+    "en": "Mill or craft term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2395,7 +2447,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill or craft term",
+   "entity_description": {
+    "en": "Mill or craft term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2407,7 +2461,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Nightingale",
-   "entity_description": "Luscinia megarhynchos; Dutch name 'nachtegaal'",
+   "entity_description": {
+    "en": "Luscinia megarhynchos; Dutch name 'nachtegaal'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2671,7 +2727,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade term",
+   "entity_description": {
+    "en": "Trade term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2695,7 +2753,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Goldfinch",
-   "entity_description": "Carduelis carduelis; Dutch name 'putter'",
+   "entity_description": {
+    "en": "Carduelis carduelis; Dutch name 'putter'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2719,7 +2779,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Turnip",
-   "entity_description": "Brassica rapa; Dutch name 'rapen'",
+   "entity_description": {
+    "en": "Brassica rapa; Dutch name 'rapen'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2755,7 +2817,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Rye",
-   "entity_description": "Secale cereale; Dutch name 'rogge'",
+   "entity_description": {
+    "en": "Secale cereale; Dutch name 'rogge'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2839,7 +2903,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Schadewijk",
-   "entity_description": "Town or village name (street-name theme)",
+   "entity_description": {
+    "en": "Town or village name (street-name theme)"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3139,7 +3205,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade term",
+   "entity_description": {
+    "en": "Trade term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3151,7 +3219,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Finch",
-   "entity_description": "Fringillidae; Dutch name 'vinken'",
+   "entity_description": {
+    "en": "Fringillidae; Dutch name 'vinken'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3163,7 +3233,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade term",
+   "entity_description": {
+    "en": "Trade term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3223,7 +3295,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill or craft term",
+   "entity_description": {
+    "en": "Mill or craft term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3235,7 +3309,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill or craft term",
+   "entity_description": {
+    "en": "Mill or craft term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3283,7 +3359,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": "Wever (weaver)",
-   "entity_description": "Medieval guild trade",
+   "entity_description": {
+    "en": "Medieval guild trade"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3343,7 +3421,9 @@
    "category": "thing",
    "subcategory": "fauna_mammal",
    "entity_label": "Wolf",
-   "entity_description": "Canis lupus; Dutch name 'wolf'",
+   "entity_description": {
+    "en": "Canis lupus; Dutch name 'wolf'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3355,7 +3435,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade term",
+   "entity_description": {
+    "en": "Trade term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3391,7 +3473,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Songbird",
-   "entity_description": "Passeriformes; Dutch name 'zanger'",
+   "entity_description": {
+    "en": "Passeriformes; Dutch name 'zanger'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3403,7 +3487,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill or craft term",
+   "entity_description": {
+    "en": "Mill or craft term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,

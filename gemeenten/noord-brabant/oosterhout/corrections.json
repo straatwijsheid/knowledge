@@ -6,9 +6,13 @@
    "category": "place",
    "subcategory": "dutch_region",
    "entity_label": "Land van Altena",
-   "entity_description": "Historic region in North Brabant, now the gemeente Altena",
+   "entity_description": {
+    "en": "Historic region in North Brabant, now the gemeente Altena"
+   },
    "confidence": 0.4,
-   "reason": "Wikidata matched a German town; the street names the Dutch Altena"
+   "reason": {
+    "en": "Wikidata matched a German town; the street names the Dutch Altena"
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -16,9 +20,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Catharina-Amalia",
-   "entity_description": "Princess of Orange (born 2003)",
+   "entity_description": {
+    "en": "Princess of Orange (born 2003)"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; streets named after Maxima and her daughters adjoin or share the neighbourhood"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; streets named after Maxima and her daughters adjoin or share the neighbourhood"
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -26,9 +34,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Queen Máxima",
-   "entity_description": "Queen of the Netherlands (born 1971)",
+   "entity_description": {
+    "en": "Queen of the Netherlands (born 1971)"
+   },
    "confidence": 0.85,
-   "reason": "general knowledge, not checked against a naming record; the title and name leave no other likely person"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the title and name leave no other likely person"
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -36,9 +48,13 @@
    "category": "person",
    "subcategory": "military",
    "entity_label": "Stanisław Maczek",
-   "entity_description": "Polish general whose armoured division liberated Breda in 1944 (1892-1994)",
+   "entity_description": {
+    "en": "Polish general whose armoured division liberated Breda in 1944 (1892-1994)"
+   },
    "confidence": 0.85,
-   "reason": "general knowledge, not checked against a naming record; the title and name leave no other likely person"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the title and name leave no other likely person"
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -46,9 +62,13 @@
    "category": "person",
    "subcategory": "literary_mythical_figure",
    "entity_label": "Doctor Vlimmen",
-   "entity_description": "Veterinarian in Anton Roothaert's novel (1936)",
+   "entity_description": {
+    "en": "Veterinarian in Anton Roothaert's novel (1936)"
+   },
    "confidence": 0.8,
-   "reason": "general knowledge, not checked against a naming record; adjoins streets named after other characters from Dutch novels"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins streets named after other characters from Dutch novels"
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -58,7 +78,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.7,
-   "reason": "the title says a Catholic cleric; who Frencken was is not established here"
+   "reason": {
+    "en": "the title says a Catholic cleric; who Frencken was is not established here"
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -66,9 +88,13 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Jan van Eyck",
-   "entity_description": "Flemish painter (about 1390-1441)",
+   "entity_description": {
+    "en": "Flemish painter (about 1390-1441)"
+   },
    "confidence": 0.85,
-   "reason": "general knowledge, not checked against a naming record; a buurt of painters. Replaces a Wikidata match on a footballer."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; a buurt of painters. Replaces a Wikidata match on a footballer."
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -76,9 +102,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Louis Bonaparte",
-   "entity_description": "King of Holland from 1806 to 1810 (1778-1846)",
+   "entity_description": {
+    "en": "King of Holland from 1806 to 1810 (1778-1846)"
+   },
    "confidence": 0.8,
-   "reason": "general knowledge, not checked against a naming record; the name of the street. Replaces a Wikidata match on a soldier in the Indies with those first names."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the name of the street. Replaces a Wikidata match on a soldier in the Indies with those first names."
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -86,9 +116,13 @@
    "category": "thing",
    "subcategory": "fauna_butterfly",
    "entity_label": "Aurelia (a butterfly)",
-   "entity_description": "As in the Dutch gehakkelde aurelia, the comma butterfly",
+   "entity_description": {
+    "en": "As in the Dutch gehakkelde aurelia, the comma butterfly"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; butterfly buurt. The Wikidata match on a person named Aurelia does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; butterfly buurt. The Wikidata match on a person named Aurelia does not fit."
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -96,9 +130,13 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": "Fork or gaff",
-   "entity_description": "A tool or spar called gaffel",
+   "entity_description": {
+    "en": "A tool or spar called gaffel"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; adjoins farm tools or boat types. The Wikidata match on a person named Gaffel does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins farm tools or boat types. The Wikidata match on a person named Gaffel does not fit."
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -106,9 +144,13 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Hydrangea",
-   "entity_description": "Flowering shrub (hortensia in Dutch)",
+   "entity_description": {
+    "en": "Flowering shrub (hortensia in Dutch)"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; flower buurt. The Wikidata match on a person named Hortensia does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; flower buurt. The Wikidata match on a person named Hortensia does not fit."
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -118,7 +160,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Indigo does not fit. What the name refers to is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Indigo does not fit. What the name refers to is not established"
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -126,9 +170,13 @@
    "category": "thing",
    "subcategory": "flora_herb",
    "entity_label": "Chamomile",
-   "entity_description": "Flowering herb",
+   "entity_description": {
+    "en": "Flowering herb"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; herb, flower and fruit buurten. The Wikidata match on a person named Kamille does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; herb, flower and fruit buurten. The Wikidata match on a person named Kamille does not fit."
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -138,7 +186,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Kegel does not fit. What the name refers to is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Kegel does not fit. What the name refers to is not established"
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -148,7 +198,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Kei does not fit. The word reads as a local name with no namesake"
+   "reason": {
+    "en": "The Wikidata match on a person named Kei does not fit. The word reads as a local name with no namesake"
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -158,7 +210,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Mathilda does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Mathilda does not fit. A person may be meant; which one is not established"
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -168,7 +222,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Schimmer does not fit. The word reads as a local name with no namesake"
+   "reason": {
+    "en": "The Wikidata match on a person named Schimmer does not fit. The word reads as a local name with no namesake"
+   }
   }
  ]
 }

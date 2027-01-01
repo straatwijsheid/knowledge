@@ -91,7 +91,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Remus",
-   "entity_description": "twin of Romulus",
+   "entity_description": {
+    "en": "twin of Romulus"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

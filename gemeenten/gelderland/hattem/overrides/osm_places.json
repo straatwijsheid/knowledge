@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Flip Hul",
-   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "entity_description": {
+    "en": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/441849443",
@@ -19,7 +21,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Leemcule",
-   "entity_description": "natural=sand (OpenStreetMap natural=sand); the street is named after this local place",
+   "entity_description": {
+    "en": "natural=sand (OpenStreetMap natural=sand); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/218896235",
@@ -31,7 +35,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Molecaten",
-   "entity_description": "historic=castle (OpenStreetMap historic=castle); the street is named after this local place",
+   "entity_description": {
+    "en": "historic=castle (OpenStreetMap historic=castle); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/271560239",

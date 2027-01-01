@@ -6,9 +6,13 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Jacob Cats",
-   "entity_description": "Dutch poet and statesman",
+   "entity_description": {
+    "en": "Dutch poet and statesman"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Bloemendaal",
@@ -16,9 +20,13 @@
    "category": "place",
    "subcategory": "region",
    "entity_label": "Ceará",
-   "entity_description": "state of Brazil",
+   "entity_description": {
+    "en": "state of Brazil"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Bloemendaal",
@@ -28,7 +36,9 @@
    "entity_label": "J. van Deventer",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Bloemendaal",
@@ -36,9 +46,13 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "De Glip",
-   "entity_description": "neighbourhood of Heemstede",
+   "entity_description": {
+    "en": "neighbourhood of Heemstede"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Bloemendaal",
@@ -48,7 +62,9 @@
    "entity_label": "J.F. van Lierop",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Bloemendaal",
@@ -56,9 +72,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "John William Friso",
-   "entity_description": "Prince of Orange",
+   "entity_description": {
+    "en": "Prince of Orange"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Bloemendaal",
@@ -68,7 +88,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Bloemendaal",
@@ -78,7 +100,9 @@
    "entity_label": "Mauricia",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Bloemendaal",
@@ -88,7 +112,9 @@
    "entity_label": "Pieter Keij",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Bloemendaal",
@@ -98,7 +124,9 @@
    "entity_label": "Posthumus Meyjes",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Bloemendaal",
@@ -108,7 +136,9 @@
    "entity_label": "Shell",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a shell, not a German village"
+   "reason": {
+    "en": "a shell, not a German village"
+   }
   },
   {
    "gemeente": "Bloemendaal",
@@ -118,7 +148,9 @@
    "entity_label": "Van Ewijck",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Bloemendaal",
@@ -128,7 +160,9 @@
    "entity_label": "Joost van den Vondel",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the Dutch poet and playwright"
+   "reason": {
+    "en": "the Dutch poet and playwright"
+   }
   },
   {
    "gemeente": "Bloemendaal",
@@ -138,7 +172,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a flower"
+   "reason": {
+    "en": "a flower"
+   }
   }
  ]
 }

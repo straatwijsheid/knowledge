@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "development_concept",
    "entity_label": null,
-   "entity_description": "Trade, industry or profession term",
+   "entity_description": {
+    "en": "Trade, industry or profession term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +33,9 @@
    "category": "place",
    "subcategory": "region",
    "entity_label": "Asia",
-   "entity_description": "continent",
+   "entity_description": {
+    "en": "continent"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +47,9 @@
    "category": "person",
    "subcategory": "other",
    "entity_label": "Robert Baden-Powell",
-   "entity_description": "British army officer and founder of the Scout movement (1857-1941)",
+   "entity_description": {
+    "en": "British army officer and founder of the Scout movement (1857-1941)"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +73,9 @@
    "category": "place",
    "subcategory": "country",
    "entity_label": "Chile",
-   "entity_description": "country in South America",
+   "entity_description": {
+    "en": "country in South America"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -79,7 +87,9 @@
    "category": "thing",
    "subcategory": "astronomy",
    "entity_label": "Columba (constellation)",
-   "entity_description": "The constellation of the Dove",
+   "entity_description": {
+    "en": "The constellation of the Dove"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +113,9 @@
    "category": "person",
    "subcategory": "explorer",
    "entity_label": "Yuri Gagarin",
-   "entity_description": "Soviet cosmonaut",
+   "entity_description": {
+    "en": "Soviet cosmonaut"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -211,7 +223,9 @@
    "category": "place",
    "subcategory": "region",
    "entity_label": "Texas",
-   "entity_description": "state of the United States",
+   "entity_description": {
+    "en": "state of the United States"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -223,7 +237,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Trinidad",
-   "entity_description": "island in the Caribbean",
+   "entity_description": {
+    "en": "island in the Caribbean"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -235,7 +251,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Triton",
-   "entity_description": "sea god of Greek myth",
+   "entity_description": {
+    "en": "sea god of Greek myth"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

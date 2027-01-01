@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Hans Memling",
-   "entity_description": "Chosen because the buurt 'Kortland-Zuid' has 27 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "entity_description": {
+    "en": "Chosen because the buurt 'Kortland-Zuid' has 27 other streets named after the same kind of person; other gemeenten' same-named streets agree"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,

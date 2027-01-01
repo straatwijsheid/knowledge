@@ -19,7 +19,9 @@
    "category": "place",
    "subcategory": "dutch_region",
    "entity_label": "Land van Altena",
-   "entity_description": "Historic region in North Brabant, now the gemeente Altena",
+   "entity_description": {
+    "en": "Historic region in North Brabant, now the gemeente Altena"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +45,9 @@
    "category": "person",
    "subcategory": "statesman_liberator",
    "entity_label": "Agostinho Neto",
-   "entity_description": "poet and first president of Angola",
+   "entity_description": {
+    "en": "poet and first president of Angola"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -55,7 +59,9 @@
    "category": "person",
    "subcategory": "other",
    "entity_label": "Robert Baden-Powell",
-   "entity_description": "founder of the Scouting movement",
+   "entity_description": {
+    "en": "founder of the Scouting movement"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -127,7 +133,9 @@
    "category": "place",
    "subcategory": "dutch_east_indies",
    "entity_label": "Banten",
-   "entity_description": "city and region on Java, also called Bantam",
+   "entity_description": {
+    "en": "city and region on Java, also called Bantam"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -295,7 +303,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Falkland Islands",
-   "entity_description": "islands in the South Atlantic",
+   "entity_description": {
+    "en": "islands in the South Atlantic"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -331,7 +341,9 @@
    "category": "place",
    "subcategory": "country",
    "entity_label": "France",
-   "entity_description": "country in Europe",
+   "entity_description": {
+    "en": "country in Europe"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -511,7 +523,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Jephthah",
-   "entity_description": "judge of Israel in the Bible",
+   "entity_description": {
+    "en": "judge of Israel in the Bible"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -523,7 +537,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Jephthah",
-   "entity_description": "judge of Israel in the Bible",
+   "entity_description": {
+    "en": "judge of Israel in the Bible"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -559,7 +575,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Kedu",
-   "entity_description": "region on Java",
+   "entity_description": {
+    "en": "region on Java"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -619,7 +637,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Madeira",
-   "entity_description": "Portuguese island in the Atlantic",
+   "entity_description": {
+    "en": "Portuguese island in the Atlantic"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -643,7 +663,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Madrid",
-   "entity_description": "capital of Spain",
+   "entity_description": {
+    "en": "capital of Spain"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -811,7 +833,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Perseus",
-   "entity_description": "hero of Greek myth",
+   "entity_description": {
+    "en": "hero of Greek myth"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -823,7 +847,9 @@
    "category": "person",
    "subcategory": "boer_war_figure",
    "entity_label": "Pieter Maritz",
-   "entity_description": "Voortrekker leader",
+   "entity_description": {
+    "en": "Voortrekker leader"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -847,7 +873,9 @@
    "category": "person",
    "subcategory": "boer_war_figure",
    "entity_label": "Francis William Reitz",
-   "entity_description": "president of the Orange Free State",
+   "entity_description": {
+    "en": "president of the Orange Free State"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -895,7 +923,9 @@
    "category": "place",
    "subcategory": "dutch_east_indies",
    "entity_label": "Sunda",
-   "entity_description": "western part of Java and the Sunda Islands",
+   "entity_description": {
+    "en": "western part of Java and the Sunda Islands"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -907,7 +937,9 @@
    "category": "place",
    "subcategory": "mountain",
    "entity_label": "Spion Kop",
-   "entity_description": "hill in South Africa, site of a Boer War battle",
+   "entity_description": {
+    "en": "hill in South Africa, site of a Boer War battle"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1003,7 +1035,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Tugela",
-   "entity_description": "river in South Africa",
+   "entity_description": {
+    "en": "river in South Africa"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1063,7 +1097,9 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Velsen",
-   "entity_description": "village and municipality in North Holland",
+   "entity_description": {
+    "en": "village and municipality in North Holland"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1075,7 +1111,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Joost van den Vondel",
-   "entity_description": "Dutch poet and playwright",
+   "entity_description": {
+    "en": "Dutch poet and playwright"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

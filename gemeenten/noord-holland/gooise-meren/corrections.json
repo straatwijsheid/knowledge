@@ -8,7 +8,9 @@
    "entity_label": "Albert Groot",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -16,9 +18,13 @@
    "category": "place",
    "subcategory": "dutch_east_indies",
    "entity_label": "Banten",
-   "entity_description": "city and region on Java, also called Bantam",
+   "entity_description": {
+    "en": "city and region on Java, also called Bantam"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -28,7 +34,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   "reason": {
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -38,7 +46,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after mammals"
+   "reason": {
+    "en": "the neighbourhood is named after mammals"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -48,7 +58,9 @@
    "entity_label": "Cornelis van den Berg",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -58,7 +70,9 @@
    "entity_label": "Michiel de Ruyter",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a Dutch naval officer"
+   "reason": {
+    "en": "a Dutch naval officer"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -68,7 +82,9 @@
    "entity_label": "Pigeon",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -78,7 +94,9 @@
    "entity_label": "Heather",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "Erica is heather; the match with a village is wrong"
+   "reason": {
+    "en": "Erica is heather; the match with a village is wrong"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -86,9 +104,13 @@
    "category": "place",
    "subcategory": "dutch_region",
    "entity_label": "Het Gooi",
-   "entity_description": "region in North Holland",
+   "entity_description": {
+    "en": "region in North Holland"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -98,7 +120,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+   "reason": {
+    "en": "an ordinary word for a landscape feature; not the place of the same name"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -108,7 +132,9 @@
    "entity_label": "Jan Kersten",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -118,7 +144,9 @@
    "entity_label": "Abraham Kuyper",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a statesman"
+   "reason": {
+    "en": "a statesman"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -128,7 +156,9 @@
    "entity_label": "Milky Way",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the Milky Way, or a milk route; the label named the river Melk"
+   "reason": {
+    "en": "the Milky Way, or a milk route; the label named the river Melk"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -138,7 +168,9 @@
    "entity_label": "Tit",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a bird; the match with a river is wrong"
+   "reason": {
+    "en": "a bird; the match with a river is wrong"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -146,9 +178,13 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Naarden",
-   "entity_description": "town in the Gooi",
+   "entity_description": {
+    "en": "town in the Gooi"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -158,7 +194,9 @@
    "entity_label": "House of Nassau",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the Dutch noble house; not the city of Nassau"
+   "reason": {
+    "en": "the Dutch noble house; not the city of Nassau"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -168,7 +206,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a tree"
+   "reason": {
+    "en": "a tree"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -178,7 +218,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+   "reason": {
+    "en": "an ordinary word for a landscape feature; not the place of the same name"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -188,7 +230,9 @@
    "entity_label": "Pim de Haan",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -196,9 +240,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Marie of the Netherlands",
-   "entity_description": "daughter of Prince Frederick",
+   "entity_description": {
+    "en": "daughter of Prince Frederick"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -208,7 +256,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a Hanseatic city; the streets are named after them"
+   "reason": {
+    "en": "a Hanseatic city; the streets are named after them"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -218,7 +268,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a Hanseatic city; the streets are named after them"
+   "reason": {
+    "en": "a Hanseatic city; the streets are named after them"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -228,7 +280,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a Hanseatic city; the streets are named after them"
+   "reason": {
+    "en": "a Hanseatic city; the streets are named after them"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -238,7 +292,9 @@
    "entity_label": "Johan Rudolph Thorbecke",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a statesman"
+   "reason": {
+    "en": "a statesman"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -248,7 +304,9 @@
    "entity_label": "Maarten Tromp",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a Dutch naval officer"
+   "reason": {
+    "en": "a Dutch naval officer"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -258,7 +316,9 @@
    "entity_label": "Gijsbert Karel van Hogendorp",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a statesman"
+   "reason": {
+    "en": "a statesman"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -268,7 +328,9 @@
    "entity_label": "Jan van Riebeeck",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "named after a person; not a place of the same name"
+   "reason": {
+    "en": "named after a person; not a place of the same name"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -278,7 +340,9 @@
    "entity_label": "Joost van den Vondel",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the Dutch poet and playwright"
+   "reason": {
+    "en": "the Dutch poet and playwright"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -288,7 +352,9 @@
    "entity_label": "Joost van den Vondel",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the Dutch poet and playwright"
+   "reason": {
+    "en": "the Dutch poet and playwright"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -298,7 +364,9 @@
    "entity_label": "House of Waldeck-Pyrmont",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Gooise Meren",
@@ -308,7 +376,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   }
  ]
 }

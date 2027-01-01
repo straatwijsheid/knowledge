@@ -43,7 +43,9 @@
    "category": "person",
    "subcategory": "other",
    "entity_label": "Jan Houtman",
-   "entity_description": "Dutch resistance fighter",
+   "entity_description": {
+    "en": "Dutch resistance fighter"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

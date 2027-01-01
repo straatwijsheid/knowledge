@@ -55,7 +55,9 @@
    "category": "thing",
    "subcategory": "fauna_fish",
    "entity_label": "Whale",
-   "entity_description": "Cetacea; Dutch name 'walvis'",
+   "entity_description": {
+    "en": "Cetacea; Dutch name 'walvis'"
+   },
    "confidence": 0.6,
    "source": "osm_etymology",
    "source_url": "https://www.wikidata.org/wiki/Q1865281",

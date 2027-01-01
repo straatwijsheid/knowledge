@@ -187,7 +187,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Winkel",
-   "entity_description": "small river in the Amstel area",
+   "entity_description": {
+    "en": "small river in the Amstel area"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

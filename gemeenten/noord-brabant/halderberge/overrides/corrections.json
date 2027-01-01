@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Alexia",
-   "entity_description": "Dutch princess (born 2005)",
+   "entity_description": {
+    "en": "Dutch princess (born 2005)"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": null,
    "entity_label": "Burgemeester",
-   "entity_description": "The office of mayor, not a particular person",
+   "entity_description": {
+    "en": "The office of mayor, not a particular person"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +47,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Martin",
-   "entity_description": "Martin of Tours, 4th-century bishop and saint",
+   "entity_description": {
+    "en": "Martin of Tours, 4th-century bishop and saint"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,

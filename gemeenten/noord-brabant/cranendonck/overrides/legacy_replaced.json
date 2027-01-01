@@ -91,7 +91,9 @@
    "category": "thing",
    "subcategory": "archaeology_term",
    "entity_label": "Eburonen",
-   "entity_description": "Historic people or region",
+   "entity_description": {
+    "en": "Historic people or region"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +105,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Gastel",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -175,7 +179,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or tool term",
+   "entity_description": {
+    "en": "Trade, guild or tool term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -259,7 +265,9 @@
    "category": "thing",
    "subcategory": "archaeology_term",
    "entity_label": "Romeinse",
-   "entity_description": "Historic people or region",
+   "entity_description": {
+    "en": "Historic people or region"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -391,7 +399,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Sterksel",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -403,7 +413,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Utrecht",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,

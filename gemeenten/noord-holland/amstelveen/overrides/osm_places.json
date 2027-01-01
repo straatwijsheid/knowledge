@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "Bosbaan",
-   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "entity_description": {
+    "en": "body of water (OpenStreetMap natural=water); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/75637880",

@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Jerusalem artichoke",
-   "entity_description": "Helianthus tuberosus; Dutch name 'aardpeer'",
+   "entity_description": {
+    "en": "Helianthus tuberosus; Dutch name 'aardpeer'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Acacia",
-   "entity_description": "Acacia / Robinia (false acacia); Dutch name 'acacia'",
+   "entity_description": {
+    "en": "Acacia / Robinia (false acacia); Dutch name 'acacia'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +71,9 @@
    "category": "person",
    "subcategory": "aviation_pioneer",
    "entity_label": "Buzz Aldrin",
-   "entity_description": "Astronaut",
+   "entity_description": {
+    "en": "Astronaut"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +109,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Anton van Duinkerken",
-   "entity_description": "Writer or poet",
+   "entity_description": {
+    "en": "Writer or poet"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +123,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Apollo",
-   "entity_description": "Mythological figure or deity",
+   "entity_description": {
+    "en": "Mythological figure or deity"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -127,7 +137,9 @@
    "category": "person",
    "subcategory": "aviation_pioneer",
    "entity_label": "Neil Armstrong",
-   "entity_description": "Astronaut",
+   "entity_description": {
+    "en": "Astronaut"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -235,7 +247,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or militia term",
+   "entity_description": {
+    "en": "Trade, guild or militia term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -343,7 +357,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Common buzzard",
-   "entity_description": "Buteo buteo; Dutch name 'buizerd'",
+   "entity_description": {
+    "en": "Buteo buteo; Dutch name 'buizerd'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -391,7 +407,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or militia term",
+   "entity_description": {
+    "en": "Trade, guild or militia term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -403,7 +421,9 @@
    "category": "person",
    "subcategory": "aviation_pioneer",
    "entity_label": "Michael Collins",
-   "entity_description": "Astronaut",
+   "entity_description": {
+    "en": "Astronaut"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -511,7 +531,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Rooster",
-   "entity_description": "Gallus gallus domesticus; Dutch name 'haan'",
+   "entity_description": {
+    "en": "Gallus gallus domesticus; Dutch name 'haan'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -547,7 +569,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Klapstaarten",
-   "entity_description": "Animal",
+   "entity_description": {
+    "en": "Animal"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -619,7 +643,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or militia term",
+   "entity_description": {
+    "en": "Trade, guild or militia term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -703,7 +729,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Thorn tree",
-   "entity_description": "Crataegus; Dutch name 'doornboom'",
+   "entity_description": {
+    "en": "Crataegus; Dutch name 'doornboom'"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -751,7 +779,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Echternach",
-   "entity_description": "City",
+   "entity_description": {
+    "en": "City"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -775,7 +805,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Duck",
-   "entity_description": "Anas platyrhynchos; Dutch name 'eenden'",
+   "entity_description": {
+    "en": "Anas platyrhynchos; Dutch name 'eenden'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -787,7 +819,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Magpie",
-   "entity_description": "Pica pica; Dutch name 'ekster'",
+   "entity_description": {
+    "en": "Pica pica; Dutch name 'ekster'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -835,7 +869,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Emiel van Hemeldonck",
-   "entity_description": "Writer or poet",
+   "entity_description": {
+    "en": "Writer or poet"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -871,7 +907,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Ernest Claes",
-   "entity_description": "Writer or poet",
+   "entity_description": {
+    "en": "Writer or poet"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -883,7 +921,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Felix Timmermans",
-   "entity_description": "Writer or poet",
+   "entity_description": {
+    "en": "Writer or poet"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -907,7 +947,9 @@
    "category": "thing",
    "subcategory": "currency",
    "entity_label": "Franken",
-   "entity_description": "Coin or currency",
+   "entity_description": {
+    "en": "Coin or currency"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -919,7 +961,9 @@
    "category": "person",
    "subcategory": "aviation_pioneer",
    "entity_label": "Yuri Gagarin",
-   "entity_description": "Astronaut",
+   "entity_description": {
+    "en": "Astronaut"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -931,7 +975,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Bog myrtle",
-   "entity_description": "Myrica gale; Dutch name 'gagel'",
+   "entity_description": {
+    "en": "Myrica gale; Dutch name 'gagel'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -991,7 +1037,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Barley",
-   "entity_description": "Hordeum vulgare; Dutch name 'gerst'",
+   "entity_description": {
+    "en": "Hordeum vulgare; Dutch name 'gerst'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1015,7 +1063,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or militia term",
+   "entity_description": {
+    "en": "Trade, guild or militia term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1027,7 +1077,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or militia term",
+   "entity_description": {
+    "en": "Trade, guild or militia term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1051,7 +1103,9 @@
    "category": "person",
    "subcategory": "aviation_pioneer",
    "entity_label": "John Glenn",
-   "entity_description": "Astronaut",
+   "entity_description": {
+    "en": "Astronaut"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1063,7 +1117,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Godfried Bomans",
-   "entity_description": "Writer or poet",
+   "entity_description": {
+    "en": "Writer or poet"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1111,7 +1167,9 @@
    "category": "person",
    "subcategory": "aviation_pioneer",
    "entity_label": "Gus Grissom",
-   "entity_description": "Astronaut",
+   "entity_description": {
+    "en": "Astronaut"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1171,7 +1229,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Oats",
-   "entity_description": "Avena sativa; Dutch name 'haver'",
+   "entity_description": {
+    "en": "Avena sativa; Dutch name 'haver'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1327,7 +1387,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or militia term",
+   "entity_description": {
+    "en": "Trade, guild or militia term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1423,7 +1485,9 @@
    "category": "place",
    "subcategory": "castle_estate",
    "entity_label": "Hofstad (royal city)",
-   "entity_description": "Nickname for The Hague",
+   "entity_description": {
+    "en": "Nickname for The Hague"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1495,7 +1559,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Hop",
-   "entity_description": "Humulus lupulus; Dutch name 'hop'",
+   "entity_description": {
+    "en": "Humulus lupulus; Dutch name 'hop'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1603,7 +1669,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Jupiter",
-   "entity_description": "Mythological figure or deity",
+   "entity_description": {
+    "en": "Mythological figure or deity"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1615,7 +1683,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or militia term",
+   "entity_description": {
+    "en": "Trade, guild or militia term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1651,7 +1721,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or militia term",
+   "entity_description": {
+    "en": "Trade, guild or militia term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1711,7 +1783,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Lapwing",
-   "entity_description": "Vanellus vanellus; Dutch name 'kievits'",
+   "entity_description": {
+    "en": "Vanellus vanellus; Dutch name 'kievits'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1747,7 +1821,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or militia term",
+   "entity_description": {
+    "en": "Trade, guild or militia term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1783,7 +1859,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or militia term",
+   "entity_description": {
+    "en": "Trade, guild or militia term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1831,7 +1909,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Grain",
-   "entity_description": "Cereals; Dutch name 'koren'",
+   "entity_description": {
+    "en": "Cereals; Dutch name 'koren'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1843,7 +1923,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or militia term",
+   "entity_description": {
+    "en": "Trade, guild or militia term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1867,7 +1949,9 @@
    "category": "thing",
    "subcategory": "astronomy",
    "entity_label": "Cosmonauts",
-   "entity_description": "Space term",
+   "entity_description": {
+    "en": "Space term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1879,7 +1963,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Crow",
-   "entity_description": "Corvus; Dutch name 'kraaien'",
+   "entity_description": {
+    "en": "Corvus; Dutch name 'kraaien'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1999,7 +2085,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Thrush",
-   "entity_description": "Turdus; Dutch name 'lijster'",
+   "entity_description": {
+    "en": "Turdus; Dutch name 'lijster'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2035,7 +2123,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or militia term",
+   "entity_description": {
+    "en": "Trade, guild or militia term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2059,7 +2149,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Skylark",
-   "entity_description": "Alauda arvensis; Dutch name 'lowerik'",
+   "entity_description": {
+    "en": "Alauda arvensis; Dutch name 'lowerik'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2083,7 +2175,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Mars",
-   "entity_description": "Mythological figure or deity",
+   "entity_description": {
+    "en": "Mythological figure or deity"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2119,7 +2213,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Spring turnip",
-   "entity_description": "Brassica rapa; Dutch name 'meiraap'",
+   "entity_description": {
+    "en": "Brassica rapa; Dutch name 'meiraap'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2131,7 +2227,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Mercury",
-   "entity_description": "Mythological figure or deity",
+   "entity_description": {
+    "en": "Mythological figure or deity"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2191,7 +2289,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Mustard",
-   "entity_description": "Sinapis; Dutch name 'mostaard'",
+   "entity_description": {
+    "en": "Sinapis; Dutch name 'mostaard'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2203,7 +2303,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Malt (barley)",
-   "entity_description": "Hordeum vulgare; Dutch name 'mout'",
+   "entity_description": {
+    "en": "Hordeum vulgare; Dutch name 'mout'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2263,7 +2365,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "White stork",
-   "entity_description": "Ciconia ciconia; Dutch name 'ooievaars'",
+   "entity_description": {
+    "en": "Ciconia ciconia; Dutch name 'ooievaars'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2347,7 +2451,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Parsnip",
-   "entity_description": "Pastinaca sativa; Dutch name 'pastinaak'",
+   "entity_description": {
+    "en": "Pastinaca sativa; Dutch name 'pastinaak'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2383,7 +2489,9 @@
    "category": "thing",
    "subcategory": "astronomy",
    "entity_label": "Planets",
-   "entity_description": "Space term",
+   "entity_description": {
+    "en": "Space term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2407,7 +2515,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Pluto",
-   "entity_description": "Mythological figure or deity",
+   "entity_description": {
+    "en": "Mythological figure or deity"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2419,7 +2529,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Purslane",
-   "entity_description": "Portulaca oleracea; Dutch name 'postelein'",
+   "entity_description": {
+    "en": "Portulaca oleracea; Dutch name 'postelein'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2491,7 +2603,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Turnip greens",
-   "entity_description": "Brassica rapa; Dutch name 'raapsteel'",
+   "entity_description": {
+    "en": "Brassica rapa; Dutch name 'raapsteel'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2503,7 +2617,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Black radish",
-   "entity_description": "Raphanus sativus; Dutch name 'rammenas'",
+   "entity_description": {
+    "en": "Raphanus sativus; Dutch name 'rammenas'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2515,7 +2631,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or militia term",
+   "entity_description": {
+    "en": "Trade, guild or militia term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2539,7 +2657,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Rye",
-   "entity_description": "Secale cereale; Dutch name 'rogge'",
+   "entity_description": {
+    "en": "Secale cereale; Dutch name 'rogge'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2575,7 +2695,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Saturn",
-   "entity_description": "Mythological figure or deity",
+   "entity_description": {
+    "en": "Mythological figure or deity"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2587,7 +2709,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or militia term",
+   "entity_description": {
+    "en": "Trade, guild or militia term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2611,7 +2735,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Black salsify",
-   "entity_description": "Scorzonera hispanica; Dutch name 'schorseneer'",
+   "entity_description": {
+    "en": "Scorzonera hispanica; Dutch name 'schorseneer'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2623,7 +2749,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or militia term",
+   "entity_description": {
+    "en": "Trade, guild or militia term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2635,7 +2763,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or militia term",
+   "entity_description": {
+    "en": "Trade, guild or militia term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2671,7 +2801,9 @@
    "category": "thing",
    "subcategory": "astronomy",
    "entity_label": "Sputnik",
-   "entity_description": "Space term",
+   "entity_description": {
+    "en": "Space term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2719,7 +2851,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or militia term",
+   "entity_description": {
+    "en": "Trade, guild or militia term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2839,7 +2973,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Uilenburg",
-   "entity_description": "Animal",
+   "entity_description": {
+    "en": "Animal"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2851,7 +2987,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Uranus",
-   "entity_description": "Mythological figure or deity",
+   "entity_description": {
+    "en": "Mythological figure or deity"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2875,7 +3013,9 @@
    "category": "person",
    "subcategory": "aviation_pioneer",
    "entity_label": "Valentina Tereshkova",
-   "entity_description": "Astronaut",
+   "entity_description": {
+    "en": "Astronaut"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3115,7 +3255,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or militia term",
+   "entity_description": {
+    "en": "Trade, guild or militia term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3127,7 +3269,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Venus",
-   "entity_description": "Mythological figure or deity",
+   "entity_description": {
+    "en": "Mythological figure or deity"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3139,7 +3283,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Finch",
-   "entity_description": "Fringillidae; Dutch name 'vinken'",
+   "entity_description": {
+    "en": "Fringillidae; Dutch name 'vinken'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3187,7 +3333,9 @@
    "category": "thing",
    "subcategory": "fauna_mammal",
    "entity_label": "Fox",
-   "entity_description": "Vulpes vulpes; Dutch name 'vossen'",
+   "entity_description": {
+    "en": "Vulpes vulpes; Dutch name 'vossen'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3211,7 +3359,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or militia term",
+   "entity_description": {
+    "en": "Trade, guild or militia term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3283,7 +3433,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Willow",
-   "entity_description": "Salix; Dutch name 'wilgen'",
+   "entity_description": {
+    "en": "Salix; Dutch name 'wilgen'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3355,7 +3507,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Wouwerdries",
-   "entity_description": "Animal",
+   "entity_description": {
+    "en": "Animal"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3367,7 +3521,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Kite",
-   "entity_description": "Milvus; Dutch name 'wouw'",
+   "entity_description": {
+    "en": "Milvus; Dutch name 'wouw'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3391,7 +3547,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or militia term",
+   "entity_description": {
+    "en": "Trade, guild or militia term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,

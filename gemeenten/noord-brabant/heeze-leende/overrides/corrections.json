@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Winston Churchill",
-   "entity_description": "British statesman and wartime prime minister (1874-1965)",
+   "entity_description": {
+    "en": "British statesman and wartime prime minister (1874-1965)"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Northern lapwing",
-   "entity_description": "Bird (kievit)",
+   "entity_description": {
+    "en": "Bird (kievit)"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,

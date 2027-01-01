@@ -6,9 +6,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Vincent",
-   "entity_description": "Christian saint; which Vincent is not established",
+   "entity_description": {
+    "en": "Christian saint; which Vincent is not established"
+   },
    "confidence": 0.65,
-   "reason": "general knowledge, not checked against a naming record; the Latin form used for saints. Replaces a Wikidata match on a 5th-century poet."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the Latin form used for saints. Replaces a Wikidata match on a 5th-century poet."
+   }
   },
   {
    "gemeente": "Etten-Leur",
@@ -16,9 +20,13 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Clio (muse)",
-   "entity_description": "Muse of history in Greek mythology",
+   "entity_description": {
+    "en": "Muse of history in Greek mythology"
+   },
    "confidence": 0.55,
-   "reason": "general knowledge, not checked against a naming record; the usual meaning. The Wikidata match on a person named Klio does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the usual meaning. The Wikidata match on a person named Klio does not fit."
+   }
   },
   {
    "gemeente": "Etten-Leur",
@@ -28,7 +36,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Schuilenburg does not fit. The word reads as a local name with no namesake"
+   "reason": {
+    "en": "The Wikidata match on a person named Schuilenburg does not fit. The word reads as a local name with no namesake"
+   }
   },
   {
    "gemeente": "Etten-Leur",
@@ -36,9 +46,13 @@
    "category": "thing",
    "subcategory": null,
    "entity_label": "Peat",
-   "entity_description": "Peat, cut from the bog for fuel",
+   "entity_description": {
+    "en": "Peat, cut from the bog for fuel"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; the Dutch word; rural peat roads. The Wikidata match on a person named Turf does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the Dutch word; rural peat roads. The Wikidata match on a person named Turf does not fit."
+   }
   }
  ]
 }

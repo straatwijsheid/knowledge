@@ -6,9 +6,13 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Winston Churchill",
-   "entity_description": "British statesman and wartime prime minister (1874-1965)",
+   "entity_description": {
+    "en": "British statesman and wartime prime minister (1874-1965)"
+   },
    "confidence": 0.5,
-   "reason": "Churchill is filed as a statesman with a description, following the maintainer's note from the accuracy audit (2026-11-30) and the Winston Churchilllaan correction"
+   "reason": {
+    "en": "Churchill is filed as a statesman with a description, following the maintainer's note from the accuracy audit (2026-11-30) and the Winston Churchilllaan correction"
+   }
   },
   {
    "gemeente": "Heeze-Leende",
@@ -16,9 +20,13 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Northern lapwing",
-   "entity_description": "Bird (kievit)",
+   "entity_description": {
+    "en": "Bird (kievit)"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; bird streets in the buurt. The Wikidata match on a person named Kiviette does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; bird streets in the buurt. The Wikidata match on a person named Kiviette does not fit."
+   }
   }
  ]
 }

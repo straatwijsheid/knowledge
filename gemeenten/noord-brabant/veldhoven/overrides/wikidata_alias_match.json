@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Saint Cecilia",
-   "entity_description": "Roman Catholic saint, martyr and patron saint of music (ca. 180 - ca. 200)",
+   "entity_description": {
+    "en": "Roman Catholic saint, martyr and patron saint of music (ca. 180 - ca. 200)"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": "https://www.wikidata.org/wiki/Q80513",
@@ -19,7 +21,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "William Alexander of the Netherlands",
-   "entity_description": "King of the Netherlands (born 1967)",
+   "entity_description": {
+    "en": "King of the Netherlands (born 1967)"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": "https://www.wikidata.org/wiki/Q154952",

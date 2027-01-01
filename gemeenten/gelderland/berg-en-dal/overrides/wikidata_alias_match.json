@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "military",
    "entity_label": "Johan van Galen",
-   "entity_description": "Dutch admiral",
+   "entity_description": {
+    "en": "Dutch admiral"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": "https://www.wikidata.org/wiki/Q71734",
@@ -19,7 +21,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Philip",
-   "entity_description": "Italian priest, antipope in 768",
+   "entity_description": {
+    "en": "Italian priest, antipope in 768"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": "https://www.wikidata.org/wiki/Q312861",

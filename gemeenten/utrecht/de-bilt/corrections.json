@@ -8,7 +8,9 @@
    "entity_label": "Bert Bos",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "De Bilt",
@@ -18,7 +20,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "De Bilt",
@@ -28,7 +32,9 @@
    "entity_label": "C. de Haas",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "De Bilt",
@@ -38,7 +44,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an animal; the match with a place or person is wrong"
+   "reason": {
+    "en": "an animal; the match with a place or person is wrong"
+   }
   },
   {
    "gemeente": "De Bilt",
@@ -48,7 +56,9 @@
    "entity_label": "Gerard de Wit",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "De Bilt",
@@ -58,7 +68,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an animal; not a village"
+   "reason": {
+    "en": "an animal; not a village"
+   }
   },
   {
    "gemeente": "De Bilt",
@@ -68,7 +80,9 @@
    "entity_label": "industry",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an industrial estate; not a place named Industrie"
+   "reason": {
+    "en": "an industrial estate; not a place named Industrie"
+   }
   },
   {
    "gemeente": "De Bilt",
@@ -78,7 +92,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "De Bilt",
@@ -88,7 +104,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "De Bilt",
@@ -98,7 +116,9 @@
    "entity_label": "Milky Way",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the Milky Way, or a milk route; the label named the river Melk"
+   "reason": {
+    "en": "the Milky Way, or a milk route; the label named the river Melk"
+   }
   },
   {
    "gemeente": "De Bilt",
@@ -106,9 +126,13 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Notus",
-   "entity_description": "the south wind in Greek myth",
+   "entity_description": {
+    "en": "the south wind in Greek myth"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "De Bilt",
@@ -118,7 +142,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a tree"
+   "reason": {
+    "en": "a tree"
+   }
   },
   {
    "gemeente": "De Bilt",
@@ -128,7 +154,9 @@
    "entity_label": "Scorpius",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a sign of the zodiac"
+   "reason": {
+    "en": "a sign of the zodiac"
+   }
   },
   {
    "gemeente": "De Bilt",
@@ -138,7 +166,9 @@
    "entity_label": "Snipe",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "De Bilt",
@@ -148,7 +178,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "De Bilt",
@@ -158,7 +190,9 @@
    "entity_label": "Blackcap",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   }
  ]
 }

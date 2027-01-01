@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Our Lady of Fátima",
-   "entity_description": "The Virgin Mary as venerated at Fátima in Portugal",
+   "entity_description": {
+    "en": "The Virgin Mary as venerated at Fátima in Portugal"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Jan van Eyck",
-   "entity_description": "Flemish painter (about 1390-1441)",
+   "entity_description": {
+    "en": "Flemish painter (about 1390-1441)"
+   },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +35,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Maize",
-   "entity_description": "Zea mays; the buurt (Weihoek-Oost) names plants and animals with '-berg'",
+   "entity_description": {
+    "en": "Zea mays; the buurt (Weihoek-Oost) names plants and animals with '-berg'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +49,9 @@
    "category": "thing",
    "subcategory": "religious_order",
    "entity_label": "Mill Hill Missionaries",
-   "entity_description": "Catholic missionary society",
+   "entity_description": {
+    "en": "Catholic missionary society"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +75,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Pieter Bruegel the Elder",
-   "entity_description": "Flemish painter (about 1525-1569)",
+   "entity_description": {
+    "en": "Flemish painter (about 1525-1569)"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": null,
@@ -79,7 +89,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "John F. Kennedy",
-   "entity_description": "President of the United States (1917-1963)",
+   "entity_description": {
+    "en": "President of the United States (1917-1963)"
+   },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
@@ -91,7 +103,9 @@
    "category": "place",
    "subcategory": "castle_estate",
    "entity_label": "Ravenstein",
-   "entity_description": "Castle and town in North Brabant; the buurt (Landerije) names castles",
+   "entity_description": {
+    "en": "Castle and town in North Brabant; the buurt (Landerije) names castles"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +117,9 @@
    "category": "thing",
    "subcategory": "mineral",
    "entity_label": "Emerald",
-   "entity_description": "Green gemstone",
+   "entity_description": {
+    "en": "Green gemstone"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +131,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": "Telegraph",
-   "entity_description": "Device for sending messages over wire",
+   "entity_description": {
+    "en": "Device for sending messages over wire"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -127,7 +145,9 @@
    "category": "thing",
    "subcategory": null,
    "entity_label": "Peat",
-   "entity_description": "Peat, cut from the bog for fuel",
+   "entity_description": {
+    "en": "Peat, cut from the bog for fuel"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -139,7 +159,9 @@
    "category": "thing",
    "subcategory": null,
    "entity_label": "Peat",
-   "entity_description": "Peat, cut from the bog for fuel",
+   "entity_description": {
+    "en": "Peat, cut from the bog for fuel"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -151,7 +173,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Vincent",
-   "entity_description": "Christian saint; which Vincent is not established",
+   "entity_description": {
+    "en": "Christian saint; which Vincent is not established"
+   },
    "confidence": 0.65,
    "source": "claude_knowledge",
    "source_url": null,

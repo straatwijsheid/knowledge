@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "development_concept",
    "entity_label": null,
-   "entity_description": "Trade, industry or profession term",
+   "entity_description": {
+    "en": "Trade, industry or profession term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +45,9 @@
    "category": "person",
    "subcategory": "other",
    "entity_label": "Robert Baden-Powell",
-   "entity_description": "British army officer and founder of the Scout movement (1857-1941)",
+   "entity_description": {
+    "en": "British army officer and founder of the Scout movement (1857-1941)"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +107,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Elst",
-   "entity_description": "village near Rhenen",
+   "entity_description": {
+    "en": "village near Rhenen"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -319,7 +325,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Rhine",
-   "entity_description": "river; road towards it",
+   "entity_description": {
+    "en": "river; road towards it"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

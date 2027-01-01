@@ -211,7 +211,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Felix Mendelssohn",
-   "entity_description": "German composer",
+   "entity_description": {
+    "en": "German composer"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

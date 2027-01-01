@@ -8,7 +8,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Uitgeest",
@@ -18,7 +20,9 @@
    "entity_label": "J.E. de Wit",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Uitgeest",
@@ -28,7 +32,9 @@
    "entity_label": "Jan Leeghwater",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the drainage engineer"
+   "reason": {
+    "en": "the drainage engineer"
+   }
   },
   {
    "gemeente": "Uitgeest",
@@ -38,7 +44,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Uitgeest",
@@ -46,9 +54,13 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Uitgeest",
-   "entity_description": "village in North Holland",
+   "entity_description": {
+    "en": "village in North Holland"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Uitgeest",
@@ -58,7 +70,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   }
  ]
 }

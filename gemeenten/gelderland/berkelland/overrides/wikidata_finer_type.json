@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Ludwig van Beethoven",
-   "entity_description": "German composer (1770-1827)",
+   "entity_description": {
+    "en": "German composer (1770-1827)"
+   },
    "confidence": 0.75,
    "source": "wikidata",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "person",
    "subcategory": "scientist_physician",
    "entity_label": "Hugo Ribbert",
-   "entity_description": "German pathologist (1855–1920)",
+   "entity_description": {
+    "en": "German pathologist (1855–1920)"
+   },
    "confidence": 0.75,
    "source": "wikidata",
    "source_url": null,
@@ -31,7 +35,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Sophia",
-   "entity_description": "Byzantine empress",
+   "entity_description": {
+    "en": "Byzantine empress"
+   },
    "confidence": 0.9,
    "source": "wikidata",
    "source_url": null,

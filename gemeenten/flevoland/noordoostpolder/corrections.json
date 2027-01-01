@@ -8,7 +8,9 @@
    "entity_label": "Antares",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the faraway place of the same name"
+   "reason": {
+    "en": "a thing, not the faraway place of the same name"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -18,7 +20,9 @@
    "entity_label": "Basiel",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -28,7 +32,9 @@
    "entity_label": "Cornelis Dirksz",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -36,9 +42,13 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Charles Darwin",
-   "entity_description": "English naturalist",
+   "entity_description": {
+    "en": "English naturalist"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -48,7 +58,9 @@
    "entity_label": "Ecu",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -56,9 +68,13 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Elba",
-   "entity_description": "island in Italy",
+   "entity_description": {
+    "en": "island in Italy"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -66,9 +82,13 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Espel",
-   "entity_description": "village in the Noordoostpolder",
+   "entity_description": {
+    "en": "village in the Noordoostpolder"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -76,9 +96,13 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Espel",
-   "entity_description": "village in the Noordoostpolder",
+   "entity_description": {
+    "en": "village in the Noordoostpolder"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -86,9 +110,13 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Espel",
-   "entity_description": "village in the Noordoostpolder",
+   "entity_description": {
+    "en": "village in the Noordoostpolder"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -98,7 +126,9 @@
    "entity_label": "Gerrit van der Heide",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -106,9 +136,13 @@
    "category": "place",
    "subcategory": "dutch_region",
    "entity_label": "Het Gooi",
-   "entity_description": "region in North Holland",
+   "entity_description": {
+    "en": "region in North Holland"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -118,7 +152,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an animal; not a village"
+   "reason": {
+    "en": "an animal; not a village"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -128,7 +164,9 @@
    "entity_label": "industry",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an industrial estate; not a place named Industrie"
+   "reason": {
+    "en": "an industrial estate; not a place named Industrie"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -138,7 +176,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "planet names"
+   "reason": {
+    "en": "planet names"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -148,7 +188,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+   "reason": {
+    "en": "an ordinary word for a landscape feature; not the place of the same name"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -158,7 +200,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+   "reason": {
+    "en": "an ordinary word for a landscape feature; not the place of the same name"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -168,7 +212,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+   "reason": {
+    "en": "an ordinary word for a landscape feature; not the place of the same name"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -178,7 +224,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word; not a person or place"
+   "reason": {
+    "en": "an ordinary word; not a person or place"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -188,7 +236,9 @@
    "entity_label": "copper",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "copper; not a place"
+   "reason": {
+    "en": "copper; not a place"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -198,7 +248,9 @@
    "entity_label": "Jan Leeghwater",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the drainage engineer"
+   "reason": {
+    "en": "the drainage engineer"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -206,9 +258,13 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Lemmer",
-   "entity_description": "town in Friesland",
+   "entity_description": {
+    "en": "town in Friesland"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -218,7 +274,9 @@
    "entity_label": "Lucerne (alfalfa)",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -226,9 +284,13 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Isaac Newton",
-   "entity_description": "English physicist",
+   "entity_description": {
+    "en": "English physicist"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -238,7 +300,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -248,7 +312,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -258,7 +324,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -268,7 +336,9 @@
    "entity_label": "Roadstead, an anchorage",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -276,9 +346,13 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Rhodes",
-   "entity_description": "island in Greece",
+   "entity_description": {
+    "en": "island in Greece"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -288,7 +362,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a sign of the zodiac"
+   "reason": {
+    "en": "a sign of the zodiac"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -298,7 +374,9 @@
    "entity_label": "Smiths",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -308,7 +386,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   "reason": {
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -318,7 +398,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -326,9 +408,13 @@
    "category": "thing",
    "subcategory": "astronomy",
    "entity_label": "Vega",
-   "entity_description": "bright star in the constellation Lyra",
+   "entity_description": {
+    "en": "bright star in the constellation Lyra"
+   },
    "confidence": 0.45,
-   "reason": "the star (Wega in Dutch), not the Brazilian painter Wega Nery"
+   "reason": {
+    "en": "the star (Wega in Dutch), not the Brazilian painter Wega Nery"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -338,7 +424,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   "reason": {
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -348,7 +436,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   "reason": {
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -358,7 +448,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Noordoostpolder",
@@ -368,7 +460,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   }
  ]
 }

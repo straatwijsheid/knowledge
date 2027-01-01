@@ -103,7 +103,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Castor",
-   "entity_description": "twin of Pollux in Greek myth",
+   "entity_description": {
+    "en": "twin of Pollux in Greek myth"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -199,7 +201,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Dokkum",
-   "entity_description": "town in Friesland",
+   "entity_description": {
+    "en": "town in Friesland"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -211,7 +215,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Drachten",
-   "entity_description": "town in Friesland",
+   "entity_description": {
+    "en": "town in Friesland"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -223,7 +229,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Betje Wolff",
-   "entity_description": "Dutch writer",
+   "entity_description": {
+    "en": "Dutch writer"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -295,7 +303,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "De Geeuw",
-   "entity_description": "waterway in Friesland",
+   "entity_description": {
+    "en": "waterway in Friesland"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -499,7 +509,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Moselle",
-   "entity_description": "river",
+   "entity_description": {
+    "en": "river"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -559,7 +571,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Prince Pieter Christiaan",
-   "entity_description": "Dutch prince (born 1972)",
+   "entity_description": {
+    "en": "Dutch prince (born 1972)"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

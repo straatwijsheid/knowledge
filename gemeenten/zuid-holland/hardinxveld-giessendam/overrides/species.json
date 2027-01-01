@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Golden reinette apple",
-   "entity_description": "Malus domestica; Dutch name 'goudreinet'",
+   "entity_description": {
+    "en": "Malus domestica; Dutch name 'goudreinet'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Jonathan apple",
-   "entity_description": "Malus domestica 'Jonathan'; Dutch name 'jonathan'",
+   "entity_description": {
+    "en": "Malus domestica 'Jonathan'; Dutch name 'jonathan'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

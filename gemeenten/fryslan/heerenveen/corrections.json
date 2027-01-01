@@ -8,7 +8,9 @@
    "entity_label": "Anna Charlotte",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -18,7 +20,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the Caribbean islands"
+   "reason": {
+    "en": "the Caribbean islands"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -28,7 +32,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -38,7 +44,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -46,9 +54,13 @@
    "category": "person",
    "subcategory": "engineer",
    "entity_label": "Henry Bessemer",
-   "entity_description": "British inventor of a steel process",
+   "entity_description": {
+    "en": "British inventor of a steel process"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -58,7 +70,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -68,7 +82,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the Caribbean islands"
+   "reason": {
+    "en": "the Caribbean islands"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -78,7 +94,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -88,7 +106,9 @@
    "entity_label": "Anders Celsius",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a scientist"
+   "reason": {
+    "en": "a scientist"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -98,7 +118,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "named after a butterfly or moth"
+   "reason": {
+    "en": "named after a butterfly or moth"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -108,7 +130,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -118,7 +142,9 @@
    "entity_label": "Heather",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "Erica is heather; the match with a village is wrong"
+   "reason": {
+    "en": "Erica is heather; the match with a village is wrong"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -126,9 +152,13 @@
    "category": "place",
    "subcategory": "other",
    "entity_label": "France",
-   "entity_description": "country in Europe",
+   "entity_description": {
+    "en": "country in Europe"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -138,7 +168,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+   "reason": {
+    "en": "an ordinary word for a landscape feature; not the place of the same name"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -148,7 +180,9 @@
    "entity_label": "Hendrik de Vos",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -158,7 +192,9 @@
    "entity_label": "industry",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an industrial estate; not a place named Industrie"
+   "reason": {
+    "en": "an industrial estate; not a place named Industrie"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -168,7 +204,9 @@
    "entity_label": "Jelle van Dam",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -178,7 +216,9 @@
    "entity_label": "K. Mol",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -186,9 +226,13 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Lord Kelvin",
-   "entity_description": "British physicist",
+   "entity_description": {
+    "en": "British physicist"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -198,7 +242,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -208,7 +254,9 @@
    "entity_label": "Landdrost, a bailiff",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -218,7 +266,9 @@
    "entity_label": "Lieutenant",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -228,7 +278,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -238,7 +290,9 @@
    "entity_label": "Simon Stevin",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a scientist"
+   "reason": {
+    "en": "a scientist"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -248,7 +302,9 @@
    "entity_label": "Johan Rudolph Thorbecke",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a statesman"
+   "reason": {
+    "en": "a statesman"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -258,7 +314,9 @@
    "entity_label": "Evangelista Torricelli",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after scientists"
+   "reason": {
+    "en": "the neighbourhood is named after scientists"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -268,7 +326,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -278,7 +338,9 @@
    "entity_label": "Van Riesen",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -288,7 +350,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -298,7 +362,9 @@
    "entity_label": "Dutch resistance in the Second World War",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "named after the resistance against the German occupation"
+   "reason": {
+    "en": "named after the resistance against the German occupation"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -308,7 +374,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Heerenveen",
@@ -318,7 +386,9 @@
    "entity_label": "Sedge",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a plant, not a village"
+   "reason": {
+    "en": "a plant, not a village"
+   }
   }
  ]
 }

@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "dutch_region",
    "entity_label": "Land van Altena",
-   "entity_description": "Historic region in North Brabant, now the gemeente Altena",
+   "entity_description": {
+    "en": "Historic region in North Brabant, now the gemeente Altena"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +33,9 @@
    "category": "thing",
    "subcategory": "sport",
    "entity_label": "Dressage",
-   "entity_description": "Equestrian sport",
+   "entity_description": {
+    "en": "Equestrian sport"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +47,9 @@
    "category": "thing",
    "subcategory": "fauna_fish",
    "entity_label": "Twaite shad",
-   "entity_description": "Fish (fint)",
+   "entity_description": {
+    "en": "Fish (fint)"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +73,9 @@
    "category": "person",
    "subcategory": "legal_scholar",
    "entity_label": "Hugo Grotius",
-   "entity_description": "Dutch jurist (1583-1645)",
+   "entity_description": {
+    "en": "Dutch jurist (1583-1645)"
+   },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
@@ -79,7 +87,9 @@
    "category": "person",
    "subcategory": "legal_scholar",
    "entity_label": "Hugo Grotius",
-   "entity_description": "Dutch jurist (1583-1645)",
+   "entity_description": {
+    "en": "Dutch jurist (1583-1645)"
+   },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +125,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "William the Silent",
-   "entity_description": "Prince of Orange (1533-1584)",
+   "entity_description": {
+    "en": "Prince of Orange (1533-1584)"
+   },
    "confidence": 0.8,
    "source": "claude_knowledge",
    "source_url": null,
@@ -127,7 +139,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Queen Juliana",
-   "entity_description": "Queen of the Netherlands (1909-2004)",
+   "entity_description": {
+    "en": "Queen of the Netherlands (1909-2004)"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -139,7 +153,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Christina (Marijke)",
-   "entity_description": "Dutch princess (1947-2019), known as Marijke until 1963",
+   "entity_description": {
+    "en": "Dutch princess (1947-2019), known as Marijke until 1963"
+   },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,

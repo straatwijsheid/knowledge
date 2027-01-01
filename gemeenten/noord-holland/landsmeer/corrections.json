@@ -6,9 +6,13 @@
    "category": "place",
    "subcategory": "dutch_region",
    "entity_label": "Waterland",
-   "entity_description": "region north of Amsterdam",
+   "entity_description": {
+    "en": "region north of Amsterdam"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Landsmeer",
@@ -18,7 +22,9 @@
    "entity_label": "Sea aster",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   }
  ]
 }

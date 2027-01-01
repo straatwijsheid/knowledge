@@ -6,9 +6,13 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "St John's wort",
-   "entity_description": "Flowering plant (Hypericum perforatum)",
+   "entity_description": {
+    "en": "Flowering plant (Hypericum perforatum)"
+   },
    "confidence": 0.85,
-   "reason": "general knowledge, not checked against a naming record; a plant name; the adjoining streets are named after plants and shrubs"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; a plant name; the adjoining streets are named after plants and shrubs"
+   }
   },
   {
    "gemeente": "Valkenswaard",
@@ -18,7 +22,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Santvliet does not fit. The word reads as a local name with no namesake"
+   "reason": {
+    "en": "The Wikidata match on a person named Santvliet does not fit. The word reads as a local name with no namesake"
+   }
   }
  ]
 }

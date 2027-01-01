@@ -8,7 +8,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Oudewater",
@@ -18,7 +20,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word; not a person or place"
+   "reason": {
+    "en": "an ordinary word; not a person or place"
+   }
   },
   {
    "gemeente": "Oudewater",
@@ -28,7 +32,9 @@
    "entity_label": "chapel",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a street by a chapel"
+   "reason": {
+    "en": "a street by a chapel"
+   }
   },
   {
    "gemeente": "Oudewater",
@@ -38,7 +44,9 @@
    "entity_label": "Wagon",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the faraway place of the same name"
+   "reason": {
+    "en": "a thing, not the faraway place of the same name"
+   }
   }
  ]
 }

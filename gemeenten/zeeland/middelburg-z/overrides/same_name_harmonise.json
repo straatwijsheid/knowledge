@@ -19,7 +19,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Wielingen",
-   "entity_description": "Stream or waterway",
+   "entity_description": {
+    "en": "Stream or waterway"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,

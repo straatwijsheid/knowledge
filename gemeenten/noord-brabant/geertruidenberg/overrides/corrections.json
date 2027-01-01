@@ -19,7 +19,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Bergen op Zoom",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +33,9 @@
    "category": "person",
    "subcategory": "mayor_local",
    "entity_label": "Hermanus Josephus Cornelis Maria Allard",
-   "entity_description": "Mayor of Geertruidenberg 1912-1923 and owner of a local brickworks",
+   "entity_description": {
+    "en": "Mayor of Geertruidenberg 1912-1923 and owner of a local brickworks"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": null,
@@ -55,7 +59,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "William I, Count of Holland",
-   "entity_description": "Count of Holland (about 1167-1222), who granted Geertruidenberg town rights in 1213",
+   "entity_description": {
+    "en": "Count of Holland (about 1167-1222), who granted Geertruidenberg town rights in 1213"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,

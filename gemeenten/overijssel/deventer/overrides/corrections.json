@@ -19,7 +19,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Antwerp",
-   "entity_description": "city in Belgium",
+   "entity_description": {
+    "en": "city in Belgium"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +33,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Arnsberg",
-   "entity_description": "town in Germany",
+   "entity_description": {
+    "en": "town in Germany"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +47,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Balderik",
-   "entity_description": "10th-century bishop of Utrecht",
+   "entity_description": {
+    "en": "10th-century bishop of Utrecht"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +73,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Borken",
-   "entity_description": "town in Westphalia, Germany",
+   "entity_description": {
+    "en": "town in Westphalia, Germany"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -127,7 +135,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Duisburg",
-   "entity_description": "city in Germany",
+   "entity_description": {
+    "en": "city in Germany"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -319,7 +329,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Joseph Mendes da Costa",
-   "entity_description": "Dutch sculptor",
+   "entity_description": {
+    "en": "Dutch sculptor"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -403,7 +415,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Simon Stevin",
-   "entity_description": "Flemish-Dutch mathematician and engineer",
+   "entity_description": {
+    "en": "Flemish-Dutch mathematician and engineer"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -451,7 +465,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Visby",
-   "entity_description": "town on Gotland, Sweden",
+   "entity_description": {
+    "en": "town on Gotland, Sweden"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

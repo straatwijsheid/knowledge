@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Kingfisher",
-   "entity_description": "Alcedo atthis; Dutch name 'ijsvogel'",
+   "entity_description": {
+    "en": "Alcedo atthis; Dutch name 'ijsvogel'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Blue tit",
-   "entity_description": "Cyanistes caeruleus; Dutch name 'pimpelmees'",
+   "entity_description": {
+    "en": "Cyanistes caeruleus; Dutch name 'pimpelmees'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +47,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Staartmees",
-   "entity_description": "Bird",
+   "entity_description": {
+    "en": "Bird"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,

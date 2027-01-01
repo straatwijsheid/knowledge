@@ -19,7 +19,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "St John's wort",
-   "entity_description": "Flowering plant (Hypericum perforatum)",
+   "entity_description": {
+    "en": "Flowering plant (Hypericum perforatum)"
+   },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,

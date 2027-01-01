@@ -19,7 +19,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Alder",
-   "entity_description": "Alnus glutinosa; Dutch name 'elzen'",
+   "entity_description": {
+    "en": "Alnus glutinosa; Dutch name 'elzen'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +33,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Rapeseed",
-   "entity_description": "Brassica napus; Dutch name 'koolzaad'",
+   "entity_description": {
+    "en": "Brassica napus; Dutch name 'koolzaad'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

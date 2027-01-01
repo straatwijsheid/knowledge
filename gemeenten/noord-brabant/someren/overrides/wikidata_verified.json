@@ -19,7 +19,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Alexander Graham Bell",
-   "entity_description": "Scientist or inventor",
+   "entity_description": {
+    "en": "Scientist or inventor"
+   },
    "confidence": 0.55,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q34286",
@@ -67,7 +69,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Lierop",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q3238229",
@@ -79,7 +83,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Maurice Ravel",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q1178",

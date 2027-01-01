@@ -19,7 +19,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Berlin",
-   "entity_description": "capital of Germany",
+   "entity_description": {
+    "en": "capital of Germany"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -79,7 +81,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Elba",
-   "entity_description": "island off the coast of Italy",
+   "entity_description": {
+    "en": "island off the coast of Italy"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +107,9 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Geestdorp",
-   "entity_description": "hamlet near Woerden",
+   "entity_description": {
+    "en": "hamlet near Woerden"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -151,7 +157,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "John of Bavaria",
-   "entity_description": "count of Holland, died 1425",
+   "entity_description": {
+    "en": "count of Holland, died 1425"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -175,7 +183,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Madrid",
-   "entity_description": "capital of Spain",
+   "entity_description": {
+    "en": "capital of Spain"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -199,7 +209,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Maurice of Orange",
-   "entity_description": "Stadtholder and army commander (1567-1625)",
+   "entity_description": {
+    "en": "Stadtholder and army commander (1567-1625)"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -259,7 +271,9 @@
    "category": "place",
    "subcategory": "mountain",
    "entity_label": "Ural",
-   "entity_description": "mountains and river in Russia",
+   "entity_description": {
+    "en": "mountains and river in Russia"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -307,7 +321,9 @@
    "category": "place",
    "subcategory": "mountain",
    "entity_label": "Sierra Nevada",
-   "entity_description": "mountain range",
+   "entity_description": {
+    "en": "mountain range"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -379,7 +395,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Vecht",
-   "entity_description": "river in the province of Utrecht",
+   "entity_description": {
+    "en": "river in the province of Utrecht"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

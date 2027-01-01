@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Abraham Bloemaert",
-   "entity_description": "Dutch painter (1566–1651)",
+   "entity_description": {
+    "en": "Dutch painter (1566–1651)"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": "https://www.wikidata.org/wiki/Q329811",
@@ -19,7 +21,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Edgar du Perron",
-   "entity_description": "Dutch writer (1899-1940)",
+   "entity_description": {
+    "en": "Dutch writer (1899-1940)"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": "https://www.wikidata.org/wiki/Q1284250",
@@ -31,7 +35,9 @@
    "category": "person",
    "subcategory": "architect_or_historian",
    "entity_label": "Antoni Gaudí",
-   "entity_description": "Catalan architect (1852–1926)",
+   "entity_description": {
+    "en": "Catalan architect (1852–1926)"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": "https://www.wikidata.org/wiki/Q25328",

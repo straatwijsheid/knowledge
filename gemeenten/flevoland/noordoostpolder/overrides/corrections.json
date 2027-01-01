@@ -43,7 +43,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Charles Darwin",
-   "entity_description": "English naturalist",
+   "entity_description": {
+    "en": "English naturalist"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +69,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Elba",
-   "entity_description": "island in Italy",
+   "entity_description": {
+    "en": "island in Italy"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -79,7 +83,9 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Espel",
-   "entity_description": "village in the Noordoostpolder",
+   "entity_description": {
+    "en": "village in the Noordoostpolder"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -91,7 +97,9 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Espel",
-   "entity_description": "village in the Noordoostpolder",
+   "entity_description": {
+    "en": "village in the Noordoostpolder"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +111,9 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Espel",
-   "entity_description": "village in the Noordoostpolder",
+   "entity_description": {
+    "en": "village in the Noordoostpolder"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -127,7 +137,9 @@
    "category": "place",
    "subcategory": "dutch_region",
    "entity_label": "Het Gooi",
-   "entity_description": "region in North Holland",
+   "entity_description": {
+    "en": "region in North Holland"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -247,7 +259,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Lemmer",
-   "entity_description": "town in Friesland",
+   "entity_description": {
+    "en": "town in Friesland"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -271,7 +285,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Isaac Newton",
-   "entity_description": "English physicist",
+   "entity_description": {
+    "en": "English physicist"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -331,7 +347,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Rhodes",
-   "entity_description": "island in Greece",
+   "entity_description": {
+    "en": "island in Greece"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -391,7 +409,9 @@
    "category": "thing",
    "subcategory": "astronomy",
    "entity_label": "Vega",
-   "entity_description": "bright star in the constellation Lyra",
+   "entity_description": {
+    "en": "bright star in the constellation Lyra"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

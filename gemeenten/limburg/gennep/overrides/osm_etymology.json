@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Gennep Autoweg",
-   "entity_description": "border crossing between Germany and the Netherlands",
+   "entity_description": {
+    "en": "border crossing between Germany and the Netherlands"
+   },
    "confidence": 0.85,
    "source": "osm_etymology",
    "source_url": "https://www.wikidata.org/wiki/Q124636223",

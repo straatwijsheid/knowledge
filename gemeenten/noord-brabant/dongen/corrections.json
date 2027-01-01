@@ -8,7 +8,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.3,
-   "reason": "buurt Hoge Akker names WWII Allied commanders; the name is not a writer's, individual not identified"
+   "reason": {
+    "en": "buurt Hoge Akker names WWII Allied commanders; the name is not a writer's, individual not identified"
+   }
   },
   {
    "gemeente": "Dongen",
@@ -16,9 +18,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Christina (Marijke)",
-   "entity_description": "Dutch princess (1947-2019), known as Marijke until 1963",
+   "entity_description": {
+    "en": "Dutch princess (1947-2019), known as Marijke until 1963"
+   },
    "confidence": 0.85,
-   "reason": "general knowledge, not checked against a naming record; Marijke was the name Princess Christina went by as a child"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; Marijke was the name Princess Christina went by as a child"
+   }
   },
   {
    "gemeente": "Dongen",
@@ -26,9 +32,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Catharina-Amalia",
-   "entity_description": "Princess of Orange (born 2003)",
+   "entity_description": {
+    "en": "Princess of Orange (born 2003)"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; streets named after Maxima and her daughters adjoin or share the neighbourhood"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; streets named after Maxima and her daughters adjoin or share the neighbourhood"
+   }
   },
   {
    "gemeente": "Dongen",
@@ -36,9 +46,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Queen Máxima",
-   "entity_description": "Queen of the Netherlands (born 1971)",
+   "entity_description": {
+    "en": "Queen of the Netherlands (born 1971)"
+   },
    "confidence": 0.85,
-   "reason": "general knowledge, not checked against a naming record; the title and name leave no other likely person"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the title and name leave no other likely person"
+   }
   },
   {
    "gemeente": "Dongen",
@@ -46,9 +60,13 @@
    "category": "person",
    "subcategory": "military_naval_or_politician",
    "entity_label": "Johan van Galen",
-   "entity_description": "Dutch naval commander (1604-1653)",
+   "entity_description": {
+    "en": "Dutch naval commander (1604-1653)"
+   },
    "confidence": 0.8,
-   "reason": "general knowledge, not checked against a naming record; adjoins or shares a buurt with streets named after naval officers. Replaces a Wikidata match on a painter."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins or shares a buurt with streets named after naval officers. Replaces a Wikidata match on a painter."
+   }
   },
   {
    "gemeente": "Dongen",
@@ -56,9 +74,13 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Abraham Bloemaert",
-   "entity_description": "Dutch painter (1566-1651)",
+   "entity_description": {
+    "en": "Dutch painter (1566-1651)"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; adjoins painter streets. The Wikidata match on a person named Bloemaert does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins painter streets. The Wikidata match on a person named Bloemaert does not fit."
+   }
   },
   {
    "gemeente": "Dongen",
@@ -66,9 +88,13 @@
    "category": "person",
    "subcategory": "architect_or_historian",
    "entity_label": "Antoni Gaudí",
-   "entity_description": "Catalan architect (1852-1926)",
+   "entity_description": {
+    "en": "Catalan architect (1852-1926)"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; adjoins and shares a buurt with architects. The Wikidata match on a person named Gaudi does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins and shares a buurt with architects. The Wikidata match on a person named Gaudi does not fit."
+   }
   },
   {
    "gemeente": "Dongen",
@@ -76,9 +102,13 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Hyacinth",
-   "entity_description": "Spring flower",
+   "entity_description": {
+    "en": "Spring flower"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; adjoins flower streets. The Wikidata match on a person named Hyacinth does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins flower streets. The Wikidata match on a person named Hyacinth does not fit."
+   }
   },
   {
    "gemeente": "Dongen",
@@ -86,9 +116,13 @@
    "category": "thing",
    "subcategory": "flora_herb",
    "entity_label": "Chamomile",
-   "entity_description": "Flowering herb",
+   "entity_description": {
+    "en": "Flowering herb"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; herb, flower and fruit buurten. The Wikidata match on a person named Kamille does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; herb, flower and fruit buurten. The Wikidata match on a person named Kamille does not fit."
+   }
   },
   {
    "gemeente": "Dongen",
@@ -98,7 +132,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Reparatus does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Reparatus does not fit. A person may be meant; which one is not established"
+   }
   }
  ]
 }

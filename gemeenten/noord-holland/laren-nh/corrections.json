@@ -8,7 +8,9 @@
    "entity_label": "Cornelis Bakker",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Laren (NH.)",
@@ -18,7 +20,9 @@
    "entity_label": "Heather",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "Erica is heather; the match with a village is wrong"
+   "reason": {
+    "en": "Erica is heather; the match with a village is wrong"
+   }
   },
   {
    "gemeente": "Laren (NH.)",
@@ -28,7 +32,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Laren (NH.)",
@@ -38,7 +44,9 @@
    "entity_label": "Milky Way",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the Milky Way, or a milk route; the label named the river Melk"
+   "reason": {
+    "en": "the Milky Way, or a milk route; the label named the river Melk"
+   }
   },
   {
    "gemeente": "Laren (NH.)",
@@ -46,9 +54,13 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Joseph Mendes da Costa",
-   "entity_description": "Dutch sculptor",
+   "entity_description": {
+    "en": "Dutch sculptor"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Laren (NH.)",
@@ -56,9 +68,13 @@
    "category": "place",
    "subcategory": "mountain",
    "entity_label": "Tafelberg",
-   "entity_description": "hill in the Gooi",
+   "entity_description": {
+    "en": "hill in the Gooi"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Laren (NH.)",
@@ -68,7 +84,9 @@
    "entity_label": "Wagon",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   }
  ]
 }

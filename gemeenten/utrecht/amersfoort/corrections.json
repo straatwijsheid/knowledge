@@ -8,7 +8,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a mountain range"
+   "reason": {
+    "en": "a mountain range"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -18,7 +20,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a region of the former Dutch East Indies"
+   "reason": {
+    "en": "a region of the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -26,9 +30,13 @@
    "category": "place",
    "subcategory": "mountain",
    "entity_label": "Andes",
-   "entity_description": "mountain range in South America",
+   "entity_description": {
+    "en": "mountain range in South America"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -36,9 +44,13 @@
    "category": "place",
    "subcategory": "region",
    "entity_label": "Asia",
-   "entity_description": "continent",
+   "entity_description": {
+    "en": "continent"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -46,9 +58,13 @@
    "category": "person",
    "subcategory": "explorer",
    "entity_label": "Vasco Núñez de Balboa",
-   "entity_description": "Spanish explorer",
+   "entity_description": {
+    "en": "Spanish explorer"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -58,7 +74,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a region of the former Dutch East Indies"
+   "reason": {
+    "en": "a region of the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -68,7 +86,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after music"
+   "reason": {
+    "en": "the neighbourhood is named after music"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -78,7 +98,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a region of the former Dutch East Indies"
+   "reason": {
+    "en": "a region of the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -88,7 +110,9 @@
    "entity_label": "liberation of the Netherlands",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "named after the liberation in 1944-1945"
+   "reason": {
+    "en": "named after the liberation in 1944-1945"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -98,7 +122,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -108,7 +134,9 @@
    "entity_label": "Donato Bramante",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after artists"
+   "reason": {
+    "en": "the neighbourhood is named after artists"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -118,7 +146,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after mammals"
+   "reason": {
+    "en": "the neighbourhood is named after mammals"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -126,9 +156,13 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Carthage",
-   "entity_description": "ancient city in North Africa",
+   "entity_description": {
+    "en": "ancient city in North Africa"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -138,7 +172,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after places in the former Dutch East Indies"
+   "reason": {
+    "en": "the neighbourhood is named after places in the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -148,7 +184,9 @@
    "entity_label": "Anders Celsius",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a scientist"
+   "reason": {
+    "en": "a scientist"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -156,9 +194,13 @@
    "category": "person",
    "subcategory": "engineer",
    "entity_label": "Nicolaas Cruquius",
-   "entity_description": "18th-century Dutch surveyor and cartographer",
+   "entity_description": {
+    "en": "18th-century Dutch surveyor and cartographer"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -168,7 +210,9 @@
    "entity_label": "John Dalton",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after scientists"
+   "reason": {
+    "en": "the neighbourhood is named after scientists"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -178,7 +222,9 @@
    "entity_label": "Davis",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -188,7 +234,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   "reason": {
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -198,7 +246,9 @@
    "entity_label": "Michiel de Ruyter",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a Dutch naval officer"
+   "reason": {
+    "en": "a Dutch naval officer"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -208,7 +258,9 @@
    "entity_label": "Alexander de Savornin Lohman",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a Dutch writer or politician"
+   "reason": {
+    "en": "a Dutch writer or politician"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -218,7 +270,9 @@
    "entity_label": "Pine",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -228,7 +282,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "The Wikidata match on a person named Desiderius does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Desiderius does not fit. A person may be meant; which one is not established"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -238,7 +294,9 @@
    "entity_label": "Dirk Pomp",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -248,7 +306,9 @@
    "entity_label": "Pigeon",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -256,9 +316,13 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Elisabeth Maria Post",
-   "entity_description": "Dutch writer, 1755-1812",
+   "entity_description": {
+    "en": "Dutch writer, 1755-1812"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -268,7 +332,9 @@
    "entity_label": "Johan Evertsen",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a Dutch naval officer"
+   "reason": {
+    "en": "a Dutch naval officer"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -278,7 +344,9 @@
    "entity_label": "Flint",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -288,7 +356,9 @@
    "entity_label": "Flint",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -298,7 +368,9 @@
    "entity_label": "Benjamin Franklin",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the American scientist and statesman"
+   "reason": {
+    "en": "the American scientist and statesman"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -308,7 +380,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -316,9 +390,13 @@
    "category": "place",
    "subcategory": "biblical",
    "entity_label": "Gilead",
-   "entity_description": "region east of the Jordan in the Bible",
+   "entity_description": {
+    "en": "region east of the Jordan in the Bible"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -326,9 +404,13 @@
    "category": "person",
    "subcategory": "literary_mythical_figure",
    "entity_label": "Gudrun",
-   "entity_description": "figure of Germanic legend",
+   "entity_description": {
+    "en": "figure of Germanic legend"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -338,7 +420,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   "reason": {
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -348,7 +432,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -358,7 +444,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a sunken road (holle weg)"
+   "reason": {
+    "en": "a sunken road (holle weg)"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -368,7 +456,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -378,7 +468,9 @@
    "entity_label": "industry",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an industrial estate; not a place named Industrie"
+   "reason": {
+    "en": "an industrial estate; not a place named Industrie"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -386,9 +478,13 @@
    "category": "person",
    "subcategory": "literary_mythical_figure",
    "entity_label": "Isolde",
-   "entity_description": "heroine of the Tristan legend",
+   "entity_description": {
+    "en": "heroine of the Tristan legend"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -398,7 +494,9 @@
    "entity_label": "J. v.d. Berg",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -408,7 +506,9 @@
    "entity_label": "Jan Kok",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -418,7 +518,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a region of the former Dutch East Indies"
+   "reason": {
+    "en": "a region of the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -428,7 +530,9 @@
    "entity_label": "Johannes",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -438,7 +542,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -448,7 +554,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -458,7 +566,9 @@
    "entity_label": "Clarinet",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -466,9 +576,13 @@
    "category": "person",
    "subcategory": "literary_mythical_figure",
    "entity_label": "Kriemhild",
-   "entity_description": "figure of the Nibelungenlied",
+   "entity_description": {
+    "en": "figure of the Nibelungenlied"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -478,7 +592,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -488,7 +604,9 @@
    "entity_label": "Leonardo da Vinci",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "known here as an artist, among painters"
+   "reason": {
+    "en": "known here as an artist, among painters"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -498,7 +616,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a region of the former Dutch East Indies"
+   "reason": {
+    "en": "a region of the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -508,7 +628,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after places in the former Dutch East Indies"
+   "reason": {
+    "en": "the neighbourhood is named after places in the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -518,7 +640,9 @@
    "entity_label": "Martin Boon",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -528,7 +652,9 @@
    "entity_label": "Mathilde",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -538,7 +664,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an animal; not a village"
+   "reason": {
+    "en": "an animal; not a village"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -546,9 +674,13 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Memel",
-   "entity_description": "river in Lithuania, also called Neman",
+   "entity_description": {
+    "en": "river in Lithuania, also called Neman"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -558,7 +690,9 @@
    "entity_label": "Felix Mendelssohn",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a composer"
+   "reason": {
+    "en": "a composer"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -568,7 +702,9 @@
    "entity_label": "Tit",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a bird; the match with a river is wrong"
+   "reason": {
+    "en": "a bird; the match with a river is wrong"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -578,7 +714,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -588,7 +726,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -598,7 +738,9 @@
    "entity_label": "House of Nassau",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the Dutch noble house; not the city of Nassau"
+   "reason": {
+    "en": "the Dutch noble house; not the city of Nassau"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -606,9 +748,13 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Isaac Newton",
-   "entity_description": "English physicist",
+   "entity_description": {
+    "en": "English physicist"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -618,7 +764,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -626,9 +774,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Marie of the Netherlands",
-   "entity_description": "daughter of Prince Frederick",
+   "entity_description": {
+    "en": "daughter of Prince Frederick"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -636,9 +788,13 @@
    "category": "person",
    "subcategory": "literary_mythical_figure",
    "entity_label": "Reynard",
-   "entity_description": "the fox of the medieval tale",
+   "entity_description": {
+    "en": "the fox of the medieval tale"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -646,9 +802,13 @@
    "category": "person",
    "subcategory": "literary_mythical_figure",
    "entity_label": "Sanderijn",
-   "entity_description": "heroine of a medieval Dutch play",
+   "entity_description": {
+    "en": "heroine of a medieval Dutch play"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -658,7 +818,9 @@
    "entity_label": "Simon Stevin",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a scientist"
+   "reason": {
+    "en": "a scientist"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -668,7 +830,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a region of the former Dutch East Indies (or Suriname)"
+   "reason": {
+    "en": "a region of the former Dutch East Indies (or Suriname)"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -678,7 +842,9 @@
    "entity_label": "Table Mountain",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the mountain"
+   "reason": {
+    "en": "the mountain"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -688,7 +854,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after places in the former Dutch East Indies"
+   "reason": {
+    "en": "the neighbourhood is named after places in the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -698,7 +866,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after music"
+   "reason": {
+    "en": "the neighbourhood is named after music"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -708,7 +878,9 @@
    "entity_label": "Trijntje Cornelis",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -718,7 +890,9 @@
    "entity_label": "Currency",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -728,7 +902,9 @@
    "entity_label": "Van Bemmel",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -738,7 +914,9 @@
    "entity_label": "Gijsbert Karel van Hogendorp",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a statesman"
+   "reason": {
+    "en": "a statesman"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -748,7 +926,9 @@
    "entity_label": "Van Randwijck",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -758,7 +938,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   "reason": {
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -768,7 +950,9 @@
    "entity_label": "Joost van den Vondel",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the Dutch poet and playwright"
+   "reason": {
+    "en": "the Dutch poet and playwright"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -778,7 +962,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -786,9 +972,13 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Water spider",
-   "entity_description": "Spider that lives under water (Argyroneta aquatica)",
+   "entity_description": {
+    "en": "Spider that lives under water (Argyroneta aquatica)"
+   },
    "confidence": 0.45,
-   "reason": "the maintainer's note from the accuracy audit (2026-11-30); adjoining streets are named after insects"
+   "reason": {
+    "en": "the maintainer's note from the accuracy audit (2026-11-30); adjoining streets are named after insects"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -798,7 +988,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -808,7 +1000,9 @@
    "entity_label": "Willem Mertens",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -818,7 +1012,9 @@
    "entity_label": "Willem van Mechelen",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -828,7 +1024,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Amersfoort",
@@ -838,7 +1036,9 @@
    "entity_label": "Wouter van Dijk",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   }
  ]
 }

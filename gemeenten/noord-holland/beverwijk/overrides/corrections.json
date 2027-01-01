@@ -91,7 +91,9 @@
    "category": "person",
    "subcategory": "aviation_pioneer",
    "entity_label": "Jan Dellaert",
-   "entity_description": "aviator and first station master of Schiphol",
+   "entity_description": {
+    "en": "aviator and first station master of Schiphol"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +105,9 @@
    "category": "person",
    "subcategory": "other",
    "entity_label": "Eduard Jacobs",
-   "entity_description": "Dutch cabaret performer",
+   "entity_description": {
+    "en": "Dutch cabaret performer"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -319,7 +323,9 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Velsen",
-   "entity_description": "village and municipality in North Holland",
+   "entity_description": {
+    "en": "village and municipality in North Holland"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

@@ -55,7 +55,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Jacob van Ruisdael",
-   "entity_description": "Dutch landscape painter (1628-1682)",
+   "entity_description": {
+    "en": "Dutch landscape painter (1628-1682)"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q213612",
@@ -115,7 +117,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Pieter Bruegel the Elder",
-   "entity_description": "Flemish painter",
+   "entity_description": {
+    "en": "Flemish painter"
+   },
    "confidence": 0.55,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q43270",
@@ -127,7 +131,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Peter Paul Rubens",
-   "entity_description": "Chosen because the buurt 'Donk' has 4 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "entity_description": {
+    "en": "Chosen because the buurt 'Donk' has 4 other streets named after the same kind of person; other gemeenten' same-named streets agree"
+   },
    "confidence": 0.5,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q5599",

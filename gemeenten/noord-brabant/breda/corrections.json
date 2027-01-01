@@ -6,9 +6,13 @@
    "category": "place",
    "subcategory": "castle_estate",
    "entity_label": "Croÿ (noble house)",
-   "entity_description": "Noble house; the buurt (Ypelaar) names noble houses and estates",
+   "entity_description": {
+    "en": "Noble house; the buurt (Ypelaar) names noble houses and estates"
+   },
    "confidence": 0.4,
-   "reason": "Wikidata matched a Scottish village"
+   "reason": {
+    "en": "Wikidata matched a Scottish village"
+   }
   },
   {
    "gemeente": "Breda",
@@ -16,9 +20,13 @@
    "category": "place",
    "subcategory": "foreign_town",
    "entity_label": "Damme",
-   "entity_description": "Town in West Flanders, Belgium (the buurt names Belgian towns)",
+   "entity_description": {
+    "en": "Town in West Flanders, Belgium (the buurt names Belgian towns)"
+   },
    "confidence": 0.45,
-   "reason": "Wikidata matched a German town"
+   "reason": {
+    "en": "Wikidata matched a German town"
+   }
   },
   {
    "gemeente": "Breda",
@@ -26,9 +34,13 @@
    "category": "place",
    "subcategory": "foreign_town",
    "entity_label": "Essen",
-   "entity_description": "Border town in Belgium; the buurt names roads after the places they lead to",
+   "entity_description": {
+    "en": "Border town in Belgium; the buurt names roads after the places they lead to"
+   },
    "confidence": 0.4,
-   "reason": "directional road in a buurt of directional roads"
+   "reason": {
+    "en": "directional road in a buurt of directional roads"
+   }
   },
   {
    "gemeente": "Breda",
@@ -38,7 +50,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.3,
-   "reason": "Wikidata matched an obscure place abroad; in context this is a local field, farm or road name"
+   "reason": {
+    "en": "Wikidata matched an obscure place abroad; in context this is a local field, farm or road name"
+   }
   },
   {
    "gemeente": "Breda",
@@ -48,7 +62,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.3,
-   "reason": "Wikidata matched an obscure place abroad; in context this is a local field, farm or road name"
+   "reason": {
+    "en": "Wikidata matched an obscure place abroad; in context this is a local field, farm or road name"
+   }
   },
   {
    "gemeente": "Breda",
@@ -56,9 +72,13 @@
    "category": "person",
    "subcategory": "military",
    "entity_label": "Stanisław Maczek",
-   "entity_description": "Polish general whose armoured division liberated Breda in 1944 (1892-1994)",
+   "entity_description": {
+    "en": "Polish general whose armoured division liberated Breda in 1944 (1892-1994)"
+   },
    "confidence": 0.85,
-   "reason": "general knowledge, not checked against a naming record; the title and name leave no other likely person"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the title and name leave no other likely person"
+   }
   },
   {
    "gemeente": "Breda",
@@ -66,9 +86,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Henry III of Nassau-Breda",
-   "entity_description": "Count of Nassau and lord of Breda (1483-1538)",
+   "entity_description": {
+    "en": "Count of Nassau and lord of Breda (1483-1538)"
+   },
    "confidence": 0.8,
-   "reason": "general knowledge, not checked against a naming record; the count of that name and number who was lord of Breda"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the count of that name and number who was lord of Breda"
+   }
   },
   {
    "gemeente": "Breda",
@@ -76,9 +100,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Henry III of Nassau-Breda",
-   "entity_description": "Count of Nassau and lord of Breda (1483-1538)",
+   "entity_description": {
+    "en": "Count of Nassau and lord of Breda (1483-1538)"
+   },
    "confidence": 0.8,
-   "reason": "general knowledge, not checked against a naming record; the count of that name and number who was lord of Breda"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the count of that name and number who was lord of Breda"
+   }
   },
   {
    "gemeente": "Breda",
@@ -88,7 +116,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.7,
-   "reason": "the title says a Catholic cleric; who Frencken was is not established here"
+   "reason": {
+    "en": "the title says a Catholic cleric; who Frencken was is not established here"
+   }
   },
   {
    "gemeente": "Breda",
@@ -98,7 +128,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.75,
-   "reason": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   "reason": {
+    "en": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   }
   },
   {
    "gemeente": "Breda",
@@ -106,9 +138,13 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Jan van der Heyden",
-   "entity_description": "Dutch painter and inventor (1637-1712)",
+   "entity_description": {
+    "en": "Dutch painter and inventor (1637-1712)"
+   },
    "confidence": 0.8,
-   "reason": "general knowledge, not checked against a naming record; the buurt names painters, inventors or scientists. Replaces a Wikidata match on a 20th-century artist."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the buurt names painters, inventors or scientists. Replaces a Wikidata match on a 20th-century artist."
+   }
   },
   {
    "gemeente": "Breda",
@@ -116,9 +152,13 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Paul Kruger",
-   "entity_description": "President of the South African Republic (1825-1904)",
+   "entity_description": {
+    "en": "President of the South African Republic (1825-1904)"
+   },
    "confidence": 0.85,
-   "reason": "general knowledge, not checked against a naming record; Boer War streets adjoin or share the buurt. Replaces a Wikidata match on a German jurist."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; Boer War streets adjoin or share the buurt. Replaces a Wikidata match on a German jurist."
+   }
   },
   {
    "gemeente": "Breda",
@@ -128,7 +168,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.6,
-   "reason": "Wikidata matched the mother of the emperor Hadrian; which Pauline is meant is not established"
+   "reason": {
+    "en": "Wikidata matched the mother of the emperor Hadrian; which Pauline is meant is not established"
+   }
   },
   {
    "gemeente": "Breda",
@@ -136,9 +178,13 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Pieter Bruegel the Elder",
-   "entity_description": "Flemish painter (about 1525-1569)",
+   "entity_description": {
+    "en": "Flemish painter (about 1525-1569)"
+   },
    "confidence": 0.7,
-   "reason": "general knowledge, not checked against a naming record; adjoins or shares a buurt with other painters; his son Pieter is also possible. Replaces a Wikidata match on Pieter Brueghel III."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins or shares a buurt with other painters; his son Pieter is also possible. Replaces a Wikidata match on Pieter Brueghel III."
+   }
   },
   {
    "gemeente": "Breda",
@@ -146,9 +192,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Prince Pieter Christiaan",
-   "entity_description": "Dutch prince (born 1972)",
+   "entity_description": {
+    "en": "Dutch prince (born 1972)"
+   },
    "confidence": 0.8,
-   "reason": "general knowledge, not checked against a naming record; adjoins streets named after the royal family. Replaces a Wikidata match on an art dealer."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins streets named after the royal family. Replaces a Wikidata match on an art dealer."
+   }
   },
   {
    "gemeente": "Breda",
@@ -158,7 +208,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.75,
-   "reason": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   "reason": {
+    "en": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   }
   },
   {
    "gemeente": "Breda",
@@ -166,9 +218,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Willibrord",
-   "entity_description": "Early medieval missionary and saint",
+   "entity_description": {
+    "en": "Early medieval missionary and saint"
+   },
    "confidence": 0.7,
-   "reason": "general knowledge, not checked against a naming record; adjoins a street named after Pope Pius XII. Replaces a Wikidata match on the astronomer Snellius."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins a street named after Pope Pius XII. Replaces a Wikidata match on the astronomer Snellius."
+   }
   },
   {
    "gemeente": "Breda",
@@ -178,7 +234,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.75,
-   "reason": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   "reason": {
+    "en": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   }
   },
   {
    "gemeente": "Breda",
@@ -188,7 +246,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.75,
-   "reason": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   "reason": {
+    "en": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   }
   },
   {
    "gemeente": "Breda",
@@ -196,9 +256,13 @@
    "category": "person",
    "subcategory": "military_naval_or_politician",
    "entity_label": "Johan van Galen",
-   "entity_description": "Dutch naval commander (1604-1653)",
+   "entity_description": {
+    "en": "Dutch naval commander (1604-1653)"
+   },
    "confidence": 0.8,
-   "reason": "general knowledge, not checked against a naming record; adjoins or shares a buurt with streets named after naval officers. Replaces a Wikidata match on a painter."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins or shares a buurt with streets named after naval officers. Replaces a Wikidata match on a painter."
+   }
   },
   {
    "gemeente": "Breda",
@@ -206,10 +270,14 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Benedicta, first abbess of Thorn",
-   "entity_description": "Traditionally the daughter of Hilsondis and first abbess of Thorn; Dutch Wikipedia says the name Benedicta was supplied by a 13th-century chronicler",
+   "entity_description": {
+    "en": "Traditionally the daughter of Hilsondis and first abbess of Thorn; Dutch Wikipedia says the name Benedicta was supplied by a 13th-century chronicler"
+   },
    "confidence": 0.55,
    "source_url": "https://nl.wikipedia.org/wiki/Hilsondis",
-   "reason": "general knowledge, not checked against a naming record; adjoins Thorn abbey, Hilsondis or Ansfried streets. The Wikidata match on a person named Benedicta does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins Thorn abbey, Hilsondis or Ansfried streets. The Wikidata match on a person named Benedicta does not fit."
+   }
   },
   {
    "gemeente": "Breda",
@@ -217,9 +285,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Our Lady of Fátima",
-   "entity_description": "The Virgin Mary as venerated at Fátima in Portugal",
+   "entity_description": {
+    "en": "The Virgin Mary as venerated at Fátima in Portugal"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; the usual meaning in Catholic Brabant. The Wikidata match on a person named Fatima does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the usual meaning in Catholic Brabant. The Wikidata match on a person named Fatima does not fit."
+   }
   },
   {
    "gemeente": "Breda",
@@ -227,9 +299,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Our Lady of Fátima",
-   "entity_description": "The Virgin Mary as venerated at Fátima in Portugal",
+   "entity_description": {
+    "en": "The Virgin Mary as venerated at Fátima in Portugal"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; the usual meaning in Catholic Brabant. The Wikidata match on a person named Fatima does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the usual meaning in Catholic Brabant. The Wikidata match on a person named Fatima does not fit."
+   }
   },
   {
    "gemeente": "Breda",
@@ -237,9 +313,13 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": "Fork or gaff",
-   "entity_description": "A tool or spar called gaffel",
+   "entity_description": {
+    "en": "A tool or spar called gaffel"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; adjoins farm tools or boat types. The Wikidata match on a person named Gaffel does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins farm tools or boat types. The Wikidata match on a person named Gaffel does not fit."
+   }
   },
   {
    "gemeente": "Breda",
@@ -247,9 +327,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Lawrence",
-   "entity_description": "Deacon and martyr (3rd century)",
+   "entity_description": {
+    "en": "Deacon and martyr (3rd century)"
+   },
    "confidence": 0.55,
-   "reason": "general knowledge, not checked against a naming record; the usual saint of the name. The Wikidata match on a person named Laurentius does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the usual saint of the name. The Wikidata match on a person named Laurentius does not fit."
+   }
   },
   {
    "gemeente": "Breda",
@@ -259,7 +343,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Margaretha does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Margaretha does not fit. A person may be meant; which one is not established"
+   }
   },
   {
    "gemeente": "Breda",
@@ -269,7 +355,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Reinier does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Reinier does not fit. A person may be meant; which one is not established"
+   }
   },
   {
    "gemeente": "Breda",
@@ -277,9 +365,13 @@
    "category": "place",
    "subcategory": "region",
    "entity_label": "Saba (Caribbean island)",
-   "entity_description": "Caribbean island of the Netherlands",
+   "entity_description": {
+    "en": "Caribbean island of the Netherlands"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; adjoins Antillean island streets. The Wikidata match on a person named Saba does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins Antillean island streets. The Wikidata match on a person named Saba does not fit."
+   }
   },
   {
    "gemeente": "Breda",
@@ -289,7 +381,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Schuilenburg does not fit. The word reads as a local name with no namesake"
+   "reason": {
+    "en": "The Wikidata match on a person named Schuilenburg does not fit. The word reads as a local name with no namesake"
+   }
   },
   {
    "gemeente": "Breda",
@@ -297,9 +391,13 @@
    "category": "thing",
    "subcategory": "mineral",
    "entity_label": "Emerald",
-   "entity_description": "Green gemstone",
+   "entity_description": {
+    "en": "Green gemstone"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; mineral and gem streets. The Wikidata match on a person named Smaragd does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; mineral and gem streets. The Wikidata match on a person named Smaragd does not fit."
+   }
   },
   {
    "gemeente": "Breda",
@@ -309,7 +407,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Viviane does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Viviane does not fit. A person may be meant; which one is not established"
+   }
   }
  ]
 }

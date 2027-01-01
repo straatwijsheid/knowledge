@@ -79,7 +79,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Acacia",
-   "entity_description": "Acacia / Robinia (false acacia); Dutch name 'acacia'",
+   "entity_description": {
+    "en": "Acacia / Robinia (false acacia); Dutch name 'acacia'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -127,7 +129,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Amaryllis",
-   "entity_description": "Amaryllis; Dutch name 'amaryllis'",
+   "entity_description": {
+    "en": "Amaryllis; Dutch name 'amaryllis'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -139,7 +143,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Carnation (pink)",
-   "entity_description": "Dianthus; Dutch name 'anjer'",
+   "entity_description": {
+    "en": "Dianthus; Dutch name 'anjer'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -175,7 +181,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Azalea",
-   "entity_description": "Rhododendron; Dutch name 'azalea'",
+   "entity_description": {
+    "en": "Rhododendron; Dutch name 'azalea'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -187,7 +195,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -199,7 +209,9 @@
    "category": "thing",
    "subcategory": "architecture_term",
    "entity_label": "Bastion",
-   "entity_description": "Projecting fortification structure",
+   "entity_description": {
+    "en": "Projecting fortification structure"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -211,7 +223,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -223,7 +237,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Bear",
-   "entity_description": "Generic; Ursidae",
+   "entity_description": {
+    "en": "Generic; Ursidae"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -247,7 +263,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Birch",
-   "entity_description": "Betula; Dutch name 'berk'",
+   "entity_description": {
+    "en": "Betula; Dutch name 'berk'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -259,7 +277,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Beech",
-   "entity_description": "Fagus sylvatica; Dutch name 'beuk'",
+   "entity_description": {
+    "en": "Fagus sylvatica; Dutch name 'beuk'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -271,7 +291,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Rushes",
-   "entity_description": "Juncus; Dutch name 'biezen'",
+   "entity_description": {
+    "en": "Juncus; Dutch name 'biezen'"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -331,7 +353,9 @@
    "category": "thing",
    "subcategory": "vessel_type",
    "entity_label": "Boeier",
-   "entity_description": "Vessel or rig term",
+   "entity_description": {
+    "en": "Vessel or rig term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -355,7 +379,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -487,7 +513,9 @@
    "category": "place",
    "subcategory": "country",
    "entity_label": "Canada",
-   "entity_description": "Liberation of 1944",
+   "entity_description": {
+    "en": "Liberation of 1944"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -499,7 +527,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Hendrikus Colijn",
-   "entity_description": "Chosen because the buurt 'Dinteloord' has 2 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "entity_description": {
+    "en": "Chosen because the buurt 'Dinteloord' has 2 other streets named after the same kind of person; other gemeenten' same-named streets agree"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -535,7 +565,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Cyclamen",
-   "entity_description": "Cyclamen; Dutch name 'cyclaam'",
+   "entity_description": {
+    "en": "Cyclamen; Dutch name 'cyclaam'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -547,7 +579,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Dahlia",
-   "entity_description": "Dahlia; Dutch name 'dahlia'",
+   "entity_description": {
+    "en": "Dahlia; Dutch name 'dahlia'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -583,7 +617,9 @@
    "category": "thing",
    "subcategory": "vessel_type",
    "entity_label": "Barkas",
-   "entity_description": "Vessel or rig term",
+   "entity_description": {
+    "en": "Vessel or rig term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -607,7 +643,9 @@
    "category": "thing",
    "subcategory": "vessel_type",
    "entity_label": "Brigantijn",
-   "entity_description": "Vessel or rig term",
+   "entity_description": {
+    "en": "Vessel or rig term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -619,7 +657,9 @@
    "category": "thing",
    "subcategory": "vessel_type",
    "entity_label": "Galjoen",
-   "entity_description": "Vessel or rig term",
+   "entity_description": {
+    "en": "Vessel or rig term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -703,7 +743,9 @@
    "category": "thing",
    "subcategory": "vessel_type",
    "entity_label": "Pinas",
-   "entity_description": "Vessel or rig term",
+   "entity_description": {
+    "en": "Vessel or rig term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -727,7 +769,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -739,7 +783,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -751,7 +797,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -763,7 +811,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -799,7 +849,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -811,7 +863,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -823,7 +877,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Pine",
-   "entity_description": "Pinus; Dutch name 'denne'",
+   "entity_description": {
+    "en": "Pinus; Dutch name 'denne'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -859,7 +915,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -955,7 +1013,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1015,7 +1075,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Oak",
-   "entity_description": "Quercus; Dutch name 'eik'",
+   "entity_description": {
+    "en": "Quercus; Dutch name 'eik'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1039,7 +1101,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Alder",
-   "entity_description": "Alnus glutinosa; Dutch name 'els'",
+   "entity_description": {
+    "en": "Alnus glutinosa; Dutch name 'els'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1063,7 +1127,9 @@
    "category": "place",
    "subcategory": "country",
    "entity_label": "England",
-   "entity_description": "Liberation of 1944",
+   "entity_description": {
+    "en": "Liberation of 1944"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1075,7 +1141,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Maple",
-   "entity_description": "Acer; Dutch name 'esdoorn'",
+   "entity_description": {
+    "en": "Acer; Dutch name 'esdoorn'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1099,7 +1167,9 @@
    "category": "person",
    "subcategory": "military_naval_or_politician",
    "entity_label": "Evertsen family (Dutch admirals)",
-   "entity_description": "Chosen because the buurt 'Dinteloord' holds 2 streets (this one included in the count of unresolved ones) named after the same kind of person; the name itself is shared by several people, so only the kind of namesake is asserted",
+   "entity_description": {
+    "en": "Chosen because the buurt 'Dinteloord' holds 2 streets (this one included in the count of unresolved ones) named after the same kind of person; the name itself is shared by several people, so only the kind of namesake is asserted"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1123,7 +1193,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Flora (goddess of flowers)",
-   "entity_description": "Flora; Dutch name 'flora'",
+   "entity_description": {
+    "en": "Flora; Dutch name 'flora'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1183,7 +1255,9 @@
    "category": "thing",
    "subcategory": "vessel_type",
    "entity_label": "Fregat",
-   "entity_description": "Vessel or rig term",
+   "entity_description": {
+    "en": "Vessel or rig term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1195,7 +1269,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Fuchsia",
-   "entity_description": "Fuchsia; Dutch name 'fuchsia'",
+   "entity_description": {
+    "en": "Fuchsia; Dutch name 'fuchsia'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1207,7 +1283,9 @@
    "category": "place",
    "subcategory": "castle_estate",
    "entity_label": "Gageldonk",
-   "entity_description": "Castle or noble estate",
+   "entity_description": {
+    "en": "Castle or noble estate"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1219,7 +1297,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Bog myrtle",
-   "entity_description": "Myrica gale; Dutch name 'gagel'",
+   "entity_description": {
+    "en": "Myrica gale; Dutch name 'gagel'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1291,7 +1371,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Geranium",
-   "entity_description": "Pelargonium; Dutch name 'geranium'",
+   "entity_description": {
+    "en": "Pelargonium; Dutch name 'geranium'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1327,7 +1409,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Gladiolus",
-   "entity_description": "Gladiolus; Dutch name 'gladiool'",
+   "entity_description": {
+    "en": "Gladiolus; Dutch name 'gladiool'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1351,7 +1435,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Laburnum (golden rain)",
-   "entity_description": "Laburnum anagyroides; Dutch name 'goudenregen'",
+   "entity_description": {
+    "en": "Laburnum anagyroides; Dutch name 'goudenregen'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1375,7 +1461,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1387,7 +1475,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1435,7 +1525,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Halsteren",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1447,7 +1539,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1459,7 +1553,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Rooster",
-   "entity_description": "Gallus gallus; Dutch name 'haan'",
+   "entity_description": {
+    "en": "Gallus gallus; Dutch name 'haan'"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1531,7 +1627,9 @@
    "category": "person",
    "subcategory": "other",
    "entity_label": null,
-   "entity_description": "Named after a woman's given name; not identified",
+   "entity_description": {
+    "en": "Named after a woman's given name; not identified"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1735,7 +1833,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Hydrangea",
-   "entity_description": "Hydrangea; Dutch name 'hortensia'",
+   "entity_description": {
+    "en": "Hydrangea; Dutch name 'hortensia'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1747,7 +1847,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1771,7 +1873,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Elm",
-   "entity_description": "Ulmus; Dutch name 'iep'",
+   "entity_description": {
+    "en": "Ulmus; Dutch name 'iep'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1783,7 +1887,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Iris",
-   "entity_description": "Iris; Dutch name 'iris'",
+   "entity_description": {
+    "en": "Iris; Dutch name 'iris'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1939,7 +2045,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Chestnut",
-   "entity_description": "Castanea / Aesculus; Dutch name 'kastanje'",
+   "entity_description": {
+    "en": "Castanea / Aesculus; Dutch name 'kastanje'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2107,7 +2215,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2119,7 +2229,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2311,7 +2423,9 @@
    "category": "place",
    "subcategory": "foreign_town",
    "entity_label": "Lancaster",
-   "entity_description": "Town in England",
+   "entity_description": {
+    "en": "Town in England"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2347,7 +2461,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2359,7 +2475,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Lily",
-   "entity_description": "Lilium; Dutch name 'lelie'",
+   "entity_description": {
+    "en": "Lilium; Dutch name 'lelie'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2419,7 +2537,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Rowan",
-   "entity_description": "Sorbus aucuparia; Dutch name 'lijsterbes'",
+   "entity_description": {
+    "en": "Sorbus aucuparia; Dutch name 'lijsterbes'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2431,7 +2551,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Rowan",
-   "entity_description": "Sorbus aucuparia; Dutch name 'lijsterbes'",
+   "entity_description": {
+    "en": "Sorbus aucuparia; Dutch name 'lijsterbes'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2455,7 +2577,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Lindenburg",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2491,7 +2615,9 @@
    "category": "thing",
    "subcategory": "architecture_term",
    "entity_label": "Lunet (lunette)",
-   "entity_description": "Small detached fortification",
+   "entity_description": {
+    "en": "Small detached fortification"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2515,7 +2641,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Magnolia",
-   "entity_description": "Magnolia; Dutch name 'magnolia'",
+   "entity_description": {
+    "en": "Magnolia; Dutch name 'magnolia'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2563,7 +2691,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Madder",
-   "entity_description": "Rubia tinctorum; Dutch name 'meekrap'",
+   "entity_description": {
+    "en": "Rubia tinctorum; Dutch name 'meekrap'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2635,7 +2765,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Moerstraten",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2695,7 +2827,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Mosquito",
-   "entity_description": "Culicidae",
+   "entity_description": {
+    "en": "Culicidae"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2887,7 +3021,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Elm",
-   "entity_description": "Ulmus; Dutch name 'olmen'",
+   "entity_description": {
+    "en": "Ulmus; Dutch name 'olmen'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2899,7 +3035,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Elm",
-   "entity_description": "Ulmus; Dutch name 'olm'",
+   "entity_description": {
+    "en": "Ulmus; Dutch name 'olm'"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3031,7 +3169,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Orchid",
-   "entity_description": "Orchidaceae; Dutch name 'orchidee'",
+   "entity_description": {
+    "en": "Orchidaceae; Dutch name 'orchidee'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3235,7 +3375,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Plane tree",
-   "entity_description": "Platanus; Dutch name 'plataan'",
+   "entity_description": {
+    "en": "Platanus; Dutch name 'plataan'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3271,7 +3413,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3307,7 +3451,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Poplar",
-   "entity_description": "Populus; Dutch name 'populier'",
+   "entity_description": {
+    "en": "Populus; Dutch name 'populier'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3355,7 +3501,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Primrose",
-   "entity_description": "Primula; Dutch name 'primula'",
+   "entity_description": {
+    "en": "Primula; Dutch name 'primula'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3607,7 +3755,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Rose",
-   "entity_description": "Rosa; Dutch name 'rozen'",
+   "entity_description": {
+    "en": "Rosa; Dutch name 'rozen'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3667,7 +3817,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Herman Schaepman",
-   "entity_description": "Writer or poet",
+   "entity_description": {
+    "en": "Writer or poet"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3715,7 +3867,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Lilac",
-   "entity_description": "Syringa vulgaris; Dutch name 'seringen'",
+   "entity_description": {
+    "en": "Syringa vulgaris; Dutch name 'seringen'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3823,7 +3977,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3847,7 +4003,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Steenbergen",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3883,7 +4041,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3943,7 +4103,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Johan Rudolph Thorbecke",
-   "entity_description": "Chosen because the buurt 'Dinteloord' has 2 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "entity_description": {
+    "en": "Chosen because the buurt 'Dinteloord' has 2 other streets named after the same kind of person; other gemeenten' same-named streets agree"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3955,7 +4117,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3967,7 +4131,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Pieter Jelles Troelstra",
-   "entity_description": "Chosen because the buurt 'Dinteloord' has 2 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "entity_description": {
+    "en": "Chosen because the buurt 'Dinteloord' has 2 other streets named after the same kind of person; other gemeenten' same-named streets agree"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3979,7 +4145,9 @@
    "category": "person",
    "subcategory": "military_naval_or_politician",
    "entity_label": "Tromp family (Dutch admirals)",
-   "entity_description": "Chosen because the buurt 'Dinteloord' holds 2 streets (this one included in the count of unresolved ones) named after the same kind of person; the name itself is shared by several people, so only the kind of namesake is asserted",
+   "entity_description": {
+    "en": "Chosen because the buurt 'Dinteloord' holds 2 streets (this one included in the count of unresolved ones) named after the same kind of person; the name itself is shared by several people, so only the kind of namesake is asserted"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4315,7 +4483,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4363,7 +4533,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": "Visser (fisherman)",
-   "entity_description": "Medieval trade/occupation",
+   "entity_description": {
+    "en": "Medieval trade/occupation"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4399,7 +4571,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Flax",
-   "entity_description": "Linum usitatissimum; Dutch name 'vlas'",
+   "entity_description": {
+    "en": "Linum usitatissimum; Dutch name 'vlas'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4435,7 +4609,9 @@
    "category": "thing",
    "subcategory": "vessel_type",
    "entity_label": "Vletter",
-   "entity_description": "Vessel or rig term",
+   "entity_description": {
+    "en": "Vessel or rig term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4459,7 +4635,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Elder",
-   "entity_description": "Sambucus nigra; Dutch name 'vlier'",
+   "entity_description": {
+    "en": "Sambucus nigra; Dutch name 'vlier'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4495,7 +4673,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4519,7 +4699,9 @@
    "category": "place",
    "subcategory": "foreign_town",
    "entity_label": "Warwick",
-   "entity_description": "Town in England",
+   "entity_description": {
+    "en": "Town in England"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4555,7 +4737,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4591,7 +4775,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4699,7 +4885,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Westland",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4735,7 +4923,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4783,7 +4973,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Willow",
-   "entity_description": "Salix; Dutch name 'wilg'",
+   "entity_description": {
+    "en": "Salix; Dutch name 'wilg'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4819,7 +5011,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4831,7 +5025,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4903,7 +5099,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill, craft or nautical term",
+   "entity_description": {
+    "en": "Mill, craft or nautical term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -5035,7 +5233,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Sunflower",
-   "entity_description": "Helianthus annuus; Dutch name 'zonnebloem'",
+   "entity_description": {
+    "en": "Helianthus annuus; Dutch name 'zonnebloem'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,

@@ -8,7 +8,9 @@
    "entity_label": "A. Peters",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -18,7 +20,9 @@
    "entity_label": "A.W. Groote",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -28,7 +32,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a tree"
+   "reason": {
+    "en": "a tree"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -38,7 +44,9 @@
    "entity_label": "Johan Willem Albarda",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after Dutch statesmen and politicians"
+   "reason": {
+    "en": "the neighbourhood is named after Dutch statesmen and politicians"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -48,7 +56,9 @@
    "entity_label": "Albert Vogel",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -56,9 +66,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Albertine Agnes of Nassau",
-   "entity_description": "17th-century regent of Friesland",
+   "entity_description": {
+    "en": "17th-century regent of Friesland"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -66,9 +80,13 @@
    "category": "thing",
    "subcategory": "development_concept",
    "entity_label": null,
-   "entity_description": "Trade, industry or profession term",
+   "entity_description": {
+    "en": "Trade, industry or profession term"
+   },
    "confidence": 0.45,
-   "reason": "an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+   "reason": {
+    "en": "an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -76,9 +94,13 @@
    "category": "person",
    "subcategory": "other",
    "entity_label": "Anna Polak",
-   "entity_description": "Dutch feminist",
+   "entity_description": {
+    "en": "Dutch feminist"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -88,7 +110,9 @@
    "entity_label": "Arie de Jong",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -98,7 +122,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -108,7 +134,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after places in the former Dutch East Indies"
+   "reason": {
+    "en": "the neighbourhood is named after places in the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -116,9 +144,13 @@
    "category": "person",
    "subcategory": "other",
    "entity_label": "Robert Baden-Powell",
-   "entity_description": "British army officer and founder of the Scout movement (1857-1941)",
+   "entity_description": {
+    "en": "British army officer and founder of the Scout movement (1857-1941)"
+   },
    "confidence": 0.45,
-   "reason": "general knowledge, not checked against a naming record; the usual meaning of a street of that name. Replaces a Wikidata match on a Brazilian guitarist."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the usual meaning of a street of that name. Replaces a Wikidata match on a Brazilian guitarist."
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -128,7 +160,9 @@
    "entity_label": "Badminton",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the faraway place of the same name"
+   "reason": {
+    "en": "a thing, not the faraway place of the same name"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -138,7 +172,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a region of the former Dutch East Indies"
+   "reason": {
+    "en": "a region of the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -146,9 +182,13 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Baltimore",
-   "entity_description": "city in the United States",
+   "entity_description": {
+    "en": "city in the United States"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a smaller or different place of the same name"
+   "reason": {
+    "en": "the automatic match was a smaller or different place of the same name"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -156,9 +196,13 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Bangka",
-   "entity_description": "island in Indonesia",
+   "entity_description": {
+    "en": "island in Indonesia"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -168,7 +212,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a region of the former Dutch East Indies"
+   "reason": {
+    "en": "a region of the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -178,7 +224,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   "reason": {
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -188,7 +236,9 @@
    "entity_label": "Gerrit Berckheyde",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a Dutch painter"
+   "reason": {
+    "en": "a Dutch painter"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -198,7 +248,9 @@
    "entity_label": "Bertus Rima",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -208,7 +260,9 @@
    "entity_label": "Boele van Hensbroek",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -218,7 +272,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after places in the former Dutch East Indies"
+   "reason": {
+    "en": "the neighbourhood is named after places in the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -228,7 +284,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -236,9 +294,13 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Calliope",
-   "entity_description": "muse of epic poetry",
+   "entity_description": {
+    "en": "muse of epic poetry"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -248,7 +310,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a star of the constellation Gemini"
+   "reason": {
+    "en": "a star of the constellation Gemini"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -258,7 +322,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after places in the former Dutch East Indies"
+   "reason": {
+    "en": "the neighbourhood is named after places in the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -268,7 +334,9 @@
    "entity_label": "Anders Celsius",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a scientist"
+   "reason": {
+    "en": "a scientist"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -276,9 +344,13 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Chicago",
-   "entity_description": "city in the United States",
+   "entity_description": {
+    "en": "city in the United States"
+   },
    "confidence": 0.45,
-   "reason": "the city, not the river"
+   "reason": {
+    "en": "the city, not the river"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -286,9 +358,13 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Clio",
-   "entity_description": "muse of history",
+   "entity_description": {
+    "en": "muse of history"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -298,7 +374,9 @@
    "entity_label": "Charles Darwin",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the scientist; the match with a town of the same name is wrong"
+   "reason": {
+    "en": "the scientist; the match with a town of the same name is wrong"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -308,7 +386,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -318,7 +398,9 @@
    "entity_label": "Michiel de Ruyter",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a Dutch naval officer"
+   "reason": {
+    "en": "a Dutch naval officer"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -328,7 +410,9 @@
    "entity_label": "Alexander de Savornin Lohman",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a Dutch writer or politician"
+   "reason": {
+    "en": "a Dutch writer or politician"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -338,7 +422,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after places in the former Dutch East Indies"
+   "reason": {
+    "en": "the neighbourhood is named after places in the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -346,9 +432,13 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Domburg",
-   "entity_description": "village in Zeeland",
+   "entity_description": {
+    "en": "village in Zeeland"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -358,7 +448,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -366,9 +458,13 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Fredericus du Chattel",
-   "entity_description": "Dutch painter",
+   "entity_description": {
+    "en": "Dutch painter"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -378,7 +474,9 @@
    "entity_label": "White stork",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a bird (eiber), not a village"
+   "reason": {
+    "en": "a bird (eiber), not a village"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -388,7 +486,9 @@
    "entity_label": "Dwight D. Eisenhower",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "Allied supreme commander in the Second World War"
+   "reason": {
+    "en": "Allied supreme commander in the Second World War"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -398,7 +498,9 @@
    "entity_label": "Heather",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "Erica is heather; the match with a village is wrong"
+   "reason": {
+    "en": "Erica is heather; the match with a village is wrong"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -408,7 +510,9 @@
    "entity_label": "Robert Fulton",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after engineers and inventors"
+   "reason": {
+    "en": "the neighbourhood is named after engineers and inventors"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -416,9 +520,13 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Gerard Reynst",
-   "entity_description": "governor-general of the Dutch East Indies",
+   "entity_description": {
+    "en": "governor-general of the Dutch East Indies"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -426,9 +534,13 @@
    "category": "place",
    "subcategory": "dutch_region",
    "entity_label": "Het Gooi",
-   "entity_description": "region in North Holland",
+   "entity_description": {
+    "en": "region in North Holland"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -438,7 +550,9 @@
    "entity_label": "Guilder",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the coin, not a person"
+   "reason": {
+    "en": "the coin, not a person"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -448,7 +562,9 @@
    "entity_label": "Guilder",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the coin, not a person"
+   "reason": {
+    "en": "the coin, not a person"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -458,7 +574,9 @@
    "entity_label": "Jan Frederik Helmers",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after Dutch writers"
+   "reason": {
+    "en": "the neighbourhood is named after Dutch writers"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -468,7 +586,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -478,7 +598,9 @@
    "entity_label": "Hillebrant Jacobs",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -486,9 +608,13 @@
    "category": "person",
    "subcategory": "mythological_legendary",
    "entity_label": "Hillegonda",
-   "entity_description": "legendary founder of Hillegersberg",
+   "entity_description": {
+    "en": "legendary founder of Hillegersberg"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -498,7 +624,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+   "reason": {
+    "en": "an ordinary word for a landscape feature; not the place of the same name"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -506,9 +634,13 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Hunze",
-   "entity_description": "river in Drenthe and Groningen",
+   "entity_description": {
+    "en": "river in Drenthe and Groningen"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -518,7 +650,9 @@
    "entity_label": "Jan Ingenhousz",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after scientists"
+   "reason": {
+    "en": "the neighbourhood is named after scientists"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -528,7 +662,9 @@
    "entity_label": "Jacob Mulder",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -538,7 +674,9 @@
    "entity_label": "Jan Boot",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -548,7 +686,9 @@
    "entity_label": "Jan Hendrik",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -558,7 +698,9 @@
    "entity_label": "Jan Kros",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -568,7 +710,9 @@
    "entity_label": "Jan Vos",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -576,9 +720,13 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Johannes Wap",
-   "entity_description": "19th-century Dutch writer",
+   "entity_description": {
+    "en": "19th-century Dutch writer"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -586,9 +734,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "John William Friso",
-   "entity_description": "Prince of Orange",
+   "entity_description": {
+    "en": "Prince of Orange"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -596,9 +748,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "John William Friso",
-   "entity_description": "Prince of Orange",
+   "entity_description": {
+    "en": "Prince of Orange"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -608,7 +764,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a region of the former Dutch East Indies"
+   "reason": {
+    "en": "a region of the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -616,9 +774,13 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Joan van Hoorn",
-   "entity_description": "governor-general of the Dutch East Indies",
+   "entity_description": {
+    "en": "governor-general of the Dutch East Indies"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -628,7 +790,9 @@
    "entity_label": "Persimmon",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a fruit, not a village"
+   "reason": {
+    "en": "a fruit, not a village"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -638,7 +802,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word; not a person or place"
+   "reason": {
+    "en": "an ordinary word; not a person or place"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -648,7 +814,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -656,9 +824,13 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Kortenbos",
-   "entity_description": "neighbourhood of The Hague",
+   "entity_description": {
+    "en": "neighbourhood of The Hague"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -668,7 +840,9 @@
    "entity_label": "Jan Leeghwater",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the drainage engineer"
+   "reason": {
+    "en": "the drainage engineer"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -678,7 +852,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after mammals"
+   "reason": {
+    "en": "the neighbourhood is named after mammals"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -688,7 +864,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a region of the former Dutch East Indies"
+   "reason": {
+    "en": "a region of the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -698,7 +876,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   "reason": {
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -708,7 +888,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -718,7 +900,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after places in the former Dutch East Indies"
+   "reason": {
+    "en": "the neighbourhood is named after places in the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -726,9 +910,13 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Madrid",
-   "entity_description": "capital of Spain",
+   "entity_description": {
+    "en": "capital of Spain"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a smaller or different place of the same name"
+   "reason": {
+    "en": "the automatic match was a smaller or different place of the same name"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -738,7 +926,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -746,9 +936,13 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Managua",
-   "entity_description": "capital of Nicaragua",
+   "entity_description": {
+    "en": "capital of Nicaragua"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a smaller or different place of the same name"
+   "reason": {
+    "en": "the automatic match was a smaller or different place of the same name"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -758,7 +952,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -768,7 +964,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an animal; not a village"
+   "reason": {
+    "en": "an animal; not a village"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -778,7 +976,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a musical term, in a neighbourhood named after music"
+   "reason": {
+    "en": "a musical term, in a neighbourhood named after music"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -788,7 +988,9 @@
    "entity_label": "Tit",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a bird; the match with a river is wrong"
+   "reason": {
+    "en": "a bird; the match with a river is wrong"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -798,7 +1000,9 @@
    "entity_label": "Tit",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a bird, not a Russian river"
+   "reason": {
+    "en": "a bird, not a Russian river"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -806,9 +1010,13 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Mijtens",
-   "entity_description": "family of painters in The Hague",
+   "entity_description": {
+    "en": "family of painters in The Hague"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -816,9 +1024,13 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Moselle",
-   "entity_description": "river",
+   "entity_description": {
+    "en": "river"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -828,7 +1040,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -838,7 +1052,9 @@
    "entity_label": "Samuel Morse",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a scientist"
+   "reason": {
+    "en": "a scientist"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -848,7 +1064,9 @@
    "entity_label": "House of Nassau",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the Dutch noble house; not the city of Nassau"
+   "reason": {
+    "en": "the Dutch noble house; not the city of Nassau"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -858,7 +1076,9 @@
    "entity_label": "Oyster",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an animal, not a river"
+   "reason": {
+    "en": "an animal, not a river"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -868,7 +1088,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -878,7 +1100,9 @@
    "entity_label": "Papaya",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a fruit, not a village"
+   "reason": {
+    "en": "a fruit, not a village"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -888,7 +1112,9 @@
    "entity_label": "Piet Pieterszoon Hein",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a Dutch naval officer"
+   "reason": {
+    "en": "a Dutch naval officer"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -898,7 +1124,9 @@
    "entity_label": "Pieter Spa",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -908,7 +1136,9 @@
    "entity_label": "Pieter van der Meulen",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -918,7 +1148,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "planet names"
+   "reason": {
+    "en": "planet names"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -928,7 +1160,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a star of the constellation Gemini"
+   "reason": {
+    "en": "a star of the constellation Gemini"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -938,7 +1172,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -946,9 +1182,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Marie of the Netherlands",
-   "entity_description": "daughter of Prince Frederick",
+   "entity_description": {
+    "en": "daughter of Prince Frederick"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -956,9 +1196,13 @@
    "category": "person",
    "subcategory": "boer_war_figure",
    "entity_label": "Francis William Reitz",
-   "entity_description": "president of the Orange Free State",
+   "entity_description": {
+    "en": "president of the Orange Free State"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -968,7 +1212,9 @@
    "entity_label": "Jan Jacob Rochussen",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after Dutch statesmen and politicians"
+   "reason": {
+    "en": "the neighbourhood is named after Dutch statesmen and politicians"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -978,7 +1224,9 @@
    "entity_label": "Red Cross",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the humanitarian organisation"
+   "reason": {
+    "en": "the humanitarian organisation"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -986,9 +1234,13 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Rondebosch",
-   "entity_description": "suburb of Cape Town",
+   "entity_description": {
+    "en": "suburb of Cape Town"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -996,9 +1248,13 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Franklin D. Roosevelt",
-   "entity_description": "president of the United States",
+   "entity_description": {
+    "en": "president of the United States"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1008,7 +1264,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a sign of the zodiac"
+   "reason": {
+    "en": "a sign of the zodiac"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1018,7 +1276,9 @@
    "entity_label": "Common nase",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a fish (sneep), not a person"
+   "reason": {
+    "en": "a fish (sneep), not a person"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1028,7 +1288,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1036,9 +1298,13 @@
    "category": "place",
    "subcategory": "mountain",
    "entity_label": "Spion Kop",
-   "entity_description": "hill in South Africa, site of a Boer War battle",
+   "entity_description": {
+    "en": "hill in South Africa, site of a Boer War battle"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1048,7 +1314,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an animal; the match with a place or person is wrong"
+   "reason": {
+    "en": "an animal; the match with a place or person is wrong"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1058,7 +1326,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   "reason": {
+    "en": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1068,7 +1338,9 @@
    "entity_label": "Simon Stevin",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a scientist"
+   "reason": {
+    "en": "a scientist"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1078,7 +1350,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a region of the former Dutch East Indies (or Suriname)"
+   "reason": {
+    "en": "a region of the former Dutch East Indies (or Suriname)"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1088,7 +1362,9 @@
    "entity_label": "Johan Rudolph Thorbecke",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a statesman"
+   "reason": {
+    "en": "a statesman"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1098,7 +1374,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after places in the former Dutch East Indies"
+   "reason": {
+    "en": "the neighbourhood is named after places in the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1108,7 +1386,9 @@
    "entity_label": "Tin",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a mineral or metal, not the faraway place"
+   "reason": {
+    "en": "a mineral or metal, not the faraway place"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1118,7 +1398,9 @@
    "entity_label": "Tom Navis",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1128,7 +1410,9 @@
    "entity_label": "Peat",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the market sold, not a person"
+   "reason": {
+    "en": "what the market sold, not a person"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1136,9 +1420,13 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Uitenhage",
-   "entity_description": "town in South Africa",
+   "entity_description": {
+    "en": "town in South Africa"
+   },
    "confidence": 0.45,
-   "reason": "the town, not a mountain"
+   "reason": {
+    "en": "the town, not a mountain"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1148,7 +1436,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "money, not a Romanian village"
+   "reason": {
+    "en": "money, not a Romanian village"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1158,7 +1448,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "money, not a Romanian village"
+   "reason": {
+    "en": "money, not a Romanian village"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1168,7 +1460,9 @@
    "entity_label": "Van Driest",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1178,7 +1472,9 @@
    "entity_label": "Van Koetsveld",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1188,7 +1484,9 @@
    "entity_label": "Antonie van Leeuwenhoek",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the microscopist"
+   "reason": {
+    "en": "the microscopist"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1198,7 +1496,9 @@
    "entity_label": "Van Vloten",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1208,7 +1508,9 @@
    "entity_label": "Van der Burch",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1218,7 +1520,9 @@
    "entity_label": "Van der Gaag",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1228,7 +1532,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1238,7 +1544,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+   "reason": {
+    "en": "an ordinary word for a landscape feature; not the place of the same name"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1248,7 +1556,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   "reason": {
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1258,7 +1568,9 @@
    "entity_label": "Vincentius",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1268,7 +1580,9 @@
    "entity_label": "Joost van den Vondel",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the Dutch poet and playwright"
+   "reason": {
+    "en": "the Dutch poet and playwright"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1278,7 +1592,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+   "reason": {
+    "en": "an ordinary word for a landscape feature; not the place of the same name"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1288,7 +1604,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1298,7 +1616,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1308,7 +1628,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1316,9 +1638,13 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Sand Motor",
-   "entity_description": "artificial sandbank off the South Holland coast",
+   "entity_description": {
+    "en": "artificial sandbank off the South Holland coast"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1328,7 +1654,9 @@
    "entity_label": "Zinc",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a mineral or metal, not the faraway place"
+   "reason": {
+    "en": "a mineral or metal, not the faraway place"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1338,7 +1666,9 @@
    "entity_label": "Johan Zoutman",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a Dutch naval officer"
+   "reason": {
+    "en": "a Dutch naval officer"
+   }
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1346,9 +1676,13 @@
    "category": "thing",
    "subcategory": "astronomy",
    "entity_label": "Vega",
-   "entity_description": "bright star in the constellation Lyra",
+   "entity_description": {
+    "en": "bright star in the constellation Lyra"
+   },
    "confidence": 0.45,
-   "reason": "the star (Wega in Dutch), not the Brazilian painter Wega Nery"
+   "reason": {
+    "en": "the star (Wega in Dutch), not the Brazilian painter Wega Nery"
+   }
   }
  ]
 }

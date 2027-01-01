@@ -6,9 +6,13 @@
    "category": "place",
    "subcategory": "dutch_region",
    "entity_label": "Land van Altena",
-   "entity_description": "Historic region in North Brabant, now the gemeente Altena",
+   "entity_description": {
+    "en": "Historic region in North Brabant, now the gemeente Altena"
+   },
    "confidence": 0.4,
-   "reason": "Wikidata matched a German town; the street names the Dutch Altena"
+   "reason": {
+    "en": "Wikidata matched a German town; the street names the Dutch Altena"
+   }
   },
   {
    "gemeente": "Waalwijk",
@@ -16,9 +20,13 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Ash",
-   "entity_description": "Fraxinus excelsior; Dutch name 'es' (plural 'essen')",
+   "entity_description": {
+    "en": "Fraxinus excelsior; Dutch name 'es' (plural 'essen')"
+   },
    "confidence": 0.45,
-   "reason": "the buurt names trees and flowers; 'essen' are ash trees"
+   "reason": {
+    "en": "the buurt names trees and flowers; 'essen' are ash trees"
+   }
   },
   {
    "gemeente": "Waalwijk",
@@ -28,7 +36,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.3,
-   "reason": "Wikidata matched an obscure place abroad; in context this is a local field, farm or road name"
+   "reason": {
+    "en": "Wikidata matched an obscure place abroad; in context this is a local field, farm or road name"
+   }
   },
   {
    "gemeente": "Waalwijk",
@@ -36,9 +46,13 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "John F. Kennedy",
-   "entity_description": "President of the United States (1917-1963)",
+   "entity_description": {
+    "en": "President of the United States (1917-1963)"
+   },
    "confidence": 0.85,
-   "reason": "general knowledge, not checked against a naming record; the title and name leave no other likely person"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the title and name leave no other likely person"
+   }
   },
   {
    "gemeente": "Waalwijk",
@@ -46,9 +60,13 @@
    "category": "person",
    "subcategory": "boer_war_figure",
    "entity_label": "Martinus Theunis Steyn",
-   "entity_description": "Last president of the Orange Free State (1857-1916)",
+   "entity_description": {
+    "en": "Last president of the Orange Free State (1857-1916)"
+   },
    "confidence": 0.85,
-   "reason": "general knowledge, not checked against a naming record; adjoins streets named after the Boer generals Cronje and Joubert"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins streets named after the Boer generals Cronje and Joubert"
+   }
   },
   {
    "gemeente": "Waalwijk",
@@ -56,9 +74,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Anthony",
-   "entity_description": "Christian saint; which Anthony is not established",
+   "entity_description": {
+    "en": "Christian saint; which Anthony is not established"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; the saint, as on the Sint Antoniusstraat nearby where there is one"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the saint, as on the Sint Antoniusstraat nearby where there is one"
+   }
   },
   {
    "gemeente": "Waalwijk",
@@ -68,7 +90,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.7,
-   "reason": "the title says a mayor; which one is not established"
+   "reason": {
+    "en": "the title says a mayor; which one is not established"
+   }
   },
   {
    "gemeente": "Waalwijk",
@@ -78,7 +102,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.75,
-   "reason": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   "reason": {
+    "en": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   }
   },
   {
    "gemeente": "Waalwijk",
@@ -88,7 +114,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.75,
-   "reason": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   "reason": {
+    "en": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   }
   },
   {
    "gemeente": "Waalwijk",
@@ -98,7 +126,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.75,
-   "reason": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   "reason": {
+    "en": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   }
   },
   {
    "gemeente": "Waalwijk",
@@ -106,9 +136,13 @@
    "category": "person",
    "subcategory": "legal_scholar",
    "entity_label": "Hugo Grotius",
-   "entity_description": "Dutch jurist (1583-1645)",
+   "entity_description": {
+    "en": "Dutch jurist (1583-1645)"
+   },
    "confidence": 0.85,
-   "reason": "general knowledge, not checked against a naming record; the usual meaning of the name. Replaces a Wikidata match on a 20th-century conductor."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the usual meaning of the name. Replaces a Wikidata match on a 20th-century conductor."
+   }
   },
   {
    "gemeente": "Waalwijk",
@@ -116,9 +150,13 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Paul Kruger",
-   "entity_description": "President of the South African Republic (1825-1904)",
+   "entity_description": {
+    "en": "President of the South African Republic (1825-1904)"
+   },
    "confidence": 0.85,
-   "reason": "general knowledge, not checked against a naming record; Boer War streets adjoin or share the buurt. Replaces a Wikidata match on a German jurist."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; Boer War streets adjoin or share the buurt. Replaces a Wikidata match on a German jurist."
+   }
   },
   {
    "gemeente": "Waalwijk",
@@ -128,7 +166,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Desiderius does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Desiderius does not fit. A person may be meant; which one is not established"
+   }
   },
   {
    "gemeente": "Waalwijk",
@@ -136,9 +176,13 @@
    "category": "place",
    "subcategory": "foreign_town",
    "entity_label": "Lido of Venice",
-   "entity_description": "Island and beach at Venice",
+   "entity_description": {
+    "en": "Island and beach at Venice"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; adjoins Venezia, Laguna, Adriatico. The Wikidata match on a person named Lido does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins Venezia, Laguna, Adriatico. The Wikidata match on a person named Lido does not fit."
+   }
   }
  ]
 }

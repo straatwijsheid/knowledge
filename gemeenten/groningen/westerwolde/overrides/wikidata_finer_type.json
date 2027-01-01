@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "scientist_physician",
    "entity_label": "Robert Koch",
-   "entity_description": "German physician, bacteriologist (1843–1910)",
+   "entity_description": {
+    "en": "German physician, bacteriologist (1843–1910)"
+   },
    "confidence": 0.9,
    "source": "wikidata",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Lucy",
-   "entity_description": "saint from Italy",
+   "entity_description": {
+    "en": "saint from Italy"
+   },
    "confidence": 0.75,
    "source": "wikidata",
    "source_url": null,

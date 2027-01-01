@@ -19,7 +19,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Anders Celsius",
-   "entity_description": "Swedish astronomer",
+   "entity_description": {
+    "en": "Swedish astronomer"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -55,7 +57,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Rome",
-   "entity_description": "capital of Italy",
+   "entity_description": {
+    "en": "capital of Italy"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

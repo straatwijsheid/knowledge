@@ -6,9 +6,13 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Maize",
-   "entity_description": "Zea mays; the buurt (Weihoek-Oost) names plants and animals with '-berg'",
+   "entity_description": {
+    "en": "Zea mays; the buurt (Weihoek-Oost) names plants and animals with '-berg'"
+   },
    "confidence": 0.5,
-   "reason": "Wikidata matched an Austrian mountain"
+   "reason": {
+    "en": "Wikidata matched an Austrian mountain"
+   }
   },
   {
    "gemeente": "Roosendaal",
@@ -16,9 +20,13 @@
    "category": "thing",
    "subcategory": "religious_order",
    "entity_label": "Mill Hill Missionaries",
-   "entity_description": "Catholic missionary society",
+   "entity_description": {
+    "en": "Catholic missionary society"
+   },
    "confidence": 0.4,
-   "reason": "Wikidata matched a district in South Africa"
+   "reason": {
+    "en": "Wikidata matched a district in South Africa"
+   }
   },
   {
    "gemeente": "Roosendaal",
@@ -26,9 +34,13 @@
    "category": "place",
    "subcategory": "castle_estate",
    "entity_label": "Ravenstein",
-   "entity_description": "Castle and town in North Brabant; the buurt (Landerije) names castles",
+   "entity_description": {
+    "en": "Castle and town in North Brabant; the buurt (Landerije) names castles"
+   },
    "confidence": 0.45,
-   "reason": "Wikidata matched a German municipality"
+   "reason": {
+    "en": "Wikidata matched a German municipality"
+   }
   },
   {
    "gemeente": "Roosendaal",
@@ -36,9 +48,13 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "John F. Kennedy",
-   "entity_description": "President of the United States (1917-1963)",
+   "entity_description": {
+    "en": "President of the United States (1917-1963)"
+   },
    "confidence": 0.85,
-   "reason": "general knowledge, not checked against a naming record; the title and name leave no other likely person"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the title and name leave no other likely person"
+   }
   },
   {
    "gemeente": "Roosendaal",
@@ -48,7 +64,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.7,
-   "reason": "the title says a Catholic cleric; who Frencken was is not established here"
+   "reason": {
+    "en": "the title says a Catholic cleric; who Frencken was is not established here"
+   }
   },
   {
    "gemeente": "Roosendaal",
@@ -56,9 +74,13 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Jan van Eyck",
-   "entity_description": "Flemish painter (about 1390-1441)",
+   "entity_description": {
+    "en": "Flemish painter (about 1390-1441)"
+   },
    "confidence": 0.85,
-   "reason": "general knowledge, not checked against a naming record; a buurt of painters. Replaces a Wikidata match on a footballer."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; a buurt of painters. Replaces a Wikidata match on a footballer."
+   }
   },
   {
    "gemeente": "Roosendaal",
@@ -66,9 +88,13 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Pieter Bruegel the Elder",
-   "entity_description": "Flemish painter (about 1525-1569)",
+   "entity_description": {
+    "en": "Flemish painter (about 1525-1569)"
+   },
    "confidence": 0.7,
-   "reason": "general knowledge, not checked against a naming record; adjoins or shares a buurt with other painters; his son Pieter is also possible. Replaces a Wikidata match on Pieter Brueghel III."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins or shares a buurt with other painters; his son Pieter is also possible. Replaces a Wikidata match on Pieter Brueghel III."
+   }
   },
   {
    "gemeente": "Roosendaal",
@@ -76,9 +102,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Vincent",
-   "entity_description": "Christian saint; which Vincent is not established",
+   "entity_description": {
+    "en": "Christian saint; which Vincent is not established"
+   },
    "confidence": 0.65,
-   "reason": "general knowledge, not checked against a naming record; the Latin form used for saints. Replaces a Wikidata match on a 5th-century poet."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the Latin form used for saints. Replaces a Wikidata match on a 5th-century poet."
+   }
   },
   {
    "gemeente": "Roosendaal",
@@ -86,9 +116,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Our Lady of Fátima",
-   "entity_description": "The Virgin Mary as venerated at Fátima in Portugal",
+   "entity_description": {
+    "en": "The Virgin Mary as venerated at Fátima in Portugal"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; the usual meaning in Catholic Brabant. The Wikidata match on a person named Fatima does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the usual meaning in Catholic Brabant. The Wikidata match on a person named Fatima does not fit."
+   }
   },
   {
    "gemeente": "Roosendaal",
@@ -96,9 +130,13 @@
    "category": "thing",
    "subcategory": "mineral",
    "entity_label": "Emerald",
-   "entity_description": "Green gemstone",
+   "entity_description": {
+    "en": "Green gemstone"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; mineral and gem streets. The Wikidata match on a person named Smaragd does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; mineral and gem streets. The Wikidata match on a person named Smaragd does not fit."
+   }
   },
   {
    "gemeente": "Roosendaal",
@@ -106,9 +144,13 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": "Telegraph",
-   "entity_description": "Device for sending messages over wire",
+   "entity_description": {
+    "en": "Device for sending messages over wire"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; adjoins Telefoon, Televisie. The Wikidata match on a person named Telegraaf does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins Telefoon, Televisie. The Wikidata match on a person named Telegraaf does not fit."
+   }
   },
   {
    "gemeente": "Roosendaal",
@@ -116,9 +158,13 @@
    "category": "thing",
    "subcategory": null,
    "entity_label": "Peat",
-   "entity_description": "Peat, cut from the bog for fuel",
+   "entity_description": {
+    "en": "Peat, cut from the bog for fuel"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; the Dutch word; rural peat roads. The Wikidata match on a person named Turf does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the Dutch word; rural peat roads. The Wikidata match on a person named Turf does not fit."
+   }
   },
   {
    "gemeente": "Roosendaal",
@@ -126,9 +172,13 @@
    "category": "thing",
    "subcategory": null,
    "entity_label": "Peat",
-   "entity_description": "Peat, cut from the bog for fuel",
+   "entity_description": {
+    "en": "Peat, cut from the bog for fuel"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; the Dutch word; rural peat roads. The Wikidata match on a person named Turf does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the Dutch word; rural peat roads. The Wikidata match on a person named Turf does not fit."
+   }
   }
  ]
 }

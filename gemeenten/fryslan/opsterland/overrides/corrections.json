@@ -19,7 +19,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Niels Bohr",
-   "entity_description": "Danish physicist",
+   "entity_description": {
+    "en": "Danish physicist"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +33,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": "Brewery",
-   "entity_description": "A beer brewery",
+   "entity_description": {
+    "en": "A beer brewery"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

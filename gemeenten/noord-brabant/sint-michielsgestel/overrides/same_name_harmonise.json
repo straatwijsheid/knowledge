@@ -19,7 +19,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill or farm term",
+   "entity_description": {
+    "en": "Mill or farm term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +33,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or militia term",
+   "entity_description": {
+    "en": "Trade, guild or militia term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +47,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": null,
-   "entity_description": "Animal",
+   "entity_description": {
+    "en": "Animal"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -55,7 +61,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Valerian",
-   "entity_description": "Valeriana officinalis; Dutch name 'valeriaan'",
+   "entity_description": {
+    "en": "Valeriana officinalis; Dutch name 'valeriaan'"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,

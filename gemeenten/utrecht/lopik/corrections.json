@@ -6,9 +6,13 @@
    "category": "thing",
    "subcategory": "development_concept",
    "entity_label": null,
-   "entity_description": "Trade, industry or profession term",
+   "entity_description": {
+    "en": "Trade, industry or profession term"
+   },
    "confidence": 0.45,
-   "reason": "an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+   "reason": {
+    "en": "an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+   }
   },
   {
    "gemeente": "Lopik",
@@ -18,7 +22,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word; not a person or place"
+   "reason": {
+    "en": "an ordinary word; not a person or place"
+   }
   },
   {
    "gemeente": "Lopik",
@@ -28,7 +34,9 @@
    "entity_label": "De Ruiter",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Lopik",
@@ -38,7 +46,9 @@
    "entity_label": "Jan Kooi",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Lopik",
@@ -46,9 +56,13 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Rembrandt",
-   "entity_description": "Dutch painter",
+   "entity_description": {
+    "en": "Dutch painter"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Lopik",
@@ -58,7 +72,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an uitweg is a way out; the rose tag in OpenStreetMap does not fit"
+   "reason": {
+    "en": "an uitweg is a way out; the rose tag in OpenStreetMap does not fit"
+   }
   },
   {
    "gemeente": "Lopik",
@@ -68,7 +84,9 @@
    "entity_label": "Van Mierop",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Lopik",
@@ -78,7 +96,9 @@
    "entity_label": "liberation of the Netherlands",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "named after the liberation in 1944-1945"
+   "reason": {
+    "en": "named after the liberation in 1944-1945"
+   }
   },
   {
    "gemeente": "Lopik",
@@ -88,7 +108,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a tree"
+   "reason": {
+    "en": "a tree"
+   }
   }
  ]
 }

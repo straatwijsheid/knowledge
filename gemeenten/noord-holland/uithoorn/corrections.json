@@ -6,9 +6,13 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade or craft term",
+   "entity_description": {
+    "en": "Trade or craft term"
+   },
    "confidence": 0.45,
-   "reason": "a business-park word (bedrijven = businesses), a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+   "reason": {
+    "en": "a business-park word (bedrijven = businesses), a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+   }
   },
   {
    "gemeente": "Uithoorn",
@@ -18,7 +22,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "Churchill is filed as a statesman with a description, as in Eindhoven; OSM supplies the namesake"
+   "reason": {
+    "en": "Churchill is filed as a statesman with a description, as in Eindhoven; OSM supplies the namesake"
+   }
   },
   {
    "gemeente": "Uithoorn",
@@ -28,7 +34,9 @@
    "entity_label": "Alcide De Gasperi",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a statesman"
+   "reason": {
+    "en": "a statesman"
+   }
   },
   {
    "gemeente": "Uithoorn",
@@ -38,7 +46,9 @@
    "entity_label": "Alexander de Savornin Lohman",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a Dutch writer or politician"
+   "reason": {
+    "en": "a Dutch writer or politician"
+   }
   },
   {
    "gemeente": "Uithoorn",
@@ -48,7 +58,9 @@
    "entity_label": "Willem Drees",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a statesman"
+   "reason": {
+    "en": "a statesman"
+   }
   },
   {
    "gemeente": "Uithoorn",
@@ -58,7 +70,9 @@
    "entity_label": "industry",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an industrial estate; not a place named Industrie"
+   "reason": {
+    "en": "an industrial estate; not a place named Industrie"
+   }
   },
   {
    "gemeente": "Uithoorn",
@@ -68,7 +82,9 @@
    "entity_label": "Abraham Kuyper",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a statesman"
+   "reason": {
+    "en": "a statesman"
+   }
   },
   {
    "gemeente": "Uithoorn",
@@ -78,7 +94,9 @@
    "entity_label": "Willem Nolens",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a statesman"
+   "reason": {
+    "en": "a statesman"
+   }
   },
   {
    "gemeente": "Uithoorn",
@@ -86,9 +104,13 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Willem Schermerhorn",
-   "entity_description": "prime minister of the Netherlands",
+   "entity_description": {
+    "en": "prime minister of the Netherlands"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Uithoorn",
@@ -98,7 +120,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Uithoorn",
@@ -108,7 +132,9 @@
    "entity_label": "Johan Rudolph Thorbecke",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a statesman"
+   "reason": {
+    "en": "a statesman"
+   }
   },
   {
    "gemeente": "Uithoorn",
@@ -118,7 +144,9 @@
    "entity_label": "Pieter Jelles Troelstra",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a statesman"
+   "reason": {
+    "en": "a statesman"
+   }
   },
   {
    "gemeente": "Uithoorn",
@@ -128,7 +156,9 @@
    "entity_label": "Sedge",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a plant, not a village"
+   "reason": {
+    "en": "a plant, not a village"
+   }
   }
  ]
 }

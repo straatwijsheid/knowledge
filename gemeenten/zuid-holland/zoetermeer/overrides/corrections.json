@@ -127,7 +127,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Elba",
-   "entity_description": "island in Italy",
+   "entity_description": {
+    "en": "island in Italy"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -151,7 +153,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Falkland Islands",
-   "entity_description": "islands in the South Atlantic",
+   "entity_description": {
+    "en": "islands in the South Atlantic"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -175,7 +179,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Formosa",
-   "entity_description": "former name of Taiwan",
+   "entity_description": {
+    "en": "former name of Taiwan"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -199,7 +205,9 @@
    "category": "place",
    "subcategory": "country",
    "entity_label": "France",
-   "entity_description": "country in Europe",
+   "entity_description": {
+    "en": "country in Europe"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -379,7 +387,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Madeira",
-   "entity_description": "Portuguese island",
+   "entity_description": {
+    "en": "Portuguese island"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -511,7 +521,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Thessaloniki",
-   "entity_description": "city in Greece",
+   "entity_description": {
+    "en": "city in Greece"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -571,7 +583,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Tenerife",
-   "entity_description": "Canary Island",
+   "entity_description": {
+    "en": "Canary Island"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

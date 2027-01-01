@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Beemd",
-   "entity_description": "Dutch field-name word for grassland in a stream valley, used in Brabant, Limburg and Belgium",
+   "entity_description": {
+    "en": "Dutch field-name word for grassland in a stream valley, used in Brabant, Limburg and Belgium"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": "https://nl.wikipedia.org/wiki/Beemd",
@@ -31,7 +33,9 @@
    "category": "person",
    "subcategory": "literary_mythical_figure",
    "entity_label": "Meriadoc Brandybuck",
-   "entity_description": "Hobbit in Tolkien's The Lord of the Rings",
+   "entity_description": {
+    "en": "Hobbit in Tolkien's The Lord of the Rings"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +47,9 @@
    "category": "person",
    "subcategory": "explorer",
    "entity_label": "Amerigo Vespucci",
-   "entity_description": "Italian explorer (1454-1512), after whom America is named",
+   "entity_description": {
+    "en": "Italian explorer (1454-1512), after whom America is named"
+   },
    "confidence": 0.8,
    "source": "claude_knowledge",
    "source_url": null,

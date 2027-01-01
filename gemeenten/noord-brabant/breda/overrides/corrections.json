@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Benedicta, first abbess of Thorn",
-   "entity_description": "Traditionally the daughter of Hilsondis and first abbess of Thorn; Dutch Wikipedia says the name Benedicta was supplied by a 13th-century chronicler",
+   "entity_description": {
+    "en": "Traditionally the daughter of Hilsondis and first abbess of Thorn; Dutch Wikipedia says the name Benedicta was supplied by a 13th-century chronicler"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": "https://nl.wikipedia.org/wiki/Hilsondis",
@@ -19,7 +21,9 @@
    "category": "place",
    "subcategory": "castle_estate",
    "entity_label": "Croÿ (noble house)",
-   "entity_description": "Noble house; the buurt (Ypelaar) names noble houses and estates",
+   "entity_description": {
+    "en": "Noble house; the buurt (Ypelaar) names noble houses and estates"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +35,9 @@
    "category": "place",
    "subcategory": "foreign_town",
    "entity_label": "Damme",
-   "entity_description": "Town in West Flanders, Belgium (the buurt names Belgian towns)",
+   "entity_description": {
+    "en": "Town in West Flanders, Belgium (the buurt names Belgian towns)"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +49,9 @@
    "category": "place",
    "subcategory": "foreign_town",
    "entity_label": "Essen",
-   "entity_description": "Border town in Belgium; the buurt names roads after the places they lead to",
+   "entity_description": {
+    "en": "Border town in Belgium; the buurt names roads after the places they lead to"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -55,7 +63,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Our Lady of Fátima",
-   "entity_description": "The Virgin Mary as venerated at Fátima in Portugal",
+   "entity_description": {
+    "en": "The Virgin Mary as venerated at Fátima in Portugal"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +77,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Our Lady of Fátima",
-   "entity_description": "The Virgin Mary as venerated at Fátima in Portugal",
+   "entity_description": {
+    "en": "The Virgin Mary as venerated at Fátima in Portugal"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -79,7 +91,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": "Fork or gaff",
-   "entity_description": "A tool or spar called gaffel",
+   "entity_description": {
+    "en": "A tool or spar called gaffel"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -91,7 +105,9 @@
    "category": "person",
    "subcategory": "military",
    "entity_label": "Stanisław Maczek",
-   "entity_description": "Polish general whose armoured division liberated Breda in 1944 (1892-1994)",
+   "entity_description": {
+    "en": "Polish general whose armoured division liberated Breda in 1944 (1892-1994)"
+   },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +119,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Henry III of Nassau-Breda",
-   "entity_description": "Count of Nassau and lord of Breda (1483-1538)",
+   "entity_description": {
+    "en": "Count of Nassau and lord of Breda (1483-1538)"
+   },
    "confidence": 0.8,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +133,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Henry III of Nassau-Breda",
-   "entity_description": "Count of Nassau and lord of Breda (1483-1538)",
+   "entity_description": {
+    "en": "Count of Nassau and lord of Breda (1483-1538)"
+   },
    "confidence": 0.8,
    "source": "claude_knowledge",
    "source_url": null,
@@ -139,7 +159,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Jan van der Heyden",
-   "entity_description": "Dutch painter and inventor (1637-1712)",
+   "entity_description": {
+    "en": "Dutch painter and inventor (1637-1712)"
+   },
    "confidence": 0.8,
    "source": "claude_knowledge",
    "source_url": null,
@@ -151,7 +173,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Lawrence",
-   "entity_description": "Deacon and martyr (3rd century)",
+   "entity_description": {
+    "en": "Deacon and martyr (3rd century)"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -187,7 +211,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Paul Kruger",
-   "entity_description": "President of the South African Republic (1825-1904)",
+   "entity_description": {
+    "en": "President of the South African Republic (1825-1904)"
+   },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
@@ -211,7 +237,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Pieter Bruegel the Elder",
-   "entity_description": "Flemish painter (about 1525-1569)",
+   "entity_description": {
+    "en": "Flemish painter (about 1525-1569)"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": null,
@@ -223,7 +251,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Prince Pieter Christiaan",
-   "entity_description": "Dutch prince (born 1972)",
+   "entity_description": {
+    "en": "Dutch prince (born 1972)"
+   },
    "confidence": 0.8,
    "source": "claude_knowledge",
    "source_url": null,
@@ -271,7 +301,9 @@
    "category": "place",
    "subcategory": "region",
    "entity_label": "Saba (Caribbean island)",
-   "entity_description": "Caribbean island of the Netherlands",
+   "entity_description": {
+    "en": "Caribbean island of the Netherlands"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -295,7 +327,9 @@
    "category": "thing",
    "subcategory": "mineral",
    "entity_label": "Emerald",
-   "entity_description": "Green gemstone",
+   "entity_description": {
+    "en": "Green gemstone"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -331,7 +365,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Willibrord",
-   "entity_description": "Early medieval missionary and saint",
+   "entity_description": {
+    "en": "Early medieval missionary and saint"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": null,
@@ -367,7 +403,9 @@
    "category": "person",
    "subcategory": "military_naval_or_politician",
    "entity_label": "Johan van Galen",
-   "entity_description": "Dutch naval commander (1604-1653)",
+   "entity_description": {
+    "en": "Dutch naval commander (1604-1653)"
+   },
    "confidence": 0.8,
    "source": "claude_knowledge",
    "source_url": null,

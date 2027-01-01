@@ -67,7 +67,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Banda Islands",
-   "entity_description": "islands in Indonesia",
+   "entity_description": {
+    "en": "islands in Indonesia"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -235,7 +237,9 @@
    "category": "place",
    "subcategory": "region",
    "entity_label": "Oppland",
-   "entity_description": "former county of Norway",
+   "entity_description": {
+    "en": "former county of Norway"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

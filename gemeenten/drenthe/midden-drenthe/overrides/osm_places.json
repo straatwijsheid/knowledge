@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Alting",
-   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "entity_description": {
+    "en": "locality (OpenStreetMap place=locality); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/47546759",
@@ -19,7 +21,9 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "Andrieswijk",
-   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "entity_description": {
+    "en": "body of water (OpenStreetMap natural=water); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/1148048907",
@@ -31,7 +35,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Beilervaart",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/47541204",
@@ -43,7 +49,9 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "Berendinawijk",
-   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "entity_description": {
+    "en": "body of water (OpenStreetMap natural=water); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/1153981459",
@@ -55,7 +63,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Blankeveen",
-   "entity_description": "natural=wetland (OpenStreetMap natural=wetland); the street is named after this local place",
+   "entity_description": {
+    "en": "natural=wetland (OpenStreetMap natural=wetland); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/relation/15883636",
@@ -67,7 +77,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Brunsting",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/4004062546",
@@ -79,7 +91,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Ekkelkampen",
-   "entity_description": "forest (OpenStreetMap landuse=forest); the street is named after this local place",
+   "entity_description": {
+    "en": "forest (OpenStreetMap landuse=forest); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/relation/1322632",
@@ -91,7 +105,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Holthe",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/1345329358",
@@ -103,7 +119,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Jonkerswijk",
-   "entity_description": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place",
+   "entity_description": {
+    "en": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/1223832263",
@@ -115,7 +133,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Klatering",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/47555361",
@@ -127,7 +147,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Laaghalerveen",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/47645767",
@@ -139,7 +161,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Lieving",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/9196564308",
@@ -151,7 +175,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Linthorst Homankanaal",
-   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "entity_description": {
+    "en": "canal (OpenStreetMap waterway=canal); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/183798185",
@@ -163,7 +189,9 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "Machinewijk",
-   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "entity_description": {
+    "en": "body of water (OpenStreetMap natural=water); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/89710241",
@@ -175,7 +203,9 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "Middenraai",
-   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "entity_description": {
+    "en": "body of water (OpenStreetMap natural=water); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/1154509500",
@@ -187,7 +217,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Molenwijk",
-   "entity_description": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place",
+   "entity_description": {
+    "en": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/1251972875",
@@ -199,7 +231,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Norgervaart",
-   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "entity_description": {
+    "en": "canal (OpenStreetMap waterway=canal); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/841191051",
@@ -211,7 +245,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Oosterholten",
-   "entity_description": "forest (OpenStreetMap landuse=forest); the street is named after this local place",
+   "entity_description": {
+    "en": "forest (OpenStreetMap landuse=forest); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/1044543774",
@@ -223,7 +259,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Oranje",
-   "entity_description": "village (OpenStreetMap place=village); the street is named after this local place",
+   "entity_description": {
+    "en": "village (OpenStreetMap place=village); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/3789296135",
@@ -235,7 +273,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Oranjekanaal",
-   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "entity_description": {
+    "en": "canal (OpenStreetMap waterway=canal); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/843231095",
@@ -247,7 +287,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Rheeveld",
-   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "entity_description": {
+    "en": "locality (OpenStreetMap place=locality); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/47561660",
@@ -259,7 +301,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Strijenheugte",
-   "entity_description": "forest (OpenStreetMap landuse=forest); the street is named after this local place",
+   "entity_description": {
+    "en": "forest (OpenStreetMap landuse=forest); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/89735638",
@@ -271,7 +315,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Terhorst",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/47502643",
@@ -283,7 +329,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Van Lierswijk",
-   "entity_description": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place",
+   "entity_description": {
+    "en": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/1223832250",
@@ -295,7 +343,9 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "Verlengde Middenraai",
-   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "entity_description": {
+    "en": "body of water (OpenStreetMap natural=water); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/89734616",
@@ -307,7 +357,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Wartenawijk",
-   "entity_description": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place",
+   "entity_description": {
+    "en": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/1158664307",
@@ -319,7 +371,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Witte Wijk",
-   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "entity_description": {
+    "en": "canal (OpenStreetMap waterway=canal); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/160277829",

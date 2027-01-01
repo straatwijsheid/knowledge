@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Amand",
-   "entity_description": "Missionary and bishop (7th century)",
+   "entity_description": {
+    "en": "Missionary and bishop (7th century)"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Beemd",
-   "entity_description": "Dutch field-name word for grassland in a stream valley, used in Brabant, Limburg and Belgium",
+   "entity_description": {
+    "en": "Dutch field-name word for grassland in a stream valley, used in Brabant, Limburg and Belgium"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": "https://nl.wikipedia.org/wiki/Beemd",
@@ -67,7 +71,9 @@
    "category": "thing",
    "subcategory": null,
    "entity_label": "Peat",
-   "entity_description": "Peat, cut from the bog for fuel",
+   "entity_description": {
+    "en": "Peat, cut from the bog for fuel"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,

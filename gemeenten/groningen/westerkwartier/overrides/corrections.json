@@ -103,7 +103,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Drachten",
-   "entity_description": "town in Friesland",
+   "entity_description": {
+    "en": "town in Friesland"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -463,7 +465,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Selwerd",
-   "entity_description": "district of the city of Groningen",
+   "entity_description": {
+    "en": "district of the city of Groningen"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -547,7 +551,9 @@
    "category": "thing",
    "subcategory": "astronomy",
    "entity_label": "Vega",
-   "entity_description": "bright star in the constellation Lyra",
+   "entity_description": {
+    "en": "bright star in the constellation Lyra"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

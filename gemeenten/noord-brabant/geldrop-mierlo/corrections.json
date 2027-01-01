@@ -6,9 +6,13 @@
    "category": "person",
    "subcategory": "explorer",
    "entity_label": "Amerigo Vespucci",
-   "entity_description": "Italian explorer (1454-1512), after whom America is named",
+   "entity_description": {
+    "en": "Italian explorer (1454-1512), after whom America is named"
+   },
    "confidence": 0.8,
-   "reason": "the maintainer's note from the accuracy audit (2026-11-30); the adjoining street is Vasco da Gamastraat"
+   "reason": {
+    "en": "the maintainer's note from the accuracy audit (2026-11-30); the adjoining street is Vasco da Gamastraat"
+   }
   },
   {
    "gemeente": "Geldrop-Mierlo",
@@ -18,7 +22,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Josephine does not fit. What the name refers to is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Josephine does not fit. What the name refers to is not established"
+   }
   },
   {
    "gemeente": "Geldrop-Mierlo",
@@ -26,9 +32,13 @@
    "category": "person",
    "subcategory": "literary_mythical_figure",
    "entity_label": "Meriadoc Brandybuck",
-   "entity_description": "Hobbit in Tolkien's The Lord of the Rings",
+   "entity_description": {
+    "en": "Hobbit in Tolkien's The Lord of the Rings"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; Tolkien buurt. The Wikidata match on a person named Meriasek does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; Tolkien buurt. The Wikidata match on a person named Meriasek does not fit."
+   }
   },
   {
    "gemeente": "Geldrop-Mierlo",
@@ -36,10 +46,14 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Beemd",
-   "entity_description": "Dutch field-name word for grassland in a stream valley, used in Brabant, Limburg and Belgium",
+   "entity_description": {
+    "en": "Dutch field-name word for grassland in a stream valley, used in Brabant, Limburg and Belgium"
+   },
    "confidence": 0.75,
    "source_url": "https://nl.wikipedia.org/wiki/Beemd",
-   "reason": "same plain name as Eindhoven's Beemdstraat (form submission https://github.com/straatwijsheid/knowledge/issues/33). The linked page supports what the word means; no source states that this street is named for it; that rests on reading the name. The Kleine Dommel is about 84 m away and neighbouring street names refer to reeds, sedges and wetland. Water and land use as mapped in OpenStreetMap today."
+   "reason": {
+    "en": "same plain name as Eindhoven's Beemdstraat (form submission https://github.com/straatwijsheid/knowledge/issues/33). The linked page supports what the word means; no source states that this street is named for it; that rests on reading the name. The Kleine Dommel is about 84 m away and neighbouring street names refer to reeds, sedges and wetland. Water and land use as mapped in OpenStreetMap today."
+   }
   }
  ]
 }

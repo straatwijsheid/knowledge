@@ -19,7 +19,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Guild, militia or craft term",
+   "entity_description": {
+    "en": "Guild, militia or craft term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,

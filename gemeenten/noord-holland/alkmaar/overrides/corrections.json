@@ -79,7 +79,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": "Brewery",
-   "entity_description": "A beer brewery",
+   "entity_description": {
+    "en": "A beer brewery"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -163,7 +165,9 @@
    "category": "person",
    "subcategory": "physician_medical",
    "entity_label": "Petrus Forestus",
-   "entity_description": "16th-century physician from Alkmaar",
+   "entity_description": {
+    "en": "16th-century physician from Alkmaar"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -235,7 +239,9 @@
    "category": "person",
    "subcategory": "mythological_legendary",
    "entity_label": "Isolde",
-   "entity_description": "heroine of the Tristan legend",
+   "entity_description": {
+    "en": "heroine of the Tristan legend"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -247,7 +253,9 @@
    "category": "place",
    "subcategory": "region",
    "entity_label": "Istria",
-   "entity_description": "peninsula on the Adriatic",
+   "entity_description": {
+    "en": "peninsula on the Adriatic"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -259,7 +267,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Johannes Brugman",
-   "entity_description": "15th-century Franciscan preacher",
+   "entity_description": {
+    "en": "15th-century Franciscan preacher"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -271,7 +281,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Johannes Brugman",
-   "entity_description": "15th-century Franciscan preacher",
+   "entity_description": {
+    "en": "15th-century Franciscan preacher"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -595,7 +607,9 @@
    "category": "place",
    "subcategory": "region",
    "entity_label": "Tyrol",
-   "entity_description": "region in the Alps",
+   "entity_description": {
+    "en": "region in the Alps"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -607,7 +621,9 @@
    "category": "place",
    "subcategory": "region",
    "entity_label": "Tyrol",
-   "entity_description": "region in the Alps",
+   "entity_description": {
+    "en": "region in the Alps"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

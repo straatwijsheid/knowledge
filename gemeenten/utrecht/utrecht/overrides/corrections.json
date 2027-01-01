@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Acapulco",
-   "entity_description": "city in Mexico",
+   "entity_description": {
+    "en": "city in Mexico"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +33,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Ajax",
-   "entity_description": "hero of Greek myth",
+   "entity_description": {
+    "en": "hero of Greek myth"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -55,7 +59,9 @@
    "category": "thing",
    "subcategory": "development_concept",
    "entity_label": null,
-   "entity_description": "Trade, industry or profession term",
+   "entity_description": {
+    "en": "Trade, industry or profession term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -79,7 +85,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Andros",
-   "entity_description": "island in Greece",
+   "entity_description": {
+    "en": "island in Greece"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -91,7 +99,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Ariadne",
-   "entity_description": "daughter of King Minos in Greek myth",
+   "entity_description": {
+    "en": "daughter of King Minos in Greek myth"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -151,7 +161,9 @@
    "category": "person",
    "subcategory": "other",
    "entity_label": "Robert Baden-Powell",
-   "entity_description": "founder of the Scouting movement",
+   "entity_description": {
+    "en": "founder of the Scouting movement"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -163,7 +175,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Baghdad",
-   "entity_description": "capital of Iraq",
+   "entity_description": {
+    "en": "capital of Iraq"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -175,7 +189,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Balderik",
-   "entity_description": "10th-century bishop of Utrecht",
+   "entity_description": {
+    "en": "10th-century bishop of Utrecht"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -211,7 +227,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Baltimore",
-   "entity_description": "city in Maryland, United States",
+   "entity_description": {
+    "en": "city in Maryland, United States"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -223,7 +241,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Bangka",
-   "entity_description": "island in Indonesia",
+   "entity_description": {
+    "en": "island in Indonesia"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -247,7 +267,9 @@
    "category": "place",
    "subcategory": "dutch_east_indies",
    "entity_label": "Banten",
-   "entity_description": "city and region on Java, also called Bantam",
+   "entity_description": {
+    "en": "city and region on Java, also called Bantam"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -283,7 +305,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Henry Bessemer",
-   "entity_description": "English inventor",
+   "entity_description": {
+    "en": "English inventor"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -295,7 +319,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "De Bilt",
-   "entity_description": "town next to Utrecht",
+   "entity_description": {
+    "en": "town next to Utrecht"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -331,7 +357,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Bonaire",
-   "entity_description": "island in the Caribbean",
+   "entity_description": {
+    "en": "island in the Caribbean"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -367,7 +395,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Boston",
-   "entity_description": "city in Massachusetts, United States",
+   "entity_description": {
+    "en": "city in Massachusetts, United States"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -403,7 +433,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Chicago",
-   "entity_description": "city in Illinois, United States",
+   "entity_description": {
+    "en": "city in Illinois, United States"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -415,7 +447,9 @@
    "category": "place",
    "subcategory": "country",
    "entity_label": "Chile",
-   "entity_description": "country in South America",
+   "entity_description": {
+    "en": "country in South America"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -499,7 +533,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Darwin",
-   "entity_description": "city in northern Australia",
+   "entity_description": {
+    "en": "city in northern Australia"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -535,7 +571,9 @@
    "category": "person",
    "subcategory": "engineer",
    "entity_label": "Ferdinand de Lesseps",
-   "entity_description": "French builder of the Suez Canal",
+   "entity_description": {
+    "en": "French builder of the Suez Canal"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -547,7 +585,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Detroit",
-   "entity_description": "city in Michigan, United States",
+   "entity_description": {
+    "en": "city in Michigan, United States"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -607,7 +647,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Falkland Islands",
-   "entity_description": "islands in the South Atlantic",
+   "entity_description": {
+    "en": "islands in the South Atlantic"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -751,7 +793,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Icarus",
-   "entity_description": "figure of Greek myth",
+   "entity_description": {
+    "en": "figure of Greek myth"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -775,7 +819,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "James P. Johnson",
-   "entity_description": "American jazz pianist",
+   "entity_description": {
+    "en": "American jazz pianist"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -799,7 +845,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Jason",
-   "entity_description": "leader of the Argonauts",
+   "entity_description": {
+    "en": "leader of the Argonauts"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -919,7 +967,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Lemnos",
-   "entity_description": "island in Greece",
+   "entity_description": {
+    "en": "island in Greece"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1039,7 +1089,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Managua",
-   "entity_description": "capital of Nicaragua",
+   "entity_description": {
+    "en": "capital of Nicaragua"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1075,7 +1127,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Manado",
-   "entity_description": "city in Indonesia",
+   "entity_description": {
+    "en": "city in Indonesia"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1111,7 +1165,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Moselle",
-   "entity_description": "tributary of the Rhine",
+   "entity_description": {
+    "en": "tributary of the Rhine"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1147,7 +1203,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Montreal",
-   "entity_description": "city in Canada",
+   "entity_description": {
+    "en": "city in Canada"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1171,7 +1229,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "New Amsterdam",
-   "entity_description": "Dutch settlement that became New York",
+   "entity_description": {
+    "en": "Dutch settlement that became New York"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1207,7 +1267,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Paraná",
-   "entity_description": "river in South America",
+   "entity_description": {
+    "en": "river in South America"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1219,7 +1281,9 @@
    "category": "place",
    "subcategory": "castle_estate",
    "entity_label": "Plettenburg",
-   "entity_description": "former castle in Nieuwegein",
+   "entity_description": {
+    "en": "former castle in Nieuwegein"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1231,7 +1295,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Pollux",
-   "entity_description": "twin of Castor in Greek myth",
+   "entity_description": {
+    "en": "twin of Castor in Greek myth"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1339,7 +1405,9 @@
    "category": "person",
    "subcategory": "statesman_liberator",
    "entity_label": "Simón Bolívar",
-   "entity_description": "South American liberator",
+   "entity_description": {
+    "en": "South American liberator"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1351,7 +1419,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Saint Lawrence River",
-   "entity_description": "river in Canada",
+   "entity_description": {
+    "en": "river in Canada"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1363,7 +1433,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Willibrord",
-   "entity_description": "missionary and bishop of Utrecht",
+   "entity_description": {
+    "en": "missionary and bishop of Utrecht"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1375,7 +1447,9 @@
    "category": "place",
    "subcategory": "region",
    "entity_label": "Schleswig",
-   "entity_description": "region in Germany and Denmark",
+   "entity_description": {
+    "en": "region in Germany and Denmark"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1387,7 +1461,9 @@
    "category": "person",
    "subcategory": "athlete",
    "entity_label": "Howard Staunton",
-   "entity_description": "English chess player",
+   "entity_description": {
+    "en": "English chess player"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1435,7 +1511,9 @@
    "category": "place",
    "subcategory": "region",
    "entity_label": "Texas",
-   "entity_description": "state of the United States",
+   "entity_description": {
+    "en": "state of the United States"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1471,7 +1549,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Triton",
-   "entity_description": "sea god of Greek myth",
+   "entity_description": {
+    "en": "sea god of Greek myth"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1579,7 +1659,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Vecht",
-   "entity_description": "river in the province of Utrecht",
+   "entity_description": {
+    "en": "river in the province of Utrecht"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1591,7 +1673,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Vecht",
-   "entity_description": "river in the province of Utrecht",
+   "entity_description": {
+    "en": "river in the province of Utrecht"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1675,7 +1759,9 @@
    "category": "place",
    "subcategory": "castle_estate",
    "entity_label": "Vredenburg",
-   "entity_description": "castle built in Utrecht by Charles V",
+   "entity_description": {
+    "en": "castle built in Utrecht by Charles V"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1735,7 +1821,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Weser",
-   "entity_description": "river in Germany",
+   "entity_description": {
+    "en": "river in Germany"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

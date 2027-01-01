@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Christiaan Huygens",
-   "entity_description": "Dutch mathematician, physicist and astronomer (1629-1695)",
+   "entity_description": {
+    "en": "Dutch mathematician, physicist and astronomer (1629-1695)"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,

@@ -6,9 +6,13 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Oyster",
-   "entity_description": "Ostreidae; the buurt (Bergse Plaat) names sea life",
+   "entity_description": {
+    "en": "Ostreidae; the buurt (Bergse Plaat) names sea life"
+   },
    "confidence": 0.5,
-   "reason": "Wikidata matched a German river"
+   "reason": {
+    "en": "Wikidata matched a German river"
+   }
   },
   {
    "gemeente": "Bergen op Zoom",
@@ -16,9 +20,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Christina (Marijke)",
-   "entity_description": "Dutch princess (1947-2019), known as Marijke until 1963",
+   "entity_description": {
+    "en": "Dutch princess (1947-2019), known as Marijke until 1963"
+   },
    "confidence": 0.85,
-   "reason": "general knowledge, not checked against a naming record; Marijke was the name Princess Christina went by as a child"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; Marijke was the name Princess Christina went by as a child"
+   }
   },
   {
    "gemeente": "Bergen op Zoom",
@@ -26,9 +34,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Maurice of Orange",
-   "entity_description": "Prince of Orange and stadtholder (1567-1625)",
+   "entity_description": {
+    "en": "Prince of Orange and stadtholder (1567-1625)"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; adjoins a street named after Ernst Casimir of Nassau"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins a street named after Ernst Casimir of Nassau"
+   }
   },
   {
    "gemeente": "Bergen op Zoom",
@@ -36,9 +48,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Bernadette",
-   "entity_description": "Bernadette Soubirous, saint of Lourdes (1844-1879)",
+   "entity_description": {
+    "en": "Bernadette Soubirous, saint of Lourdes (1844-1879)"
+   },
    "confidence": 0.7,
-   "reason": "general knowledge, not checked against a naming record; the usual meaning of a street of that name; some adjoin Lourdes or saint streets. Replaces a Wikidata match on a singer born 1959."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the usual meaning of a street of that name; some adjoin Lourdes or saint streets. Replaces a Wikidata match on a singer born 1959."
+   }
   },
   {
    "gemeente": "Bergen op Zoom",
@@ -46,9 +62,13 @@
    "category": "person",
    "subcategory": "military_naval_or_politician",
    "entity_label": "Piet Pieterszoon Hein",
-   "entity_description": "Dutch admiral (1577-1629)",
+   "entity_description": {
+    "en": "Dutch admiral (1577-1629)"
+   },
    "confidence": 0.85,
-   "reason": "general knowledge, not checked against a naming record; adjoins streets named after naval officers. Replaces a Wikidata match on a 20th-century Danish writer."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins streets named after naval officers. Replaces a Wikidata match on a 20th-century Danish writer."
+   }
   },
   {
    "gemeente": "Bergen op Zoom",
@@ -56,9 +76,13 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Thalia",
-   "entity_description": "Muse of comedy in Greek mythology",
+   "entity_description": {
+    "en": "Muse of comedy in Greek mythology"
+   },
    "confidence": 0.55,
-   "reason": "general knowledge, not checked against a naming record; the usual meaning of the name; less certain than most. Replaces a Wikidata match on a singer born 1971."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the usual meaning of the name; less certain than most. Replaces a Wikidata match on a singer born 1971."
+   }
   },
   {
    "gemeente": "Bergen op Zoom",
@@ -66,9 +90,13 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": "Fork or gaff",
-   "entity_description": "A tool or spar called gaffel",
+   "entity_description": {
+    "en": "A tool or spar called gaffel"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; adjoins farm tools or boat types. The Wikidata match on a person named Gaffel does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins farm tools or boat types. The Wikidata match on a person named Gaffel does not fit."
+   }
   },
   {
    "gemeente": "Bergen op Zoom",
@@ -78,7 +106,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Hadrianus does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Hadrianus does not fit. A person may be meant; which one is not established"
+   }
   },
   {
    "gemeente": "Bergen op Zoom",
@@ -86,9 +116,13 @@
    "category": "thing",
    "subcategory": null,
    "entity_label": "Jazz",
-   "entity_description": "Style of music",
+   "entity_description": {
+    "en": "Style of music"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; composers buurt, adjoins Duke Ellington. The Wikidata match on a person named Jazz does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; composers buurt, adjoins Duke Ellington. The Wikidata match on a person named Jazz does not fit."
+   }
   },
   {
    "gemeente": "Bergen op Zoom",
@@ -96,9 +130,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint John",
-   "entity_description": "Christian saint; which John is not established",
+   "entity_description": {
+    "en": "Christian saint; which John is not established"
+   },
    "confidence": 0.55,
-   "reason": "general knowledge, not checked against a naming record; which John is not established. The Wikidata match on a person named Joannes does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; which John is not established. The Wikidata match on a person named Joannes does not fit."
+   }
   },
   {
    "gemeente": "Bergen op Zoom",
@@ -106,9 +144,13 @@
    "category": "thing",
    "subcategory": "fauna_fish",
    "entity_label": "Dab (a flatfish)",
-   "entity_description": "Fish (schar)",
+   "entity_description": {
+    "en": "Fish (schar)"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; adjoins Ansjovislaan. The Wikidata match on a person named Schar does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins Ansjovislaan. The Wikidata match on a person named Schar does not fit."
+   }
   }
  ]
 }

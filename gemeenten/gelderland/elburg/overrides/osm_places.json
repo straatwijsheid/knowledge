@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Hellenbeek",
-   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "entity_description": {
+    "en": "stream (OpenStreetMap waterway=stream); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/1137639939",
@@ -19,7 +21,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Schouwenburg",
-   "entity_description": "historic=manor (OpenStreetMap historic=manor); the street is named after this local place",
+   "entity_description": {
+    "en": "historic=manor (OpenStreetMap historic=manor); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/9114062906",
@@ -31,7 +35,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Zwaluwenburg",
-   "entity_description": "historic=castle (OpenStreetMap historic=castle); the street is named after this local place",
+   "entity_description": {
+    "en": "historic=castle (OpenStreetMap historic=castle); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/6161569134",

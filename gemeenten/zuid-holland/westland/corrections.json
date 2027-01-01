@@ -8,7 +8,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a tree"
+   "reason": {
+    "en": "a tree"
+   }
   },
   {
    "gemeente": "Westland",
@@ -16,9 +18,13 @@
    "category": "thing",
    "subcategory": "development_concept",
    "entity_label": null,
-   "entity_description": "Trade, industry or profession term",
+   "entity_description": {
+    "en": "Trade, industry or profession term"
+   },
    "confidence": 0.45,
-   "reason": "an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+   "reason": {
+    "en": "an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+   }
   },
   {
    "gemeente": "Westland",
@@ -26,9 +32,13 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Asia",
-   "entity_description": "continent",
+   "entity_description": {
+    "en": "continent"
+   },
    "confidence": 0.45,
-   "reason": "the continent, not a person"
+   "reason": {
+    "en": "the continent, not a person"
+   }
   },
   {
    "gemeente": "Westland",
@@ -38,7 +48,9 @@
    "entity_label": "Beluga whale",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an animal, not the Siberian river"
+   "reason": {
+    "en": "an animal, not the Siberian river"
+   }
   },
   {
    "gemeente": "Westland",
@@ -48,7 +60,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Westland",
@@ -56,9 +70,13 @@
    "category": "person",
    "subcategory": "explorer",
    "entity_label": "Cornelis de Houtman",
-   "entity_description": "Dutch explorer",
+   "entity_description": {
+    "en": "Dutch explorer"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Westland",
@@ -68,7 +86,9 @@
    "entity_label": "Heather",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "Erica is heather; the match with a village is wrong"
+   "reason": {
+    "en": "Erica is heather; the match with a village is wrong"
+   }
   },
   {
    "gemeente": "Westland",
@@ -78,7 +98,9 @@
    "entity_label": "Heather",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "Erica is heather; the match with a village is wrong"
+   "reason": {
+    "en": "Erica is heather; the match with a village is wrong"
+   }
   },
   {
    "gemeente": "Westland",
@@ -88,7 +110,9 @@
    "entity_label": "Johan Evertsen",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a Dutch naval officer"
+   "reason": {
+    "en": "a Dutch naval officer"
+   }
   },
   {
    "gemeente": "Westland",
@@ -98,7 +122,9 @@
    "entity_label": "Robert Fulton",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after engineers and inventors"
+   "reason": {
+    "en": "the neighbourhood is named after engineers and inventors"
+   }
   },
   {
    "gemeente": "Westland",
@@ -108,7 +134,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Westland",
@@ -118,7 +146,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an animal; not a village"
+   "reason": {
+    "en": "an animal; not a village"
+   }
   },
   {
    "gemeente": "Westland",
@@ -128,7 +158,9 @@
    "entity_label": "Julia",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Westland",
@@ -136,9 +168,13 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Kalahari",
-   "entity_description": "desert in southern Africa",
+   "entity_description": {
+    "en": "desert in southern Africa"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Westland",
@@ -148,7 +184,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Westland",
@@ -158,7 +196,9 @@
    "entity_label": "United Nations",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the international organisation"
+   "reason": {
+    "en": "the international organisation"
+   }
   },
   {
    "gemeente": "Westland",
@@ -168,7 +208,9 @@
    "entity_label": "Van Limburg Stirum",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Westland",
@@ -178,7 +220,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a tree"
+   "reason": {
+    "en": "a tree"
+   }
   },
   {
    "gemeente": "Westland",
@@ -188,7 +232,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   "reason": {
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   }
   },
   {
    "gemeente": "Westland",
@@ -198,7 +244,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Westland",
@@ -206,9 +254,13 @@
    "category": "place",
    "subcategory": "country",
    "entity_label": "Morocco",
-   "entity_description": "country in North Africa",
+   "entity_description": {
+    "en": "country in North Africa"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Westland",
@@ -216,9 +268,13 @@
    "category": "place",
    "subcategory": "country",
    "entity_label": "Morocco",
-   "entity_description": "country in North Africa",
+   "entity_description": {
+    "en": "country in North Africa"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Westland",
@@ -226,9 +282,13 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Jacques Offenbach",
-   "entity_description": "composer",
+   "entity_description": {
+    "en": "composer"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Westland",
@@ -238,7 +298,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Westland",
@@ -248,7 +310,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+   "reason": {
+    "en": "an ordinary word for a landscape feature; not the place of the same name"
+   }
   },
   {
    "gemeente": "Westland",
@@ -258,7 +322,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Westland",
@@ -268,7 +334,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Westland",
@@ -278,7 +346,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Westland",
@@ -288,7 +358,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Westland",
@@ -298,7 +370,9 @@
    "entity_label": "Pear",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a fruit, not a village"
+   "reason": {
+    "en": "a fruit, not a village"
+   }
   },
   {
    "gemeente": "Westland",
@@ -308,7 +382,9 @@
    "entity_label": "Pieter van der Plas",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Westland",
@@ -318,7 +394,9 @@
    "entity_label": "Red Cross",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the humanitarian organisation"
+   "reason": {
+    "en": "the humanitarian organisation"
+   }
   },
   {
    "gemeente": "Westland",
@@ -328,7 +406,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Westland",
@@ -338,7 +418,9 @@
    "entity_label": "Stuart",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Westland",
@@ -346,9 +428,13 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Tanami Desert",
-   "entity_description": "desert in Australia",
+   "entity_description": {
+    "en": "desert in Australia"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Westland",
@@ -358,7 +444,9 @@
    "entity_label": "Johan Rudolph Thorbecke",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a statesman"
+   "reason": {
+    "en": "a statesman"
+   }
   },
   {
    "gemeente": "Westland",
@@ -368,7 +456,9 @@
    "entity_label": "Van Bemmel",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Westland",
@@ -378,7 +468,9 @@
    "entity_label": "Van Gaalen",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Westland",
@@ -388,7 +480,9 @@
    "entity_label": "Van Rijn",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Westland",
@@ -398,7 +492,9 @@
    "entity_label": "Van Velzen",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Westland",
@@ -408,7 +504,9 @@
    "entity_label": "Van der Dussen",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Westland",
@@ -418,7 +516,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Westland",
@@ -428,7 +528,9 @@
    "entity_label": "Joost van den Vondel",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the Dutch poet and playwright"
+   "reason": {
+    "en": "the Dutch poet and playwright"
+   }
   },
   {
    "gemeente": "Westland",
@@ -438,7 +540,9 @@
    "entity_label": "Wigbold",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Westland",
@@ -448,7 +552,9 @@
    "entity_label": "Witte van der Laan",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Westland",
@@ -458,7 +564,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Westland",
@@ -466,9 +574,13 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Sand Motor",
-   "entity_description": "artificial sandbank off the South Holland coast",
+   "entity_description": {
+    "en": "artificial sandbank off the South Holland coast"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Westland",
@@ -478,7 +590,9 @@
    "entity_label": "Johan Zoutman",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a Dutch naval officer"
+   "reason": {
+    "en": "a Dutch naval officer"
+   }
   },
   {
    "gemeente": "Westland",
@@ -488,7 +602,9 @@
    "entity_label": "Alexander de Savornin Lohman",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a statesman"
+   "reason": {
+    "en": "a statesman"
+   }
   },
   {
    "gemeente": "Westland",
@@ -498,7 +614,9 @@
    "entity_label": "Jacob van Lennep",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a Dutch writer or politician"
+   "reason": {
+    "en": "a Dutch writer or politician"
+   }
   }
  ]
 }

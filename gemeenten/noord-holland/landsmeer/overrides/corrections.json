@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "dutch_region",
    "entity_label": "Waterland",
-   "entity_description": "region north of Amsterdam",
+   "entity_description": {
+    "en": "region north of Amsterdam"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

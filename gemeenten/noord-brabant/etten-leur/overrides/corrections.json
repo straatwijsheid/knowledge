@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Clio (muse)",
-   "entity_description": "Muse of history in Greek mythology",
+   "entity_description": {
+    "en": "Muse of history in Greek mythology"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +33,9 @@
    "category": "thing",
    "subcategory": null,
    "entity_label": "Peat",
-   "entity_description": "Peat, cut from the bog for fuel",
+   "entity_description": {
+    "en": "Peat, cut from the bog for fuel"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +47,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Vincent",
-   "entity_description": "Christian saint; which Vincent is not established",
+   "entity_description": {
+    "en": "Christian saint; which Vincent is not established"
+   },
    "confidence": 0.65,
    "source": "claude_knowledge",
    "source_url": null,

@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Winston Churchill",
-   "entity_description": "British statesman and wartime prime minister (1874-1965)",
+   "entity_description": {
+    "en": "British statesman and wartime prime minister (1874-1965)"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Pieter Bruegel the Elder",
-   "entity_description": "Flemish painter (about 1525-1569)",
+   "entity_description": {
+    "en": "Flemish painter (about 1525-1569)"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +35,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": "Butchery",
-   "entity_description": "Old Dutch word for a butcher's trade or shop",
+   "entity_description": {
+    "en": "Old Dutch word for a butcher's trade or shop"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": null,

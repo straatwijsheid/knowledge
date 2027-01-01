@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": "craft",
-   "entity_description": "field of work that requires particular skills and knowledge of skilled work",
+   "entity_description": {
+    "en": "field of work that requires particular skills and knowledge of skilled work"
+   },
    "confidence": 0.85,
    "source": "osm_etymology",
    "source_url": "https://www.wikidata.org/wiki/Q2207288",
@@ -19,7 +21,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "John F. Kennedy",
-   "entity_description": "president of the United States from 1961 to 1963 (1917–1963)",
+   "entity_description": {
+    "en": "president of the United States from 1961 to 1963 (1917–1963)"
+   },
    "confidence": 0.85,
    "source": "osm_etymology",
    "source_url": "https://www.wikidata.org/wiki/Q9696",
@@ -31,7 +35,9 @@
    "category": "person",
    "subcategory": "military",
    "entity_label": "Michiel de Ruyter",
-   "entity_description": "Dutch admiral (1607-1676)",
+   "entity_description": {
+    "en": "Dutch admiral (1607-1676)"
+   },
    "confidence": 0.85,
    "source": "osm_etymology",
    "source_url": "https://www.wikidata.org/wiki/Q316945",
@@ -43,7 +49,9 @@
    "category": "person",
    "subcategory": "military",
    "entity_label": "Maarten Tromp",
-   "entity_description": "Dutch admiral (1598-1653)",
+   "entity_description": {
+    "en": "Dutch admiral (1598-1653)"
+   },
    "confidence": 0.85,
    "source": "osm_etymology",
    "source_url": "https://www.wikidata.org/wiki/Q470200",
@@ -55,7 +63,9 @@
    "category": "person",
    "subcategory": "military",
    "entity_label": "Jan van Speyk",
-   "entity_description": "Dutch naval lieutenant (1802-1831)",
+   "entity_description": {
+    "en": "Dutch naval lieutenant (1802-1831)"
+   },
    "confidence": 0.85,
    "source": "osm_etymology",
    "source_url": "https://www.wikidata.org/wiki/Q1649385",

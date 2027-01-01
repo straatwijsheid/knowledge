@@ -6,9 +6,13 @@
    "category": "place",
    "subcategory": "dutch_region",
    "entity_label": "Land van Altena",
-   "entity_description": "Historic region in North Brabant, now the gemeente Altena",
+   "entity_description": {
+    "en": "Historic region in North Brabant, now the gemeente Altena"
+   },
    "confidence": 0.4,
-   "reason": "Wikidata matched a German town; the street names the Dutch Altena"
+   "reason": {
+    "en": "Wikidata matched a German town; the street names the Dutch Altena"
+   }
   },
   {
    "gemeente": "Alphen-Chaam",
@@ -18,7 +22,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Erika does not fit. What the name refers to is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Erika does not fit. What the name refers to is not established"
+   }
   },
   {
    "gemeente": "Alphen-Chaam",
@@ -26,9 +32,13 @@
    "category": "thing",
    "subcategory": null,
    "entity_label": "Peat",
-   "entity_description": "Peat, cut from the bog for fuel",
+   "entity_description": {
+    "en": "Peat, cut from the bog for fuel"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; the Dutch word; rural peat roads. The Wikidata match on a person named Turf does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the Dutch word; rural peat roads. The Wikidata match on a person named Turf does not fit."
+   }
   }
  ]
 }

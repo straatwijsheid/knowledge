@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Beemd",
-   "entity_description": "Dutch field-name word for grassland in a stream valley, used in Brabant, Limburg and Belgium",
+   "entity_description": {
+    "en": "Dutch field-name word for grassland in a stream valley, used in Brabant, Limburg and Belgium"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": "https://nl.wikipedia.org/wiki/Beemd",
@@ -19,7 +21,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Benedict",
-   "entity_description": "Founder of Western monasticism (about 480-547)",
+   "entity_description": {
+    "en": "Founder of Western monasticism (about 480-547)"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +47,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Winston Churchill",
-   "entity_description": "British statesman and wartime prime minister (1874-1965)",
+   "entity_description": {
+    "en": "British statesman and wartime prime minister (1874-1965)"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -55,7 +61,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "John I, Duke of Brabant",
-   "entity_description": "Duke of Brabant (about 1253-1294)",
+   "entity_description": {
+    "en": "Duke of Brabant (about 1253-1294)"
+   },
    "confidence": 0.8,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +75,9 @@
    "category": "thing",
    "subcategory": "flora_herb",
    "entity_label": "Chamomile",
-   "entity_description": "Flowering herb",
+   "entity_description": {
+    "en": "Flowering herb"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -79,7 +89,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Æneas Mackay",
-   "entity_description": "Dutch prime minister 1888-1891; the buurt names Dutch statesmen",
+   "entity_description": {
+    "en": "Dutch prime minister 1888-1891; the buurt names Dutch statesmen"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -139,7 +151,9 @@
    "category": "person",
    "subcategory": "military_naval_or_politician",
    "entity_label": "Johan van Galen",
-   "entity_description": "Dutch naval commander (1604-1653)",
+   "entity_description": {
+    "en": "Dutch naval commander (1604-1653)"
+   },
    "confidence": 0.8,
    "source": "claude_knowledge",
    "source_url": null,
