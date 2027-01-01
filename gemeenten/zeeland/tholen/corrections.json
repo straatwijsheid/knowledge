@@ -1,0 +1,34 @@
+{
+ "corrections": [
+  {
+   "gemeente": "Tholen",
+   "street": "Koningin Beatrixstraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Beatrix of the Netherlands",
+   "entity_description": {
+    "en": "Queen of the Netherlands from 1980 to 2013 (born 1938)",
+    "nl": "Koningin der Nederlanden van 1980 tot 2013 (geboren in 1938)"
+   },
+   "confidence": 0.9,
+   "reason": {
+    "en": "the street names Queen Beatrix; the automatic match was a ferry or an artwork called after her",
+    "nl": "de straat noemt koningin Beatrix; de automatische koppeling was een veerboot of kunstwerk dat naar haar heet"
+   },
+   "text_from": {
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "660ff136"
+     }
+    },
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "e009e8fa"
+     }
+    }
+   }
+  }
+ ]
+}

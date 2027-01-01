@@ -222,6 +222,24 @@
   },
   {
    "gemeente": "Zuidplas",
+   "street": "Prinses Wilhelminastraat",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Queen Wilhelmina",
+   "entity_description": {
+    "en": "Queen of the Netherlands from 1890 to 1948 (1880-1962)",
+    "nl": "Koningin der Nederlanden van 1890 tot 1948 (1880-1962)"
+   },
+   "confidence": 0.8,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": {
+    "en": "Reviewed correction: a Princess Wilhelmina, most likely the later queen; the automatic match was a shipwreck of that name",
+    "nl": "Reviewed correction: een prinses Wilhelmina, waarschijnlijk de latere koningin; de automatische koppeling was een scheepswrak met die naam"
+   }
+  },
+  {
+   "gemeente": "Zuidplas",
    "street": "Rehobothplantsoen",
    "category": "place",
    "subcategory": null,
