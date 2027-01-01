@@ -1,0 +1,23 @@
+{
+ "layer": "corrections",
+ "overrides": [
+  {
+   "gemeente": "Buren",
+   "street": "Koningin Beatrixplein",
+   "category": "person",
+   "subcategory": "monarch_statesman",
+   "entity_label": "Beatrix of the Netherlands",
+   "entity_description": {
+    "en": "Queen of the Netherlands from 1980 to 2013 (born 1938)",
+    "nl": "Koningin der Nederlanden van 1980 tot 2013 (geboren in 1938)"
+   },
+   "confidence": 0.9,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": {
+    "en": "Reviewed correction: the street names Queen Beatrix; the automatic match was a ferry or an artwork called after her",
+    "nl": "Reviewed correction: de straat noemt koningin Beatrix; de automatische koppeling was een veerboot of kunstwerk dat naar haar heet"
+   }
+  }
+ ]
+}

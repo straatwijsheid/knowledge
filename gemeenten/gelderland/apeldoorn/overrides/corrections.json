@@ -648,6 +648,24 @@
   },
   {
    "gemeente": "Apeldoorn",
+   "street": "Pluviusstraat",
+   "category": "person",
+   "subcategory": "mythological_figure",
+   "entity_label": "Jupiter Pluvius",
+   "entity_description": {
+    "en": "The Roman god Jupiter as bringer of rain",
+    "nl": "De Romeinse god Jupiter als brenger van regen"
+   },
+   "confidence": 0.8,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": {
+    "en": "Reviewed correction: the streets around it are named after Roman and Greek gods; the automatic match was a hamlet in Washington",
+    "nl": "Reviewed correction: de straten eromheen zijn genoemd naar Romeinse en Griekse goden; de automatische koppeling was een gehucht in Washington"
+   }
+  },
+  {
+   "gemeente": "Apeldoorn",
    "street": "Ptolemaeusstraat",
    "category": "person",
    "subcategory": "scientist",
