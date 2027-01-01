@@ -171,6 +171,18 @@
   },
   {
    "gemeente": "Heerenveen",
+   "street": "Reaumurstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.574, margin 0.206)"
+  },
+  {
+   "gemeente": "Heerenveen",
    "street": "Scheerling",
    "category": "thing",
    "subcategory": null,

@@ -1,0 +1,61 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Tilburg",
+   "street": "Berlagehof",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "H.P. Berlage",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Bouwmeestersbuurt Noord' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "Dudokhof",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Willem Dudok",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Bouwmeestersbuurt Noord' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "Galvanipad",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Luigi Galvani",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Uitvindersbuurt' has 8 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "Van Heemskerckstraat",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Heemskerck (Dutch naval officer)",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Zeeheldenbuurt' has 5 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

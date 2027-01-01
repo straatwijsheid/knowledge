@@ -1,0 +1,47 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Coevorden",
+   "street": "Churchilllaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Winston Churchill",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Coevorden-Centrum' has 3 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Coevorden",
+   "street": "Thorbeckestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johan Rudolph Thorbecke",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Binnenvree Buitenvree Pikveld' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Coevorden",
+   "street": "Troelstralaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Jelles Troelstra",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Binnenvree Buitenvree Pikveld' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

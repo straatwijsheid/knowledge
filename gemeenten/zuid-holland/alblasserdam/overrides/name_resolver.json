@@ -51,6 +51,18 @@
   },
   {
    "gemeente": "Alblasserdam",
+   "street": "Hoogendijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.618, margin 0.392)"
+  },
+  {
+   "gemeente": "Alblasserdam",
    "street": "Kamgras",
    "category": "thing",
    "subcategory": null,
@@ -132,6 +144,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.988, margin 0.988)"
+  },
+  {
+   "gemeente": "Alblasserdam",
+   "street": "Polderstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.578, margin 0.373)"
   },
   {
    "gemeente": "Alblasserdam",

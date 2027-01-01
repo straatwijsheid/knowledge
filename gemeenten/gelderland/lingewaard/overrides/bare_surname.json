@@ -1,0 +1,47 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Lingewaard",
+   "street": "Churchillstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Winston Churchill",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Hofmeesterij-Kampstuk' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Lingewaard",
+   "street": "Eisenhowerstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Dwight D. Eisenhower",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Hofmeesterij-Kampstuk' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Lingewaard",
+   "street": "Kennedystraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "John F. Kennedy",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Hofmeesterij-Kampstuk' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

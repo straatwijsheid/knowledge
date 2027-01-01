@@ -1,0 +1,89 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Zwijndrecht",
+   "street": "Daltonstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "John Dalton",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Bakestein' has 3 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Zwijndrecht",
+   "street": "Marnixstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Philips van Marnix van St. Aldegonde",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Meerdervoort' has 3 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Zwijndrecht",
+   "street": "Mauvestraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Anton Mauve",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Schildersbuurt' has 18 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Zwijndrecht",
+   "street": "Pascalstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Blaise Pascal",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Bakestein' has 3 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Zwijndrecht",
+   "street": "Tooropstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan Toorop",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Schildersbuurt' has 18 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Zwijndrecht",
+   "street": "Troelstraplein",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Jelles Troelstra",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Staatsliedenbuurt-Noord' has 6 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

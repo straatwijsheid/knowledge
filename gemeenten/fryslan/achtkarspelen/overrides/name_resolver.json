@@ -63,6 +63,18 @@
   },
   {
    "gemeente": "Achtkarspelen",
+   "street": "Troelstralaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Jelles Troelstra",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 53 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.547, margin 0.306)"
+  },
+  {
+   "gemeente": "Achtkarspelen",
    "street": "Westkern",
    "category": "place",
    "subcategory": "local_landscape_feature",

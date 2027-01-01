@@ -495,6 +495,18 @@
   },
   {
    "gemeente": "Schagen",
+   "street": "Polderweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.518, margin 0.302)"
+  },
+  {
+   "gemeente": "Schagen",
    "street": "Rietweg",
    "category": "thing",
    "subcategory": null,
@@ -504,6 +516,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.686, margin 0.449)"
+  },
+  {
+   "gemeente": "Schagen",
+   "street": "Roggeveenstraat",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Jacob Roggeveen",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'explorer' backed by 8 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.534, margin 0.238)"
   },
   {
    "gemeente": "Schagen",
@@ -540,6 +564,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.735, margin 0.216)"
+  },
+  {
+   "gemeente": "Schagen",
+   "street": "Thorbeckestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johan Rudolph Thorbecke",
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 78 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.55, margin 0.258)"
   },
   {
    "gemeente": "Schagen",

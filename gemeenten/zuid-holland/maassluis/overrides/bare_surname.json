@@ -1,0 +1,61 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Maassluis",
+   "street": "Cronjéstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Piet Cronjé",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Taanschuurpolder' has 8 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Maassluis",
+   "street": "Mauvelaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Anton Mauve",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Sluispolder Oost' has 30 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Maassluis",
+   "street": "Tooroplaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan Toorop",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Sluispolder Oost' has 30 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Maassluis",
+   "street": "Van Eyckstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan van Eyck",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Sluispolder Oost' has 30 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

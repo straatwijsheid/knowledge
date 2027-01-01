@@ -1,0 +1,47 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Deventer",
+   "street": "Dudokstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Willem Dudok",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Op den Haar' has 9 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Deventer",
+   "street": "Rietveldstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Gerrit Rietveld",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Op den Haar' has 9 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Deventer",
+   "street": "Weissenbruchstraat",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Johan Hendrik Weissenbruch",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Het Fetlaer en Spijkvoorder Enk' has 21 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

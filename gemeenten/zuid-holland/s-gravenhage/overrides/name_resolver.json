@@ -171,6 +171,18 @@
   },
   {
    "gemeente": "'s-Gravenhage",
+   "street": "Blériotlaan",
+   "category": "person",
+   "subcategory": "aviation_pioneer",
+   "entity_label": "Louis Blériot",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'aviation_pioneer' backed by 5 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.568, margin 0.222)"
+  },
+  {
+   "gemeente": "'s-Gravenhage",
    "street": "Boksdoornstraat",
    "category": "thing",
    "subcategory": null,
@@ -327,6 +339,18 @@
   },
   {
    "gemeente": "'s-Gravenhage",
+   "street": "Denijsstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Thom Denijs",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.671, margin 0.204)"
+  },
+  {
+   "gemeente": "'s-Gravenhage",
    "street": "Duinkerksestraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -336,6 +360,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.676, margin 0.676)"
+  },
+  {
+   "gemeente": "'s-Gravenhage",
+   "street": "Dwarskade",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.489, margin 0.366)"
+  },
+  {
+   "gemeente": "'s-Gravenhage",
+   "street": "Dwarsweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.464, margin 0.282)"
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -516,6 +564,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'fauna' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.681, margin 0.681)"
+  },
+  {
+   "gemeente": "'s-Gravenhage",
+   "street": "Herengracht",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.513, margin 0.355)"
   },
   {
    "gemeente": "'s-Gravenhage",
@@ -1680,6 +1740,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'musician_composer' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.779, margin 0.407)"
+  },
+  {
+   "gemeente": "'s-Gravenhage",
+   "street": "Troelstrakade",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Jelles Troelstra",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 53 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.619, margin 0.309)"
   },
   {
    "gemeente": "'s-Gravenhage",

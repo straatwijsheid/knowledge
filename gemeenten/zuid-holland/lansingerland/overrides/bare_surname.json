@@ -1,0 +1,89 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Lansingerland",
+   "street": "Dudokplantsoen",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Willem Dudok",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Boterdorpse Zoom' has 5 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Lansingerland",
+   "street": "Evertsenstraat",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Evertsen family (Dutch admirals)",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Zeeheldenbuurt' has 5 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Lansingerland",
+   "street": "Rietveldstraat",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Gerrit Rietveld",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Ackerse Zoom' has 5 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Lansingerland",
+   "street": "Trompstraat",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Tromp family (Dutch admirals)",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Zeeheldenbuurt' has 5 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Lansingerland",
+   "street": "Van 't Hoffstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Jacobus van 't Hoff",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'De Hoefslag' has 5 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Lansingerland",
+   "street": "Zoutmanstraat",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Johan Arnold Zoutman",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Zeeheldenbuurt' has 5 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

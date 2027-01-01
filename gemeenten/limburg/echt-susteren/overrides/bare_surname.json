@@ -1,0 +1,47 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Echt-Susteren",
+   "street": "Galvaniweg",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Luigi Galvani",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'De Berk' has 7 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Echt-Susteren",
+   "street": "Kelvinweg",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Lord Kelvin",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'De Berk' has 7 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Echt-Susteren",
+   "street": "Pascalweg",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Blaise Pascal",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'De Berk' has 7 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

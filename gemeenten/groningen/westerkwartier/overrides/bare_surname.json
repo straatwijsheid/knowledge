@@ -1,0 +1,61 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Westerkwartier",
+   "street": "Evertsenstraat",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Evertsen family (Dutch admirals)",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Zuidhorn' has 6 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Westerkwartier",
+   "street": "Kuyperstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Abraham Kuyper",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Zuidhorn' has 6 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Westerkwartier",
+   "street": "Troelstraweg",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Jelles Troelstra",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Zuidhorn' has 6 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Westerkwartier",
+   "street": "Van 't Hoffstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Jacobus van 't Hoff",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Buitengebied Midwolde' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

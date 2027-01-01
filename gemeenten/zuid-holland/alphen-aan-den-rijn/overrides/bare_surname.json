@@ -1,0 +1,75 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Alphen aan den Rijn",
+   "street": "Evertsenstraat",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Evertsen family (Dutch admirals)",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Zeeheldenbuurt' has 4 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Alphen aan den Rijn",
+   "street": "Thorbeckeplein",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johan Rudolph Thorbecke",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Lijsterlaan' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Alphen aan den Rijn",
+   "street": "Thorbeckestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johan Rudolph Thorbecke",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Lijsterlaan' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Alphen aan den Rijn",
+   "street": "Trompstraat",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Tromp family (Dutch admirals)",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Emmalaan' has 4 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Alphen aan den Rijn",
+   "street": "Zoutmanstraat",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Johan Arnold Zoutman",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Zeeheldenbuurt' has 4 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Halderberge",
+   "street": "Churchillstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Winston Churchill",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Oudenbosch-Centrum' has 3 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Halderberge",
+   "street": "Thorbeckestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johan Rudolph Thorbecke",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Oudenbosch-Centrum' has 3 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

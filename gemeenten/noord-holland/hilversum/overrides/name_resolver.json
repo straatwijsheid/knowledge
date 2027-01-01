@@ -123,6 +123,18 @@
   },
   {
    "gemeente": "Hilversum",
+   "street": "Bothalaan",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Louis Botha",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military' backed by 14 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.704, margin 0.376)"
+  },
+  {
+   "gemeente": "Hilversum",
    "street": "Catharina Amalia Plantsoen",
    "category": "person",
    "subcategory": "other",
@@ -168,6 +180,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.722, margin 0.722)"
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Dudokpark",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Willem Dudok",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'architect_or_historian' backed by 11 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.556, margin 0.243)"
   },
   {
    "gemeente": "Hilversum",
@@ -324,6 +348,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'fauna_mammal' backed by 50 classified streets elsewhere, rules ['vocabulary']; neighbours in the buurt/wijk fit it (score 0.684, margin 0.464)"
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Heuvellaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.493, margin 0.207)"
   },
   {
    "gemeente": "Hilversum",
@@ -663,6 +699,18 @@
   },
   {
    "gemeente": "Hilversum",
+   "street": "Tromplaan",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Tromp family (Dutch admirals)",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military_naval_or_politician' backed by 59 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.585, margin 0.237)"
+  },
+  {
+   "gemeente": "Hilversum",
    "street": "Valkenhoflaan",
    "category": "thing",
    "subcategory": null,
@@ -672,6 +720,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.517, margin 0.517)"
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Van 't Hoffplein",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Jacobus van 't Hoff",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 16 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.508, margin 0.239)"
+  },
+  {
+   "gemeente": "Hilversum",
+   "street": "Van 't Hoffstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Jacobus van 't Hoff",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 16 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.508, margin 0.239)"
   },
   {
    "gemeente": "Hilversum",

@@ -1,0 +1,103 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Schiedam",
+   "street": "Bosboomlaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Johannes Bosboom",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Haverschmidtkwartier' has 3 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Schiedam",
+   "street": "Daltonstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "John Dalton",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Wetenschappersbuurt' has 5 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Schiedam",
+   "street": "Gerbrandystraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Sjoerds Gerbrandy",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Wibautbuurt' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Schiedam",
+   "street": "Morsestraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Samuel Morse",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Wetenschappersbuurt' has 5 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Schiedam",
+   "street": "Pascalstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Blaise Pascal",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Newtonbuurt' has 5 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Schiedam",
+   "street": "Thorbeckesingel",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johan Rudolph Thorbecke",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Wibautbuurt' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Schiedam",
+   "street": "Van 't Hoffplein",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Jacobus van 't Hoff",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Newtonbuurt' has 5 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

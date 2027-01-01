@@ -15,6 +15,18 @@
   },
   {
    "gemeente": "Westland",
+   "street": "Aalbersestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Petrus Aalberse",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 18 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.605, margin 0.21)"
+  },
+  {
+   "gemeente": "Westland",
    "street": "Aalbessenlaan",
    "category": "thing",
    "subcategory": "flora",
@@ -420,6 +432,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'country' backed by 67 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.776, margin 0.666)"
+  },
+  {
+   "gemeente": "Westland",
+   "street": "Evertsenstraat",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Evertsen family (Dutch admirals)",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military_naval_or_politician' backed by 50 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.579, margin 0.243)"
   },
   {
    "gemeente": "Westland",
@@ -864,6 +888,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'flora_herb' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.471, margin 0.238)"
+  },
+  {
+   "gemeente": "Westland",
+   "street": "Kuyperstraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Abraham Kuyper",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 22 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.62, margin 0.241)"
   },
   {
    "gemeente": "Westland",
@@ -1551,6 +1587,18 @@
   },
   {
    "gemeente": "Westland",
+   "street": "Troelstrastraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Jelles Troelstra",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 53 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.636, margin 0.265)"
+  },
+  {
+   "gemeente": "Westland",
    "street": "Tuinveldlaan",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -1752,6 +1800,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'mineral' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.579, margin 0.579)"
+  },
+  {
+   "gemeente": "Westland",
+   "street": "Zoutmanstraat",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Johan Arnold Zoutman",
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military_naval_or_politician' backed by 22 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.566, margin 0.32)"
   },
   {
    "gemeente": "Westland",

@@ -1,0 +1,33 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Albrandswaard",
+   "street": "Tooroplaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Jan Toorop",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Rhoon-Zuidoost' has 16 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Albrandswaard",
+   "street": "Weissenbruchlaan",
+   "category": "person",
+   "subcategory": "artist_visual",
+   "entity_label": "Johan Hendrik Weissenbruch",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Rhoon-Zuidoost' has 16 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

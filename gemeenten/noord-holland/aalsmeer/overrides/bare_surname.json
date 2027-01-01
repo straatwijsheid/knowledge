@@ -1,0 +1,61 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Aalsmeer",
+   "street": "Daltonstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "John Dalton",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Kudelstaart' has 17 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Aalsmeer",
+   "street": "Galvanistraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Luigi Galvani",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Kudelstaart' has 17 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Aalsmeer",
+   "street": "Locatellihof",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Pietro Locatelli",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Hornmeer' has 11 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Aalsmeer",
+   "street": "Tartinihof",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Giuseppe Tartini",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Hornmeer' has 11 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

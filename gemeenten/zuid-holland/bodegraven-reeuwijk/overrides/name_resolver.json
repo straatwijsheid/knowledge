@@ -303,6 +303,42 @@
   },
   {
    "gemeente": "Bodegraven-Reeuwijk",
+   "street": "Tasmanpad",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Abel Tasman",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'explorer' backed by 12 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.583, margin 0.267)"
+  },
+  {
+   "gemeente": "Bodegraven-Reeuwijk",
+   "street": "Tasmanstraat",
+   "category": "person",
+   "subcategory": "explorer",
+   "entity_label": "Abel Tasman",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'explorer' backed by 12 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.583, margin 0.267)"
+  },
+  {
+   "gemeente": "Bodegraven-Reeuwijk",
+   "street": "Thorbeckelaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johan Rudolph Thorbecke",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 78 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.495, margin 0.232)"
+  },
+  {
+   "gemeente": "Bodegraven-Reeuwijk",
    "street": "Tormentil",
    "category": "thing",
    "subcategory": null,

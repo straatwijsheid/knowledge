@@ -1,0 +1,117 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Groningen",
+   "street": "Camphuysenstraat",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Dirck Rafaelsz Camphuysen",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'De Wijert' has 12 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Groningen",
+   "street": "Perklaan",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Jacques Perk",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Haren-Zuidwest' has 9 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Groningen",
+   "street": "Queridolaan",
+   "category": "person",
+   "subcategory": "writer_poet",
+   "entity_label": "Israël Querido",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'De Wijert-Zuid' has 14 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Groningen",
+   "street": "Semmelweisstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Ignaz Semmelweis",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Corpus den Hoorn' has 5 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Groningen",
+   "street": "Thorbeckelaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Johan Rudolph Thorbecke",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Coendersborg' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Groningen",
+   "street": "Trompkade",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Tromp family (Dutch admirals)",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Oosterpoort' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Groningen",
+   "street": "Trompsingel",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Tromp family (Dutch admirals)",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Oosterpoort' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Groningen",
+   "street": "Van Heemskerckstraat",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Heemskerck (Dutch naval officer)",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Zeeheldenbuurt' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

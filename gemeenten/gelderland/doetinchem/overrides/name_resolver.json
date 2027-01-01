@@ -39,6 +39,18 @@
   },
   {
    "gemeente": "Doetinchem",
+   "street": "Berlagelaan",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "H.P. Berlage",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'architect_or_historian' backed by 15 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.623, margin 0.361)"
+  },
+  {
+   "gemeente": "Doetinchem",
    "street": "Bleeksestraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -96,6 +108,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.537, margin 0.537)"
+  },
+  {
+   "gemeente": "Doetinchem",
+   "street": "Dudoklaan",
+   "category": "person",
+   "subcategory": "architect_or_historian",
+   "entity_label": "Willem Dudok",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'architect_or_historian' backed by 11 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.588, margin 0.33)"
   },
   {
    "gemeente": "Doetinchem",
@@ -456,6 +480,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.807, margin 0.807)"
+  },
+  {
+   "gemeente": "Doetinchem",
+   "street": "Pattonstraat",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "George S. Patton",
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military' backed by 4 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.519, margin 0.227)"
   },
   {
    "gemeente": "Doetinchem",

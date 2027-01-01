@@ -1,0 +1,103 @@
+{
+ "layer": "bare_surname",
+ "overrides": [
+  {
+   "gemeente": "Rheden",
+   "street": "Evertsenlaan",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Evertsen family (Dutch admirals)",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Velp-Noord boven spoorlijn' has 3 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rheden",
+   "street": "Lassuslaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Orlande de Lassus",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Dieren-West boven spoorlijn' has 20 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rheden",
+   "street": "Semmelweisstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Ignaz Semmelweis",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Dieren-Noord boven spoorlijn' has 2 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rheden",
+   "street": "Troelstrastraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Jelles Troelstra",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Velp-Zuid beneden spoorlijn' has 3 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rheden",
+   "street": "Tromplaan",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Tromp family (Dutch admirals)",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Velp-Noord boven spoorlijn' has 3 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rheden",
+   "street": "Willaertlaan",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Adrian Willaert",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Dieren-West boven spoorlijn' has 20 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  },
+  {
+   "gemeente": "Rheden",
+   "street": "Zoutmanlaan",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Johan Arnold Zoutman",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Velp-Noord boven spoorlijn' has 3 other streets named after the same kind of person"
+   },
+   "confidence": 0.5,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Buurt-theme supported classification"
+  }
+ ]
+}

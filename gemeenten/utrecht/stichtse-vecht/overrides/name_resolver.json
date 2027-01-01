@@ -27,6 +27,30 @@
   },
   {
    "gemeente": "Stichtse Vecht",
+   "street": "Dwarsdijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.662, margin 0.519)"
+  },
+  {
+   "gemeente": "Stichtse Vecht",
+   "street": "Dwarsweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.471, margin 0.239)"
+  },
+  {
+   "gemeente": "Stichtse Vecht",
    "street": "Floraweg",
    "category": "thing",
    "subcategory": null,
@@ -72,6 +96,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'fauna' backed by 8 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.769, margin 0.395)"
+  },
+  {
+   "gemeente": "Stichtse Vecht",
+   "street": "Gerbrandystraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Sjoerds Gerbrandy",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 30 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.602, margin 0.239)"
   },
   {
    "gemeente": "Stichtse Vecht",
@@ -312,6 +348,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'writer_poet' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.557, margin 0.25)"
+  },
+  {
+   "gemeente": "Stichtse Vecht",
+   "street": "Troelstrastraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Jelles Troelstra",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 53 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.58, margin 0.2)"
   },
   {
    "gemeente": "Stichtse Vecht",

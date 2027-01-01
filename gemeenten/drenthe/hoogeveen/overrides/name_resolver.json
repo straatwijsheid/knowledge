@@ -255,6 +255,18 @@
   },
   {
    "gemeente": "Hoogeveen",
+   "street": "Lindberghstraat",
+   "category": "person",
+   "subcategory": "aviation_pioneer",
+   "entity_label": "Charles Lindbergh",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'aviation_pioneer' backed by 6 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.578, margin 0.207)"
+  },
+  {
+   "gemeente": "Hoogeveen",
    "street": "Linthorst Homanstraat",
    "category": "person",
    "subcategory": "politician_statesman",
@@ -408,6 +420,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.557, margin 0.22)"
+  },
+  {
+   "gemeente": "Hoogeveen",
+   "street": "Pascalstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Blaise Pascal",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 24 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.624, margin 0.292)"
   },
   {
    "gemeente": "Hoogeveen",

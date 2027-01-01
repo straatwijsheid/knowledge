@@ -99,6 +99,18 @@
   },
   {
    "gemeente": "Barendrecht",
+   "street": "Evertsenstraat",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Evertsen family (Dutch admirals)",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military_naval_or_politician' backed by 50 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.602, margin 0.286)"
+  },
+  {
+   "gemeente": "Barendrecht",
    "street": "Groene Rede",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -276,6 +288,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.734, margin 0.566)"
+  },
+  {
+   "gemeente": "Barendrecht",
+   "street": "Pascalweg",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Blaise Pascal",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 24 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.76, margin 0.447)"
   },
   {
    "gemeente": "Barendrecht",

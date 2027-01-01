@@ -375,6 +375,18 @@
   },
   {
    "gemeente": "Bergen (NH.)",
+   "street": "Trompstraat",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Tromp family (Dutch admirals)",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military_naval_or_politician' backed by 59 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.494, margin 0.231)"
+  },
+  {
+   "gemeente": "Bergen (NH.)",
    "street": "Zeedistel",
    "category": "thing",
    "subcategory": "flora",

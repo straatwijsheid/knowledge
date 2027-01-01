@@ -111,6 +111,18 @@
   },
   {
    "gemeente": "Terschelling",
+   "street": "Trompstraat",
+   "category": "person",
+   "subcategory": "military_naval_or_politician",
+   "entity_label": "Tromp family (Dutch admirals)",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military_naval_or_politician' backed by 59 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.482, margin 0.235)"
+  },
+  {
+   "gemeente": "Terschelling",
    "street": "Vijverspad",
    "category": "place",
    "subcategory": "local_landscape_feature",

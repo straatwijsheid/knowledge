@@ -75,6 +75,18 @@
   },
   {
    "gemeente": "Zeist",
+   "street": "Bothalaan",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Louis Botha",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military' backed by 14 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.577, margin 0.313)"
+  },
+  {
+   "gemeente": "Zeist",
    "street": "Brugakker 14",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -147,6 +159,18 @@
   },
   {
    "gemeente": "Zeist",
+   "street": "Cronjélaan",
+   "category": "person",
+   "subcategory": "military",
+   "entity_label": "Piet Cronjé",
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'military' backed by 17 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.588, margin 0.205)"
+  },
+  {
+   "gemeente": "Zeist",
    "street": "Dassenlaan",
    "category": "thing",
    "subcategory": "fauna_mammal",
@@ -168,6 +192,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'astronomy' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.645, margin 0.645)"
+  },
+  {
+   "gemeente": "Zeist",
+   "street": "Dwarsweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.475, margin 0.243)"
   },
   {
    "gemeente": "Zeist",

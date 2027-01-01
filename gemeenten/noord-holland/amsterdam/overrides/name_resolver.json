@@ -63,6 +63,18 @@
   },
   {
    "gemeente": "Amsterdam",
+   "street": "Aalbersestraat",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Petrus Aalberse",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 18 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.622, margin 0.266)"
+  },
+  {
+   "gemeente": "Amsterdam",
    "street": "Achter Oosteinde",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -1104,6 +1116,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.684, margin 0.284)"
+  },
+  {
+   "gemeente": "Amsterdam",
+   "street": "Herengracht",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.541, margin 0.42)"
   },
   {
    "gemeente": "Amsterdam",
@@ -2163,6 +2187,18 @@
   },
   {
    "gemeente": "Amsterdam",
+   "street": "Pascalstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Blaise Pascal",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 24 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.736, margin 0.423)"
+  },
+  {
+   "gemeente": "Amsterdam",
    "street": "Pesthuislaan",
    "category": "place",
    "subcategory": "local_landmark",
@@ -2727,6 +2763,18 @@
   },
   {
    "gemeente": "Amsterdam",
+   "street": "Troelstralaan",
+   "category": "person",
+   "subcategory": "politician_statesman",
+   "entity_label": "Pieter Jelles Troelstra",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'politician_statesman' backed by 53 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.598, margin 0.295)"
+  },
+  {
+   "gemeente": "Amsterdam",
    "street": "Tuimelaarstraat",
    "category": "thing",
    "subcategory": "fauna",
@@ -2748,6 +2796,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'castle_estate' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.7, margin 0.7)"
+  },
+  {
+   "gemeente": "Amsterdam",
+   "street": "Van 't Hofflaan",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Jacobus van 't Hoff",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 16 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.608, margin 0.234)"
   },
   {
    "gemeente": "Amsterdam",
@@ -2784,6 +2844,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'other' backed by 0 classified streets elsewhere, rules ['title_pattern'], OSM; neighbours in the buurt/wijk fit it (score 0.793, margin 0.793)"
+  },
+  {
+   "gemeente": "Amsterdam",
+   "street": "Van Musschenbroekstraat",
+   "category": "person",
+   "subcategory": "scientist",
+   "entity_label": "Pieter van Musschenbroek",
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'scientist' backed by 7 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.508, margin 0.216)"
   },
   {
    "gemeente": "Amsterdam",
@@ -2988,6 +3060,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.692, margin 0.307)"
+  },
+  {
+   "gemeente": "Amsterdam",
+   "street": "Willaertstraat",
+   "category": "person",
+   "subcategory": "musician_composer",
+   "entity_label": "Adrian Willaert",
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'musician_composer' backed by 7 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.675, margin 0.35)"
   },
   {
    "gemeente": "Amsterdam",
