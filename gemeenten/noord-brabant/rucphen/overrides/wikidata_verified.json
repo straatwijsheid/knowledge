@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Achtmaal",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q2823165",
@@ -19,7 +21,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Johann Sebastian Bach",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q1339",
@@ -31,7 +35,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Béla Bartók",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q83326",
@@ -55,7 +61,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Ludwig van Beethoven",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q255",
@@ -67,7 +75,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Vincenzo Bellini",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q170209",
@@ -91,7 +101,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Etten-Leur",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.45,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q9833",
@@ -103,7 +115,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "César Franck",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q50187",
@@ -115,7 +129,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Frans Hals",
-   "entity_description": "Painter",
+   "entity_description": {
+    "en": "Painter"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q167654",
@@ -127,7 +143,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Gastel",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q944293",
@@ -139,7 +157,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Gastel",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q944293",
@@ -151,7 +171,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Gerrit Dou",
-   "entity_description": "Painter",
+   "entity_description": {
+    "en": "Painter"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q335927",
@@ -175,7 +197,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Edvard Grieg",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q80621",
@@ -187,7 +211,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "George Frideric Handel",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q7302",
@@ -199,7 +225,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Jan Steen",
-   "entity_description": "Painter",
+   "entity_description": {
+    "en": "Painter"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q205863",
@@ -211,7 +239,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Johannes Vermeer",
-   "entity_description": "Dutch painter (1632–1675)",
+   "entity_description": {
+    "en": "Dutch painter (1632–1675)"
+   },
    "confidence": 0.7,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q41264",
@@ -223,7 +253,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Hieronymus Bosch",
-   "entity_description": "Painter",
+   "entity_description": {
+    "en": "Painter"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q130531",
@@ -235,7 +267,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Hieronymus Bosch",
-   "entity_description": "Painter",
+   "entity_description": {
+    "en": "Painter"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q130531",
@@ -259,7 +293,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Klein Zundert",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.45,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q2419879",
@@ -271,7 +307,9 @@
    "category": "place",
    "subcategory": "castle_estate",
    "entity_label": "Lugtenburg",
-   "entity_description": "Castle or estate",
+   "entity_description": {
+    "en": "Castle or estate"
+   },
    "confidence": 0.35,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q59117003",
@@ -295,7 +333,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Wolfgang Amadeus Mozart",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q254",
@@ -307,7 +347,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Nicolaas Beets",
-   "entity_description": "Writer or poet",
+   "entity_description": {
+    "en": "Writer or poet"
+   },
    "confidence": 0.55,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q537100",
@@ -319,7 +361,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Paulus Potter",
-   "entity_description": "Painter",
+   "entity_description": {
+    "en": "Painter"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q355406",
@@ -331,7 +375,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Pieter Bruegel the Elder",
-   "entity_description": "Painter",
+   "entity_description": {
+    "en": "Painter"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q43270",
@@ -343,7 +389,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Rembrandt van Rijn",
-   "entity_description": "Painter",
+   "entity_description": {
+    "en": "Painter"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q5598",
@@ -355,7 +403,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Gioachino Rossini",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q9726",
@@ -367,7 +417,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Peter Paul Rubens",
-   "entity_description": "Painter",
+   "entity_description": {
+    "en": "Painter"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q5599",
@@ -379,7 +431,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Franz Schubert",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q7312",
@@ -391,7 +445,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Jean Sibelius",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q45682",
@@ -403,7 +459,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Giuseppe Verdi",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q7317",
@@ -415,7 +473,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Joost van den Vondel",
-   "entity_description": "Writer or poet",
+   "entity_description": {
+    "en": "Writer or poet"
+   },
    "confidence": 0.55,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q312673",
@@ -427,7 +487,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Vosdonk",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.45,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q1929339",
@@ -439,7 +501,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Richard Wagner",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q1511",

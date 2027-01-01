@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "other",
    "entity_label": "Robert Baden-Powell",
-   "entity_description": "founder of the Scout movement",
+   "entity_description": {
+    "en": "founder of the Scout movement"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -187,7 +189,9 @@
    "category": "person",
    "subcategory": "mythological_legendary",
    "entity_label": "Isolde",
-   "entity_description": "heroine of the Tristan legend",
+   "entity_description": {
+    "en": "heroine of the Tristan legend"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -403,7 +407,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Tournai",
-   "entity_description": "city in Belgium",
+   "entity_description": {
+    "en": "city in Belgium"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

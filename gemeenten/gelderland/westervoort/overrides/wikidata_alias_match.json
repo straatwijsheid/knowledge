@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Maria of Nassau",
-   "entity_description": "Countess Palatine of Simmern-Kaiserslautern",
+   "entity_description": {
+    "en": "Countess Palatine of Simmern-Kaiserslautern"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": "https://www.wikidata.org/wiki/Q528962",
@@ -19,7 +21,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "William Alexander of the Netherlands",
-   "entity_description": "King of the Netherlands (born 1967)",
+   "entity_description": {
+    "en": "King of the Netherlands (born 1967)"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": "https://www.wikidata.org/wiki/Q154952",

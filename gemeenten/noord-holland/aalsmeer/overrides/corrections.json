@@ -151,7 +151,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Simon Stevin",
-   "entity_description": "Flemish-Dutch mathematician and engineer",
+   "entity_description": {
+    "en": "Flemish-Dutch mathematician and engineer"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

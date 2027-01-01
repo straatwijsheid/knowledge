@@ -43,7 +43,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "De Brekken",
-   "entity_description": "lake in Friesland",
+   "entity_description": {
+    "en": "lake in Friesland"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -127,7 +129,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "De Geeuw",
-   "entity_description": "waterway in Friesland",
+   "entity_description": {
+    "en": "waterway in Friesland"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -223,7 +227,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Lemmer",
-   "entity_description": "town in Friesland",
+   "entity_description": {
+    "en": "town in Friesland"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -391,7 +397,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Alessandro Volta",
-   "entity_description": "Italian physicist",
+   "entity_description": {
+    "en": "Italian physicist"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -427,7 +435,9 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Wijckel",
-   "entity_description": "village in De Fryske Marren",
+   "entity_description": {
+    "en": "village in De Fryske Marren"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

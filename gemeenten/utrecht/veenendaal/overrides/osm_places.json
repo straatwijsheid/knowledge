@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Benedeneind",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/10695502895",
@@ -19,7 +21,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Brouwersgracht",
-   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "entity_description": {
+    "en": "canal (OpenStreetMap waterway=canal); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/416590468",
@@ -31,7 +35,9 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "Grote Pekken",
-   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "entity_description": {
+    "en": "body of water (OpenStreetMap natural=water); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/75759082",

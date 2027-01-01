@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Killenbeek",
-   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "entity_description": {
+    "en": "stream (OpenStreetMap waterway=stream); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/826598568",
@@ -19,7 +21,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Kleine Kolonie",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/46007197",
@@ -31,7 +35,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Mythstee",
-   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "entity_description": {
+    "en": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/799418881",
@@ -43,7 +49,9 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "Ossenkolk",
-   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "entity_description": {
+    "en": "body of water (OpenStreetMap natural=water); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/relation/1027417",
@@ -55,7 +63,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Ronde Huis",
-   "entity_description": "locality (OpenStreetMap place=locality); the street is named after this local place",
+   "entity_description": {
+    "en": "locality (OpenStreetMap place=locality); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/7012287649",
@@ -67,7 +77,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Schotkamp",
-   "entity_description": "natural=heath (OpenStreetMap natural=heath); the street is named after this local place",
+   "entity_description": {
+    "en": "natural=heath (OpenStreetMap natural=heath); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/1005964303",

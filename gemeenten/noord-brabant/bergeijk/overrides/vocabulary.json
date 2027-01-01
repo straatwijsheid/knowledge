@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Ceres",
-   "entity_description": "Mythological figure or deity",
+   "entity_description": {
+    "en": "Mythological figure or deity"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Oak",
-   "entity_description": "Quercus; Dutch name 'eik'",
+   "entity_description": {
+    "en": "Quercus; Dutch name 'eik'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +35,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Alder",
-   "entity_description": "Alnus glutinosa; Dutch name 'els'",
+   "entity_description": {
+    "en": "Alnus glutinosa; Dutch name 'els'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +73,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Falcon",
-   "entity_description": "Falco; Dutch name 'valk'",
+   "entity_description": {
+    "en": "Falco; Dutch name 'valk'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,

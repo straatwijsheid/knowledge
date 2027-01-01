@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Birch",
-   "entity_description": "Betula; Dutch name 'berk'",
+   "entity_description": {
+    "en": "Betula; Dutch name 'berk'"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,

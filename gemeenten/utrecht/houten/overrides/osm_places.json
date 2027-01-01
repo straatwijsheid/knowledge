@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Houtensewetering",
-   "entity_description": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place",
+   "entity_description": {
+    "en": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/279967625",
@@ -19,7 +21,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Leebrug",
-   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "entity_description": {
+    "en": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/3131333060",
@@ -31,7 +35,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Ossenwaard",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/44761265",
@@ -43,7 +49,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Ravensewetering",
-   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "entity_description": {
+    "en": "stream (OpenStreetMap waterway=stream); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/1092112974",
@@ -55,7 +63,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Steenwaard",
-   "entity_description": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place",
+   "entity_description": {
+    "en": "nature reserve (OpenStreetMap leisure=nature_reserve); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/1408615972",
@@ -67,7 +77,9 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "Verdronken Bos",
-   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "entity_description": {
+    "en": "body of water (OpenStreetMap natural=water); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/1050878796",

@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "Boonerhaven",
-   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "entity_description": {
+    "en": "body of water (OpenStreetMap natural=water); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/139716575",
@@ -19,7 +21,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Kortebuurt",
-   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "entity_description": {
+    "en": "canal (OpenStreetMap waterway=canal); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/974852529",
@@ -31,7 +35,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Noordvliet",
-   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "entity_description": {
+    "en": "canal (OpenStreetMap waterway=canal); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/41645160",
@@ -43,7 +49,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Westgaag",
-   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "entity_description": {
+    "en": "canal (OpenStreetMap waterway=canal); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/311014693",
@@ -55,7 +63,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Zuidbuurt",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/5878365464",
@@ -67,7 +77,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Zuidvliet",
-   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "entity_description": {
+    "en": "canal (OpenStreetMap waterway=canal); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/118089967",

@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Acacia",
-   "entity_description": "Acacia / Robinia (false acacia); Dutch name 'acacia'",
+   "entity_description": {
+    "en": "Acacia / Robinia (false acacia); Dutch name 'acacia'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Aster",
-   "entity_description": "Aster; Dutch name 'aster'",
+   "entity_description": {
+    "en": "Aster; Dutch name 'aster'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +35,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Begonia",
-   "entity_description": "Begonia; Dutch name 'begonia'",
+   "entity_description": {
+    "en": "Begonia; Dutch name 'begonia'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +49,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Chrysanthemum",
-   "entity_description": "Chrysanthemum; Dutch name 'chrysant'",
+   "entity_description": {
+    "en": "Chrysanthemum; Dutch name 'chrysant'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -55,7 +63,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Clematis",
-   "entity_description": "Clematis; Dutch name 'clematis'",
+   "entity_description": {
+    "en": "Clematis; Dutch name 'clematis'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +77,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Dahlia",
-   "entity_description": "Dahlia; Dutch name 'dahlia'",
+   "entity_description": {
+    "en": "Dahlia; Dutch name 'dahlia'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -79,7 +91,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Maple",
-   "entity_description": "Acer; Dutch name 'esdoorn'",
+   "entity_description": {
+    "en": "Acer; Dutch name 'esdoorn'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -91,7 +105,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Fuchsia",
-   "entity_description": "Fuchsia; Dutch name 'fuchsia'",
+   "entity_description": {
+    "en": "Fuchsia; Dutch name 'fuchsia'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +119,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Geranium",
-   "entity_description": "Pelargonium; Dutch name 'geranium'",
+   "entity_description": {
+    "en": "Pelargonium; Dutch name 'geranium'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +133,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Laburnum (golden rain)",
-   "entity_description": "Laburnum anagyroides; Dutch name 'goudenregen'",
+   "entity_description": {
+    "en": "Laburnum anagyroides; Dutch name 'goudenregen'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -127,7 +147,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Maurice of Orange",
-   "entity_description": "Name shared by several people; only the kind of namesake is asserted",
+   "entity_description": {
+    "en": "Name shared by several people; only the kind of namesake is asserted"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -139,7 +161,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Elm",
-   "entity_description": "Ulmus; Dutch name 'iep'",
+   "entity_description": {
+    "en": "Ulmus; Dutch name 'iep'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -151,7 +175,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Iris",
-   "entity_description": "Iris; Dutch name 'iris'",
+   "entity_description": {
+    "en": "Iris; Dutch name 'iris'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -163,7 +189,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Rowan",
-   "entity_description": "Sorbus aucuparia; Dutch name 'lijsterbes'",
+   "entity_description": {
+    "en": "Sorbus aucuparia; Dutch name 'lijsterbes'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -175,7 +203,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Lime (linden)",
-   "entity_description": "Tilia; Dutch name 'linde'",
+   "entity_description": {
+    "en": "Tilia; Dutch name 'linde'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -187,7 +217,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Magnolia",
-   "entity_description": "Magnolia; Dutch name 'magnolia'",
+   "entity_description": {
+    "en": "Magnolia; Dutch name 'magnolia'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -211,7 +243,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Christina (Marijke)",
-   "entity_description": "Name shared by several people; only the kind of namesake is asserted",
+   "entity_description": {
+    "en": "Name shared by several people; only the kind of namesake is asserted"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -223,7 +257,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "House of Orange",
-   "entity_description": "Name shared by several people; only the kind of namesake is asserted",
+   "entity_description": {
+    "en": "Name shared by several people; only the kind of namesake is asserted"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -259,7 +295,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Rye",
-   "entity_description": "Secale cereale; Dutch name 'rogge'",
+   "entity_description": {
+    "en": "Secale cereale; Dutch name 'rogge'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -271,7 +309,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Lilac",
-   "entity_description": "Syringa vulgaris; Dutch name 'seringen'",
+   "entity_description": {
+    "en": "Syringa vulgaris; Dutch name 'seringen'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -283,7 +323,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Firethorn",
-   "entity_description": "Pyracantha; Dutch name 'vuurdoorn'",
+   "entity_description": {
+    "en": "Pyracantha; Dutch name 'vuurdoorn'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -295,7 +337,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Willow",
-   "entity_description": "Salix; Dutch name 'wilgen'",
+   "entity_description": {
+    "en": "Salix; Dutch name 'wilgen'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

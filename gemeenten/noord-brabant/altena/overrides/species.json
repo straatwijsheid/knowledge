@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Great cormorant",
-   "entity_description": "Phalacrocorax carbo; Dutch name 'aalscholver'",
+   "entity_description": {
+    "en": "Phalacrocorax carbo; Dutch name 'aalscholver'"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Lapwing",
-   "entity_description": "Vanellus vanellus; Dutch name 'kievits'",
+   "entity_description": {
+    "en": "Vanellus vanellus; Dutch name 'kievits'"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +35,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Salmon",
-   "entity_description": "Salmo salar; Dutch name 'zalmpje'",
+   "entity_description": {
+    "en": "Salmo salar; Dutch name 'zalmpje'"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,

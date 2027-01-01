@@ -79,7 +79,9 @@
    "category": "person",
    "subcategory": "physician_medical",
    "entity_label": "Charlotte Ruys",
-   "entity_description": "Dutch professor of bacteriology",
+   "entity_description": {
+    "en": "Dutch professor of bacteriology"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +117,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Haarlem",
-   "entity_description": "the road towards Haarlem",
+   "entity_description": {
+    "en": "the road towards Haarlem"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -151,7 +155,9 @@
    "category": "person",
    "subcategory": "other",
    "entity_label": "Hélène Mercier",
-   "entity_description": "Dutch writer and social reformer",
+   "entity_description": {
+    "en": "Dutch writer and social reformer"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -211,7 +217,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Felix Mendelssohn",
-   "entity_description": "German composer",
+   "entity_description": {
+    "en": "German composer"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -259,7 +267,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Haarlem",
-   "entity_description": "the road towards Haarlem",
+   "entity_description": {
+    "en": "the road towards Haarlem"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -319,7 +329,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Thalia",
-   "entity_description": "muse of comedy",
+   "entity_description": {
+    "en": "muse of comedy"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -331,7 +343,9 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Uitgeest",
-   "entity_description": "village in North Holland",
+   "entity_description": {
+    "en": "village in North Holland"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

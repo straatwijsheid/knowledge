@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "country",
    "entity_label": "Europe",
-   "entity_description": "terrestrial continent located in north-western Eurasia",
+   "entity_description": {
+    "en": "terrestrial continent located in north-western Eurasia"
+   },
    "confidence": 0.85,
    "source": "osm_etymology",
    "source_url": "https://www.wikidata.org/wiki/Q46",
@@ -19,7 +21,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Sint-Michielsgestel",
-   "entity_description": "village in Sint-Michielsgestel, the Netherlands",
+   "entity_description": {
+    "en": "village in Sint-Michielsgestel, the Netherlands"
+   },
    "confidence": 0.85,
    "source": "osm_etymology",
    "source_url": "https://www.wikidata.org/wiki/Q12013374",
@@ -31,7 +35,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Poplar",
-   "entity_description": "Populus; Dutch name 'populieren'",
+   "entity_description": {
+    "en": "Populus; Dutch name 'populieren'"
+   },
    "confidence": 0.85,
    "source": "osm_etymology",
    "source_url": "https://www.wikidata.org/wiki/Q30456678",
@@ -43,7 +49,9 @@
    "category": "place",
    "subcategory": "local_landmark",
    "entity_label": "Rathaus",
-   "entity_description": "municipal administration building in the German language; for a town hall use Q25550691",
+   "entity_description": {
+    "en": "municipal administration building in the German language; for a town hall use Q25550691"
+   },
    "confidence": 0.85,
    "source": "osm_etymology",
    "source_url": "https://www.wikidata.org/wiki/Q543654",

@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "development_concept",
    "entity_label": null,
-   "entity_description": "Trade, industry or profession term",
+   "entity_description": {
+    "en": "Trade, industry or profession term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +33,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade or craft term",
+   "entity_description": {
+    "en": "Trade or craft term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -283,7 +287,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Proserpina",
-   "entity_description": "goddess of Roman myth",
+   "entity_description": {
+    "en": "goddess of Roman myth"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -355,7 +361,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Werenfridus",
-   "entity_description": "early medieval missionary",
+   "entity_description": {
+    "en": "early medieval missionary"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -415,7 +423,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Beulakker",
-   "entity_description": "lake and drowned village in Overijssel",
+   "entity_description": {
+    "en": "lake and drowned village in Overijssel"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

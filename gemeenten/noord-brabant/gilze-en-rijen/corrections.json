@@ -6,9 +6,13 @@
    "category": "place",
    "subcategory": "dutch_region",
    "entity_label": "Land van Altena",
-   "entity_description": "Historic region in North Brabant, now the gemeente Altena",
+   "entity_description": {
+    "en": "Historic region in North Brabant, now the gemeente Altena"
+   },
    "confidence": 0.4,
-   "reason": "Wikidata matched a German town; the street names the Dutch Altena"
+   "reason": {
+    "en": "Wikidata matched a German town; the street names the Dutch Altena"
+   }
   },
   {
    "gemeente": "Gilze en Rijen",
@@ -16,9 +20,13 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Æneas Mackay",
-   "entity_description": "Dutch prime minister 1888-1891; the buurt names Dutch statesmen",
+   "entity_description": {
+    "en": "Dutch prime minister 1888-1891; the buurt names Dutch statesmen"
+   },
    "confidence": 0.45,
-   "reason": "Wikidata matched an Australian city"
+   "reason": {
+    "en": "Wikidata matched an Australian city"
+   }
   },
   {
    "gemeente": "Gilze en Rijen",
@@ -28,7 +36,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.3,
-   "reason": "Wikidata matched an obscure place abroad; in context this is a local field, farm or road name"
+   "reason": {
+    "en": "Wikidata matched an obscure place abroad; in context this is a local field, farm or road name"
+   }
   },
   {
    "gemeente": "Gilze en Rijen",
@@ -36,9 +46,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Bernadette",
-   "entity_description": "Bernadette Soubirous, saint of Lourdes (1844-1879)",
+   "entity_description": {
+    "en": "Bernadette Soubirous, saint of Lourdes (1844-1879)"
+   },
    "confidence": 0.7,
-   "reason": "general knowledge, not checked against a naming record; the usual meaning of a street of that name; some adjoin Lourdes or saint streets. Replaces a Wikidata match on a singer born 1959."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the usual meaning of a street of that name; some adjoin Lourdes or saint streets. Replaces a Wikidata match on a singer born 1959."
+   }
   },
   {
    "gemeente": "Gilze en Rijen",
@@ -48,7 +62,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Augoustina does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Augoustina does not fit. A person may be meant; which one is not established"
+   }
   },
   {
    "gemeente": "Gilze en Rijen",
@@ -56,9 +72,13 @@
    "category": "thing",
    "subcategory": null,
    "entity_label": "Peat",
-   "entity_description": "Peat, cut from the bog for fuel",
+   "entity_description": {
+    "en": "Peat, cut from the bog for fuel"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; the Dutch word; rural peat roads. The Wikidata match on a person named Turf does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the Dutch word; rural peat roads. The Wikidata match on a person named Turf does not fit."
+   }
   }
  ]
 }

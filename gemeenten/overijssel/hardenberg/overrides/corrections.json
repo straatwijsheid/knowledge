@@ -247,7 +247,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Johannes Vermeer",
-   "entity_description": "Dutch painter",
+   "entity_description": {
+    "en": "Dutch painter"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

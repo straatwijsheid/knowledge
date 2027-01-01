@@ -43,7 +43,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": "Brewery",
-   "entity_description": "A beer brewery",
+   "entity_description": {
+    "en": "A beer brewery"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -151,7 +153,9 @@
    "category": "person",
    "subcategory": "nobility_royalty",
    "entity_label": "Gijsbrecht van Amstel",
-   "entity_description": "medieval lord of Amstel",
+   "entity_description": {
+    "en": "medieval lord of Amstel"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

@@ -163,7 +163,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Rembrandt",
-   "entity_description": "Dutch painter",
+   "entity_description": {
+    "en": "Dutch painter"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -187,7 +189,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Joost van den Vondel",
-   "entity_description": "Dutch poet and playwright",
+   "entity_description": {
+    "en": "Dutch poet and playwright"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

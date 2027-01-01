@@ -175,7 +175,9 @@
    "category": "place",
    "subcategory": "castle_estate",
    "entity_label": "Marquette",
-   "entity_description": "manor house in Heemskerk",
+   "entity_description": {
+    "en": "manor house in Heemskerk"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

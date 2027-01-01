@@ -247,7 +247,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Abraham Lincoln",
-   "entity_description": "president of the United States",
+   "entity_description": {
+    "en": "president of the United States"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -271,7 +273,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Maurice of Orange",
-   "entity_description": "Stadtholder and army commander (1567-1625)",
+   "entity_description": {
+    "en": "Stadtholder and army commander (1567-1625)"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -415,7 +419,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "George Washington",
-   "entity_description": "first president of the United States",
+   "entity_description": {
+    "en": "first president of the United States"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "Berghaven",
-   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "entity_description": {
+    "en": "body of water (OpenStreetMap natural=water); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/113229816",
@@ -19,7 +21,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Daniken",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/3377497432",
@@ -31,7 +35,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Landgraaf",
-   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "entity_description": {
+    "en": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/6116804721",
@@ -43,7 +49,9 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "Driepoel",
-   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "entity_description": {
+    "en": "body of water (OpenStreetMap natural=water); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/113994513",
@@ -55,7 +63,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Graetheide",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/4027270016",
@@ -67,7 +77,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Hitsberg",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/2881938748",
@@ -79,7 +91,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Hondsbroek",
-   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "entity_description": {
+    "en": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/42129758",
@@ -91,7 +105,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Kluis",
-   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "entity_description": {
+    "en": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/6116804723",
@@ -103,7 +119,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Kollenberg",
-   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "entity_description": {
+    "en": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/6116890168",
@@ -115,7 +133,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Slond",
-   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "entity_description": {
+    "en": "stream (OpenStreetMap waterway=stream); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/1484014253",
@@ -127,7 +147,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Steengrub",
-   "entity_description": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place",
+   "entity_description": {
+    "en": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/1420021088",
@@ -139,7 +161,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Vloedgraaf",
-   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "entity_description": {
+    "en": "stream (OpenStreetMap waterway=stream); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/27937942",
@@ -151,7 +175,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Windraak",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/2589376161",

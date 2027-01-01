@@ -19,7 +19,9 @@
    "category": "person",
    "subcategory": "other",
    "entity_label": "Genie",
-   "entity_description": "abused child studied by linguists after spending most of early life locked in a room and tied to a chair",
+   "entity_description": {
+    "en": "abused child studied by linguists after spending most of early life locked in a room and tied to a chair"
+   },
    "confidence": 0.9,
    "source": "wikidata_unconfirmed",
    "source_url": null,
@@ -31,7 +33,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Loet",
-   "entity_description": "river in the Netherlands",
+   "entity_description": {
+    "en": "river in the Netherlands"
+   },
    "confidence": 0.85,
    "source": "wikidata_unconfirmed",
    "source_url": null,

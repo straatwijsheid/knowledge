@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Daisy",
-   "entity_description": "Bellis perennis; Dutch name 'madelief'",
+   "entity_description": {
+    "en": "Bellis perennis; Dutch name 'madelief'"
+   },
    "confidence": 0.55,
    "source": "osm_etymology",
    "source_url": "https://www.wikidata.org/wiki/Q10605441",

@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Birch",
-   "entity_description": "Betula; Dutch name 'berk'",
+   "entity_description": {
+    "en": "Betula; Dutch name 'berk'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Common buzzard",
-   "entity_description": "Buteo buteo; Dutch name 'buizerd'",
+   "entity_description": {
+    "en": "Buteo buteo; Dutch name 'buizerd'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +35,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Great tit",
-   "entity_description": "Parus major; Dutch name 'koolmees'",
+   "entity_description": {
+    "en": "Parus major; Dutch name 'koolmees'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,

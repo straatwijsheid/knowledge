@@ -6,9 +6,13 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Acapulco",
-   "entity_description": "city in Mexico",
+   "entity_description": {
+    "en": "city in Mexico"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a smaller or different place of the same name"
+   "reason": {
+    "en": "the automatic match was a smaller or different place of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -18,7 +22,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a tree"
+   "reason": {
+    "en": "a tree"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -26,9 +32,13 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Ajax",
-   "entity_description": "hero of Greek myth",
+   "entity_description": {
+    "en": "hero of Greek myth"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -38,7 +48,9 @@
    "entity_label": "Amabilis",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -46,9 +58,13 @@
    "category": "thing",
    "subcategory": "development_concept",
    "entity_label": null,
-   "entity_description": "Trade, industry or profession term",
+   "entity_description": {
+    "en": "Trade, industry or profession term"
+   },
    "confidence": 0.45,
-   "reason": "an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+   "reason": {
+    "en": "an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -58,7 +74,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a region of the former Dutch East Indies"
+   "reason": {
+    "en": "a region of the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -66,9 +84,13 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Andros",
-   "entity_description": "island in Greece",
+   "entity_description": {
+    "en": "island in Greece"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -76,9 +98,13 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Ariadne",
-   "entity_description": "daughter of King Minos in Greek myth",
+   "entity_description": {
+    "en": "daughter of King Minos in Greek myth"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -88,7 +114,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -98,7 +126,9 @@
    "entity_label": "Aurelia",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -108,7 +138,9 @@
    "entity_label": "Aurelia",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -118,7 +150,9 @@
    "entity_label": "Aymara people",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -126,9 +160,13 @@
    "category": "person",
    "subcategory": "other",
    "entity_label": "Robert Baden-Powell",
-   "entity_description": "founder of the Scouting movement",
+   "entity_description": {
+    "en": "founder of the Scouting movement"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -136,9 +174,13 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Baghdad",
-   "entity_description": "capital of Iraq",
+   "entity_description": {
+    "en": "capital of Iraq"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a smaller or different place of the same name"
+   "reason": {
+    "en": "the automatic match was a smaller or different place of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -146,9 +188,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Balderik",
-   "entity_description": "10th-century bishop of Utrecht",
+   "entity_description": {
+    "en": "10th-century bishop of Utrecht"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -158,7 +204,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a region of the former Dutch East Indies"
+   "reason": {
+    "en": "a region of the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -168,7 +216,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -176,9 +226,13 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Baltimore",
-   "entity_description": "city in Maryland, United States",
+   "entity_description": {
+    "en": "city in Maryland, United States"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a smaller or different place of the same name"
+   "reason": {
+    "en": "the automatic match was a smaller or different place of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -186,9 +240,13 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Bangka",
-   "entity_description": "island in Indonesia",
+   "entity_description": {
+    "en": "island in Indonesia"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -198,7 +256,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a region of the former Dutch East Indies"
+   "reason": {
+    "en": "a region of the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -206,9 +266,13 @@
    "category": "place",
    "subcategory": "dutch_east_indies",
    "entity_label": "Banten",
-   "entity_description": "city and region on Java, also called Bantam",
+   "entity_description": {
+    "en": "city and region on Java, also called Bantam"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -218,7 +282,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   "reason": {
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -228,7 +294,9 @@
    "entity_label": "Berbers",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -236,9 +304,13 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Henry Bessemer",
-   "entity_description": "English inventor",
+   "entity_description": {
+    "en": "English inventor"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -246,9 +318,13 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "De Bilt",
-   "entity_description": "town next to Utrecht",
+   "entity_description": {
+    "en": "town next to Utrecht"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -258,7 +334,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -268,7 +346,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -276,9 +356,13 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Bonaire",
-   "entity_description": "island in the Caribbean",
+   "entity_description": {
+    "en": "island in the Caribbean"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -288,7 +372,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after places in the former Dutch East Indies"
+   "reason": {
+    "en": "the neighbourhood is named after places in the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -298,7 +384,9 @@
    "entity_label": "Bosch van Drakestein",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -306,9 +394,13 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Boston",
-   "entity_description": "city in Massachusetts, United States",
+   "entity_description": {
+    "en": "city in Massachusetts, United States"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a smaller or different place of the same name"
+   "reason": {
+    "en": "the automatic match was a smaller or different place of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -318,7 +410,9 @@
    "entity_label": "bridge",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a street by a bridge; not Bruges"
+   "reason": {
+    "en": "a street by a bridge; not Bruges"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -328,7 +422,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after places in the former Dutch East Indies"
+   "reason": {
+    "en": "the neighbourhood is named after places in the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -336,9 +432,13 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Chicago",
-   "entity_description": "city in Illinois, United States",
+   "entity_description": {
+    "en": "city in Illinois, United States"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a smaller or different place of the same name"
+   "reason": {
+    "en": "the automatic match was a smaller or different place of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -346,9 +446,13 @@
    "category": "place",
    "subcategory": "country",
    "entity_label": "Chile",
-   "entity_description": "country in South America",
+   "entity_description": {
+    "en": "country in South America"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -358,7 +462,9 @@
    "entity_label": "Chinkapin",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -368,7 +474,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "Churchill is filed as a statesman with a description, as in Eindhoven; OSM supplies the namesake"
+   "reason": {
+    "en": "Churchill is filed as a statesman with a description, as in Eindhoven; OSM supplies the namesake"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -378,7 +486,9 @@
    "entity_label": "Cornelis Dirksz",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -388,7 +498,9 @@
    "entity_label": "Croese",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -398,7 +510,9 @@
    "entity_label": "Croese",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -408,7 +522,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word; not a person or place"
+   "reason": {
+    "en": "an ordinary word; not a person or place"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -416,9 +532,13 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Darwin",
-   "entity_description": "city in northern Australia",
+   "entity_description": {
+    "en": "city in northern Australia"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a smaller or different place of the same name"
+   "reason": {
+    "en": "the automatic match was a smaller or different place of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -428,7 +548,9 @@
    "entity_label": "Alcide De Gasperi",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a statesman"
+   "reason": {
+    "en": "a statesman"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -438,7 +560,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   "reason": {
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -446,9 +570,13 @@
    "category": "person",
    "subcategory": "engineer",
    "entity_label": "Ferdinand de Lesseps",
-   "entity_description": "French builder of the Suez Canal",
+   "entity_description": {
+    "en": "French builder of the Suez Canal"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -456,9 +584,13 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Detroit",
-   "entity_description": "city in Michigan, United States",
+   "entity_description": {
+    "en": "city in Michigan, United States"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a smaller or different place of the same name"
+   "reason": {
+    "en": "the automatic match was a smaller or different place of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -468,7 +600,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -478,7 +612,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -488,7 +624,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -498,7 +636,9 @@
    "entity_label": "Johan Evertsen",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a Dutch naval officer"
+   "reason": {
+    "en": "a Dutch naval officer"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -506,9 +646,13 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Falkland Islands",
-   "entity_description": "islands in the South Atlantic",
+   "entity_description": {
+    "en": "islands in the South Atlantic"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -518,7 +662,9 @@
    "entity_label": "Benjamin Franklin",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the American scientist and statesman"
+   "reason": {
+    "en": "the American scientist and statesman"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -528,7 +674,9 @@
    "entity_label": "Frederika",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -538,7 +686,9 @@
    "entity_label": "Robert Fulton",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after engineers and inventors"
+   "reason": {
+    "en": "the neighbourhood is named after engineers and inventors"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -548,7 +698,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -558,7 +710,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -568,7 +722,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -578,7 +734,9 @@
    "entity_label": "Guilder",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the coin, not a person"
+   "reason": {
+    "en": "the coin, not a person"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -588,7 +746,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -598,7 +758,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a mountain range"
+   "reason": {
+    "en": "a mountain range"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -608,7 +770,9 @@
    "entity_label": "Herald",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -618,7 +782,9 @@
    "entity_label": "Ida Maria",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -626,9 +792,13 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Icarus",
-   "entity_description": "figure of Greek myth",
+   "entity_description": {
+    "en": "figure of Greek myth"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -638,7 +808,9 @@
    "entity_label": "Jade",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the faraway place of the same name"
+   "reason": {
+    "en": "a thing, not the faraway place of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -646,9 +818,13 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "James P. Johnson",
-   "entity_description": "American jazz pianist",
+   "entity_description": {
+    "en": "American jazz pianist"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -658,7 +834,9 @@
    "entity_label": "Jan Vogel",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -666,9 +844,13 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Jason",
-   "entity_description": "leader of the Argonauts",
+   "entity_description": {
+    "en": "leader of the Argonauts"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -678,7 +860,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a region of the former Dutch East Indies"
+   "reason": {
+    "en": "a region of the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -688,7 +872,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a region of the former Dutch East Indies"
+   "reason": {
+    "en": "a region of the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -698,7 +884,9 @@
    "entity_label": "Johan Winnubst",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -708,7 +896,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "planet names"
+   "reason": {
+    "en": "planet names"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -718,7 +908,9 @@
    "entity_label": "Caribou",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -728,7 +920,9 @@
    "entity_label": "Curry",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -738,7 +932,9 @@
    "entity_label": "Klipspringer",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -748,7 +944,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -758,7 +956,9 @@
    "entity_label": "Jan Leeghwater",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the drainage engineer"
+   "reason": {
+    "en": "the drainage engineer"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -766,9 +966,13 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Lemnos",
-   "entity_description": "island in Greece",
+   "entity_description": {
+    "en": "island in Greece"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -778,7 +982,9 @@
    "entity_label": "Liesje",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -788,7 +994,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -798,7 +1006,9 @@
    "entity_label": "Loman",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -808,7 +1018,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a region of the former Dutch East Indies"
+   "reason": {
+    "en": "a region of the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -818,7 +1030,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -828,7 +1042,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after places in the former Dutch East Indies"
+   "reason": {
+    "en": "the neighbourhood is named after places in the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -838,7 +1054,9 @@
    "entity_label": "pall-mall alley",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a maliebaan was a course for the game of pall-mall"
+   "reason": {
+    "en": "a maliebaan was a course for the game of pall-mall"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -848,7 +1066,9 @@
    "entity_label": "Pall-mall (maliespel)",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -858,7 +1078,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -866,9 +1088,13 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Managua",
-   "entity_description": "capital of Nicaragua",
+   "entity_description": {
+    "en": "capital of Nicaragua"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a smaller or different place of the same name"
+   "reason": {
+    "en": "the automatic match was a smaller or different place of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -878,7 +1104,9 @@
    "entity_label": "Maria Major",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -888,7 +1116,9 @@
    "entity_label": "Maya people",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -896,9 +1126,13 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Manado",
-   "entity_description": "city in Indonesia",
+   "entity_description": {
+    "en": "city in Indonesia"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a smaller or different place of the same name"
+   "reason": {
+    "en": "the automatic match was a smaller or different place of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -908,7 +1142,9 @@
    "entity_label": "Felix Mendelssohn",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a composer"
+   "reason": {
+    "en": "a composer"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -918,7 +1154,9 @@
    "entity_label": "Minaret",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -926,9 +1164,13 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Moselle",
-   "entity_description": "tributary of the Rhine",
+   "entity_description": {
+    "en": "tributary of the Rhine"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -938,7 +1180,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after places in the former Dutch East Indies"
+   "reason": {
+    "en": "the neighbourhood is named after places in the former Dutch East Indies"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -948,7 +1192,9 @@
    "entity_label": "Monarda",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -956,9 +1202,13 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Montreal",
-   "entity_description": "city in Canada",
+   "entity_description": {
+    "en": "city in Canada"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a smaller or different place of the same name"
+   "reason": {
+    "en": "the automatic match was a smaller or different place of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -968,7 +1218,9 @@
    "entity_label": "Mosque",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -976,9 +1228,13 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "New Amsterdam",
-   "entity_description": "Dutch settlement that became New York",
+   "entity_description": {
+    "en": "Dutch settlement that became New York"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -988,7 +1244,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -998,7 +1256,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1006,9 +1266,13 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Paraná",
-   "entity_description": "river in South America",
+   "entity_description": {
+    "en": "river in South America"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1016,9 +1280,13 @@
    "category": "place",
    "subcategory": "castle_estate",
    "entity_label": "Plettenburg",
-   "entity_description": "former castle in Nieuwegein",
+   "entity_description": {
+    "en": "former castle in Nieuwegein"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1026,9 +1294,13 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Pollux",
-   "entity_description": "twin of Castor in Greek myth",
+   "entity_description": {
+    "en": "twin of Castor in Greek myth"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1038,7 +1310,9 @@
    "entity_label": "Knight",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1048,7 +1322,9 @@
    "entity_label": "Castling",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1058,7 +1334,9 @@
    "entity_label": "Romanus",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1068,7 +1346,9 @@
    "entity_label": "Franklin D. Roosevelt",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a US statesman of the Second World War era"
+   "reason": {
+    "en": "a US statesman of the Second World War era"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1078,7 +1358,9 @@
    "entity_label": "Rose-Marie, operetta",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1088,7 +1370,9 @@
    "entity_label": "Sassafras",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1098,7 +1382,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1108,7 +1394,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1116,9 +1404,13 @@
    "category": "person",
    "subcategory": "statesman_liberator",
    "entity_label": "Simón Bolívar",
-   "entity_description": "South American liberator",
+   "entity_description": {
+    "en": "South American liberator"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1126,9 +1418,13 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Saint Lawrence River",
-   "entity_description": "river in Canada",
+   "entity_description": {
+    "en": "river in Canada"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1136,9 +1432,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Willibrord",
-   "entity_description": "missionary and bishop of Utrecht",
+   "entity_description": {
+    "en": "missionary and bishop of Utrecht"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1146,9 +1446,13 @@
    "category": "place",
    "subcategory": "region",
    "entity_label": "Schleswig",
-   "entity_description": "region in Germany and Denmark",
+   "entity_description": {
+    "en": "region in Germany and Denmark"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1156,9 +1460,13 @@
    "category": "person",
    "subcategory": "athlete",
    "entity_label": "Howard Staunton",
-   "entity_description": "English chess player",
+   "entity_description": {
+    "en": "English chess player"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1168,7 +1476,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1178,7 +1488,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a region of the former Dutch East Indies (or Suriname)"
+   "reason": {
+    "en": "a region of the former Dutch East Indies (or Suriname)"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1188,7 +1500,9 @@
    "entity_label": "Maria Tesselschade",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after Dutch writers"
+   "reason": {
+    "en": "the neighbourhood is named after Dutch writers"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1196,9 +1510,13 @@
    "category": "place",
    "subcategory": "region",
    "entity_label": "Texas",
-   "entity_description": "state of the United States",
+   "entity_description": {
+    "en": "state of the United States"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1208,7 +1526,9 @@
    "entity_label": "Johan Rudolph Thorbecke",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a statesman"
+   "reason": {
+    "en": "a statesman"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1218,7 +1538,9 @@
    "entity_label": "Tyrol",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the Alpine region"
+   "reason": {
+    "en": "the Alpine region"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1226,9 +1548,13 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Triton",
-   "entity_description": "sea god of Greek myth",
+   "entity_description": {
+    "en": "sea god of Greek myth"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1238,7 +1564,9 @@
    "entity_label": "Harry S. Truman",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a US statesman of the Second World War era"
+   "reason": {
+    "en": "a US statesman of the Second World War era"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1248,7 +1576,9 @@
    "entity_label": "Van Deventer",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1258,7 +1588,9 @@
    "entity_label": "Van Egmond",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1268,7 +1600,9 @@
    "entity_label": "Van Ginneken",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1278,7 +1612,9 @@
    "entity_label": "Van Koetsveld",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1288,7 +1624,9 @@
    "entity_label": "Jacob van Lennep",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a Dutch writer or politician"
+   "reason": {
+    "en": "a Dutch writer or politician"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1298,7 +1636,9 @@
    "entity_label": "Jan van Riebeeck",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "named after a person; not a place of the same name"
+   "reason": {
+    "en": "named after a person; not a place of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1308,7 +1648,9 @@
    "entity_label": "Vanilla",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1316,9 +1658,13 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Vecht",
-   "entity_description": "river in the province of Utrecht",
+   "entity_description": {
+    "en": "river in the province of Utrecht"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1326,9 +1672,13 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Vecht",
-   "entity_description": "river in the province of Utrecht",
+   "entity_description": {
+    "en": "river in the province of Utrecht"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1338,7 +1688,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+   "reason": {
+    "en": "an ordinary word for a landscape feature; not the place of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1348,7 +1700,9 @@
    "entity_label": "Veronica",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1358,7 +1712,9 @@
    "entity_label": "Dutch resistance in the Second World War",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "named after the resistance against the German occupation"
+   "reason": {
+    "en": "named after the resistance against the German occupation"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1368,7 +1724,9 @@
    "entity_label": "Joost van den Vondel",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the Dutch poet and playwright"
+   "reason": {
+    "en": "the Dutch poet and playwright"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1378,7 +1736,9 @@
    "entity_label": "Voortrekkers",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1388,7 +1748,9 @@
    "entity_label": "Peace",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1396,9 +1758,13 @@
    "category": "place",
    "subcategory": "castle_estate",
    "entity_label": "Vredenburg",
-   "entity_description": "castle built in Utrecht by Charles V",
+   "entity_description": {
+    "en": "castle built in Utrecht by Charles V"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1408,7 +1774,9 @@
    "entity_label": "Peace",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1418,7 +1786,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+   "reason": {
+    "en": "an ordinary word for a landscape feature; not the place of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1428,7 +1798,9 @@
    "entity_label": "George Washington",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a US president"
+   "reason": {
+    "en": "a US president"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1438,7 +1810,9 @@
    "entity_label": "Werner Helmich",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1446,9 +1820,13 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Weser",
-   "entity_description": "river in Germany",
+   "entity_description": {
+    "en": "river in Germany"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1458,7 +1836,9 @@
    "entity_label": "Floor Wibaut",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after Dutch statesmen and politicians"
+   "reason": {
+    "en": "the neighbourhood is named after Dutch statesmen and politicians"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1468,7 +1848,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Utrecht",
@@ -1478,7 +1860,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after mammals"
+   "reason": {
+    "en": "the neighbourhood is named after mammals"
+   }
   }
  ]
 }

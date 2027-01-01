@@ -55,7 +55,9 @@
    "category": "person",
    "subcategory": "military",
    "entity_label": "Robert Baden-Powell",
-   "entity_description": "British army officer and founder of the Scouts",
+   "entity_description": {
+    "en": "British army officer and founder of the Scouts"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -127,7 +129,9 @@
    "category": "person",
    "subcategory": "engineer",
    "entity_label": "Henry Bessemer",
-   "entity_description": "British inventor of a steel process",
+   "entity_description": {
+    "en": "British inventor of a steel process"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -139,7 +143,9 @@
    "category": "person",
    "subcategory": "physician_medical",
    "entity_label": "Johan van Beverwijck",
-   "entity_description": "Dordrecht physician and writer",
+   "entity_description": {
+    "en": "Dordrecht physician and writer"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -451,7 +457,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Marthinus Theunis Steyn",
-   "entity_description": "president of the Orange Free State",
+   "entity_description": {
+    "en": "president of the Orange Free State"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -463,7 +471,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Matthijs Balen",
-   "entity_description": "chronicler of Dordrecht",
+   "entity_description": {
+    "en": "chronicler of Dordrecht"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

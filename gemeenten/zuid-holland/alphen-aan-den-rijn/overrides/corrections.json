@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Aar",
-   "entity_description": "river in South Holland",
+   "entity_description": {
+    "en": "river in South Holland"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Aar",
-   "entity_description": "river in South Holland",
+   "entity_description": {
+    "en": "river in South Holland"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -271,7 +275,9 @@
    "category": "place",
    "subcategory": "country",
    "entity_label": "France",
-   "entity_description": "country in Europe",
+   "entity_description": {
+    "en": "country in Europe"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -391,7 +397,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Kromme Aar",
-   "entity_description": "river in South Holland",
+   "entity_description": {
+    "en": "river in South Holland"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -427,7 +435,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Madrid",
-   "entity_description": "capital of Spain",
+   "entity_description": {
+    "en": "capital of Spain"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -439,7 +449,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Mary of Hungary",
-   "entity_description": "16th-century governor of the Netherlands",
+   "entity_description": {
+    "en": "16th-century governor of the Netherlands"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -595,7 +607,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Triton",
-   "entity_description": "sea god of Greek myth",
+   "entity_description": {
+    "en": "sea god of Greek myth"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -703,7 +717,9 @@
    "category": "thing",
    "subcategory": "astronomy",
    "entity_label": "Vega",
-   "entity_description": "bright star in the constellation Lyra",
+   "entity_description": {
+    "en": "bright star in the constellation Lyra"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

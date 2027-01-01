@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Bethany",
-   "entity_description": "village in the Bible",
+   "entity_description": {
+    "en": "village in the Bible"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "person",
    "subcategory": "religious_clergy",
    "entity_label": "Saint Boniface",
-   "entity_description": "missionary killed near Dokkum",
+   "entity_description": {
+    "en": "missionary killed near Dokkum"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -91,7 +95,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Fulda",
-   "entity_description": "city in Germany where Saint Boniface is buried",
+   "entity_description": {
+    "en": "city in Germany where Saint Boniface is buried"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

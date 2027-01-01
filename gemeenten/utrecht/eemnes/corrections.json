@@ -8,7 +8,9 @@
    "entity_label": "Trout",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Eemnes",
@@ -18,7 +20,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+   "reason": {
+    "en": "an ordinary word for a landscape feature; not the place of the same name"
+   }
   },
   {
    "gemeente": "Eemnes",
@@ -28,7 +32,9 @@
    "entity_label": "Van Wijk",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Eemnes",
@@ -38,7 +44,9 @@
    "entity_label": "Sedge",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a plant, not a village"
+   "reason": {
+    "en": "a plant, not a village"
+   }
   }
  ]
 }

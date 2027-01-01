@@ -175,7 +175,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Jacques Offenbach",
-   "entity_description": "composer",
+   "entity_description": {
+    "en": "composer"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

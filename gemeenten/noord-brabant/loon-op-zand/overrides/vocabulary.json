@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Oak",
-   "entity_description": "Quercus; Dutch name 'eik'",
+   "entity_description": {
+    "en": "Quercus; Dutch name 'eik'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Alder",
-   "entity_description": "Alnus glutinosa; Dutch name 'elzen'",
+   "entity_description": {
+    "en": "Alnus glutinosa; Dutch name 'elzen'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +47,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Magnolia",
-   "entity_description": "Magnolia; Dutch name 'magnolia'",
+   "entity_description": {
+    "en": "Magnolia; Dutch name 'magnolia'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -79,7 +85,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Elder",
-   "entity_description": "Sambucus nigra; Dutch name 'vlier'",
+   "entity_description": {
+    "en": "Sambucus nigra; Dutch name 'vlier'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

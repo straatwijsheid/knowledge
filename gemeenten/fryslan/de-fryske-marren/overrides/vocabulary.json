@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "astronomy",
    "entity_label": "Aldebaran",
-   "entity_description": "Astronomy term",
+   "entity_description": {
+    "en": "Astronomy term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Beech",
-   "entity_description": "Fagus sylvatica; Dutch name 'beuken'",
+   "entity_description": {
+    "en": "Fagus sylvatica; Dutch name 'beuken'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +35,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Magpie",
-   "entity_description": "Pica pica; Dutch name 'ekster'",
+   "entity_description": {
+    "en": "Pica pica; Dutch name 'ekster'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +49,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Oak",
-   "entity_description": "Quercus; Dutch name 'eik'",
+   "entity_description": {
+    "en": "Quercus; Dutch name 'eik'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +75,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Pheasant",
-   "entity_description": "Phasianus colchicus; Dutch name 'fazant'",
+   "entity_description": {
+    "en": "Phasianus colchicus; Dutch name 'fazant'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -79,7 +89,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Black-tailed godwit",
-   "entity_description": "Limosa limosa; Dutch name 'grutto'",
+   "entity_description": {
+    "en": "Limosa limosa; Dutch name 'grutto'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -91,7 +103,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Oats",
-   "entity_description": "Avena sativa; Dutch name 'haver'",
+   "entity_description": {
+    "en": "Avena sativa; Dutch name 'haver'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +117,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Ruff",
-   "entity_description": "Calidris pugnax; Dutch name 'kemphaan'",
+   "entity_description": {
+    "en": "Calidris pugnax; Dutch name 'kemphaan'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +131,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Northern lapwing",
-   "entity_description": "Vanellus vanellus; Dutch name 'kievit'",
+   "entity_description": {
+    "en": "Vanellus vanellus; Dutch name 'kievit'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -127,7 +145,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Greater white-fronted goose",
-   "entity_description": "Anser albifrons; Dutch name 'kolgans'",
+   "entity_description": {
+    "en": "Anser albifrons; Dutch name 'kolgans'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -163,7 +183,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Skylark",
-   "entity_description": "Alauda arvensis; Dutch name 'leeuwerik'",
+   "entity_description": {
+    "en": "Alauda arvensis; Dutch name 'leeuwerik'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -175,7 +197,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Guglielmo Marconi",
-   "entity_description": "Scientist or inventor",
+   "entity_description": {
+    "en": "Scientist or inventor"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -187,7 +211,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Eurasian coot",
-   "entity_description": "Fulica atra; Dutch name 'meerkoet'",
+   "entity_description": {
+    "en": "Fulica atra; Dutch name 'meerkoet'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -199,7 +225,9 @@
    "category": "thing",
    "subcategory": "astronomy",
    "entity_label": "Orion",
-   "entity_description": "Astronomy term",
+   "entity_description": {
+    "en": "Astronomy term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -211,7 +239,9 @@
    "category": "thing",
    "subcategory": "fauna_mammal",
    "entity_label": "Otter",
-   "entity_description": "Lutra lutra; Dutch name 'otter'",
+   "entity_description": {
+    "en": "Lutra lutra; Dutch name 'otter'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -223,7 +253,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Louis Pasteur",
-   "entity_description": "Scientist or inventor",
+   "entity_description": {
+    "en": "Scientist or inventor"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -235,7 +267,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Pegasus",
-   "entity_description": "Mythological figure or deity",
+   "entity_description": {
+    "en": "Mythological figure or deity"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -295,7 +329,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Eurasian bittern",
-   "entity_description": "Botaurus stellaris; Dutch name 'roerdomp'",
+   "entity_description": {
+    "en": "Botaurus stellaris; Dutch name 'roerdomp'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -307,7 +343,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Wilhelm Röntgen",
-   "entity_description": "Scientist or inventor",
+   "entity_description": {
+    "en": "Scientist or inventor"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -319,7 +357,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Common redshank",
-   "entity_description": "Tringa totanus; Dutch name 'tureluur'",
+   "entity_description": {
+    "en": "Tringa totanus; Dutch name 'tureluur'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -331,7 +371,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Jack snipe",
-   "entity_description": "Lymnocryptes minimus; Dutch name 'watersnip'",
+   "entity_description": {
+    "en": "Lymnocryptes minimus; Dutch name 'watersnip'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -355,7 +397,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Dutch King Willem",
-   "entity_description": "Name shared by several people; only the kind of namesake is asserted",
+   "entity_description": {
+    "en": "Name shared by several people; only the kind of namesake is asserted"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -367,7 +411,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Eurasian curlew",
-   "entity_description": "Numenius arquata; Dutch name 'wulp'",
+   "entity_description": {
+    "en": "Numenius arquata; Dutch name 'wulp'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,

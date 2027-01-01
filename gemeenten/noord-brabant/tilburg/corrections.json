@@ -8,7 +8,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.85,
-   "reason": "the buurt (Goirke Noord) is named after the Dutch Antilles (Aruba, Bonaire, Curaçao, Saba); the island, not a saint",
+   "reason": {
+    "en": "the buurt (Goirke Noord) is named after the Dutch Antilles (Aruba, Bonaire, Curaçao, Saba); the island, not a saint"
+   },
    "from_osm": true
   },
   {
@@ -19,7 +21,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.3,
-   "reason": "the label repeated the street name"
+   "reason": {
+    "en": "the label repeated the street name"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -27,9 +31,13 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Ash",
-   "entity_description": "Fraxinus excelsior; Dutch name 'es' (plural 'essen')",
+   "entity_description": {
+    "en": "Fraxinus excelsior; Dutch name 'es' (plural 'essen')"
+   },
    "confidence": 0.45,
-   "reason": "the buurt names trees and flowers; 'essen' are ash trees"
+   "reason": {
+    "en": "the buurt names trees and flowers; 'essen' are ash trees"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -39,7 +47,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.3,
-   "reason": "buurt Schildersbuurt Noord names painters; individual not identified"
+   "reason": {
+    "en": "buurt Schildersbuurt Noord names painters; individual not identified"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -47,9 +57,13 @@
    "category": "thing",
    "subcategory": "wood_type",
    "entity_label": "Limba",
-   "entity_description": "Tropical timber (Terminalia superba); the buurt (Notre Dame) names tropical woods",
+   "entity_description": {
+    "en": "Tropical timber (Terminalia superba); the buurt (Notre Dame) names tropical woods"
+   },
    "confidence": 0.5,
-   "reason": "Wikidata matched a Romanian village"
+   "reason": {
+    "en": "Wikidata matched a Romanian village"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -57,10 +71,14 @@
    "category": "person",
    "subcategory": "mayor_local",
    "entity_label": "Eduard van Voorst tot Voorst",
-   "entity_description": "Mayor of Tilburg 1946-1957 (1892-1972)",
+   "entity_description": {
+    "en": "Mayor of Tilburg 1946-1957 (1892-1972)"
+   },
    "confidence": 0.8,
    "source_url": "https://nl.wikipedia.org/wiki/Eduard_van_Voorst_tot_Voorst",
-   "reason": "the maintainer's note from the accuracy audit (2026-11-30); Dutch Wikipedia confirms he was mayor of Tilburg 1946-1957 (not checked for a statement about the road itself)"
+   "reason": {
+    "en": "the maintainer's note from the accuracy audit (2026-11-30); Dutch Wikipedia confirms he was mayor of Tilburg 1946-1957 (not checked for a statement about the road itself)"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -68,9 +86,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Cardinal Bernardus Alfrink",
-   "entity_description": "Archbishop of Utrecht and cardinal (1900-1987)",
+   "entity_description": {
+    "en": "Archbishop of Utrecht and cardinal (1900-1987)"
+   },
    "confidence": 0.85,
-   "reason": "general knowledge, not checked against a naming record; the neighbourhood names Catholic clergy"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the neighbourhood names Catholic clergy"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -80,7 +102,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.7,
-   "reason": "the title says a mayor; which one is not established"
+   "reason": {
+    "en": "the title says a mayor; which one is not established"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -88,9 +112,13 @@
    "category": "person",
    "subcategory": "other",
    "entity_label": "Robert Baden-Powell",
-   "entity_description": "British army officer and founder of the Scout movement (1857-1941)",
+   "entity_description": {
+    "en": "British army officer and founder of the Scout movement (1857-1941)"
+   },
    "confidence": 0.65,
-   "reason": "general knowledge, not checked against a naming record; the usual meaning of a street of that name. Replaces a Wikidata match on a Brazilian guitarist."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the usual meaning of a street of that name. Replaces a Wikidata match on a Brazilian guitarist."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -98,9 +126,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Queen Emma",
-   "entity_description": "Queen consort and regent of the Netherlands (1858-1934)",
+   "entity_description": {
+    "en": "Queen consort and regent of the Netherlands (1858-1934)"
+   },
    "confidence": 0.7,
-   "reason": "general knowledge, not checked against a naming record; the usual meaning of the name; adjoins Hendrikhof. Replaces a Wikidata match on a Frankish queen."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the usual meaning of the name; adjoins Hendrikhof. Replaces a Wikidata match on a Frankish queen."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -110,7 +142,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.75,
-   "reason": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   "reason": {
+    "en": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -120,7 +154,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.75,
-   "reason": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   "reason": {
+    "en": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -130,7 +166,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.75,
-   "reason": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   "reason": {
+    "en": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -138,9 +176,13 @@
    "category": "person",
    "subcategory": "legal_scholar",
    "entity_label": "Hugo Grotius",
-   "entity_description": "Dutch jurist (1583-1645)",
+   "entity_description": {
+    "en": "Dutch jurist (1583-1645)"
+   },
    "confidence": 0.85,
-   "reason": "general knowledge, not checked against a naming record; the usual meaning of the name. Replaces a Wikidata match on a 20th-century conductor."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the usual meaning of the name. Replaces a Wikidata match on a 20th-century conductor."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -148,9 +190,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Isidore of Seville",
-   "entity_description": "Bishop and Doctor of the Church (about 560-636)",
+   "entity_description": {
+    "en": "Bishop and Doctor of the Church (about 560-636)"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; adjoins streets named after Church scholars. Replaces a Wikidata match on an Egyptian priest."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins streets named after Church scholars. Replaces a Wikidata match on an Egyptian priest."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -158,9 +204,13 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Jan van der Heyden",
-   "entity_description": "Dutch painter and inventor (1637-1712)",
+   "entity_description": {
+    "en": "Dutch painter and inventor (1637-1712)"
+   },
    "confidence": 0.8,
-   "reason": "general knowledge, not checked against a naming record; the buurt names painters, inventors or scientists. Replaces a Wikidata match on a 20th-century artist."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the buurt names painters, inventors or scientists. Replaces a Wikidata match on a 20th-century artist."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -168,9 +218,13 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Paul Kruger",
-   "entity_description": "President of the South African Republic (1825-1904)",
+   "entity_description": {
+    "en": "President of the South African Republic (1825-1904)"
+   },
    "confidence": 0.85,
-   "reason": "general knowledge, not checked against a naming record; Boer War streets adjoin or share the buurt. Replaces a Wikidata match on a German jurist."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; Boer War streets adjoin or share the buurt. Replaces a Wikidata match on a German jurist."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -180,7 +234,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.75,
-   "reason": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   "reason": {
+    "en": "a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -188,9 +244,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Vincent",
-   "entity_description": "Christian saint; which Vincent is not established",
+   "entity_description": {
+    "en": "Christian saint; which Vincent is not established"
+   },
    "confidence": 0.65,
-   "reason": "general knowledge, not checked against a naming record; the Latin form used for saints. Replaces a Wikidata match on a 5th-century poet."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the Latin form used for saints. Replaces a Wikidata match on a 5th-century poet."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -198,9 +258,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Vincent",
-   "entity_description": "Christian saint; which Vincent is not established",
+   "entity_description": {
+    "en": "Christian saint; which Vincent is not established"
+   },
    "confidence": 0.65,
-   "reason": "general knowledge, not checked against a naming record; the Latin form used for saints. Replaces a Wikidata match on a 5th-century poet."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the Latin form used for saints. Replaces a Wikidata match on a 5th-century poet."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -208,9 +272,13 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Aphrodite (goddess)",
-   "entity_description": "Greek goddess of love",
+   "entity_description": {
+    "en": "Greek goddess of love"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; adjoins Hestia. The Wikidata match on a person named Aphrodite does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins Hestia. The Wikidata match on a person named Aphrodite does not fit."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -218,9 +286,13 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Aphrodite (goddess)",
-   "entity_description": "Greek goddess of love",
+   "entity_description": {
+    "en": "Greek goddess of love"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; adjoins Hestia. The Wikidata match on a person named Aphrodite does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins Hestia. The Wikidata match on a person named Aphrodite does not fit."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -228,9 +300,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Athanasius of Alexandria",
-   "entity_description": "Church Father and bishop of Alexandria (4th century)",
+   "entity_description": {
+    "en": "Church Father and bishop of Alexandria (4th century)"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; Church scholars; one adjoins Alexandriëstraat. The Wikidata match on a person named Athanasius does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; Church scholars; one adjoins Alexandriëstraat. The Wikidata match on a person named Athanasius does not fit."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -238,9 +314,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Benedict",
-   "entity_description": "Founder of Western monasticism (about 480-547)",
+   "entity_description": {
+    "en": "Founder of Western monasticism (about 480-547)"
+   },
    "confidence": 0.55,
-   "reason": "general knowledge, not checked against a naming record; one among founders of religious orders. The Wikidata match on a person named Benedictus does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; one among founders of religious orders. The Wikidata match on a person named Benedictus does not fit."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -250,7 +330,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Desiderius does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Desiderius does not fit. A person may be meant; which one is not established"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -260,7 +342,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Dionysius does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Dionysius does not fit. A person may be meant; which one is not established"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -270,7 +354,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Eginhard does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Eginhard does not fit. A person may be meant; which one is not established"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -278,9 +364,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Our Lady of Fátima",
-   "entity_description": "The Virgin Mary as venerated at Fátima in Portugal",
+   "entity_description": {
+    "en": "The Virgin Mary as venerated at Fátima in Portugal"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; the usual meaning in Catholic Brabant. The Wikidata match on a person named Fatima does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the usual meaning in Catholic Brabant. The Wikidata match on a person named Fatima does not fit."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -290,7 +380,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Gerardus does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Gerardus does not fit. A person may be meant; which one is not established"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -300,7 +392,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Gerardus does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Gerardus does not fit. A person may be meant; which one is not established"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -310,7 +404,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Gijsbert does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Gijsbert does not fit. A person may be meant; which one is not established"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -318,9 +414,13 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Christoph Willibald Gluck",
-   "entity_description": "German composer (1714-1787)",
+   "entity_description": {
+    "en": "German composer (1714-1787)"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; composer buurten. The Wikidata match on a person named Gluck does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; composer buurten. The Wikidata match on a person named Gluck does not fit."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -328,9 +428,13 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Hector of Troy",
-   "entity_description": "Trojan hero of the Iliad",
+   "entity_description": {
+    "en": "Trojan hero of the Iliad"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; mythology buurten. The Wikidata match on a person named Hector does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; mythology buurten. The Wikidata match on a person named Hector does not fit."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -338,9 +442,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Jerome",
-   "entity_description": "Church Father and Bible translator (about 342-420)",
+   "entity_description": {
+    "en": "Church Father and Bible translator (about 342-420)"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; adjoins Church scholars. The Wikidata match on a person named Hieronymus does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins Church scholars. The Wikidata match on a person named Hieronymus does not fit."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -348,9 +456,13 @@
    "category": "thing",
    "subcategory": null,
    "entity_label": "Indigo (colour)",
-   "entity_description": "Deep blue colour and dye",
+   "entity_description": {
+    "en": "Deep blue colour and dye"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; buurten of colour names. The Wikidata match on a person named Indigo does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; buurten of colour names. The Wikidata match on a person named Indigo does not fit."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -360,7 +472,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Jacoba does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Jacoba does not fit. A person may be meant; which one is not established"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -368,9 +482,13 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Leto (mother of Apollo)",
-   "entity_description": "Mother of Apollo and Artemis in Greek mythology",
+   "entity_description": {
+    "en": "Mother of Apollo and Artemis in Greek mythology"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; adjoins Pollux and Theseus. The Wikidata match on a person named Leto does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins Pollux and Theseus. The Wikidata match on a person named Leto does not fit."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -380,7 +498,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Margaretha does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Margaretha does not fit. A person may be meant; which one is not established"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -390,7 +510,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Mechtildis does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Mechtildis does not fit. A person may be meant; which one is not established"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -398,9 +520,13 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Minos (king of Crete)",
-   "entity_description": "King of Crete in Greek mythology",
+   "entity_description": {
+    "en": "King of Crete in Greek mythology"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; mythology buurt. The Wikidata match on a person named Minos does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; mythology buurt. The Wikidata match on a person named Minos does not fit."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -408,9 +534,13 @@
    "category": "place",
    "subcategory": "region",
    "entity_label": "Saba (Caribbean island)",
-   "entity_description": "Caribbean island of the Netherlands",
+   "entity_description": {
+    "en": "Caribbean island of the Netherlands"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; adjoins Antillean island streets. The Wikidata match on a person named Saba does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins Antillean island streets. The Wikidata match on a person named Saba does not fit."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -418,9 +548,13 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Selene (moon goddess)",
-   "entity_description": "Greek goddess of the moon",
+   "entity_description": {
+    "en": "Greek goddess of the moon"
+   },
    "confidence": 0.55,
-   "reason": "general knowledge, not checked against a naming record; mythology buurt; spelled without e. The Wikidata match on a person named Selen does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; mythology buurt; spelled without e. The Wikidata match on a person named Selen does not fit."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -428,9 +562,13 @@
    "category": "thing",
    "subcategory": "wood_type",
    "entity_label": "Tamarind",
-   "entity_description": "Tropical tree and its wood",
+   "entity_description": {
+    "en": "Tropical tree and its wood"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; buurt of tropical trees and woods. The Wikidata match on a person named Tamarinde does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; buurt of tropical trees and woods. The Wikidata match on a person named Tamarinde does not fit."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -438,9 +576,13 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": "Telegraph",
-   "entity_description": "Device for sending messages over wire",
+   "entity_description": {
+    "en": "Device for sending messages over wire"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; adjoins Telefoon, Televisie. The Wikidata match on a person named Telegraaf does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; adjoins Telefoon, Televisie. The Wikidata match on a person named Telegraaf does not fit."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -450,7 +592,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Wolterbeek does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Wolterbeek does not fit. A person may be meant; which one is not established"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -458,9 +602,13 @@
    "category": "thing",
    "subcategory": "development_concept",
    "entity_label": null,
-   "entity_description": "Trade, industry or profession term",
+   "entity_description": {
+    "en": "Trade, industry or profession term"
+   },
    "confidence": 0.4,
-   "reason": "an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+   "reason": {
+    "en": "an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -468,9 +616,13 @@
    "category": "place",
    "subcategory": "alpine_geography",
    "entity_label": null,
-   "entity_description": "Mountain pass in the Alps",
+   "entity_description": {
+    "en": "Mountain pass in the Alps"
+   },
    "confidence": 0.6,
-   "reason": "the buurt is named after Alpine places and a pas is a mountain pass; set by hand instead of an unnamed local feature"
+   "reason": {
+    "en": "the buurt is named after Alpine places and a pas is a mountain pass; set by hand instead of an unnamed local feature"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -480,7 +632,9 @@
    "entity_label": "convent",
    "entity_description": null,
    "confidence": 0.7,
-   "reason": "a street by a convent; not a mountain"
+   "reason": {
+    "en": "a street by a convent; not a mountain"
+   }
   }
  ]
 }

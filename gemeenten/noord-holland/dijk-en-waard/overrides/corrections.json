@@ -31,7 +31,9 @@
    "category": "person",
    "subcategory": "activist",
    "entity_label": "Anna Polak",
-   "entity_description": "Dutch feminist, director of the bureau for women's work",
+   "entity_description": {
+    "en": "Dutch feminist, director of the bureau for women's work"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -91,7 +93,9 @@
    "category": "person",
    "subcategory": "physician_medical",
    "entity_label": "Charlotte Ruys",
-   "entity_description": "Dutch professor of bacteriology",
+   "entity_description": {
+    "en": "Dutch professor of bacteriology"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -247,7 +251,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Oyster",
-   "entity_description": "Ostreidae; the buurt (Bergse Plaat) names sea life",
+   "entity_description": {
+    "en": "Ostreidae; the buurt (Bergse Plaat) names sea life"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -331,7 +337,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Triton",
-   "entity_description": "sea god of Greek myth",
+   "entity_description": {
+    "en": "sea god of Greek myth"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -367,7 +375,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Jan van Neck",
-   "entity_description": "Dutch painter",
+   "entity_description": {
+    "en": "Dutch painter"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

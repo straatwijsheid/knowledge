@@ -67,7 +67,9 @@
    "category": "place",
    "subcategory": "region",
    "entity_label": "Ommelanden",
-   "entity_description": "the countryside around the city of Groningen",
+   "entity_description": {
+    "en": "the countryside around the city of Groningen"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

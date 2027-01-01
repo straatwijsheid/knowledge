@@ -19,7 +19,9 @@
    "category": "thing",
    "subcategory": "architecture_term",
    "entity_label": null,
-   "entity_description": "Fortification or castle term",
+   "entity_description": {
+    "en": "Fortification or castle term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +45,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or militia term",
+   "entity_description": {
+    "en": "Trade, guild or militia term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +71,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Craft, nautical or defence term",
+   "entity_description": {
+    "en": "Craft, nautical or defence term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -79,7 +85,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade or office term",
+   "entity_description": {
+    "en": "Trade or office term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +123,9 @@
    "category": "thing",
    "subcategory": "archaeology_term",
    "entity_label": null,
-   "entity_description": "Archaeological or historical term",
+   "entity_description": {
+    "en": "Archaeological or historical term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,

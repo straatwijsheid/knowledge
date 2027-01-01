@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Geversdal",
-   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "entity_description": {
+    "en": "stream (OpenStreetMap waterway=stream); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/906786728",
@@ -19,7 +21,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Sickendael",
-   "entity_description": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place",
+   "entity_description": {
+    "en": "ditch (OpenStreetMap waterway=ditch); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/906936571",
@@ -31,7 +35,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Veldschuur",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/10257591242",
@@ -43,7 +49,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Veldschuur",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/10257591242",

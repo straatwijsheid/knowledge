@@ -103,7 +103,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Charles Darwin",
-   "entity_description": "English naturalist",
+   "entity_description": {
+    "en": "English naturalist"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -139,7 +141,9 @@
    "category": "place",
    "subcategory": "castle_estate",
    "entity_label": "Eerde",
-   "entity_description": "estate near Ommen",
+   "entity_description": {
+    "en": "estate near Ommen"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -367,7 +371,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Isaac Newton",
-   "entity_description": "English physicist",
+   "entity_description": {
+    "en": "English physicist"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

@@ -6,9 +6,13 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Bergen op Zoom",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.4,
-   "reason": "Wikidata matched a Norwegian city; the street leads to Bergen op Zoom"
+   "reason": {
+    "en": "Wikidata matched a Norwegian city; the street leads to Bergen op Zoom"
+   }
   },
   {
    "gemeente": "Geertruidenberg",
@@ -16,9 +20,13 @@
    "category": "person",
    "subcategory": "mayor_local",
    "entity_label": "Hermanus Josephus Cornelis Maria Allard",
-   "entity_description": "Mayor of Geertruidenberg 1912-1923 and owner of a local brickworks",
+   "entity_description": {
+    "en": "Mayor of Geertruidenberg 1912-1923 and owner of a local brickworks"
+   },
    "confidence": 0.7,
-   "reason": "the maintainer's note from the accuracy audit (2026-11-30), unverified local knowledge. Replaces a Wikidata match on a painting"
+   "reason": {
+    "en": "the maintainer's note from the accuracy audit (2026-11-30), unverified local knowledge. Replaces a Wikidata match on a painting"
+   }
   },
   {
    "gemeente": "Geertruidenberg",
@@ -26,9 +34,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "William I, Count of Holland",
-   "entity_description": "Count of Holland (about 1167-1222), who granted Geertruidenberg town rights in 1213",
+   "entity_description": {
+    "en": "Count of Holland (about 1167-1222), who granted Geertruidenberg town rights in 1213"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; the name gives the number; replaces William II"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the name gives the number; replaces William II"
+   }
   },
   {
    "gemeente": "Geertruidenberg",
@@ -38,7 +50,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.6,
-   "reason": "Wikidata matched a painter named Van Gaelen; nothing nearby shows which Van Galen is meant"
+   "reason": {
+    "en": "Wikidata matched a painter named Van Gaelen; nothing nearby shows which Van Galen is meant"
+   }
   },
   {
    "gemeente": "Geertruidenberg",
@@ -48,7 +62,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Antonetta does not fit. The word reads as a local name with no namesake"
+   "reason": {
+    "en": "The Wikidata match on a person named Antonetta does not fit. The word reads as a local name with no namesake"
+   }
   },
   {
    "gemeente": "Geertruidenberg",
@@ -58,7 +74,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Emilia does not fit. What the name refers to is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Emilia does not fit. What the name refers to is not established"
+   }
   }
  ]
 }

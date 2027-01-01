@@ -163,7 +163,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Visby",
-   "entity_description": "town on Gotland, Sweden",
+   "entity_description": {
+    "en": "town on Gotland, Sweden"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

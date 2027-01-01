@@ -8,7 +8,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.3,
-   "reason": "Wikidata matched an obscure place abroad; in context this is a local field, farm or road name"
+   "reason": {
+    "en": "Wikidata matched an obscure place abroad; in context this is a local field, farm or road name"
+   }
   },
   {
    "gemeente": "Zundert",
@@ -16,9 +18,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Amand",
-   "entity_description": "Missionary and bishop (7th century)",
+   "entity_description": {
+    "en": "Missionary and bishop (7th century)"
+   },
    "confidence": 0.55,
-   "reason": "general knowledge, not checked against a naming record; the usual saint of the name. The Wikidata match on a person named Amandus does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the usual saint of the name. The Wikidata match on a person named Amandus does not fit."
+   }
   },
   {
    "gemeente": "Zundert",
@@ -28,7 +34,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Den does not fit. The word reads as a local name with no namesake"
+   "reason": {
+    "en": "The Wikidata match on a person named Den does not fit. The word reads as a local name with no namesake"
+   }
   },
   {
    "gemeente": "Zundert",
@@ -38,7 +46,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Mathilda does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Mathilda does not fit. A person may be meant; which one is not established"
+   }
   },
   {
    "gemeente": "Zundert",
@@ -46,9 +56,13 @@
    "category": "thing",
    "subcategory": null,
    "entity_label": "Peat",
-   "entity_description": "Peat, cut from the bog for fuel",
+   "entity_description": {
+    "en": "Peat, cut from the bog for fuel"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; the Dutch word; rural peat roads. The Wikidata match on a person named Turf does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the Dutch word; rural peat roads. The Wikidata match on a person named Turf does not fit."
+   }
   },
   {
    "gemeente": "Zundert",
@@ -56,10 +70,14 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Beemd",
-   "entity_description": "Dutch field-name word for grassland in a stream valley, used in Brabant, Limburg and Belgium",
+   "entity_description": {
+    "en": "Dutch field-name word for grassland in a stream valley, used in Brabant, Limburg and Belgium"
+   },
    "confidence": 0.75,
    "source_url": "https://nl.wikipedia.org/wiki/Beemd",
-   "reason": "same plain name as Eindhoven's Beemdstraat (form submission https://github.com/straatwijsheid/knowledge/issues/33). The linked page supports what the word means; no source states that this street is named for it; that rests on reading the name. The Aa of Weerijs is about 151 m away, there is some grassland nearby, and the street adjoins Stokbeemd. Water and land use as mapped in OpenStreetMap today."
+   "reason": {
+    "en": "same plain name as Eindhoven's Beemdstraat (form submission https://github.com/straatwijsheid/knowledge/issues/33). The linked page supports what the word means; no source states that this street is named for it; that rests on reading the name. The Aa of Weerijs is about 151 m away, there is some grassland nearby, and the street adjoins Stokbeemd. Water and land use as mapped in OpenStreetMap today."
+   }
   }
  ]
 }

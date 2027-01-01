@@ -139,7 +139,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Lemmer",
-   "entity_description": "town in Friesland",
+   "entity_description": {
+    "en": "town in Friesland"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -175,7 +177,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Scheene",
-   "entity_description": "stream in Weststellingwerf",
+   "entity_description": {
+    "en": "stream in Weststellingwerf"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -187,7 +191,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Scheene",
-   "entity_description": "stream in Weststellingwerf",
+   "entity_description": {
+    "en": "stream in Weststellingwerf"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Pine",
-   "entity_description": "Pinus; Dutch name 'den'",
+   "entity_description": {
+    "en": "Pinus; Dutch name 'den'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +45,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Larch",
-   "entity_description": "Larix; Dutch name 'lariks'",
+   "entity_description": {
+    "en": "Larix; Dutch name 'lariks'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +71,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Spruce",
-   "entity_description": "Picea abies; Dutch name 'sparre'",
+   "entity_description": {
+    "en": "Picea abies; Dutch name 'sparre'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -79,7 +85,9 @@
    "category": "thing",
    "subcategory": "fauna_mammal",
    "entity_label": "Fox",
-   "entity_description": "Vulpes vulpes; Dutch name 'vossen'",
+   "entity_description": {
+    "en": "Vulpes vulpes; Dutch name 'vossen'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,

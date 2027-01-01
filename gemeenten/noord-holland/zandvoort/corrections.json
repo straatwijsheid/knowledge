@@ -8,7 +8,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Zandvoort",
@@ -18,7 +20,9 @@
    "entity_label": "bridge",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a street by a bridge; not Bruges"
+   "reason": {
+    "en": "a street by a bridge; not Bruges"
+   }
   },
   {
    "gemeente": "Zandvoort",
@@ -28,7 +32,9 @@
    "entity_label": "Anders Celsius",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a scientist"
+   "reason": {
+    "en": "a scientist"
+   }
   },
   {
    "gemeente": "Zandvoort",
@@ -36,9 +42,13 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Charles Darwin",
-   "entity_description": "British naturalist",
+   "entity_description": {
+    "en": "British naturalist"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Zandvoort",
@@ -48,7 +58,9 @@
    "entity_label": "Jan Frederik Helmers",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after Dutch writers"
+   "reason": {
+    "en": "the neighbourhood is named after Dutch writers"
+   }
   },
   {
    "gemeente": "Zandvoort",
@@ -58,7 +70,9 @@
    "entity_label": "Willem Hofdijk",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after Dutch writers"
+   "reason": {
+    "en": "the neighbourhood is named after Dutch writers"
+   }
   },
   {
    "gemeente": "Zandvoort",
@@ -68,7 +82,9 @@
    "entity_label": "Jan Koper",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Zandvoort",
@@ -78,7 +94,9 @@
    "entity_label": "Gull",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Zandvoort",
@@ -88,7 +106,9 @@
    "entity_label": "Sandrina",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Zandvoort",
@@ -98,7 +118,9 @@
    "entity_label": "Sara Roos",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Zandvoort",
@@ -108,7 +130,9 @@
    "entity_label": "Johan Rudolph Thorbecke",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a statesman"
+   "reason": {
+    "en": "a statesman"
+   }
   },
   {
    "gemeente": "Zandvoort",
@@ -118,7 +142,9 @@
    "entity_label": "Willem Treub",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after Dutch statesmen and politicians"
+   "reason": {
+    "en": "the neighbourhood is named after Dutch statesmen and politicians"
+   }
   },
   {
    "gemeente": "Zandvoort",
@@ -128,7 +154,9 @@
    "entity_label": "Antonie van Leeuwenhoek",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the microscopist"
+   "reason": {
+    "en": "the microscopist"
+   }
   },
   {
    "gemeente": "Zandvoort",
@@ -138,7 +166,9 @@
    "entity_label": "Joost van den Vondel",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the Dutch poet and playwright"
+   "reason": {
+    "en": "the Dutch poet and playwright"
+   }
   }
  ]
 }

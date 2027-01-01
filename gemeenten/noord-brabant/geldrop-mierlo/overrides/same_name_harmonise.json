@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Self-heal",
-   "entity_description": "Prunella vulgaris; Dutch name 'brunel'",
+   "entity_description": {
+    "en": "Prunella vulgaris; Dutch name 'brunel'"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,

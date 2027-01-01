@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade or craft term",
+   "entity_description": {
+    "en": "Trade or craft term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +105,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Willem Schermerhorn",
-   "entity_description": "prime minister of the Netherlands",
+   "entity_description": {
+    "en": "prime minister of the Netherlands"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

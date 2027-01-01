@@ -19,7 +19,9 @@
    "category": "thing",
    "subcategory": "development_concept",
    "entity_label": null,
-   "entity_description": "Trade, industry or profession term",
+   "entity_description": {
+    "en": "Trade, industry or profession term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -211,7 +213,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Waterloo",
-   "entity_description": "battlefield of 1815 in Belgium",
+   "entity_description": {
+    "en": "battlefield of 1815 in Belgium"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

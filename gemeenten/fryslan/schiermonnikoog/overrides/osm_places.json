@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Westerduinen",
-   "entity_description": "natural=scrub (OpenStreetMap natural=scrub); the street is named after this local place",
+   "entity_description": {
+    "en": "natural=scrub (OpenStreetMap natural=scrub); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/relation/1501270",

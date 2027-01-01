@@ -19,7 +19,9 @@
    "category": "place",
    "subcategory": "country",
    "entity_label": "France",
-   "entity_description": "country in Europe",
+   "entity_description": {
+    "en": "country in Europe"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +69,9 @@
    "category": "place",
    "subcategory": "castle_estate",
    "entity_label": "Marquette",
-   "entity_description": "manor house in Heemskerk",
+   "entity_description": {
+    "en": "manor house in Heemskerk"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -127,7 +131,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Weser",
-   "entity_description": "river in Germany",
+   "entity_description": {
+    "en": "river in Germany"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

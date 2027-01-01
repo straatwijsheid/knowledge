@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Oats",
-   "entity_description": "Avena sativa; Dutch name 'haver'",
+   "entity_description": {
+    "en": "Avena sativa; Dutch name 'haver'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +33,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Chicken",
-   "entity_description": "Gallus gallus; Dutch name 'hoen'",
+   "entity_description": {
+    "en": "Gallus gallus; Dutch name 'hoen'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +47,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Chestnut",
-   "entity_description": "Castanea / Aesculus; Dutch name 'kastanje'",
+   "entity_description": {
+    "en": "Castanea / Aesculus; Dutch name 'kastanje'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +73,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Lupin",
-   "entity_description": "Lupinus; Dutch name 'lupine'",
+   "entity_description": {
+    "en": "Lupinus; Dutch name 'lupine'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +111,9 @@
    "category": "thing",
    "subcategory": "fauna_mammal",
    "entity_label": "Fox",
-   "entity_description": "Vulpes vulpes; Dutch name 'vossen'",
+   "entity_description": {
+    "en": "Vulpes vulpes; Dutch name 'vossen'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,

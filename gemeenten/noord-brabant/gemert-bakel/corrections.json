@@ -6,9 +6,13 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Winston Churchill",
-   "entity_description": "British statesman and wartime prime minister (1874-1965)",
+   "entity_description": {
+    "en": "British statesman and wartime prime minister (1874-1965)"
+   },
    "confidence": 0.55,
-   "reason": "Churchill is filed as a statesman with a description, following the maintainer's note from the accuracy audit (2026-11-30) and the Winston Churchilllaan correction"
+   "reason": {
+    "en": "Churchill is filed as a statesman with a description, following the maintainer's note from the accuracy audit (2026-11-30) and the Winston Churchilllaan correction"
+   }
   },
   {
    "gemeente": "Gemert-Bakel",
@@ -16,9 +20,13 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "John F. Kennedy",
-   "entity_description": "President of the United States (1917-1963)",
+   "entity_description": {
+    "en": "President of the United States (1917-1963)"
+   },
    "confidence": 0.85,
-   "reason": "general knowledge, not checked against a naming record; the title and name leave no other likely person"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the title and name leave no other likely person"
+   }
   },
   {
    "gemeente": "Gemert-Bakel",
@@ -28,7 +36,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.7,
-   "reason": "Wikidata matched an Austrian abbot; which Pater Petrus is meant is not established"
+   "reason": {
+    "en": "Wikidata matched an Austrian abbot; which Pater Petrus is meant is not established"
+   }
   },
   {
    "gemeente": "Gemert-Bakel",
@@ -38,7 +48,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Griet does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Griet does not fit. A person may be meant; which one is not established"
+   }
   },
   {
    "gemeente": "Gemert-Bakel",
@@ -48,7 +60,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Kei does not fit. The word reads as a local name with no namesake"
+   "reason": {
+    "en": "The Wikidata match on a person named Kei does not fit. The word reads as a local name with no namesake"
+   }
   },
   {
    "gemeente": "Gemert-Bakel",
@@ -58,7 +72,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Schuts does not fit. The word reads as a local name with no namesake"
+   "reason": {
+    "en": "The Wikidata match on a person named Schuts does not fit. The word reads as a local name with no namesake"
+   }
   },
   {
    "gemeente": "Gemert-Bakel",
@@ -68,7 +84,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a local dyke name, not the city of Kokshetau"
+   "reason": {
+    "en": "a local dyke name, not the city of Kokshetau"
+   }
   }
  ]
 }

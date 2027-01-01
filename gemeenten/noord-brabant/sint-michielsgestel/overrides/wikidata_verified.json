@@ -31,7 +31,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Berlicum",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q2897233",
@@ -103,7 +105,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Schijndel",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q9864",
@@ -127,7 +131,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Simon Vestdijk",
-   "entity_description": "Writer or poet",
+   "entity_description": {
+    "en": "Writer or poet"
+   },
    "confidence": 0.55,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q437782",

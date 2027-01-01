@@ -31,7 +31,9 @@
    "category": "person",
    "subcategory": "military_naval",
    "entity_label": "Cornelis Dirkszoon",
-   "entity_description": "mayor of Monnickendam and fleet commander of 1573",
+   "entity_description": {
+    "en": "mayor of Monnickendam and fleet commander of 1573"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -55,7 +57,9 @@
    "category": "person",
    "subcategory": "other",
    "entity_label": "Jan Nieuwenhuyzen",
-   "entity_description": "founder of the Maatschappij tot Nut van 't Algemeen",
+   "entity_description": {
+    "en": "founder of the Maatschappij tot Nut van 't Algemeen"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

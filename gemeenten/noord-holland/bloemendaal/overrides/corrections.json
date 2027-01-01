@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Jacob Cats",
-   "entity_description": "Dutch poet and statesman",
+   "entity_description": {
+    "en": "Dutch poet and statesman"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "place",
    "subcategory": "region",
    "entity_label": "Ceará",
-   "entity_description": "state of Brazil",
+   "entity_description": {
+    "en": "state of Brazil"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +47,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "De Glip",
-   "entity_description": "neighbourhood of Heemstede",
+   "entity_description": {
+    "en": "neighbourhood of Heemstede"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +73,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "John William Friso",
-   "entity_description": "Prince of Orange",
+   "entity_description": {
+    "en": "Prince of Orange"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

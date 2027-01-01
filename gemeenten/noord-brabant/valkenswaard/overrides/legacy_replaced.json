@@ -19,7 +19,9 @@
    "category": "place",
    "subcategory": "foreign_town",
    "entity_label": "Antwerp",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +33,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade or guild term",
+   "entity_description": {
+    "en": "Trade or guild term"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +47,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Bergeijk",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -91,7 +97,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": null,
-   "entity_description": "Probably named after a person; kind inferred from the buurt 'Geenhoven', where 9 other streets are named after the same kind of person",
+   "entity_description": {
+    "en": "Probably named after a person; kind inferred from the buurt 'Geenhoven', where 9 other streets are named after the same kind of person"
+   },
    "confidence": 0.3,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +111,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Eindhoven",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -127,7 +137,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Geenhoven",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -139,7 +151,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade or guild term",
+   "entity_description": {
+    "en": "Trade or guild term"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -151,7 +165,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade or guild term",
+   "entity_description": {
+    "en": "Trade or guild term"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -211,7 +227,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade or guild term",
+   "entity_description": {
+    "en": "Trade or guild term"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -259,7 +277,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Waalre",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -271,7 +291,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Westerhoven",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -283,7 +305,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Willem-Alexander",
-   "entity_description": "King of the Netherlands",
+   "entity_description": {
+    "en": "King of the Netherlands"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,

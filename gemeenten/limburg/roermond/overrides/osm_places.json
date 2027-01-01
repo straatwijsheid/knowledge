@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "De Tegelarije",
-   "entity_description": "historic=castle (OpenStreetMap historic=castle); the street is named after this local place",
+   "entity_description": {
+    "en": "historic=castle (OpenStreetMap historic=castle); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/290553372",
@@ -19,7 +21,9 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "De Weerd",
-   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "entity_description": {
+    "en": "body of water (OpenStreetMap natural=water); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/113179983",
@@ -31,7 +35,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Hambeek",
-   "entity_description": "stream (OpenStreetMap waterway=stream); the street is named after this local place",
+   "entity_description": {
+    "en": "stream (OpenStreetMap waterway=stream); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/113241331",
@@ -43,7 +49,9 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "Hatenboer",
-   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "entity_description": {
+    "en": "body of water (OpenStreetMap natural=water); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/111354223",
@@ -55,7 +63,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Het Steel",
-   "entity_description": "boundary=protected_area (OpenStreetMap boundary=protected_area); the street is named after this local place",
+   "entity_description": {
+    "en": "boundary=protected_area (OpenStreetMap boundary=protected_area); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/8098869",
@@ -67,7 +77,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Kitskensdal",
-   "entity_description": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place",
+   "entity_description": {
+    "en": "neighbourhood (OpenStreetMap place=neighbourhood); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/8622963952",
@@ -79,7 +91,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Maalbroek",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/10862256922",
@@ -91,7 +105,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Maalbroek",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/10862256922",
@@ -103,7 +119,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Maashaven",
-   "entity_description": "canal (OpenStreetMap waterway=canal); the street is named after this local place",
+   "entity_description": {
+    "en": "canal (OpenStreetMap waterway=canal); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/808738074",
@@ -115,7 +133,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Maas",
-   "entity_description": "river (OpenStreetMap waterway=river); the street is named after this local place",
+   "entity_description": {
+    "en": "river (OpenStreetMap waterway=river); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/231717721",
@@ -127,7 +147,9 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "Oolderhuuske",
-   "entity_description": "body of water (OpenStreetMap natural=water); the street is named after this local place",
+   "entity_description": {
+    "en": "body of water (OpenStreetMap natural=water); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/517772804",
@@ -139,7 +161,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Roer",
-   "entity_description": "river (OpenStreetMap waterway=river); the street is named after this local place",
+   "entity_description": {
+    "en": "river (OpenStreetMap waterway=river); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/106157987",
@@ -151,7 +175,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Roer",
-   "entity_description": "river (OpenStreetMap waterway=river); the street is named after this local place",
+   "entity_description": {
+    "en": "river (OpenStreetMap waterway=river); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/way/808738073",
@@ -163,7 +189,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Straat",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/42195619",
@@ -175,7 +203,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Thuserhof",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/10862279753",
@@ -187,7 +217,9 @@
    "category": "place",
    "subcategory": "local_landscape_feature",
    "entity_label": "Wieler",
-   "entity_description": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place",
+   "entity_description": {
+    "en": "hamlet (OpenStreetMap place=hamlet); the street is named after this local place"
+   },
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/5310370376",

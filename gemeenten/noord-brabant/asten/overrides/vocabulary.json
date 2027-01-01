@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "fungus",
    "entity_label": "Amanieten",
-   "entity_description": "Fungus",
+   "entity_description": {
+    "en": "Fungus"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,

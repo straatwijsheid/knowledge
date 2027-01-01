@@ -55,7 +55,9 @@
    "category": "person",
    "subcategory": "engineer",
    "entity_label": "Henry Bessemer",
-   "entity_description": "British inventor of a steel process",
+   "entity_description": {
+    "en": "British inventor of a steel process"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -151,7 +153,9 @@
    "category": "place",
    "subcategory": "other",
    "entity_label": "France",
-   "entity_description": "country in Europe",
+   "entity_description": {
+    "en": "country in Europe"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -223,7 +227,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Lord Kelvin",
-   "entity_description": "British physicist",
+   "entity_description": {
+    "en": "British physicist"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

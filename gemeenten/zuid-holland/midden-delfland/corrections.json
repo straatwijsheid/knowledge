@@ -8,7 +8,9 @@
    "entity_label": "bridge",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a street by a bridge; not Bruges"
+   "reason": {
+    "en": "a street by a bridge; not Bruges"
+   }
   },
   {
    "gemeente": "Midden-Delfland",
@@ -18,7 +20,9 @@
    "entity_label": "Willem Hofdijk",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after Dutch writers"
+   "reason": {
+    "en": "the neighbourhood is named after Dutch writers"
+   }
   },
   {
    "gemeente": "Midden-Delfland",
@@ -28,7 +32,9 @@
    "entity_label": "Maria Bachman",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Midden-Delfland",
@@ -38,7 +44,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Midden-Delfland",
@@ -48,7 +56,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   }
  ]
 }

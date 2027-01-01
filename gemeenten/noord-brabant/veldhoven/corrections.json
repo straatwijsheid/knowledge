@@ -6,9 +6,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Cecilia",
-   "entity_description": "Martyr and patron saint of music",
+   "entity_description": {
+    "en": "Martyr and patron saint of music"
+   },
    "confidence": 0.55,
-   "reason": "general knowledge, not checked against a naming record; church-term buurt. The Wikidata match on a person named Caecilia does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; church-term buurt. The Wikidata match on a person named Caecilia does not fit."
+   }
   },
   {
    "gemeente": "Veldhoven",
@@ -16,9 +20,13 @@
    "category": "thing",
    "subcategory": "astronomy",
    "entity_label": "Sirius (star)",
-   "entity_description": "The brightest star in the night sky",
+   "entity_description": {
+    "en": "The brightest star in the night sky"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; astronomy buurt. The Wikidata match on a person named Sirius does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; astronomy buurt. The Wikidata match on a person named Sirius does not fit."
+   }
   }
  ]
 }

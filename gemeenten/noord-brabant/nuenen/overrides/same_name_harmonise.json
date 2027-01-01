@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "astronomy",
    "entity_label": "stars",
-   "entity_description": "Dutch 'sterren' = stars, a generic concept rather than a single object",
+   "entity_description": {
+    "en": "Dutch 'sterren' = stars, a generic concept rather than a single object"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,

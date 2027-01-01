@@ -8,7 +8,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a tree"
+   "reason": {
+    "en": "a tree"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -18,7 +20,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -28,7 +32,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -38,7 +44,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a woman named in the street; which one is not confirmed"
+   "reason": {
+    "en": "a woman named in the street; which one is not confirmed"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -48,7 +56,9 @@
    "entity_label": "Antares",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the faraway place of the same name"
+   "reason": {
+    "en": "a thing, not the faraway place of the same name"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -58,7 +68,9 @@
    "entity_label": "Betelgeuse",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the faraway place of the same name"
+   "reason": {
+    "en": "a thing, not the faraway place of the same name"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -68,7 +80,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -76,9 +90,13 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Niels Bohr",
-   "entity_description": "Danish physicist",
+   "entity_description": {
+    "en": "Danish physicist"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -88,7 +106,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -98,7 +118,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a star of the constellation Gemini"
+   "reason": {
+    "en": "a star of the constellation Gemini"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -108,7 +130,9 @@
    "entity_label": "Columbia River",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the river; the automatic match named something else"
+   "reason": {
+    "en": "the river; the automatic match named something else"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -118,7 +142,9 @@
    "entity_label": "D. Los",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -128,7 +154,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word; not a person or place"
+   "reason": {
+    "en": "an ordinary word; not a person or place"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -138,7 +166,9 @@
    "entity_label": "Deneb",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the faraway place of the same name"
+   "reason": {
+    "en": "a thing, not the faraway place of the same name"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -148,7 +178,9 @@
    "entity_label": "Gambia",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the river; the automatic match named something else"
+   "reason": {
+    "en": "the river; the automatic match named something else"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -158,7 +190,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -168,7 +202,9 @@
    "entity_label": "Hosta",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the faraway place of the same name"
+   "reason": {
+    "en": "a thing, not the faraway place of the same name"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -178,7 +214,9 @@
    "entity_label": "Hélène Mercier",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -188,7 +226,9 @@
    "entity_label": "Jacob van den Berg",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -198,7 +238,9 @@
    "entity_label": "Johanna van Breugel",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -208,7 +250,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "planet names"
+   "reason": {
+    "en": "planet names"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -218,7 +262,9 @@
    "entity_label": "Kaatje Mol",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -228,7 +274,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -238,7 +286,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -248,7 +298,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a tree"
+   "reason": {
+    "en": "a tree"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -258,7 +310,9 @@
    "entity_label": "Magda Janssen",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -268,7 +322,9 @@
    "entity_label": "Mary Sullivan",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -278,7 +334,9 @@
    "entity_label": "Milky Way",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the Milky Way, or a milk route; the label named the river Melk"
+   "reason": {
+    "en": "the Milky Way, or a milk route; the label named the river Melk"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -288,7 +346,9 @@
    "entity_label": "Felix Mendelssohn",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a composer"
+   "reason": {
+    "en": "a composer"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -298,7 +358,9 @@
    "entity_label": "Isaac Newton",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "named after a person; not a place of the same name"
+   "reason": {
+    "en": "named after a person; not a place of the same name"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -308,7 +370,9 @@
    "entity_label": "Niger",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the river; the automatic match named something else"
+   "reason": {
+    "en": "the river; the automatic match named something else"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -318,7 +382,9 @@
    "entity_label": "Jacques Offenbach",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "named after a person; not a place of the same name"
+   "reason": {
+    "en": "named after a person; not a place of the same name"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -328,7 +394,9 @@
    "entity_label": "Elephant",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the faraway place of the same name"
+   "reason": {
+    "en": "a thing, not the faraway place of the same name"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -338,7 +406,9 @@
    "entity_label": "Piet Pieterszoon Hein",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a Dutch naval officer"
+   "reason": {
+    "en": "a Dutch naval officer"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -348,7 +418,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a star of the constellation Gemini"
+   "reason": {
+    "en": "a star of the constellation Gemini"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -358,7 +430,9 @@
    "entity_label": "Rotterdamsche Tramweg Maatschappij",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the faraway place of the same name"
+   "reason": {
+    "en": "a thing, not the faraway place of the same name"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -368,7 +442,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -378,7 +454,9 @@
    "entity_label": "Roadstead",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the faraway place of the same name"
+   "reason": {
+    "en": "a thing, not the faraway place of the same name"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -388,7 +466,9 @@
    "entity_label": "knight",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "knights; not a place"
+   "reason": {
+    "en": "knights; not a place"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -398,7 +478,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -408,7 +490,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a sign of the zodiac"
+   "reason": {
+    "en": "a sign of the zodiac"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -418,7 +502,9 @@
    "entity_label": "Igor Stravinsky",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a composer"
+   "reason": {
+    "en": "a composer"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -428,7 +514,9 @@
    "entity_label": "Johan Rudolph Thorbecke",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a statesman"
+   "reason": {
+    "en": "a statesman"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -438,7 +526,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after music"
+   "reason": {
+    "en": "the neighbourhood is named after music"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -446,9 +536,13 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Joost van den Vondel",
-   "entity_description": "Dutch poet and playwright",
+   "entity_description": {
+    "en": "Dutch poet and playwright"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -458,7 +552,9 @@
    "entity_label": "Floor Wibaut",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after Dutch statesmen and politicians"
+   "reason": {
+    "en": "the neighbourhood is named after Dutch statesmen and politicians"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -468,7 +564,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "Churchill is honoured as the wartime prime minister, not as a painter or soldier (the occupation priority picked those); OSM supplies the namesake"
+   "reason": {
+    "en": "Churchill is honoured as the wartime prime minister, not as a painter or soldier (the occupation priority picked those); OSM supplies the namesake"
+   }
   },
   {
    "gemeente": "Nissewaard",
@@ -478,7 +576,9 @@
    "entity_label": "Zambezi",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the river; the automatic match named something else"
+   "reason": {
+    "en": "the river; the automatic match named something else"
+   }
   }
  ]
 }

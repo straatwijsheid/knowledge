@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Wolfgang Amadeus Mozart",
-   "entity_description": "Austrian composer of the Classical period (1756–1791)",
+   "entity_description": {
+    "en": "Austrian composer of the Classical period (1756–1791)"
+   },
    "confidence": 0.85,
    "source": "osm_etymology",
    "source_url": "https://www.wikidata.org/wiki/Q254",

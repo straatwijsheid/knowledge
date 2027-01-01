@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Winston Churchill",
-   "entity_description": "British statesman and wartime prime minister (1874-1965)",
+   "entity_description": {
+    "en": "British statesman and wartime prime minister (1874-1965)"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +69,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "John F. Kennedy",
-   "entity_description": "President of the United States (1917-1963)",
+   "entity_description": {
+    "en": "President of the United States (1917-1963)"
+   },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,

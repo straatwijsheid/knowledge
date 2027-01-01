@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "fauna_butterfly",
    "entity_label": "Butterfly",
-   "entity_description": "Lepidoptera; Dutch name 'vlinder'",
+   "entity_description": {
+    "en": "Lepidoptera; Dutch name 'vlinder'"
+   },
    "confidence": 0.54,
    "source": "claude_knowledge",
    "source_url": null,

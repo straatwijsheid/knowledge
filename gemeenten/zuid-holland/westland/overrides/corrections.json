@@ -19,7 +19,9 @@
    "category": "thing",
    "subcategory": "development_concept",
    "entity_label": null,
-   "entity_description": "Trade, industry or profession term",
+   "entity_description": {
+    "en": "Trade, industry or profession term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +33,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Asia",
-   "entity_description": "continent",
+   "entity_description": {
+    "en": "continent"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +71,9 @@
    "category": "person",
    "subcategory": "explorer",
    "entity_label": "Cornelis de Houtman",
-   "entity_description": "Dutch explorer",
+   "entity_description": {
+    "en": "Dutch explorer"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -163,7 +169,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Kalahari",
-   "entity_description": "desert in southern Africa",
+   "entity_description": {
+    "en": "desert in southern Africa"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -247,7 +255,9 @@
    "category": "place",
    "subcategory": "country",
    "entity_label": "Morocco",
-   "entity_description": "country in North Africa",
+   "entity_description": {
+    "en": "country in North Africa"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -259,7 +269,9 @@
    "category": "place",
    "subcategory": "country",
    "entity_label": "Morocco",
-   "entity_description": "country in North Africa",
+   "entity_description": {
+    "en": "country in North Africa"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -271,7 +283,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Jacques Offenbach",
-   "entity_description": "composer",
+   "entity_description": {
+    "en": "composer"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -415,7 +429,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Tanami Desert",
-   "entity_description": "desert in Australia",
+   "entity_description": {
+    "en": "desert in Australia"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -559,7 +575,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Sand Motor",
-   "entity_description": "artificial sandbank off the South Holland coast",
+   "entity_description": {
+    "en": "artificial sandbank off the South Holland coast"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Broom",
-   "entity_description": "Cytisus scoparius; Dutch name 'brem'",
+   "entity_description": {
+    "en": "Cytisus scoparius; Dutch name 'brem'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Hercules",
-   "entity_description": "Mythological figure or deity",
+   "entity_description": {
+    "en": "Mythological figure or deity"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +35,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Charlock",
-   "entity_description": "Sinapis arvensis; Dutch name 'herik'",
+   "entity_description": {
+    "en": "Sinapis arvensis; Dutch name 'herik'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +49,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Juno",
-   "entity_description": "Mythological figure or deity",
+   "entity_description": {
+    "en": "Mythological figure or deity"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -55,7 +63,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Tit",
-   "entity_description": "Paridae; Dutch name 'mees'",
+   "entity_description": {
+    "en": "Paridae; Dutch name 'mees'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +77,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Orache",
-   "entity_description": "Atriplex; Dutch name 'melde'",
+   "entity_description": {
+    "en": "Atriplex; Dutch name 'melde'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,

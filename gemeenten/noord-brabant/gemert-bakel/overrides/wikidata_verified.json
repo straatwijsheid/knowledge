@@ -31,7 +31,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Elsendorp",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q1975061",
@@ -67,7 +69,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Oploo",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.4,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q2017122",
@@ -79,7 +83,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Jacques Perk",
-   "entity_description": "Identified from the name; the buurt 'Gemert-Noord' has 7 other streets named after the same kind of person",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Gemert-Noord' has 7 other streets named after the same kind of person"
+   },
    "confidence": 0.5,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q1622474",
@@ -103,7 +109,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Pieter van Musschenbroek",
-   "entity_description": "Dutch physicist (1692-1761)",
+   "entity_description": {
+    "en": "Dutch physicist (1692-1761)"
+   },
    "confidence": 0.45,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q176206",
@@ -115,7 +123,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Joost van den Vondel",
-   "entity_description": "Dutch poet and playwright (1587-1679)",
+   "entity_description": {
+    "en": "Dutch poet and playwright (1587-1679)"
+   },
    "confidence": 0.6,
    "source": "wikidata",
    "source_url": "https://www.wikidata.org/wiki/Q312673",

@@ -6,9 +6,13 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Luna",
-   "entity_description": "Roman goddess of the moon",
+   "entity_description": {
+    "en": "Roman goddess of the moon"
+   },
    "confidence": 0.75,
-   "reason": "the moon goddess: the neighbouring streets are planets and their gods"
+   "reason": {
+    "en": "the moon goddess: the neighbouring streets are planets and their gods"
+   }
   }
  ]
 }

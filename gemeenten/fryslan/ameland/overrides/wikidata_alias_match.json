@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Jan van Eyck",
-   "entity_description": "Flemish painter (c.1390–1441)",
+   "entity_description": {
+    "en": "Flemish painter (c.1390–1441)"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": "https://www.wikidata.org/wiki/Q102272",

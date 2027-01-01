@@ -19,7 +19,9 @@
    "category": "person",
    "subcategory": "architect_or_historian",
    "entity_label": "Alvar Aalto",
-   "entity_description": "Identified from the name; the buurt 'Hoge Akker' has 5 other streets named after the same kind of person",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Hoge Akker' has 5 other streets named after the same kind of person"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +33,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Aardbei",
-   "entity_description": "Fruit orchard",
+   "entity_description": {
+    "en": "Fruit orchard"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +107,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Pieter Aertsen",
-   "entity_description": "Identified from the name; the buurt 'West 2' has 18 other streets named after the same kind of person",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'West 2' has 18 other streets named after the same kind of person"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -127,7 +133,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Field bindweed",
-   "entity_description": "Convolvulus arvensis; Dutch name 'akkerwinde'",
+   "entity_description": {
+    "en": "Convolvulus arvensis; Dutch name 'akkerwinde'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -139,7 +147,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Anemone",
-   "entity_description": "Anemone; Dutch name 'anemoon'",
+   "entity_description": {
+    "en": "Anemone; Dutch name 'anemoon'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -151,7 +161,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Carnation (pink)",
-   "entity_description": "Dianthus; Dutch name 'anjer'",
+   "entity_description": {
+    "en": "Dianthus; Dutch name 'anjer'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -163,7 +175,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Appel",
-   "entity_description": "Fruit orchard",
+   "entity_description": {
+    "en": "Fruit orchard"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -187,7 +201,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Aster",
-   "entity_description": "Aster; Dutch name 'aster'",
+   "entity_description": {
+    "en": "Aster; Dutch name 'aster'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -199,7 +215,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Azalea",
-   "entity_description": "Rhododendron; Dutch name 'azalea'",
+   "entity_description": {
+    "en": "Rhododendron; Dutch name 'azalea'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -223,7 +241,9 @@
    "category": "person",
    "subcategory": "explorer",
    "entity_label": "Willem Barentsz",
-   "entity_description": "Identified from the name; the buurt 'West 2' has 4 other streets named after the same kind of person",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'West 2' has 4 other streets named after the same kind of person"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -235,7 +255,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Béla Bartók",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -259,7 +281,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Ludwig van Beethoven",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -271,7 +295,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Begonia",
-   "entity_description": "Begonia; Dutch name 'begonia'",
+   "entity_description": {
+    "en": "Begonia; Dutch name 'begonia'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -307,7 +333,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill term",
+   "entity_description": {
+    "en": "Mill term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -331,7 +359,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Birch",
-   "entity_description": "Betula; Dutch name 'berk'",
+   "entity_description": {
+    "en": "Betula; Dutch name 'berk'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -343,7 +373,9 @@
    "category": "person",
    "subcategory": "architect_or_historian",
    "entity_label": "H.P. Berlage",
-   "entity_description": "Identified from the name; the buurt 'Hoge Akker' has 5 other streets named after the same kind of person",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Hoge Akker' has 5 other streets named after the same kind of person"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -355,7 +387,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Bessen",
-   "entity_description": "Fruit orchard",
+   "entity_description": {
+    "en": "Fruit orchard"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -367,7 +401,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Beech",
-   "entity_description": "Fagus sylvatica; Dutch name 'beuken'",
+   "entity_description": {
+    "en": "Fagus sylvatica; Dutch name 'beuken'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -379,7 +415,9 @@
    "category": "thing",
    "subcategory": "fauna_mammal",
    "entity_label": "Beaver",
-   "entity_description": "Castor fiber; Dutch name 'bever'",
+   "entity_description": {
+    "en": "Castor fiber; Dutch name 'bever'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -403,7 +441,9 @@
    "category": "thing",
    "subcategory": "flora_herb",
    "entity_label": "Chives",
-   "entity_description": "Herb garden",
+   "entity_description": {
+    "en": "Herb garden"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -415,7 +455,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Rushes",
-   "entity_description": "Juncus; Dutch name 'biezen'",
+   "entity_description": {
+    "en": "Juncus; Dutch name 'biezen'"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -463,7 +505,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Georges Bizet",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -499,7 +543,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Johannes Bosboom",
-   "entity_description": "Identified from the name; the buurt 'West 2' has 18 other streets named after the same kind of person",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'West 2' has 18 other streets named after the same kind of person"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -523,7 +569,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Buttercup",
-   "entity_description": "Ranunculus; Dutch name 'boterbloem'",
+   "entity_description": {
+    "en": "Ranunculus; Dutch name 'boterbloem'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -547,7 +595,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": null,
-   "entity_description": "Probably named after a person; kind inferred from the buurt 'West 2', where 16 other streets are named after the same kind of person",
+   "entity_description": {
+    "en": "Probably named after a person; kind inferred from the buurt 'West 2', where 16 other streets are named after the same kind of person"
+   },
    "confidence": 0.3,
    "source": "claude_knowledge",
    "source_url": null,
@@ -571,7 +621,9 @@
    "category": "person",
    "subcategory": "military",
    "entity_label": "Omar Bradley",
-   "entity_description": "Identified from the name; the buurt 'Hoge Akker' has 2 other streets named after the same kind of person",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Hoge Akker' has 2 other streets named after the same kind of person"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -583,7 +635,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Johannes Brahms",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -607,7 +661,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "George Hendrik Breitner",
-   "entity_description": "Painter",
+   "entity_description": {
+    "en": "Painter"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -619,7 +675,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Broom",
-   "entity_description": "Cytisus scoparius; Dutch name 'brem'",
+   "entity_description": {
+    "en": "Cytisus scoparius; Dutch name 'brem'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -643,7 +701,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Frédéric Chopin",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -655,7 +715,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Winston Churchill",
-   "entity_description": "Identified from the name; the buurt 'Hoge Akker' has 2 other streets named after the same kind of person",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Hoge Akker' has 2 other streets named after the same kind of person"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -667,7 +729,9 @@
    "category": "thing",
    "subcategory": "instrument",
    "entity_label": "Cimbaal",
-   "entity_description": "Musical instrument",
+   "entity_description": {
+    "en": "Musical instrument"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -679,7 +743,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Citroen",
-   "entity_description": "Fruit orchard",
+   "entity_description": {
+    "en": "Fruit orchard"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -703,7 +769,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Crocus",
-   "entity_description": "Crocus; Dutch name 'crocus'",
+   "entity_description": {
+    "en": "Crocus; Dutch name 'crocus'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -715,7 +783,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Dahlia",
-   "entity_description": "Dahlia; Dutch name 'dahlia'",
+   "entity_description": {
+    "en": "Dahlia; Dutch name 'dahlia'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -751,7 +821,9 @@
    "category": "thing",
    "subcategory": "fauna_mammal",
    "entity_label": "Badger",
-   "entity_description": "Meles meles; Dutch name 'das'",
+   "entity_description": {
+    "en": "Meles meles; Dutch name 'das'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -763,7 +835,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Alder",
-   "entity_description": "Alnus glutinosa; Dutch name 'els'",
+   "entity_description": {
+    "en": "Alnus glutinosa; Dutch name 'els'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -775,7 +849,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Shoemaking term",
+   "entity_description": {
+    "en": "Shoemaking term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -799,7 +875,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Shoemaking term",
+   "entity_description": {
+    "en": "Shoemaking term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -811,7 +889,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Shoemaking term",
+   "entity_description": {
+    "en": "Shoemaking term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -823,7 +903,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Shoemaking term",
+   "entity_description": {
+    "en": "Shoemaking term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -847,7 +929,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Shoemaking term",
+   "entity_description": {
+    "en": "Shoemaking term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -859,7 +943,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Thistle",
-   "entity_description": "Cirsium; Dutch name 'distel'",
+   "entity_description": {
+    "en": "Cirsium; Dutch name 'distel'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -931,7 +1017,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Druiven",
-   "entity_description": "Fruit orchard",
+   "entity_description": {
+    "en": "Fruit orchard"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -943,7 +1031,9 @@
    "category": "person",
    "subcategory": "architect_or_historian",
    "entity_label": "Willem Dudok",
-   "entity_description": "Identified from the name; the buurt 'Hoge Akker' has 5 other streets named after the same kind of person",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Hoge Akker' has 5 other streets named after the same kind of person"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -979,7 +1069,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Henri Dunant",
-   "entity_description": "Scientist or inventor",
+   "entity_description": {
+    "en": "Scientist or inventor"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1003,7 +1095,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Duck",
-   "entity_description": "Anas platyrhynchos; Dutch name 'eenden'",
+   "entity_description": {
+    "en": "Anas platyrhynchos; Dutch name 'eenden'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1015,7 +1109,9 @@
    "category": "thing",
    "subcategory": "fauna_mammal",
    "entity_label": "Hedgehog",
-   "entity_description": "Erinaceus europaeus; Dutch name 'egel'",
+   "entity_description": {
+    "en": "Erinaceus europaeus; Dutch name 'egel'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1027,7 +1123,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Oak",
-   "entity_description": "Quercus; Dutch name 'eik'",
+   "entity_description": {
+    "en": "Quercus; Dutch name 'eik'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1051,7 +1149,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Magpie",
-   "entity_description": "Pica pica; Dutch name 'ekster'",
+   "entity_description": {
+    "en": "Pica pica; Dutch name 'ekster'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1087,7 +1187,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Maple",
-   "entity_description": "Acer; Dutch name 'esdoorn'",
+   "entity_description": {
+    "en": "Acer; Dutch name 'esdoorn'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1111,7 +1213,9 @@
    "category": "person",
    "subcategory": "military_naval_or_politician",
    "entity_label": "Evertsen family (Dutch admirals)",
-   "entity_description": "Chosen because the buurt 'West 2' has 4 other streets named after the same kind of person; other gemeenten' same-named streets agree (name is shared by several people/titles, so only the kind of namesake is asserted)",
+   "entity_description": {
+    "en": "Chosen because the buurt 'West 2' has 4 other streets named after the same kind of person; other gemeenten' same-named streets agree (name is shared by several people/titles, so only the kind of namesake is asserted)"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1123,7 +1227,9 @@
    "category": "thing",
    "subcategory": "instrument",
    "entity_label": "Fagot",
-   "entity_description": "Musical instrument",
+   "entity_description": {
+    "en": "Musical instrument"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1135,7 +1241,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Pheasant",
-   "entity_description": "Phasianus colchicus; Dutch name 'fazant'",
+   "entity_description": {
+    "en": "Phasianus colchicus; Dutch name 'fazant'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1147,7 +1255,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Freesia",
-   "entity_description": "Freesia; Dutch name 'fresia'",
+   "entity_description": {
+    "en": "Freesia; Dutch name 'fresia'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1183,7 +1293,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Goose",
-   "entity_description": "Anser; Dutch name 'ganzen'",
+   "entity_description": {
+    "en": "Anser; Dutch name 'ganzen'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1231,7 +1343,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Gerrit Dou",
-   "entity_description": "Painter",
+   "entity_description": {
+    "en": "Painter"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1243,7 +1357,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Gladiolus",
-   "entity_description": "Gladiolus; Dutch name 'gladiolus'",
+   "entity_description": {
+    "en": "Gladiolus; Dutch name 'gladiolus'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1267,7 +1383,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Harebell",
-   "entity_description": "Campanula rotundifolia; Dutch name 'grasklokje'",
+   "entity_description": {
+    "en": "Campanula rotundifolia; Dutch name 'grasklokje'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1291,7 +1409,9 @@
    "category": "person",
    "subcategory": "architect_or_historian",
    "entity_label": "Walter Gropius",
-   "entity_description": "Identified from the name; the buurt 'Hoge Akker' has 5 other streets named after the same kind of person",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Hoge Akker' has 5 other streets named after the same kind of person"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1315,7 +1435,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Black-tailed godwit",
-   "entity_description": "Limosa limosa; Dutch name 'grutto'",
+   "entity_description": {
+    "en": "Limosa limosa; Dutch name 'grutto'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1327,7 +1449,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Hedge bindweed",
-   "entity_description": "Calystegia sepium; Dutch name 'haagwinde'",
+   "entity_description": {
+    "en": "Calystegia sepium; Dutch name 'haagwinde'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1399,7 +1523,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": null,
-   "entity_description": "Probably named after a person; kind inferred from the buurt 'West 2', where 16 other streets are named after the same kind of person",
+   "entity_description": {
+    "en": "Probably named after a person; kind inferred from the buurt 'West 2', where 16 other streets are named after the same kind of person"
+   },
    "confidence": 0.3,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1411,7 +1537,9 @@
    "category": "thing",
    "subcategory": "fauna_mammal",
    "entity_label": "Deer",
-   "entity_description": "Cervus elaphus; Dutch name 'hert'",
+   "entity_description": {
+    "en": "Cervus elaphus; Dutch name 'hert'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1471,7 +1599,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Meindert Hobbema",
-   "entity_description": "Painter",
+   "entity_description": {
+    "en": "Painter"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1507,7 +1637,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade or industry term",
+   "entity_description": {
+    "en": "Trade or industry term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1615,7 +1747,9 @@
    "category": "person",
    "subcategory": "architect_or_historian",
    "entity_label": "Victor Horta",
-   "entity_description": "Identified from the name; the buurt 'Hoge Akker' has 5 other streets named after the same kind of person",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Hoge Akker' has 5 other streets named after the same kind of person"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1627,7 +1761,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Hydrangea",
-   "entity_description": "Hydrangea; Dutch name 'hortensia'",
+   "entity_description": {
+    "en": "Hydrangea; Dutch name 'hortensia'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1639,7 +1775,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": null,
-   "entity_description": "Probably named after a person; kind inferred from the buurt 'West 2', where 16 other streets are named after the same kind of person",
+   "entity_description": {
+    "en": "Probably named after a person; kind inferred from the buurt 'West 2', where 16 other streets are named after the same kind of person"
+   },
    "confidence": 0.3,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1651,7 +1789,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Eurasian woodcock",
-   "entity_description": "Scolopax rusticola; Dutch name 'houtsnip'",
+   "entity_description": {
+    "en": "Scolopax rusticola; Dutch name 'houtsnip'"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1675,7 +1815,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Kingfisher",
-   "entity_description": "Alcedo atthis; Dutch name 'ijsvogel'",
+   "entity_description": {
+    "en": "Alcedo atthis; Dutch name 'ijsvogel'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1699,7 +1841,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Jozef Israëls",
-   "entity_description": "Painter",
+   "entity_description": {
+    "en": "Painter"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1735,7 +1879,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Hieronymus Bosch",
-   "entity_description": "Painter",
+   "entity_description": {
+    "en": "Painter"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1771,7 +1917,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Jupiter",
-   "entity_description": "Mythological figure or deity",
+   "entity_description": {
+    "en": "Mythological figure or deity"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1783,7 +1931,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Emmerich Kálmán",
-   "entity_description": "Identified from the name; the buurt 'West 2' has 17 other streets named after the same kind of person",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'West 2' has 17 other streets named after the same kind of person"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1795,7 +1945,9 @@
    "category": "thing",
    "subcategory": "flora_herb",
    "entity_label": "Calamus",
-   "entity_description": "Herb garden",
+   "entity_description": {
+    "en": "Herb garden"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1855,7 +2007,9 @@
    "category": "thing",
    "subcategory": "religious_order",
    "entity_label": "Kapucijnen",
-   "entity_description": "Religious order",
+   "entity_description": {
+    "en": "Religious order"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1867,7 +2021,9 @@
    "category": "thing",
    "subcategory": "religious_order",
    "entity_label": "Karmelieten",
-   "entity_description": "Religious order",
+   "entity_description": {
+    "en": "Religious order"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1879,7 +2035,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Chestnut",
-   "entity_description": "Castanea / Aesculus; Dutch name 'kastanje'",
+   "entity_description": {
+    "en": "Castanea / Aesculus; Dutch name 'kastanje'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1891,7 +2049,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": null,
-   "entity_description": "Probably named after a person; kind inferred from the buurt 'West 2', where 16 other streets are named after the same kind of person",
+   "entity_description": {
+    "en": "Probably named after a person; kind inferred from the buurt 'West 2', where 16 other streets are named after the same kind of person"
+   },
    "confidence": 0.3,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1951,7 +2111,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Kersen",
-   "entity_description": "Fruit orchard",
+   "entity_description": {
+    "en": "Fruit orchard"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1963,7 +2125,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Northern lapwing",
-   "entity_description": "Vanellus vanellus; Dutch name 'kievit'",
+   "entity_description": {
+    "en": "Vanellus vanellus; Dutch name 'kievit'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1975,7 +2139,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Corn poppy",
-   "entity_description": "Papaver rhoeas; Dutch name 'klaproos'",
+   "entity_description": {
+    "en": "Papaver rhoeas; Dutch name 'klaproos'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1999,7 +2165,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Clover",
-   "entity_description": "Trifolium; Dutch name 'klaver'",
+   "entity_description": {
+    "en": "Trifolium; Dutch name 'klaver'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2035,7 +2203,9 @@
    "category": "thing",
    "subcategory": "vessel_type",
    "entity_label": "Klipper",
-   "entity_description": "Vessel type",
+   "entity_description": {
+    "en": "Vessel type"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2071,7 +2241,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Ragged robin",
-   "entity_description": "Silene flos-cuculi; Dutch name 'koekoeksbloem'",
+   "entity_description": {
+    "en": "Silene flos-cuculi; Dutch name 'koekoeksbloem'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2083,7 +2255,9 @@
    "category": "thing",
    "subcategory": "fauna_mammal",
    "entity_label": "Rabbit",
-   "entity_description": "Oryctolagus cuniculus; Dutch name 'konijn'",
+   "entity_description": {
+    "en": "Oryctolagus cuniculus; Dutch name 'konijn'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2095,7 +2269,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Cornflower",
-   "entity_description": "Centaurea cyanus; Dutch name 'korenbloem'",
+   "entity_description": {
+    "en": "Centaurea cyanus; Dutch name 'korenbloem'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2131,7 +2307,9 @@
    "category": "thing",
    "subcategory": "flora_herb",
    "entity_label": "Herbs",
-   "entity_description": "Herb garden",
+   "entity_description": {
+    "en": "Herb garden"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2143,7 +2321,9 @@
    "category": "thing",
    "subcategory": "religious_order",
    "entity_label": "Kruisheren",
-   "entity_description": "Religious order",
+   "entity_description": {
+    "en": "Religious order"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2155,7 +2335,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Common quail",
-   "entity_description": "Coturnix coturnix; Dutch name 'kwartel'",
+   "entity_description": {
+    "en": "Coturnix coturnix; Dutch name 'kwartel'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2215,7 +2397,9 @@
    "category": "thing",
    "subcategory": "flora_herb",
    "entity_label": "Lavender",
-   "entity_description": "Herb garden",
+   "entity_description": {
+    "en": "Herb garden"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2227,7 +2411,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Skylark",
-   "entity_description": "Alauda arvensis; Dutch name 'leeuwerik'",
+   "entity_description": {
+    "en": "Alauda arvensis; Dutch name 'leeuwerik'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2239,7 +2425,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Franz Lehár",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2251,7 +2439,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Lily",
-   "entity_description": "Lilium; Dutch name 'lelie'",
+   "entity_description": {
+    "en": "Lilium; Dutch name 'lelie'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2263,7 +2453,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Eurasian spoonbill",
-   "entity_description": "Platalea leucorodia; Dutch name 'lepelaar'",
+   "entity_description": {
+    "en": "Platalea leucorodia; Dutch name 'lepelaar'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2275,7 +2467,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Thrush",
-   "entity_description": "Turdus; Dutch name 'lijster'",
+   "entity_description": {
+    "en": "Turdus; Dutch name 'lijster'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2287,7 +2481,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Lime (linden)",
-   "entity_description": "Tilia; Dutch name 'linde'",
+   "entity_description": {
+    "en": "Tilia; Dutch name 'linde'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2299,7 +2495,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Franz Liszt",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2311,7 +2509,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade or industry term",
+   "entity_description": {
+    "en": "Trade or industry term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2323,7 +2523,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Lupin",
-   "entity_description": "Lupinus; Dutch name 'lupine'",
+   "entity_description": {
+    "en": "Lupinus; Dutch name 'lupine'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2347,7 +2549,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Magnolia",
-   "entity_description": "Magnolia; Dutch name 'magnolia'",
+   "entity_description": {
+    "en": "Magnolia; Dutch name 'magnolia'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2359,7 +2563,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Mars",
-   "entity_description": "Mythological figure or deity",
+   "entity_description": {
+    "en": "Mythological figure or deity"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2371,7 +2577,9 @@
    "category": "thing",
    "subcategory": "fauna_mammal",
    "entity_label": "Marten",
-   "entity_description": "Martes; Dutch name 'marter'",
+   "entity_description": {
+    "en": "Martes; Dutch name 'marter'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2383,7 +2591,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Eurasian coot",
-   "entity_description": "Fulica atra; Dutch name 'meerkoet'",
+   "entity_description": {
+    "en": "Fulica atra; Dutch name 'meerkoet'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2407,7 +2617,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Gull",
-   "entity_description": "Laridae; Dutch name 'meeuwen'",
+   "entity_description": {
+    "en": "Laridae; Dutch name 'meeuwen'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2419,7 +2631,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Hawthorn",
-   "entity_description": "Crataegus; Dutch name 'meidoorn'",
+   "entity_description": {
+    "en": "Crataegus; Dutch name 'meidoorn'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2443,7 +2657,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Mercury",
-   "entity_description": "Mythological figure or deity",
+   "entity_description": {
+    "en": "Mythological figure or deity"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2551,7 +2767,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Mispel",
-   "entity_description": "Fruit orchard",
+   "entity_description": {
+    "en": "Fruit orchard"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2563,7 +2781,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Moerbei",
-   "entity_description": "Fruit orchard",
+   "entity_description": {
+    "en": "Fruit orchard"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2647,7 +2867,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Wolfgang Amadeus Mozart",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2659,7 +2881,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Nightingale",
-   "entity_description": "Luscinia megarhynchos; Dutch name 'nachtegaal'",
+   "entity_description": {
+    "en": "Luscinia megarhynchos; Dutch name 'nachtegaal'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2719,7 +2943,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Jacques Offenbach",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2743,7 +2969,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "White stork",
-   "entity_description": "Ciconia ciconia; Dutch name 'ooievaars'",
+   "entity_description": {
+    "en": "Ciconia ciconia; Dutch name 'ooievaars'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2767,7 +2995,9 @@
    "category": "thing",
    "subcategory": "astronomy",
    "entity_label": "Orion",
-   "entity_description": "Astronomy term",
+   "entity_description": {
+    "en": "Astronomy term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2779,7 +3009,9 @@
    "category": "thing",
    "subcategory": "fauna_mammal",
    "entity_label": "Otter",
-   "entity_description": "Lutra lutra; Dutch name 'otter'",
+   "entity_description": {
+    "en": "Lutra lutra; Dutch name 'otter'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2815,7 +3047,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Dandelion",
-   "entity_description": "Taraxacum officinale; Dutch name 'paardebloem'",
+   "entity_description": {
+    "en": "Taraxacum officinale; Dutch name 'paardebloem'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2827,7 +3061,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Poppy",
-   "entity_description": "Papaver; Dutch name 'papaver'",
+   "entity_description": {
+    "en": "Papaver; Dutch name 'papaver'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2839,7 +3075,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Louis Pasteur",
-   "entity_description": "Scientist or inventor",
+   "entity_description": {
+    "en": "Scientist or inventor"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2851,7 +3089,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Partridge",
-   "entity_description": "Perdix perdix; Dutch name 'patrijzen'",
+   "entity_description": {
+    "en": "Perdix perdix; Dutch name 'patrijzen'"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2863,7 +3103,9 @@
    "category": "person",
    "subcategory": "military",
    "entity_label": "George S. Patton",
-   "entity_description": "Identified from the name; the buurt 'Hoge Akker' has 2 other streets named after the same kind of person",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Hoge Akker' has 2 other streets named after the same kind of person"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2875,7 +3117,9 @@
    "category": "thing",
    "subcategory": "instrument",
    "entity_label": "Pauken",
-   "entity_description": "Musical instrument",
+   "entity_description": {
+    "en": "Musical instrument"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2887,7 +3131,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Peren",
-   "entity_description": "Fruit orchard",
+   "entity_description": {
+    "en": "Fruit orchard"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2899,7 +3145,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Perzik",
-   "entity_description": "Fruit orchard",
+   "entity_description": {
+    "en": "Fruit orchard"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2911,7 +3159,9 @@
    "category": "thing",
    "subcategory": "instrument",
    "entity_label": "Piccolo",
-   "entity_description": "Musical instrument",
+   "entity_description": {
+    "en": "Musical instrument"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2923,7 +3173,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Pieter Bruegel the Elder",
-   "entity_description": "Painter",
+   "entity_description": {
+    "en": "Painter"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2947,7 +3199,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Pluto",
-   "entity_description": "Mythological figure or deity",
+   "entity_description": {
+    "en": "Mythological figure or deity"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2959,7 +3213,9 @@
    "category": "thing",
    "subcategory": "astronomy",
    "entity_label": "Polaris",
-   "entity_description": "Astronomy term",
+   "entity_description": {
+    "en": "Astronomy term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -2971,7 +3227,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": null,
-   "entity_description": "Probably named after a person; kind inferred from the buurt 'West 2', where 16 other streets are named after the same kind of person",
+   "entity_description": {
+    "en": "Probably named after a person; kind inferred from the buurt 'West 2', where 16 other streets are named after the same kind of person"
+   },
    "confidence": 0.3,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3055,7 +3313,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Pruimen",
-   "entity_description": "Fruit orchard",
+   "entity_description": {
+    "en": "Fruit orchard"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3079,7 +3339,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Heron",
-   "entity_description": "Ardea; Dutch name 'reiger'",
+   "entity_description": {
+    "en": "Ardea; Dutch name 'reiger'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3091,7 +3353,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Rembrandt van Rijn",
-   "entity_description": "Painter",
+   "entity_description": {
+    "en": "Painter"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3115,7 +3379,9 @@
    "category": "person",
    "subcategory": "architect_or_historian",
    "entity_label": "Gerrit Rietveld",
-   "entity_description": "Identified from the name; the buurt 'Hoge Akker' has 5 other streets named after the same kind of person",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Hoge Akker' has 5 other streets named after the same kind of person"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3151,7 +3417,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Eurasian bittern",
-   "entity_description": "Botaurus stellaris; Dutch name 'roerdomp'",
+   "entity_description": {
+    "en": "Botaurus stellaris; Dutch name 'roerdomp'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3163,7 +3431,9 @@
    "category": "person",
    "subcategory": "explorer",
    "entity_label": "Jacob Roggeveen",
-   "entity_description": "Identified from the name; the buurt 'West 2' has 4 other streets named after the same kind of person",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'West 2' has 4 other streets named after the same kind of person"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3199,7 +3469,9 @@
    "category": "thing",
    "subcategory": "flora_herb",
    "entity_label": "Rosemary",
-   "entity_description": "Herb garden",
+   "entity_description": {
+    "en": "Herb garden"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3211,7 +3483,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Peter Paul Rubens",
-   "entity_description": "Painter",
+   "entity_description": {
+    "en": "Painter"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3223,7 +3497,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade or industry term",
+   "entity_description": {
+    "en": "Trade or industry term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3235,7 +3511,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Jacob van Ruisdael",
-   "entity_description": "Painter",
+   "entity_description": {
+    "en": "Painter"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3247,7 +3525,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Sage",
-   "entity_description": "Salvia; Dutch name 'salvia'",
+   "entity_description": {
+    "en": "Salvia; Dutch name 'salvia'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3259,7 +3539,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Saturn",
-   "entity_description": "Mythological figure or deity",
+   "entity_description": {
+    "en": "Mythological figure or deity"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3307,7 +3589,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill term",
+   "entity_description": {
+    "en": "Mill term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3319,7 +3603,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Franz Schubert",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3343,7 +3629,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Albert Schweitzer",
-   "entity_description": "Scientist or inventor",
+   "entity_description": {
+    "en": "Scientist or inventor"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3367,7 +3655,9 @@
    "category": "thing",
    "subcategory": "astronomy",
    "entity_label": "Sirius",
-   "entity_description": "Astronomy term",
+   "entity_description": {
+    "en": "Astronomy term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3391,7 +3681,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Cowslip",
-   "entity_description": "Primula veris; Dutch name 'sleutelbloem'",
+   "entity_description": {
+    "en": "Primula veris; Dutch name 'sleutelbloem'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3475,7 +3767,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Johann Strauss",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3487,7 +3781,9 @@
    "category": "person",
    "subcategory": "explorer",
    "entity_label": "Peter Stuyvesant",
-   "entity_description": "Identified from the name; the buurt 'West 2' has 4 other streets named after the same kind of person",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'West 2' has 4 other streets named after the same kind of person"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3499,7 +3795,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Jan Pieterszoon Sweelinck",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3511,7 +3809,9 @@
    "category": "thing",
    "subcategory": "instrument",
    "entity_label": "Tamboerijn",
-   "entity_description": "Musical instrument",
+   "entity_description": {
+    "en": "Musical instrument"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3523,7 +3823,9 @@
    "category": "person",
    "subcategory": "explorer",
    "entity_label": "Abel Tasman",
-   "entity_description": "Identified from the name; the buurt 'West 2' has 4 other streets named after the same kind of person",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'West 2' has 4 other streets named after the same kind of person"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3535,7 +3837,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade or industry term",
+   "entity_description": {
+    "en": "Trade or industry term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3571,7 +3875,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Jan Toorop",
-   "entity_description": "Identified from the name; the buurt 'West 2' has 18 other streets named after the same kind of person",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'West 2' has 18 other streets named after the same kind of person"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3607,7 +3913,9 @@
    "category": "thing",
    "subcategory": "religious_order",
    "entity_label": "Trappisten",
-   "entity_description": "Religious order",
+   "entity_description": {
+    "en": "Religious order"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3619,7 +3927,9 @@
    "category": "thing",
    "subcategory": "instrument",
    "entity_label": "Triangel",
-   "entity_description": "Musical instrument",
+   "entity_description": {
+    "en": "Musical instrument"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3631,7 +3941,9 @@
    "category": "thing",
    "subcategory": "instrument",
    "entity_label": "Trompet",
-   "entity_description": "Musical instrument",
+   "entity_description": {
+    "en": "Musical instrument"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3643,7 +3955,9 @@
    "category": "person",
    "subcategory": "military_naval_or_politician",
    "entity_label": "Tromp family (Dutch admirals)",
-   "entity_description": "Chosen because the buurt 'West 2' has 4 other streets named after the same kind of person; other gemeenten' same-named streets agree (name is shared by several people/titles, so only the kind of namesake is asserted)",
+   "entity_description": {
+    "en": "Chosen because the buurt 'West 2' has 4 other streets named after the same kind of person; other gemeenten' same-named streets agree (name is shared by several people/titles, so only the kind of namesake is asserted)"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3667,7 +3981,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Tulip",
-   "entity_description": "Tulipa; Dutch name 'tulp'",
+   "entity_description": {
+    "en": "Tulipa; Dutch name 'tulp'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3703,7 +4019,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Uranus",
-   "entity_description": "Mythological figure or deity",
+   "entity_description": {
+    "en": "Mythological figure or deity"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3727,7 +4045,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Jan van Eyck",
-   "entity_description": "Identified from the name; the buurt 'West 2' has 18 other streets named after the same kind of person",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'West 2' has 18 other streets named after the same kind of person"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3739,7 +4059,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Vincent van Gogh",
-   "entity_description": "Painter",
+   "entity_description": {
+    "en": "Painter"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3751,7 +4073,9 @@
    "category": "person",
    "subcategory": "military_naval_or_politician",
    "entity_label": "Heemskerck (Dutch naval officer)",
-   "entity_description": "Chosen because the buurt 'West 2' has 4 other streets named after the same kind of person; other gemeenten' same-named streets agree (name is shared by several people/titles, so only the kind of namesake is asserted)",
+   "entity_description": {
+    "en": "Chosen because the buurt 'West 2' has 4 other streets named after the same kind of person; other gemeenten' same-named streets agree (name is shared by several people/titles, so only the kind of namesake is asserted)"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3787,7 +4111,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Jan van Ravesteyn",
-   "entity_description": "Identified from the name; the buurt 'Hoge Akker' has 3 other streets named after the same kind of person",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'Hoge Akker' has 3 other streets named after the same kind of person"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3823,7 +4149,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Cotton-grass (bog rush)",
-   "entity_description": "Eriophorum; Dutch name 'veenbies'",
+   "entity_description": {
+    "en": "Eriophorum; Dutch name 'veenbies'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3835,7 +4163,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Sphagnum moss",
-   "entity_description": "Sphagnum; Dutch name 'veenmos'",
+   "entity_description": {
+    "en": "Sphagnum; Dutch name 'veenmos'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3847,7 +4177,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Sedge",
-   "entity_description": "Carex; Dutch name 'veenzegge'",
+   "entity_description": {
+    "en": "Carex; Dutch name 'veenzegge'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3895,7 +4227,9 @@
    "category": "thing",
    "subcategory": "flora_herb",
    "entity_label": "Fennel",
-   "entity_description": "Herb garden",
+   "entity_description": {
+    "en": "Herb garden"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3919,7 +4253,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Venus",
-   "entity_description": "Mythological figure or deity",
+   "entity_description": {
+    "en": "Mythological figure or deity"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3931,7 +4267,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Giuseppe Verdi",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3943,7 +4281,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Johannes Vermeer",
-   "entity_description": "Painter",
+   "entity_description": {
+    "en": "Painter"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3967,7 +4307,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Finch",
-   "entity_description": "Fringillidae; Dutch name 'vinken'",
+   "entity_description": {
+    "en": "Fringillidae; Dutch name 'vinken'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -3991,7 +4333,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Antonio Vivaldi",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4027,7 +4371,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill term",
+   "entity_description": {
+    "en": "Mill term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4039,7 +4385,9 @@
    "category": "thing",
    "subcategory": "fauna_mammal",
    "entity_label": "Fox",
-   "entity_description": "Vulpes vulpes; Dutch name 'vossen'",
+   "entity_description": {
+    "en": "Vulpes vulpes; Dutch name 'vossen'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4051,7 +4399,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade, guild or militia term",
+   "entity_description": {
+    "en": "Trade, guild or militia term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4063,7 +4413,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Richard Wagner",
-   "entity_description": "Composer",
+   "entity_description": {
+    "en": "Composer"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4111,7 +4463,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Weber (composer)",
-   "entity_description": "Identified from the name; the buurt 'West 2' has 17 other streets named after the same kind of person",
+   "entity_description": {
+    "en": "Identified from the name; the buurt 'West 2' has 17 other streets named after the same kind of person"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4123,7 +4477,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Plantain",
-   "entity_description": "Plantago; Dutch name 'weegbree'",
+   "entity_description": {
+    "en": "Plantago; Dutch name 'weegbree'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4159,7 +4515,9 @@
    "category": "thing",
    "subcategory": "fauna_mammal",
    "entity_label": "Weasel",
-   "entity_description": "Mustela nivalis; Dutch name 'wezel'",
+   "entity_description": {
+    "en": "Mustela nivalis; Dutch name 'wezel'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4171,7 +4529,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Golden oriole",
-   "entity_description": "Oriolus oriolus; Dutch name 'wielewaal'",
+   "entity_description": {
+    "en": "Oriolus oriolus; Dutch name 'wielewaal'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4183,7 +4543,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Wild birds",
-   "entity_description": "Bird",
+   "entity_description": {
+    "en": "Bird"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4195,7 +4557,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Willow",
-   "entity_description": "Salix; Dutch name 'wilgen'",
+   "entity_description": {
+    "en": "Salix; Dutch name 'wilgen'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4231,7 +4595,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill term",
+   "entity_description": {
+    "en": "Mill term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4255,7 +4621,9 @@
    "category": "thing",
    "subcategory": "fauna_mammal",
    "entity_label": "Wolf",
-   "entity_description": "Canis lupus; Dutch name 'wolf'",
+   "entity_description": {
+    "en": "Canis lupus; Dutch name 'wolf'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4279,7 +4647,9 @@
    "category": "thing",
    "subcategory": "technology_term",
    "entity_label": null,
-   "entity_description": "Mill term",
+   "entity_description": {
+    "en": "Mill term"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4303,7 +4673,9 @@
    "category": "person",
    "subcategory": "military_naval_or_politician",
    "entity_label": "Johan Arnold Zoutman",
-   "entity_description": "Chosen because the buurt 'West 2' has 4 other streets named after the same kind of person; other gemeenten' same-named streets agree",
+   "entity_description": {
+    "en": "Chosen because the buurt 'West 2' has 4 other streets named after the same kind of person; other gemeenten' same-named streets agree"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4315,7 +4687,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade or industry term",
+   "entity_description": {
+    "en": "Trade or industry term"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -4327,7 +4701,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Swan",
-   "entity_description": "Cygnus; Dutch name 'zwaan'",
+   "entity_description": {
+    "en": "Cygnus; Dutch name 'zwaan'"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,

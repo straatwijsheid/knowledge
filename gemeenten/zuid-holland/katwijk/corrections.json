@@ -8,7 +8,9 @@
    "entity_label": "A.G. Vermeulen",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -18,7 +20,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the label repeated the street name"
+   "reason": {
+    "en": "the label repeated the street name"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -26,9 +30,13 @@
    "category": "thing",
    "subcategory": "development_concept",
    "entity_label": null,
-   "entity_description": "Trade, industry or profession term",
+   "entity_description": {
+    "en": "Trade, industry or profession term"
+   },
    "confidence": 0.45,
-   "reason": "an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+   "reason": {
+    "en": "an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -38,7 +46,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -48,7 +58,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -58,7 +70,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   "reason": {
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -66,9 +80,13 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Callao",
-   "entity_description": "port city in Peru",
+   "entity_description": {
+    "en": "port city in Peru"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match was a different place or thing of the same name"
+   "reason": {
+    "en": "the automatic match was a different place or thing of the same name"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -78,7 +96,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -88,7 +108,9 @@
    "entity_label": "Michiel de Ruyter",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a Dutch naval officer"
+   "reason": {
+    "en": "a Dutch naval officer"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -98,7 +120,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word for a landscape feature; not the place of the same name"
+   "reason": {
+    "en": "an ordinary word for a landscape feature; not the place of the same name"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -108,7 +132,9 @@
    "entity_label": "Johan Evertsen",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a Dutch naval officer"
+   "reason": {
+    "en": "a Dutch naval officer"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -118,7 +144,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -128,7 +156,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   "reason": {
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -138,7 +168,9 @@
    "entity_label": "industry",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an industrial estate; not a place named Industrie"
+   "reason": {
+    "en": "an industrial estate; not a place named Industrie"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -148,7 +180,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the neighbourhood is named after music"
+   "reason": {
+    "en": "the neighbourhood is named after music"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -158,7 +192,9 @@
    "entity_label": "Milky Way",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the Milky Way, or a milk route; the label named the river Melk"
+   "reason": {
+    "en": "the Milky Way, or a milk route; the label named the river Melk"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -168,7 +204,9 @@
    "entity_label": "Tit",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a bird; the match with a river is wrong"
+   "reason": {
+    "en": "a bird; the match with a river is wrong"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -178,7 +216,9 @@
    "entity_label": "House of Nassau",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -188,7 +228,9 @@
    "entity_label": "House of Nassau",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the Dutch noble house; not the city of Nassau"
+   "reason": {
+    "en": "the Dutch noble house; not the city of Nassau"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -198,7 +240,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -208,7 +252,9 @@
    "entity_label": "Scorpius",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a sign of the zodiac"
+   "reason": {
+    "en": "a sign of the zodiac"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -218,7 +264,9 @@
    "entity_label": "Simon Stevin",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the Flemish-Dutch mathematician and engineer"
+   "reason": {
+    "en": "the Flemish-Dutch mathematician and engineer"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -228,7 +276,9 @@
    "entity_label": "Syb Talma",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a statesman"
+   "reason": {
+    "en": "a statesman"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -238,7 +288,9 @@
    "entity_label": "Johan Rudolph Thorbecke",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a statesman"
+   "reason": {
+    "en": "a statesman"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -248,7 +300,9 @@
    "entity_label": "Peat",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the market sold, not a person"
+   "reason": {
+    "en": "what the market sold, not a person"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -258,7 +312,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Katwijk",
@@ -268,7 +324,9 @@
    "entity_label": "Vega",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the star"
+   "reason": {
+    "en": "the star"
+   }
   }
  ]
 }

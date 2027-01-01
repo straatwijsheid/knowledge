@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "development_concept",
    "entity_label": null,
-   "entity_description": "Trade, industry or profession term",
+   "entity_description": {
+    "en": "Trade, industry or profession term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +69,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Lemmer",
-   "entity_description": "town in Friesland",
+   "entity_description": {
+    "en": "town in Friesland"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -91,7 +95,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Muiden",
-   "entity_description": "town on the IJmeer",
+   "entity_description": {
+    "en": "town on the IJmeer"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +109,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Naarden",
-   "entity_description": "town in the Gooi",
+   "entity_description": {
+    "en": "town in the Gooi"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -151,7 +159,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Simon Stevin",
-   "entity_description": "Flemish-Dutch mathematician and engineer",
+   "entity_description": {
+    "en": "Flemish-Dutch mathematician and engineer"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

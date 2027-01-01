@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "dutch_region",
    "entity_label": "Land van Altena",
-   "entity_description": "Historic region in North Brabant, now the gemeente Altena",
+   "entity_description": {
+    "en": "Historic region in North Brabant, now the gemeente Altena"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +45,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Ash",
-   "entity_description": "Fraxinus excelsior; Dutch name 'es' (plural 'essen')",
+   "entity_description": {
+    "en": "Fraxinus excelsior; Dutch name 'es' (plural 'essen')"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +107,9 @@
    "category": "person",
    "subcategory": "legal_scholar",
    "entity_label": "Hugo Grotius",
-   "entity_description": "Dutch jurist (1583-1645)",
+   "entity_description": {
+    "en": "Dutch jurist (1583-1645)"
+   },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +121,9 @@
    "category": "place",
    "subcategory": "foreign_town",
    "entity_label": "Lido of Venice",
-   "entity_description": "Island and beach at Venice",
+   "entity_description": {
+    "en": "Island and beach at Venice"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -127,7 +135,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Paul Kruger",
-   "entity_description": "President of the South African Republic (1825-1904)",
+   "entity_description": {
+    "en": "President of the South African Republic (1825-1904)"
+   },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
@@ -139,7 +149,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "John F. Kennedy",
-   "entity_description": "President of the United States (1917-1963)",
+   "entity_description": {
+    "en": "President of the United States (1917-1963)"
+   },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
@@ -151,7 +163,9 @@
    "category": "person",
    "subcategory": "boer_war_figure",
    "entity_label": "Martinus Theunis Steyn",
-   "entity_description": "Last president of the Orange Free State (1857-1916)",
+   "entity_description": {
+    "en": "Last president of the Orange Free State (1857-1916)"
+   },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
@@ -163,7 +177,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Anthony",
-   "entity_description": "Christian saint; which Anthony is not established",
+   "entity_description": {
+    "en": "Christian saint; which Anthony is not established"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,

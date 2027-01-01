@@ -8,7 +8,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.3,
-   "reason": "Wikidata matched an obscure place abroad; in context this is a local field, farm or road name"
+   "reason": {
+    "en": "Wikidata matched an obscure place abroad; in context this is a local field, farm or road name"
+   }
   },
   {
    "gemeente": "Halderberge",
@@ -16,9 +18,13 @@
    "category": "thing",
    "subcategory": null,
    "entity_label": "Burgemeester",
-   "entity_description": "The office of mayor, not a particular person",
+   "entity_description": {
+    "en": "The office of mayor, not a particular person"
+   },
    "confidence": 0.6,
-   "reason": "the maintainer's note from the accuracy audit (2026-11-30)"
+   "reason": {
+    "en": "the maintainer's note from the accuracy audit (2026-11-30)"
+   }
   },
   {
    "gemeente": "Halderberge",
@@ -26,9 +32,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Martin",
-   "entity_description": "Martin of Tours, 4th-century bishop and saint",
+   "entity_description": {
+    "en": "Martin of Tours, 4th-century bishop and saint"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; a Sint street named after the saint"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; a Sint street named after the saint"
+   }
   },
   {
    "gemeente": "Halderberge",
@@ -36,9 +46,13 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Alexia",
-   "entity_description": "Dutch princess (born 2005)",
+   "entity_description": {
+    "en": "Dutch princess (born 2005)"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; royal buurten; one adjoins her sisters. The Wikidata match on a person named Alexia does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; royal buurten; one adjoins her sisters. The Wikidata match on a person named Alexia does not fit."
+   }
   },
   {
    "gemeente": "Halderberge",
@@ -48,7 +62,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Karolina does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Karolina does not fit. A person may be meant; which one is not established"
+   }
   }
  ]
 }

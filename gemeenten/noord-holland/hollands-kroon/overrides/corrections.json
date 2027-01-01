@@ -211,7 +211,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Oyster",
-   "entity_description": "Ostreidae; the buurt (Bergse Plaat) names sea life",
+   "entity_description": {
+    "en": "Ostreidae; the buurt (Bergse Plaat) names sea life"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

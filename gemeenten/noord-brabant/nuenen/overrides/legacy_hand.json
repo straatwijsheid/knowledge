@@ -19,7 +19,9 @@
    "category": "thing",
    "subcategory": "fiction_title_or_motif",
    "entity_label": "The Potato Eaters",
-   "entity_description": "Van Gogh's 1885 painting, made in Nuenen",
+   "entity_description": {
+    "en": "Van Gogh's 1885 painting, made in Nuenen"
+   },
    "confidence": 0.65,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +33,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Acacia",
-   "entity_description": "Acacia / Robinia (false acacia); Dutch name 'acacia'",
+   "entity_description": {
+    "en": "Acacia / Robinia (false acacia); Dutch name 'acacia'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +47,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Columbine",
-   "entity_description": "Aquilegia; Dutch name 'akelei'",
+   "entity_description": {
+    "en": "Aquilegia; Dutch name 'akelei'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -55,7 +61,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "White horehound",
-   "entity_description": "Marrubium vulgare; Dutch name 'andoorn'",
+   "entity_description": {
+    "en": "Marrubium vulgare; Dutch name 'andoorn'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +75,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Eagle",
-   "entity_description": "Aquila; Dutch name 'arend'",
+   "entity_description": {
+    "en": "Aquila; Dutch name 'arend'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +113,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Queen Beatrix",
-   "entity_description": "Queen of the Netherlands (1980-2013)",
+   "entity_description": {
+    "en": "Queen of the Netherlands (1980-2013)"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -163,7 +175,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Birch",
-   "entity_description": "Betula; Dutch name 'berk'",
+   "entity_description": {
+    "en": "Betula; Dutch name 'berk'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -175,7 +189,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Prince Bernhard",
-   "entity_description": "Prince consort of the Netherlands (1911-2004)",
+   "entity_description": {
+    "en": "Prince consort of the Netherlands (1911-2004)"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -187,7 +203,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Beech",
-   "entity_description": "Fagus sylvatica; Dutch name 'beuken'",
+   "entity_description": {
+    "en": "Fagus sylvatica; Dutch name 'beuken'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -199,7 +217,9 @@
    "category": "thing",
    "subcategory": "military",
    "entity_label": "Liberation of 1944",
-   "entity_description": "Allied liberation of the region",
+   "entity_description": {
+    "en": "Allied liberation of the region"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -223,7 +243,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Willem Bilderdijk",
-   "entity_description": "Dutch poet and scholar (1756-1831)",
+   "entity_description": {
+    "en": "Dutch poet and scholar (1756-1831)"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -259,7 +281,9 @@
    "category": "place",
    "subcategory": "dutch_region",
    "entity_label": "Brabant",
-   "entity_description": "Dutch province",
+   "entity_description": {
+    "en": "Dutch province"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -271,7 +295,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Gerbrand Bredero",
-   "entity_description": "Dutch Golden Age playwright and poet (1585-1618)",
+   "entity_description": {
+    "en": "Dutch Golden Age playwright and poet (1585-1618)"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -307,7 +333,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Common buzzard",
-   "entity_description": "Buteo buteo; Dutch name 'buizerd'",
+   "entity_description": {
+    "en": "Buteo buteo; Dutch name 'buizerd'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -331,7 +359,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Cedar",
-   "entity_description": "Cedrus; Dutch name 'ceder'",
+   "entity_description": {
+    "en": "Cedrus; Dutch name 'ceder'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -343,7 +373,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Prince Claus",
-   "entity_description": "Prince consort of the Netherlands (1926-2002)",
+   "entity_description": {
+    "en": "Prince consort of the Netherlands (1926-2002)"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -427,7 +459,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Pine",
-   "entity_description": "Pinus; Dutch name 'den'",
+   "entity_description": {
+    "en": "Pinus; Dutch name 'den'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -439,7 +473,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": "Conductor",
-   "entity_description": "Orchestra conductor",
+   "entity_description": {
+    "en": "Orchestra conductor"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -451,7 +487,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Wood sorrel / trefoil",
-   "entity_description": "Oxalis acetosella; Dutch name 'driebladig'",
+   "entity_description": {
+    "en": "Oxalis acetosella; Dutch name 'driebladig'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -475,7 +513,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Sweet briar",
-   "entity_description": "Rosa rubiginosa; Dutch name 'egelantier'",
+   "entity_description": {
+    "en": "Rosa rubiginosa; Dutch name 'egelantier'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -499,7 +539,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Oak",
-   "entity_description": "Quercus; Dutch name 'eik'",
+   "entity_description": {
+    "en": "Quercus; Dutch name 'eik'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -511,7 +553,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Queen Emma",
-   "entity_description": "Queen consort and regent of the Netherlands (1858-1934)",
+   "entity_description": {
+    "en": "Queen consort and regent of the Netherlands (1858-1934)"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -523,7 +567,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Maple",
-   "entity_description": "Acer; Dutch name 'maple'",
+   "entity_description": {
+    "en": "Acer; Dutch name 'maple'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -559,7 +605,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Frederik Hendrik",
-   "entity_description": "Prince of Orange, stadholder (1584-1647)",
+   "entity_description": {
+    "en": "Prince of Orange, stadholder (1584-1647)"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -571,7 +619,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Yellowhammer",
-   "entity_description": "Emberiza citrinella; Dutch name 'geelgors'",
+   "entity_description": {
+    "en": "Emberiza citrinella; Dutch name 'geelgors'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -583,7 +633,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Barley",
-   "entity_description": "Hordeum vulgare; Dutch name 'gerst'",
+   "entity_description": {
+    "en": "Hordeum vulgare; Dutch name 'gerst'"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -631,7 +683,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Goshawk",
-   "entity_description": "Accipiter gentilis; Dutch name 'havik'",
+   "entity_description": {
+    "en": "Accipiter gentilis; Dutch name 'havik'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -643,7 +697,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Hazel grouse",
-   "entity_description": "Tetrastes bonasia; Dutch name 'hazelhoen'",
+   "entity_description": {
+    "en": "Tetrastes bonasia; Dutch name 'hazelhoen'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -667,7 +723,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": "Holy Cross guild",
-   "entity_description": "Religious guild",
+   "entity_description": {
+    "en": "Religious guild"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -679,7 +737,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Prince Hendrik",
-   "entity_description": "Prince consort of Queen Wilhelmina (1876-1934)",
+   "entity_description": {
+    "en": "Prince consort of Queen Wilhelmina (1876-1934)"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -691,7 +751,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Charlock",
-   "entity_description": "Sinapis arvensis; Dutch name 'herik'",
+   "entity_description": {
+    "en": "Sinapis arvensis; Dutch name 'herik'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -727,7 +789,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Coltsfoot",
-   "entity_description": "Tussilago farfara; Dutch name 'hoefblad'",
+   "entity_description": {
+    "en": "Tussilago farfara; Dutch name 'hoefblad'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -763,7 +827,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Ground ivy",
-   "entity_description": "Glechoma hederacea; Dutch name 'hondsdraf'",
+   "entity_description": {
+    "en": "Glechoma hederacea; Dutch name 'hondsdraf'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -799,7 +865,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Kingfisher",
-   "entity_description": "Alcedo atthis; Dutch name 'ijsvogel'",
+   "entity_description": {
+    "en": "Alcedo atthis; Dutch name 'ijsvogel'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -811,7 +879,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Irene",
-   "entity_description": "Dutch princess, born 1939",
+   "entity_description": {
+    "en": "Dutch princess, born 1939"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -871,7 +941,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Jasmine",
-   "entity_description": "Jasminum; Dutch name 'jasmine'",
+   "entity_description": {
+    "en": "Jasminum; Dutch name 'jasmine'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -883,7 +955,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Prince Friso",
-   "entity_description": "Dutch prince (1968-2013)",
+   "entity_description": {
+    "en": "Dutch prince (1968-2013)"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -895,7 +969,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Queen Juliana",
-   "entity_description": "Queen of the Netherlands (1948-1980)",
+   "entity_description": {
+    "en": "Queen of the Netherlands (1948-1980)"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -955,7 +1031,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Corn poppy",
-   "entity_description": "Papaver rhoeas; Dutch name 'klaproos'",
+   "entity_description": {
+    "en": "Papaver rhoeas; Dutch name 'klaproos'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -979,7 +1057,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Great tit",
-   "entity_description": "Parus major; Dutch name 'koolmees'",
+   "entity_description": {
+    "en": "Parus major; Dutch name 'koolmees'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -991,7 +1071,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Black grouse",
-   "entity_description": "Tetrao tetrix; Dutch name 'korhoen'",
+   "entity_description": {
+    "en": "Tetrao tetrix; Dutch name 'korhoen'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1003,7 +1085,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Common crane",
-   "entity_description": "Grus grus; Dutch name 'kraanvogel'",
+   "entity_description": {
+    "en": "Grus grus; Dutch name 'kraanvogel'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1027,7 +1111,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Crested tit",
-   "entity_description": "Lophophanes cristatus; Dutch name 'kuifmees'",
+   "entity_description": {
+    "en": "Lophophanes cristatus; Dutch name 'kuifmees'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1075,7 +1161,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Larch",
-   "entity_description": "Larix; Dutch name 'lariks'",
+   "entity_description": {
+    "en": "Larix; Dutch name 'lariks'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1087,7 +1175,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Lavender",
-   "entity_description": "Lavandula; Dutch name 'lavendel'",
+   "entity_description": {
+    "en": "Lavandula; Dutch name 'lavendel'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1099,7 +1189,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Rowan",
-   "entity_description": "Sorbus aucuparia; Dutch name 'lijsterbes'",
+   "entity_description": {
+    "en": "Sorbus aucuparia; Dutch name 'lijsterbes'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1111,7 +1203,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Lime (linden)",
-   "entity_description": "Tilia; Dutch name 'linde'",
+   "entity_description": {
+    "en": "Tilia; Dutch name 'linde'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1123,7 +1217,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Lime (linden)",
-   "entity_description": "Tilia; Dutch name 'linde'",
+   "entity_description": {
+    "en": "Tilia; Dutch name 'linde'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1147,7 +1243,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Great black-backed gull",
-   "entity_description": "Larus marinus; Dutch name 'mantelmeeuw'",
+   "entity_description": {
+    "en": "Larus marinus; Dutch name 'mantelmeeuw'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1159,7 +1257,9 @@
    "category": "person",
    "subcategory": "other",
    "entity_label": "Margot Begemann",
-   "entity_description": "Van Gogh's neighbour in Nuenen, who fell in love with him in 1884",
+   "entity_description": {
+    "en": "Van Gogh's neighbour in Nuenen, who fell in love with him in 1884"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1171,7 +1271,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Margriet",
-   "entity_description": "Dutch princess, born 1943 in Ottawa",
+   "entity_description": {
+    "en": "Dutch princess, born 1943 in Ottawa"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1183,7 +1285,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Christina (\"Marijke\")",
-   "entity_description": "Dutch princess, born 1947",
+   "entity_description": {
+    "en": "Dutch princess, born 1947"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1195,7 +1299,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Maurits of Orange",
-   "entity_description": "Prince of Orange, stadholder (1567-1625)",
+   "entity_description": {
+    "en": "Prince of Orange, stadholder (1567-1625)"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1207,7 +1313,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Gull",
-   "entity_description": "Laridae; Dutch name 'meeuwen'",
+   "entity_description": {
+    "en": "Laridae; Dutch name 'meeuwen'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1219,7 +1327,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Hawthorn",
-   "entity_description": "Crataegus; Dutch name 'meidoorn'",
+   "entity_description": {
+    "en": "Crataegus; Dutch name 'meidoorn'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1231,7 +1341,9 @@
    "category": "place",
    "subcategory": "dutch_region",
    "entity_label": "Meierij van 's-Hertogenbosch",
-   "entity_description": "Historic region of North Brabant",
+   "entity_description": {
+    "en": "Historic region of North Brabant"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1243,7 +1355,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Tit",
-   "entity_description": "Paridae; Dutch name 'mezen'",
+   "entity_description": {
+    "en": "Paridae; Dutch name 'mezen'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1267,7 +1381,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "House of Nassau",
-   "entity_description": "Dynasty from which the Orange-Nassau line descends",
+   "entity_description": {
+    "en": "Dynasty from which the Orange-Nassau line descends"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1291,7 +1407,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "House of Orange",
-   "entity_description": "Dutch royal dynasty",
+   "entity_description": {
+    "en": "Dutch royal dynasty"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1363,7 +1481,9 @@
    "category": "place",
    "subcategory": "dutch_region",
    "entity_label": "De Peel",
-   "entity_description": "Peat region in Brabant/Limburg",
+   "entity_description": {
+    "en": "Peat region in Brabant/Limburg"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1375,7 +1495,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Arrowhead",
-   "entity_description": "Sagittaria sagittifolia; Dutch name 'pijlkruid'",
+   "entity_description": {
+    "en": "Sagittaria sagittifolia; Dutch name 'pijlkruid'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1387,7 +1509,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Plane tree",
-   "entity_description": "Platanus; Dutch name 'plataan'",
+   "entity_description": {
+    "en": "Platanus; Dutch name 'plataan'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1399,7 +1523,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Poplar",
-   "entity_description": "Populus; Dutch name 'populieren'",
+   "entity_description": {
+    "en": "Populus; Dutch name 'populieren'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1423,7 +1549,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Prunus (cherry/plum)",
-   "entity_description": "Prunus; Dutch name 'prunus'",
+   "entity_description": {
+    "en": "Prunus; Dutch name 'prunus'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1435,7 +1563,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Goldfinch",
-   "entity_description": "Carduelis carduelis; Dutch name 'putter'",
+   "entity_description": {
+    "en": "Carduelis carduelis; Dutch name 'putter'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1471,7 +1601,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Reed bunting",
-   "entity_description": "Emberiza schoeniclus; Dutch name 'rietgors'",
+   "entity_description": {
+    "en": "Emberiza schoeniclus; Dutch name 'rietgors'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1507,7 +1639,9 @@
    "category": "person",
    "subcategory": "other",
    "entity_label": "Gordina \"Sien\" de Groot",
-   "entity_description": "Nuenen peasant girl who modelled for Van Gogh's The Potato Eaters",
+   "entity_description": {
+    "en": "Nuenen peasant girl who modelled for Van Gogh's The Potato Eaters"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1519,7 +1653,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": "Sint-Annagilde",
-   "entity_description": "Dutch guild of St Anne",
+   "entity_description": {
+    "en": "Dutch guild of St Anne"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1531,7 +1667,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Blackthorn",
-   "entity_description": "Prunus spinosa; Dutch name 'sleedoorn'",
+   "entity_description": {
+    "en": "Prunus spinosa; Dutch name 'sleedoorn'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1543,7 +1681,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Snow bunting",
-   "entity_description": "Plectrophenax nivalis; Dutch name 'sneeuwgors'",
+   "entity_description": {
+    "en": "Plectrophenax nivalis; Dutch name 'sneeuwgors'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1567,7 +1707,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Queen Sophie",
-   "entity_description": "Queen consort of the Netherlands (1818-1877), wife of Willem III",
+   "entity_description": {
+    "en": "Queen consort of the Netherlands (1818-1877), wife of Willem III"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1579,7 +1721,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Spruce",
-   "entity_description": "Picea abies; Dutch name 'sparren'",
+   "entity_description": {
+    "en": "Picea abies; Dutch name 'sparren'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1591,7 +1735,9 @@
    "category": "thing",
    "subcategory": "flora_food",
    "entity_label": "Spelt",
-   "entity_description": "Triticum spelta; Dutch name 'spelt'",
+   "entity_description": {
+    "en": "Triticum spelta; Dutch name 'spelt'"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1615,7 +1761,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Icterine warbler",
-   "entity_description": "Hippolais icterina; Dutch name 'spotvogel'",
+   "entity_description": {
+    "en": "Hippolais icterina; Dutch name 'spotvogel'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1627,7 +1775,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Common gull",
-   "entity_description": "Larus canus; Dutch name 'stormmeeuw'",
+   "entity_description": {
+    "en": "Larus canus; Dutch name 'stormmeeuw'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1639,7 +1789,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Storm petrel",
-   "entity_description": "Hydrobatidae; Dutch name 'stormvogel'",
+   "entity_description": {
+    "en": "Hydrobatidae; Dutch name 'stormvogel'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1651,7 +1803,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Theo van Gogh (art dealer)",
-   "entity_description": "Vincent van Gogh's brother and supporter (1857-1891)",
+   "entity_description": {
+    "en": "Vincent van Gogh's brother and supporter (1857-1891)"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1687,7 +1841,9 @@
    "category": "thing",
    "subcategory": "archaeology_term",
    "entity_label": "Urnfield",
-   "entity_description": "Bronze Age burial ground",
+   "entity_description": {
+    "en": "Bronze Age burial ground"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1699,7 +1855,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Valerian",
-   "entity_description": "Valeriana officinalis; Dutch name 'valeriaan'",
+   "entity_description": {
+    "en": "Valeriana officinalis; Dutch name 'valeriaan'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1723,7 +1881,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Jacob van Maerlant",
-   "entity_description": "Medieval Flemish-Dutch poet (c.1230-c.1300)",
+   "entity_description": {
+    "en": "Medieval Flemish-Dutch poet (c.1230-c.1300)"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1735,7 +1895,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Jan van Ruusbroec",
-   "entity_description": "Flemish mystic and writer (1293-1381)",
+   "entity_description": {
+    "en": "Flemish mystic and writer (1293-1381)"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1747,7 +1909,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Hendrik van Veldeke",
-   "entity_description": "Medieval Dutch-German poet (fl. 1170-1190)",
+   "entity_description": {
+    "en": "Medieval Dutch-German poet (fl. 1170-1190)"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1795,7 +1959,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Finch",
-   "entity_description": "Fringillidae; Dutch name 'vinken'",
+   "entity_description": {
+    "en": "Fringillidae; Dutch name 'vinken'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1807,7 +1973,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Joost van den Vondel",
-   "entity_description": "Dutch Golden Age poet and playwright (1587-1679)",
+   "entity_description": {
+    "en": "Dutch Golden Age poet and playwright (1587-1679)"
+   },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1843,7 +2011,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Common moorhen",
-   "entity_description": "Gallinula chloropus; Dutch name 'waterhoen'",
+   "entity_description": {
+    "en": "Gallinula chloropus; Dutch name 'waterhoen'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1855,7 +2025,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Loosestrife",
-   "entity_description": "Lysimachia; Dutch name 'wederik'",
+   "entity_description": {
+    "en": "Lysimachia; Dutch name 'wederik'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1891,7 +2063,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": "Weaver",
-   "entity_description": "Trade Van Gogh painted in Nuenen",
+   "entity_description": {
+    "en": "Trade Van Gogh painted in Nuenen"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1903,7 +2077,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Golden oriole",
-   "entity_description": "Oriolus oriolus; Dutch name 'wielewaal'",
+   "entity_description": {
+    "en": "Oriolus oriolus; Dutch name 'wielewaal'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1915,7 +2091,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Vetch",
-   "entity_description": "Vicia; Dutch name 'wikke'",
+   "entity_description": {
+    "en": "Vicia; Dutch name 'wikke'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1927,7 +2105,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Willow",
-   "entity_description": "Salix; Dutch name 'wilgen'",
+   "entity_description": {
+    "en": "Salix; Dutch name 'wilgen'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1939,7 +2119,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Queen Wilhelmina",
-   "entity_description": "Queen of the Netherlands (1890-1948)",
+   "entity_description": {
+    "en": "Queen of the Netherlands (1890-1948)"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1951,7 +2133,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Willem (House of Orange)",
-   "entity_description": "Dutch royal",
+   "entity_description": {
+    "en": "Dutch royal"
+   },
    "confidence": 0.35,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1975,7 +2159,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Herring gull",
-   "entity_description": "Larus argentatus; Dutch name 'zilvermeeuw'",
+   "entity_description": {
+    "en": "Larus argentatus; Dutch name 'zilvermeeuw'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -1987,7 +2173,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Sundew",
-   "entity_description": "Drosera; Dutch name 'zonnedauw'",
+   "entity_description": {
+    "en": "Drosera; Dutch name 'zonnedauw'"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,

@@ -55,7 +55,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Joseph Mendes da Costa",
-   "entity_description": "Dutch sculptor",
+   "entity_description": {
+    "en": "Dutch sculptor"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +69,9 @@
    "category": "place",
    "subcategory": "mountain",
    "entity_label": "Tafelberg",
-   "entity_description": "hill in the Gooi",
+   "entity_description": {
+    "en": "hill in the Gooi"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

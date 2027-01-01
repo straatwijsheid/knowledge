@@ -9,7 +9,9 @@
    "entity_description": null,
    "confidence": 0.85,
    "from_osm": true,
-   "reason": "Churchill is filed as a statesman with a description, as in Eindhoven; OSM supplies the namesake"
+   "reason": {
+    "en": "Churchill is filed as a statesman with a description, as in Eindhoven; OSM supplies the namesake"
+   }
   },
   {
    "gemeente": "'s-Hertogenbosch",
@@ -17,9 +19,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint James",
-   "entity_description": "Apostle and saint",
+   "entity_description": {
+    "en": "Apostle and saint"
+   },
    "confidence": 0.65,
-   "reason": "general knowledge, not checked against a naming record; a Sint street named after the saint; the earlier match was a moth named after him"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; a Sint street named after the saint; the earlier match was a moth named after him"
+   }
   },
   {
    "gemeente": "'s-Hertogenbosch",
@@ -27,9 +33,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint John",
-   "entity_description": "Christian saint; which John is not established",
+   "entity_description": {
+    "en": "Christian saint; which John is not established"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; replaces the painter Geertgen tot Sint Jans; in 's-Hertogenbosch the adjoining Sint Janssingel is named after the saint"
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; replaces the painter Geertgen tot Sint Jans; in 's-Hertogenbosch the adjoining Sint Janssingel is named after the saint"
+   }
   },
   {
    "gemeente": "'s-Hertogenbosch",
@@ -39,7 +49,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.7,
-   "reason": "the title says a mayor; which one is not established"
+   "reason": {
+    "en": "the title says a mayor; which one is not established"
+   }
   },
   {
    "gemeente": "'s-Hertogenbosch",
@@ -47,9 +59,13 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Bernadette",
-   "entity_description": "Bernadette Soubirous, saint of Lourdes (1844-1879)",
+   "entity_description": {
+    "en": "Bernadette Soubirous, saint of Lourdes (1844-1879)"
+   },
    "confidence": 0.7,
-   "reason": "general knowledge, not checked against a naming record; the usual meaning of a street of that name; some adjoin Lourdes or saint streets. Replaces a Wikidata match on a singer born 1959."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; the usual meaning of a street of that name; some adjoin Lourdes or saint streets. Replaces a Wikidata match on a singer born 1959."
+   }
   },
   {
    "gemeente": "'s-Hertogenbosch",
@@ -59,7 +75,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.6,
-   "reason": "Wikidata matched the mother of the emperor Hadrian; which Pauline is meant is not established"
+   "reason": {
+    "en": "Wikidata matched the mother of the emperor Hadrian; which Pauline is meant is not established"
+   }
   },
   {
    "gemeente": "'s-Hertogenbosch",
@@ -69,7 +87,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Den does not fit. The word reads as a local name with no namesake"
+   "reason": {
+    "en": "The Wikidata match on a person named Den does not fit. The word reads as a local name with no namesake"
+   }
   },
   {
    "gemeente": "'s-Hertogenbosch",
@@ -77,9 +97,13 @@
    "category": "thing",
    "subcategory": null,
    "entity_label": "Indigo (colour)",
-   "entity_description": "Deep blue colour and dye",
+   "entity_description": {
+    "en": "Deep blue colour and dye"
+   },
    "confidence": 0.75,
-   "reason": "general knowledge, not checked against a naming record; buurten of colour names. The Wikidata match on a person named Indigo does not fit."
+   "reason": {
+    "en": "general knowledge, not checked against a naming record; buurten of colour names. The Wikidata match on a person named Indigo does not fit."
+   }
   },
   {
    "gemeente": "'s-Hertogenbosch",
@@ -89,7 +113,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.4,
-   "reason": "The Wikidata match on a person named Mathilda does not fit. A person may be meant; which one is not established"
+   "reason": {
+    "en": "The Wikidata match on a person named Mathilda does not fit. A person may be meant; which one is not established"
+   }
   }
  ]
 }

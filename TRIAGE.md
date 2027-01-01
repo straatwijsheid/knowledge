@@ -35,7 +35,7 @@ Do not copy text from websites or books: give the source and summarise in your o
 
 Either way:
 
-- Always give a `reason`. **The map shows it in the street's popup, so it never names a person who contributed.** Link the issue instead
+- Always give a `reason`, as `{"en": "..."}` (with optional `nl` and `fy`). **The map shows it in the street's popup, so it never names a person who contributed.** Link the issue instead
   (`from form submission https://github.com/straatwijsheid/knowledge/issues/12`); the name the contributor gave stays on the issue, which is their credit under CC-BY 4.0.
 - Put a source link in `source_url`.
 - Apply and rebuild as described in `CONTRIBUTING.md`, open a pull request here, and close the issue with a link to it once merged.

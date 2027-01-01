@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Marsh marigold",
-   "entity_description": "Yellow wetland flower (dotterbloem)",
+   "entity_description": {
+    "en": "Yellow wetland flower (dotterbloem)"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Saint Ermelindis",
-   "entity_description": "Early medieval hermit and saint of Brabant",
+   "entity_description": {
+    "en": "Early medieval hermit and saint of Brabant"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,

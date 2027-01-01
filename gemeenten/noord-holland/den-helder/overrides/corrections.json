@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Aar",
-   "entity_description": "river in South Holland",
+   "entity_description": {
+    "en": "river in South Holland"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": "development_concept",
    "entity_label": null,
-   "entity_description": "Trade, industry or profession term",
+   "entity_description": {
+    "en": "Trade, industry or profession term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -271,7 +275,9 @@
    "category": "place",
    "subcategory": "castle_estate",
    "entity_label": "Soestdijk",
-   "entity_description": "royal palace in Baarn",
+   "entity_description": {
+    "en": "royal palace in Baarn"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

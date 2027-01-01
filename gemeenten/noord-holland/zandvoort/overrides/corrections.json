@@ -43,7 +43,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Charles Darwin",
-   "entity_description": "British naturalist",
+   "entity_description": {
+    "en": "British naturalist"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

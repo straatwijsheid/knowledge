@@ -8,7 +8,9 @@
    "entity_label": "Anthony Godin",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Aalsmeer",
@@ -18,7 +20,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "named after a butterfly or moth"
+   "reason": {
+    "en": "named after a butterfly or moth"
+   }
   },
   {
    "gemeente": "Aalsmeer",
@@ -28,7 +32,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "what the name refers to is not established; the automatic match does not fit"
+   "reason": {
+    "en": "what the name refers to is not established; the automatic match does not fit"
+   }
   },
   {
    "gemeente": "Aalsmeer",
@@ -38,7 +44,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "named after a butterfly or moth"
+   "reason": {
+    "en": "named after a butterfly or moth"
+   }
   },
   {
    "gemeente": "Aalsmeer",
@@ -48,7 +56,9 @@
    "entity_label": "Charles Darwin",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the scientist; the match with a town of the same name is wrong"
+   "reason": {
+    "en": "the scientist; the match with a town of the same name is wrong"
+   }
   },
   {
    "gemeente": "Aalsmeer",
@@ -58,7 +68,9 @@
    "entity_label": "Willem Einthoven",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a scientist or writer"
+   "reason": {
+    "en": "a scientist or writer"
+   }
   },
   {
    "gemeente": "Aalsmeer",
@@ -68,7 +80,9 @@
    "entity_label": "Military engineers",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Aalsmeer",
@@ -78,7 +92,9 @@
    "entity_label": "Jan Bakker",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Aalsmeer",
@@ -88,7 +104,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "planet names"
+   "reason": {
+    "en": "planet names"
+   }
   },
   {
    "gemeente": "Aalsmeer",
@@ -98,7 +116,9 @@
    "entity_label": "Greenhouse",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Aalsmeer",
@@ -108,7 +128,9 @@
    "entity_label": "Basket",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "a thing, not the place or person of the automatic match"
+   "reason": {
+    "en": "a thing, not the place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Aalsmeer",
@@ -118,7 +140,9 @@
    "entity_label": "Jan Leeghwater",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the drainage engineer"
+   "reason": {
+    "en": "the drainage engineer"
+   }
   },
   {
    "gemeente": "Aalsmeer",
@@ -126,9 +150,13 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "Simon Stevin",
-   "entity_description": "Flemish-Dutch mathematician and engineer",
+   "entity_description": {
+    "en": "Flemish-Dutch mathematician and engineer"
+   },
    "confidence": 0.45,
-   "reason": "the automatic match named the wrong person or a place"
+   "reason": {
+    "en": "the automatic match named the wrong person or a place"
+   }
   },
   {
    "gemeente": "Aalsmeer",
@@ -138,7 +166,9 @@
    "entity_label": "W. Dam",
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "the automatic match is a different person with a similar name; which person is meant is not established"
+   "reason": {
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+   }
   },
   {
    "gemeente": "Aalsmeer",
@@ -148,7 +178,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word, not the faraway place or person of the automatic match"
+   "reason": {
+    "en": "an ordinary word, not the faraway place or person of the automatic match"
+   }
   },
   {
    "gemeente": "Aalsmeer",
@@ -158,7 +190,9 @@
    "entity_label": null,
    "entity_description": null,
    "confidence": 0.45,
-   "reason": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   "reason": {
+    "en": "an ordinary word or local name for a landscape feature; not the far-away place or person of the same name"
+   }
   }
  ]
 }

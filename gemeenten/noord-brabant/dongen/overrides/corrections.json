@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "Abraham Bloemaert",
-   "entity_description": "Dutch painter (1566-1651)",
+   "entity_description": {
+    "en": "Dutch painter (1566-1651)"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +33,9 @@
    "category": "person",
    "subcategory": "architect_or_historian",
    "entity_label": "Antoni Gaudí",
-   "entity_description": "Catalan architect (1852-1926)",
+   "entity_description": {
+    "en": "Catalan architect (1852-1926)"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +47,9 @@
    "category": "thing",
    "subcategory": "flora_flower",
    "entity_label": "Hyacinth",
-   "entity_description": "Spring flower",
+   "entity_description": {
+    "en": "Spring flower"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -55,7 +61,9 @@
    "category": "thing",
    "subcategory": "flora_herb",
    "entity_label": "Chamomile",
-   "entity_description": "Flowering herb",
+   "entity_description": {
+    "en": "Flowering herb"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +75,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Catharina-Amalia",
-   "entity_description": "Princess of Orange (born 2003)",
+   "entity_description": {
+    "en": "Princess of Orange (born 2003)"
+   },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
@@ -79,7 +89,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Christina (Marijke)",
-   "entity_description": "Dutch princess (1947-2019), known as Marijke until 1963",
+   "entity_description": {
+    "en": "Dutch princess (1947-2019), known as Marijke until 1963"
+   },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
@@ -91,7 +103,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Queen Máxima",
-   "entity_description": "Queen of the Netherlands (born 1971)",
+   "entity_description": {
+    "en": "Queen of the Netherlands (born 1971)"
+   },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +129,9 @@
    "category": "person",
    "subcategory": "military_naval_or_politician",
    "entity_label": "Johan van Galen",
-   "entity_description": "Dutch naval commander (1604-1653)",
+   "entity_description": {
+    "en": "Dutch naval commander (1604-1653)"
+   },
    "confidence": 0.8,
    "source": "claude_knowledge",
    "source_url": null,

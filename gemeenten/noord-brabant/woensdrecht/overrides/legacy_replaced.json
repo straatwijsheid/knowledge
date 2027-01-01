@@ -19,7 +19,9 @@
    "category": "place",
    "subcategory": "foreign_town",
    "entity_label": "Antwerp",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +33,9 @@
    "category": "thing",
    "subcategory": "military",
    "entity_label": null,
-   "entity_description": "Liberation / WWII",
+   "entity_description": {
+    "en": "Liberation / WWII"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +47,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "'s-Hertogenbosch",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -91,7 +97,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Ossendrecht",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -163,7 +171,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": null,
-   "entity_description": "Probably named after a person; kind inferred from the buurt 'Hoogerheide', where 11 other streets are named after the same kind of person",
+   "entity_description": {
+    "en": "Probably named after a person; kind inferred from the buurt 'Hoogerheide', where 11 other streets are named after the same kind of person"
+   },
    "confidence": 0.3,
    "source": "claude_knowledge",
    "source_url": null,

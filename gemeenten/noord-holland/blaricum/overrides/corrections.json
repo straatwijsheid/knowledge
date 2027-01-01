@@ -79,7 +79,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Naarden",
-   "entity_description": "town in the Gooi",
+   "entity_description": {
+    "en": "town in the Gooi"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -127,7 +129,9 @@
    "category": "person",
    "subcategory": "artist_visual",
    "entity_label": "William Henry Singer",
-   "entity_description": "American painter who settled in Laren",
+   "entity_description": {
+    "en": "American painter who settled in Laren"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

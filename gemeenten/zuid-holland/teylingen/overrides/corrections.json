@@ -7,7 +7,9 @@
    "category": "person",
    "subcategory": "military",
    "entity_label": "Robert Baden-Powell",
-   "entity_description": "British army officer and founder of the Scouts",
+   "entity_description": {
+    "en": "British army officer and founder of the Scouts"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -31,7 +33,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Cayenne",
-   "entity_description": "capital of French Guiana",
+   "entity_description": {
+    "en": "capital of French Guiana"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -55,7 +59,9 @@
    "category": "place",
    "subcategory": "lake",
    "entity_label": "Dieperpoel",
-   "entity_description": "lake near Warmond",
+   "entity_description": {
+    "en": "lake near Warmond"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +73,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Elba",
-   "entity_description": "island in Italy",
+   "entity_description": {
+    "en": "island in Italy"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -91,7 +99,9 @@
    "category": "person",
    "subcategory": "aviation_pioneer",
    "entity_label": "Rinse Hofstra",
-   "entity_description": "early KLM pilot",
+   "entity_description": {
+    "en": "early KLM pilot"
+   },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": null,

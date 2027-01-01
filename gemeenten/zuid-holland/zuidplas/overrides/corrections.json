@@ -43,7 +43,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Copiapó",
-   "entity_description": "river in Chile",
+   "entity_description": {
+    "en": "river in Chile"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -55,7 +57,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Dirk Smits",
-   "entity_description": "18th-century Rotterdam poet",
+   "entity_description": {
+    "en": "18th-century Rotterdam poet"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +119,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Litani",
-   "entity_description": "river on the border of Suriname and French Guiana",
+   "entity_description": {
+    "en": "river on the border of Suriname and French Guiana"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -175,7 +181,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Rehoboth",
-   "entity_description": "place in the Bible",
+   "entity_description": {
+    "en": "place in the Bible"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -223,7 +231,9 @@
    "category": "place",
    "subcategory": "river",
    "entity_label": "Tambo",
-   "entity_description": "river in Peru",
+   "entity_description": {
+    "en": "river in Peru"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -295,7 +305,9 @@
    "category": "place",
    "subcategory": "castle_estate",
    "entity_label": "Wartburg",
-   "entity_description": "castle in Germany",
+   "entity_description": {
+    "en": "castle in Germany"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -331,7 +343,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Windsor",
-   "entity_description": "town in England",
+   "entity_description": {
+    "en": "town in England"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

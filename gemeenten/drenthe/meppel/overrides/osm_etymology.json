@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "local_landmark",
    "entity_label": "Rathaus",
-   "entity_description": "municipal administration building in the German language; for a town hall use Q25550691",
+   "entity_description": {
+    "en": "municipal administration building in the German language; for a town hall use Q25550691"
+   },
    "confidence": 0.85,
    "source": "osm_etymology",
    "source_url": "https://www.wikidata.org/wiki/Q543654",
@@ -19,7 +21,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Wilhelmina of the Netherlands",
-   "entity_description": "Queen of the Netherlands from 1890 to 1948 (1880-1962)",
+   "entity_description": {
+    "en": "Queen of the Netherlands from 1890 to 1948 (1880-1962)"
+   },
    "confidence": 0.85,
    "source": "osm_etymology",
    "source_url": "https://www.wikidata.org/wiki/Q150747",

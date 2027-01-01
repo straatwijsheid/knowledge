@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "occupation_guild",
    "entity_label": null,
-   "entity_description": "Trade or craft term",
+   "entity_description": {
+    "en": "Trade or craft term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +69,9 @@
    "category": "person",
    "subcategory": "musician_composer",
    "entity_label": "Hans Vonk",
-   "entity_description": "Dutch conductor",
+   "entity_description": {
+    "en": "Dutch conductor"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -91,7 +95,9 @@
    "category": "person",
    "subcategory": "monarch_statesman",
    "entity_label": "Mary of Hungary",
-   "entity_description": "16th-century governor of the Netherlands",
+   "entity_description": {
+    "en": "16th-century governor of the Netherlands"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

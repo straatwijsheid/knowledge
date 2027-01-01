@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "fauna_mammal",
    "entity_label": "European bison",
-   "entity_description": "Bison bonasus; Dutch name 'wisent'",
+   "entity_description": {
+    "en": "Bison bonasus; Dutch name 'wisent'"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,

@@ -31,7 +31,9 @@
    "category": "place",
    "subcategory": "mountain",
    "entity_label": "Andes",
-   "entity_description": "mountain range in South America",
+   "entity_description": {
+    "en": "mountain range in South America"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +69,9 @@
    "category": "person",
    "subcategory": "explorer",
    "entity_label": "Willem Barentsz",
-   "entity_description": "Dutch Arctic explorer",
+   "entity_description": {
+    "en": "Dutch Arctic explorer"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -259,7 +263,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Ganymede",
-   "entity_description": "cupbearer of the gods in Greek myth",
+   "entity_description": {
+    "en": "cupbearer of the gods in Greek myth"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -499,7 +505,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "La Palma",
-   "entity_description": "one of the Canary Islands",
+   "entity_description": {
+    "en": "one of the Canary Islands"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -523,7 +531,9 @@
    "category": "place",
    "subcategory": null,
    "entity_label": "Madeira",
-   "entity_description": "Portuguese island",
+   "entity_description": {
+    "en": "Portuguese island"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -739,7 +749,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Leo Tolstoy",
-   "entity_description": "Russian writer",
+   "entity_description": {
+    "en": "Russian writer"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -751,7 +763,9 @@
    "category": "person",
    "subcategory": "mythological_figure",
    "entity_label": "Triton",
-   "entity_description": "sea god of Greek myth",
+   "entity_description": {
+    "en": "sea god of Greek myth"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -763,7 +777,9 @@
    "category": "person",
    "subcategory": "scientist",
    "entity_label": "James Van Allen",
-   "entity_description": "American space physicist",
+   "entity_description": {
+    "en": "American space physicist"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

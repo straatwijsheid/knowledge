@@ -19,7 +19,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Balderik",
-   "entity_description": "10th-century bishop of Utrecht",
+   "entity_description": {
+    "en": "10th-century bishop of Utrecht"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -127,7 +129,9 @@
    "category": "person",
    "subcategory": "religious",
    "entity_label": "Marcellinus",
-   "entity_description": "missionary in Twente",
+   "entity_description": {
+    "en": "missionary in Twente"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

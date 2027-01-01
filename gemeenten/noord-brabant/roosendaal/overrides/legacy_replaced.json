@@ -31,7 +31,9 @@
    "category": "place",
    "subcategory": "foreign_town",
    "entity_label": "Antwerp",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -43,7 +45,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Beech",
-   "entity_description": "Fagus sylvatica; Dutch name 'beuken'",
+   "entity_description": {
+    "en": "Fagus sylvatica; Dutch name 'beuken'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -55,7 +59,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Borteldonk",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +73,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Breda",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -91,7 +99,9 @@
    "category": "thing",
    "subcategory": "flora",
    "entity_label": "Oak",
-   "entity_description": "Quercus; Dutch name 'eik'",
+   "entity_description": {
+    "en": "Quercus; Dutch name 'eik'"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -103,7 +113,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Gastel",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +127,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Haiink",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -139,7 +153,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Hulsdonk",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -151,7 +167,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Kalsdonk",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -163,7 +181,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Kruisland",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -187,7 +207,9 @@
    "category": "place",
    "subcategory": "mountain",
    "entity_label": "Maisberg",
-   "entity_description": "Place name; Wikidata's exact namesake (a same-named place) is not determined",
+   "entity_description": {
+    "en": "Place name; Wikidata's exact namesake (a same-named place) is not determined"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -199,7 +221,9 @@
    "category": "place",
    "subcategory": "foreign_town",
    "entity_label": "Mill Hill",
-   "entity_description": "Place name; Wikidata's exact namesake (a same-named place) is not determined",
+   "entity_description": {
+    "en": "Place name; Wikidata's exact namesake (a same-named place) is not determined"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -211,7 +235,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Nispen",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -223,7 +249,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Nispen",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -247,7 +275,9 @@
    "category": "place",
    "subcategory": "foreign_town",
    "entity_label": "Ravenstein",
-   "entity_description": "Place name; Wikidata's exact namesake (a same-named place) is not determined",
+   "entity_description": {
+    "en": "Place name; Wikidata's exact namesake (a same-named place) is not determined"
+   },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
@@ -259,7 +289,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Roosendaal",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -271,7 +303,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Roosendaal",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -283,7 +317,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Rucphen",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -379,7 +415,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Vroenhout",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -391,7 +429,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Wouw",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
@@ -403,7 +443,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Zundert",
-   "entity_description": "Road named after the place it leads to",
+   "entity_description": {
+    "en": "Road named after the place it leads to"
+   },
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,

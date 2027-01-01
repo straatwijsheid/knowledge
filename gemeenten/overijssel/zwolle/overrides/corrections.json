@@ -91,7 +91,9 @@
    "category": "person",
    "subcategory": "other",
    "entity_label": "Charles Theodoor Stork",
-   "entity_description": "Twente industrialist",
+   "entity_description": {
+    "en": "Twente industrialist"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -139,7 +141,9 @@
    "category": "place",
    "subcategory": "castle_estate",
    "entity_label": "Eerde",
-   "entity_description": "estate near Ommen",
+   "entity_description": {
+    "en": "estate near Ommen"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -223,7 +227,9 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Genne",
-   "entity_description": "hamlet on the Zwarte Water near Zwolle",
+   "entity_description": {
+    "en": "hamlet on the Zwarte Water near Zwolle"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -319,7 +325,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Lingen",
-   "entity_description": "town in Germany",
+   "entity_description": {
+    "en": "town in Germany"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -451,7 +459,9 @@
    "category": "place",
    "subcategory": "city",
    "entity_label": "Oldenburg",
-   "entity_description": "city in Germany",
+   "entity_description": {
+    "en": "city in Germany"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -535,7 +545,9 @@
    "category": "person",
    "subcategory": "engineer",
    "entity_label": "Thomas Telford",
-   "entity_description": "Scottish engineer",
+   "entity_description": {
+    "en": "Scottish engineer"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -667,7 +679,9 @@
    "category": "person",
    "subcategory": "writer_poet",
    "entity_label": "Joost van den Vondel",
-   "entity_description": "Dutch poet and playwright",
+   "entity_description": {
+    "en": "Dutch poet and playwright"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

@@ -7,7 +7,9 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Beilen",
-   "entity_description": "village in Drenthe",
+   "entity_description": {
+    "en": "village in Drenthe"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -67,7 +69,9 @@
    "category": "place",
    "subcategory": "country",
    "entity_label": "France",
-   "entity_description": "country in Europe",
+   "entity_description": {
+    "en": "country in Europe"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -163,7 +167,9 @@
    "category": "thing",
    "subcategory": "flora_herb",
    "entity_label": "Chamomile",
-   "entity_description": "Flowering herb",
+   "entity_description": {
+    "en": "Flowering herb"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

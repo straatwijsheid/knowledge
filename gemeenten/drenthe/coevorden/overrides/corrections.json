@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "development_concept",
    "entity_label": null,
-   "entity_description": "Trade, industry or profession term",
+   "entity_description": {
+    "en": "Trade, industry or profession term"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -115,7 +117,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Emmen",
-   "entity_description": "town in Drenthe",
+   "entity_description": {
+    "en": "town in Drenthe"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -127,7 +131,9 @@
    "category": "place",
    "subcategory": "dutch_town",
    "entity_label": "Emmen",
-   "entity_description": "town in Drenthe",
+   "entity_description": {
+    "en": "town in Drenthe"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -307,7 +313,9 @@
    "category": "place",
    "subcategory": "village",
    "entity_label": "Odoorn",
-   "entity_description": "village in Borger-Odoorn",
+   "entity_description": {
+    "en": "village in Borger-Odoorn"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
@@ -331,7 +339,9 @@
    "category": "person",
    "subcategory": "politician_statesman",
    "entity_label": "Paul Kruger",
-   "entity_description": "President of the South African Republic (1825-1904)",
+   "entity_description": {
+    "en": "President of the South African Republic (1825-1904)"
+   },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,

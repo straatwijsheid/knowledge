@@ -7,7 +7,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Eurasian woodcock",
-   "entity_description": "Scolopax rusticola; Dutch name 'houtsnip'",
+   "entity_description": {
+    "en": "Scolopax rusticola; Dutch name 'houtsnip'"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
@@ -19,7 +21,9 @@
    "category": "thing",
    "subcategory": "fauna",
    "entity_label": "Swallow",
-   "entity_description": "Hirundinidae; Dutch name 'zwaluw'",
+   "entity_description": {
+    "en": "Hirundinidae; Dutch name 'zwaluw'"
+   },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
