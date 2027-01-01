@@ -183,6 +183,18 @@
   },
   {
    "gemeente": "Terneuzen",
+   "street": "Baljuwlaan",
+   "category": "thing",
+   "subcategory": "occupation_guild",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'occupation_guild' backed by 5 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.456, margin 0.236)"
+  },
+  {
+   "gemeente": "Terneuzen",
    "street": "Berliozhof",
    "category": "person",
    "subcategory": "musician_composer",
@@ -192,6 +204,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'musician_composer' backed by 7 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.805, margin 0.586)"
+  },
+  {
+   "gemeente": "Terneuzen",
+   "street": "Bosjesweg",
+   "category": "thing",
+   "subcategory": null,
+   "entity_label": "Forest (woodland)",
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.481, margin 0.228)"
   },
   {
    "gemeente": "Terneuzen",
