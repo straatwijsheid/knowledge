@@ -14,6 +14,10 @@ same facts and uses the dataset's own Dutch wording for roles and terms in place
 buurt themes (wijkthema's) as published there (`theme_nl`) and our English translation of them (`theme`). Credit Gemeente Rotterdam when you reuse them.
 
 Amsterdam entries with `"source": "gemeente_data"` name their namesake after Gemeente Amsterdam's street register (BAG, *openbare ruimtes*,
-https://api.data.amsterdam.nl/v1/bag/openbareruimtes/); the facts are summarised in our own words. Credit Gemeente Amsterdam when you reuse them.
+https://api.data.amsterdam.nl/v1/bag/openbareruimtes/); the facts are summarised in our own words, and where the register's wording is plainly in error (a year) we give the correct fact. Each entry's
+`source_url` is the register record it came from. Licence, checked 1 January 2027: the national open data catalogue lists Amsterdam's BAG data, including
+the description of the *openbare ruimte*, as CC0 1.0 (https://data.overheid.nl, dataset "Basisregistratie adressen en gebouwen (BAG)" of Gemeente
+Amsterdam, id `d2f986f1-05a1-4b24-994d-42d746a9ae40`). That record is from 2022 and describes the older API; the current API documentation names no
+licence and calls the data public. CC0 does not require credit; we give it, and ask you to credit Gemeente Amsterdam when you reuse these entries.
 
 Contributors agree that their pull requests are released under CC-BY 4.0.
