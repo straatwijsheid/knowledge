@@ -3,6 +3,32 @@
  "overrides": [
   {
    "gemeente": "Zaltbommel",
+   "street": "Lindenstraat",
+   "category": "thing",
+   "subcategory": "flora",
+   "entity_label": "Lime (linden)",
+   "entity_description": {
+    "en": "Tilia; Dutch name 'linde'"
+   },
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Harmonised with the same-named street elsewhere (8/8 agree on 'thing'); the street's own buurt gave no support for a different reading"
+  },
+  {
+   "gemeente": "Zaltbommel",
+   "street": "Nieuwendijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Harmonised with the same-named street elsewhere (6/6 agree on 'local'); the street's own buurt gave no support for a different reading"
+  },
+  {
+   "gemeente": "Zaltbommel",
    "street": "Oliemolen",
    "category": "place",
    "subcategory": "local_landmark",
@@ -12,6 +38,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Harmonised with the same-named street elsewhere (9/10 agree on 'local'); the street's own buurt gave no support for a different reading"
+  },
+  {
+   "gemeente": "Zaltbommel",
+   "street": "Vogelenzang",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.4,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Harmonised with the same-named street elsewhere (15/15 agree on 'local'); the street's own buurt gave no support for a different reading"
   }
  ]
 }
