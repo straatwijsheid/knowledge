@@ -5,7 +5,7 @@ This repository is licensed under CC-BY 4.0 (`LICENSE`). Please credit it as
 > Straatwijsheid contributors, *Straatwijsheid knowledge* (https://github.com/straatwijsheid/knowledge), CC-BY 4.0.
 
 Entries here are judgements about what streets are named after. They refer to data from other sources that keep their own terms:
-OpenStreetMap (© OpenStreetMap contributors, ODbL) for street names and etymology tags, Wikidata (CC0) for items and labels, CBS/PDOK (CC-BY 4.0) for
+OpenStreetMap (© OpenStreetMap contributors, ODbL) for street names and etymology tags, Wikidata (CC0) for items, labels and descriptions, CBS/PDOK (CC-BY 4.0) for
 boundaries. 
 Rotterdam entries with `"source": "gemeente_data"` are taken from Gemeente Rotterdam's *Straatnamen dataset openbaar*
 (https://rotterdam.maps.arcgis.com/apps/instant/basic/index.html?appid=1adc2c33f8ad42b78073c7ec3e81b8cb), CC-BY 4.0: the names, years and roles are summarised
