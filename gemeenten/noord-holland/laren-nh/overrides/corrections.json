@@ -11,7 +11,10 @@
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: the automatic match is a different person with a similar name; which person is meant is not established"
+   "notes": {
+    "en": "Reviewed correction: the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "Reviewed correction: de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   }
   },
   {
    "gemeente": "Laren (NH.)",
@@ -23,7 +26,10 @@
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: Erica is heather; the match with a village is wrong"
+   "notes": {
+    "en": "Reviewed correction: Erica is heather; the match with a village is wrong",
+    "nl": "Reviewed correction: Erica is heide; de match met een dorp is onjuist"
+   }
   },
   {
    "gemeente": "Laren (NH.)",
@@ -35,7 +41,10 @@
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: an ordinary word, not the faraway place or person of the automatic match"
+   "notes": {
+    "en": "Reviewed correction: an ordinary word, not the faraway place or person of the automatic match",
+    "nl": "Reviewed correction: een gewoon woord, niet de verre plaats of persoon van de automatische match"
+   }
   },
   {
    "gemeente": "Laren (NH.)",
@@ -47,7 +56,10 @@
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: the Milky Way, or a milk route; the label named the river Melk"
+   "notes": {
+    "en": "Reviewed correction: the Milky Way, or a milk route; the label named the river Melk",
+    "nl": "Reviewed correction: de Melkweg, of een melkroute; het label noemde de rivier de Melk"
+   }
   },
   {
    "gemeente": "Laren (NH.)",
@@ -56,12 +68,16 @@
    "subcategory": "artist_visual",
    "entity_label": "Joseph Mendes da Costa",
    "entity_description": {
-    "en": "Dutch sculptor"
+    "en": "Dutch sculptor",
+    "nl": "Nederlandse beeldhouwer"
    },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: the automatic match named the wrong person or a place"
+   "notes": {
+    "en": "Reviewed correction: the automatic match named the wrong person or a place",
+    "nl": "Reviewed correction: de automatische match noemde de verkeerde persoon of een plaats"
+   }
   },
   {
    "gemeente": "Laren (NH.)",
@@ -70,12 +86,16 @@
    "subcategory": "mountain",
    "entity_label": "Tafelberg",
    "entity_description": {
-    "en": "hill in the Gooi"
+    "en": "hill in the Gooi",
+    "nl": "heuvel in het Gooi"
    },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: the automatic match was a different place or thing of the same name"
+   "notes": {
+    "en": "Reviewed correction: the automatic match was a different place or thing of the same name",
+    "nl": "Reviewed correction: de automatische match was een andere plaats of zaak met dezelfde naam"
+   }
   },
   {
    "gemeente": "Laren (NH.)",
@@ -87,7 +107,10 @@
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: a thing, not the place or person of the automatic match"
+   "notes": {
+    "en": "Reviewed correction: a thing, not the place or person of the automatic match",
+    "nl": "Reviewed correction: een zaak, niet de plaats of persoon van de automatische match"
+   }
   }
  ]
 }

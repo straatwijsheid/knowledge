@@ -8,12 +8,16 @@
    "subcategory": "dutch_region",
    "entity_label": "Land van Altena",
    "entity_description": {
-    "en": "Historic region in North Brabant, now the gemeente Altena"
+    "en": "Historic region in North Brabant, now the gemeente Altena",
+    "nl": "Historische streek in Noord-Brabant, nu de gemeente Altena"
    },
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: Wikidata matched a German town; the street names the Dutch Altena"
+   "notes": {
+    "en": "Reviewed correction: Wikidata matched a German town; the street names the Dutch Altena",
+    "nl": "Reviewed correction: Wikidata matchte een Duitse plaats; de straat noemt het Nederlandse Altena"
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -22,12 +26,16 @@
    "subcategory": "fauna_butterfly",
    "entity_label": "Aurelia (a butterfly)",
    "entity_description": {
-    "en": "As in the Dutch gehakkelde aurelia, the comma butterfly"
+    "en": "As in the Dutch gehakkelde aurelia, the comma butterfly",
+    "nl": "Zoals in gehakkelde aurelia, een vlinder"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; butterfly buurt. The Wikidata match on a person named Aurelia does not fit."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; butterfly buurt. The Wikidata match on a person named Aurelia does not fit.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; vlinderbuurt. De Wikidata-match met een persoon die Aurelia heet past niet."
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -36,12 +44,16 @@
    "subcategory": "literary_mythical_figure",
    "entity_label": "Doctor Vlimmen",
    "entity_description": {
-    "en": "Veterinarian in Anton Roothaert's novel (1936)"
+    "en": "Veterinarian in Anton Roothaert's novel (1936)",
+    "nl": "Veearts in de roman van Anton Roothaert (1936)"
    },
    "confidence": 0.8,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins streets named after other characters from Dutch novels"
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; adjoins streets named after other characters from Dutch novels",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; grenst aan straten die naar andere figuren uit Nederlandse romans zijn vernoemd"
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -50,12 +62,16 @@
    "subcategory": "technology_term",
    "entity_label": "Fork or gaff",
    "entity_description": {
-    "en": "A tool or spar called gaffel"
+    "en": "A tool or spar called gaffel",
+    "nl": "Een gereedschap of rondhout dat gaffel heet"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins farm tools or boat types. The Wikidata match on a person named Gaffel does not fit."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; adjoins farm tools or boat types. The Wikidata match on a person named Gaffel does not fit.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; grenst aan boerengereedschap of scheepstypen. De Wikidata-match met een persoon die Gaffel heet past niet."
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -64,12 +80,16 @@
    "subcategory": "military",
    "entity_label": "Stanisław Maczek",
    "entity_description": {
-    "en": "Polish general whose armoured division liberated Breda in 1944 (1892-1994)"
+    "en": "Polish general whose armoured division liberated Breda in 1944 (1892-1994)",
+    "nl": "Poolse generaal wiens pantserdivisie in 1944 Breda bevrijdde (1892-1994)"
    },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the title and name leave no other likely person"
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; the title and name leave no other likely person",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; door titel en naam komt redelijkerwijs niemand anders in aanmerking"
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -78,12 +98,16 @@
    "subcategory": "flora_flower",
    "entity_label": "Hydrangea",
    "entity_description": {
-    "en": "Flowering shrub (hortensia in Dutch)"
+    "en": "Flowering shrub (hortensia in Dutch)",
+    "nl": "Bloeiende struik (hortensia)"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; flower buurt. The Wikidata match on a person named Hortensia does not fit."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; flower buurt. The Wikidata match on a person named Hortensia does not fit.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; bloemenbuurt. De Wikidata-match met een persoon die Hortensia heet past niet."
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -95,7 +119,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: The Wikidata match on a person named Indigo does not fit. What the name refers to is not established"
+   "notes": {
+    "en": "Reviewed correction: The Wikidata match on a person named Indigo does not fit. What the name refers to is not established",
+    "nl": "Reviewed correction: De Wikidata-match met een persoon die Indigo heet past niet. Waar de naam naar verwijst staat niet vast"
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -104,12 +131,16 @@
    "subcategory": "artist_visual",
    "entity_label": "Jan van Eyck",
    "entity_description": {
-    "en": "Flemish painter (about 1390-1441)"
+    "en": "Flemish painter (about 1390-1441)",
+    "nl": "Vlaamse schilder (ongeveer 1390-1441)"
    },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; a buurt of painters. Replaces a Wikidata match on a footballer."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; a buurt of painters. Replaces a Wikidata match on a footballer.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; een buurt van schilders. Vervangt een Wikidata-match met een voetballer."
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -118,12 +149,16 @@
    "subcategory": "flora_herb",
    "entity_label": "Chamomile",
    "entity_description": {
-    "en": "Flowering herb"
+    "en": "Flowering herb",
+    "nl": "Bloeiend kruid"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; herb, flower and fruit buurten. The Wikidata match on a person named Kamille does not fit."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; herb, flower and fruit buurten. The Wikidata match on a person named Kamille does not fit.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; buurten met kruiden, bloemen en vruchten. De Wikidata-match met een persoon die Kamille heet past niet."
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -135,7 +170,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: The Wikidata match on a person named Kegel does not fit. What the name refers to is not established"
+   "notes": {
+    "en": "Reviewed correction: The Wikidata match on a person named Kegel does not fit. What the name refers to is not established",
+    "nl": "Reviewed correction: De Wikidata-match met een persoon die Kegel heet past niet. Waar de naam naar verwijst staat niet vast"
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -147,7 +185,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: The Wikidata match on a person named Kei does not fit. The word reads as a local name with no namesake"
+   "notes": {
+    "en": "Reviewed correction: The Wikidata match on a person named Kei does not fit. The word reads as a local name with no namesake",
+    "nl": "Reviewed correction: De Wikidata-match met een persoon die Kei heet past niet. Het woord lijkt een plaatselijke naam zonder naamgever"
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -156,12 +197,16 @@
    "subcategory": "monarch_statesman",
    "entity_label": "Queen Máxima",
    "entity_description": {
-    "en": "Queen of the Netherlands (born 1971)"
+    "en": "Queen of the Netherlands (born 1971)",
+    "nl": "Koningin der Nederlanden (geboren in 1971)"
    },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the title and name leave no other likely person"
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; the title and name leave no other likely person",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; door titel en naam komt redelijkerwijs niemand anders in aanmerking"
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -170,12 +215,16 @@
    "subcategory": "monarch_statesman",
    "entity_label": "Louis Bonaparte",
    "entity_description": {
-    "en": "King of Holland from 1806 to 1810 (1778-1846)"
+    "en": "King of Holland from 1806 to 1810 (1778-1846)",
+    "nl": "Koning van Holland van 1806 tot 1810 (1778-1846)"
    },
    "confidence": 0.8,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the name of the street. Replaces a Wikidata match on a soldier in the Indies with those first names."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; the name of the street. Replaces a Wikidata match on a soldier in the Indies with those first names.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; de naam van de straat. Vervangt een Wikidata-match met een militair in Indië met die voornamen."
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -187,7 +236,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: The Wikidata match on a person named Mathilda does not fit. A person may be meant; which one is not established"
+   "notes": {
+    "en": "Reviewed correction: The Wikidata match on a person named Mathilda does not fit. A person may be meant; which one is not established",
+    "nl": "Reviewed correction: De Wikidata-match met een persoon die Mathilda heet past niet. Mogelijk is een persoon bedoeld; welke staat niet vast"
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -199,7 +251,10 @@
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: the title says a Catholic cleric; who Frencken was is not established here"
+   "notes": {
+    "en": "Reviewed correction: the title says a Catholic cleric; who Frencken was is not established here",
+    "nl": "Reviewed correction: de titel zegt dat het een katholiek geestelijke is; wie Frencken was staat hier niet vast"
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -208,12 +263,16 @@
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Catharina-Amalia",
    "entity_description": {
-    "en": "Princess of Orange (born 2003)"
+    "en": "Princess of Orange (born 2003)",
+    "nl": "Prinses van Oranje (geboren in 2003)"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; streets named after Maxima and her daughters adjoin or share the neighbourhood"
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; streets named after Maxima and her daughters adjoin or share the neighbourhood",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; straten die naar Máxima en haar dochters zijn vernoemd grenzen eraan of liggen in dezelfde buurt"
+   }
   },
   {
    "gemeente": "Oosterhout",
@@ -225,7 +284,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: The Wikidata match on a person named Schimmer does not fit. The word reads as a local name with no namesake"
+   "notes": {
+    "en": "Reviewed correction: The Wikidata match on a person named Schimmer does not fit. The word reads as a local name with no namesake",
+    "nl": "Reviewed correction: De Wikidata-match met een persoon die Schimmer heet past niet. Het woord lijkt een plaatselijke naam zonder naamgever"
+   }
   }
  ]
 }

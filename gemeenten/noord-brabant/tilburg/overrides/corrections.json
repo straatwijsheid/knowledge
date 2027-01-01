@@ -11,7 +11,10 @@
    "confidence": 0.3,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: the label repeated the street name"
+   "notes": {
+    "en": "Reviewed correction: the label repeated the street name",
+    "nl": "Reviewed correction: het label herhaalde de straatnaam"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -25,7 +28,10 @@
    "confidence": 0.6,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: the buurt is named after Alpine places and a pas is a mountain pass; set by hand instead of an unnamed local feature"
+   "notes": {
+    "en": "Reviewed correction: the buurt is named after Alpine places and a pas is a mountain pass; set by hand instead of an unnamed local feature",
+    "nl": "Reviewed correction: de buurt is vernoemd naar plekken in de Alpen en een pas is een bergpas; met de hand vastgelegd in plaats van een onbekende plaatselijke plek"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -39,7 +45,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+   "notes": {
+    "en": "Reviewed correction: an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place",
+    "nl": "Reviewed correction: een ambachtsweg is een weg voor ambacht en handel, een zaak; met de hand vastgelegd, zodat de meerderheid bij gelijke namen er geen onbekende plaatselijke plek van kan maken"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -48,12 +57,16 @@
    "subcategory": "mythological_figure",
    "entity_label": "Aphrodite (goddess)",
    "entity_description": {
-    "en": "Greek goddess of love"
+    "en": "Greek goddess of love",
+    "nl": "Griekse godin van de liefde"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins Hestia. The Wikidata match on a person named Aphrodite does not fit."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; adjoins Hestia. The Wikidata match on a person named Aphrodite does not fit.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; grenst aan Hestia. De Wikidata-match met een persoon die Aphrodite heet past niet."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -62,12 +75,16 @@
    "subcategory": "mythological_figure",
    "entity_label": "Aphrodite (goddess)",
    "entity_description": {
-    "en": "Greek goddess of love"
+    "en": "Greek goddess of love",
+    "nl": "Griekse godin van de liefde"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins Hestia. The Wikidata match on a person named Aphrodite does not fit."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; adjoins Hestia. The Wikidata match on a person named Aphrodite does not fit.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; grenst aan Hestia. De Wikidata-match met een persoon die Aphrodite heet past niet."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -76,12 +93,16 @@
    "subcategory": "religious",
    "entity_label": "Athanasius of Alexandria",
    "entity_description": {
-    "en": "Church Father and bishop of Alexandria (4th century)"
+    "en": "Church Father and bishop of Alexandria (4th century)",
+    "nl": "Kerkvader en bisschop van Alexandrië (4e eeuw)"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; Church scholars; one adjoins Alexandriëstraat. The Wikidata match on a person named Athanasius does not fit."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; Church scholars; one adjoins Alexandriëstraat. The Wikidata match on a person named Athanasius does not fit.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; kerkleraren; een ervan grenst aan de Alexandriëstraat. De Wikidata-match met een persoon die Athanasius heet past niet."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -90,12 +111,16 @@
    "subcategory": "other",
    "entity_label": "Robert Baden-Powell",
    "entity_description": {
-    "en": "British army officer and founder of the Scout movement (1857-1941)"
+    "en": "British army officer and founder of the Scout movement (1857-1941)",
+    "nl": "Brits officier en oprichter van de padvinderij (1857-1941)"
    },
    "confidence": 0.65,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the usual meaning of a street of that name. Replaces a Wikidata match on a Brazilian guitarist."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; the usual meaning of a street of that name. Replaces a Wikidata match on a Brazilian guitarist.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; de gebruikelijke betekenis van een straat met die naam. Vervangt een Wikidata-match met een Braziliaanse gitarist."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -104,12 +129,16 @@
    "subcategory": "religious",
    "entity_label": "Saint Benedict",
    "entity_description": {
-    "en": "Founder of Western monasticism (about 480-547)"
+    "en": "Founder of Western monasticism (about 480-547)",
+    "nl": "Grondlegger van het westerse kloosterleven (ongeveer 480-547)"
    },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; one among founders of religious orders. The Wikidata match on a person named Benedictus does not fit."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; one among founders of religious orders. The Wikidata match on a person named Benedictus does not fit.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; een van de stichters van kloosterorden. De Wikidata-match met een persoon die Benedictus heet past niet."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -118,12 +147,16 @@
    "subcategory": "mayor_local",
    "entity_label": "Eduard van Voorst tot Voorst",
    "entity_description": {
-    "en": "Mayor of Tilburg 1946-1957 (1892-1972)"
+    "en": "Mayor of Tilburg 1946-1957 (1892-1972)",
+    "nl": "Burgemeester van Tilburg 1946-1957 (1892-1972)"
    },
    "confidence": 0.8,
    "source": "claude_knowledge",
    "source_url": "https://nl.wikipedia.org/wiki/Eduard_van_Voorst_tot_Voorst",
-   "notes": "Reviewed correction: the maintainer's note from the accuracy audit (2026-11-30); Dutch Wikipedia confirms he was mayor of Tilburg 1946-1957 (not checked for a statement about the road itself)"
+   "notes": {
+    "en": "Reviewed correction: the maintainer's note from the accuracy audit (2026-11-30); Dutch Wikipedia confirms he was mayor of Tilburg 1946-1957 (not checked for a statement about the road itself)",
+    "nl": "Reviewed correction: de aantekening van de beheerder bij de nauwkeurigheidscontrole (30-11-2026); de Nederlandse Wikipedia bevestigt dat hij van 1946 tot 1957 burgemeester van Tilburg was (niet nagekeken op een uitspraak over de weg zelf)"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -135,7 +168,10 @@
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: the title says a mayor; which one is not established"
+   "notes": {
+    "en": "Reviewed correction: the title says a mayor; which one is not established",
+    "nl": "Reviewed correction: de titel zegt dat het een burgemeester is; welke staat niet vast"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -147,7 +183,10 @@
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: a street by a convent; not a mountain"
+   "notes": {
+    "en": "Reviewed correction: a street by a convent; not a mountain",
+    "nl": "Reviewed correction: een straat bij een klooster; geen berg"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -159,7 +198,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: The Wikidata match on a person named Desiderius does not fit. A person may be meant; which one is not established"
+   "notes": {
+    "en": "Reviewed correction: The Wikidata match on a person named Desiderius does not fit. A person may be meant; which one is not established",
+    "nl": "Reviewed correction: De Wikidata-match met een persoon die Desiderius heet past niet. Mogelijk is een persoon bedoeld; welke staat niet vast"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -171,7 +213,10 @@
    "confidence": 0.3,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: buurt Schildersbuurt Noord names painters; individual not identified"
+   "notes": {
+    "en": "Reviewed correction: buurt Schildersbuurt Noord names painters; individual not identified",
+    "nl": "Reviewed correction: de Schildersbuurt Noord noemt schilders; de persoon is niet vastgesteld"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -183,7 +228,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: The Wikidata match on a person named Dionysius does not fit. A person may be meant; which one is not established"
+   "notes": {
+    "en": "Reviewed correction: The Wikidata match on a person named Dionysius does not fit. A person may be meant; which one is not established",
+    "nl": "Reviewed correction: De Wikidata-match met een persoon die Dionysius heet past niet. Mogelijk is een persoon bedoeld; welke staat niet vast"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -195,7 +243,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: The Wikidata match on a person named Eginhard does not fit. A person may be meant; which one is not established"
+   "notes": {
+    "en": "Reviewed correction: The Wikidata match on a person named Eginhard does not fit. A person may be meant; which one is not established",
+    "nl": "Reviewed correction: De Wikidata-match met een persoon die Eginhard heet past niet. Mogelijk is een persoon bedoeld; welke staat niet vast"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -204,12 +255,16 @@
    "subcategory": "monarch_statesman",
    "entity_label": "Queen Emma",
    "entity_description": {
-    "en": "Queen consort and regent of the Netherlands (1858-1934)"
+    "en": "Queen consort and regent of the Netherlands (1858-1934)",
+    "nl": "Koningin-gemalin en regentes van Nederland (1858-1934)"
    },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the usual meaning of the name; adjoins Hendrikhof. Replaces a Wikidata match on a Frankish queen."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; the usual meaning of the name; adjoins Hendrikhof. Replaces a Wikidata match on a Frankish queen.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; de gebruikelijke betekenis van de naam; grenst aan Hendrikhof. Vervangt een Wikidata-match met een Frankische koningin."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -218,12 +273,16 @@
    "subcategory": "flora",
    "entity_label": "Ash",
    "entity_description": {
-    "en": "Fraxinus excelsior; Dutch name 'es' (plural 'essen')"
+    "en": "Fraxinus excelsior; Dutch name 'es' (plural 'essen')",
+    "nl": "Fraxinus excelsior; Nederlandse naam 'es' (meervoud 'essen')"
    },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: the buurt names trees and flowers; 'essen' are ash trees"
+   "notes": {
+    "en": "Reviewed correction: the buurt names trees and flowers; 'essen' are ash trees",
+    "nl": "Reviewed correction: de buurt noemt bomen en bloemen; essen zijn bomen"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -232,12 +291,16 @@
    "subcategory": "religious",
    "entity_label": "Our Lady of Fátima",
    "entity_description": {
-    "en": "The Virgin Mary as venerated at Fátima in Portugal"
+    "en": "The Virgin Mary as venerated at Fátima in Portugal",
+    "nl": "De Maagd Maria zoals vereerd in Fátima in Portugal"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the usual meaning in Catholic Brabant. The Wikidata match on a person named Fatima does not fit."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; the usual meaning in Catholic Brabant. The Wikidata match on a person named Fatima does not fit.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; de gebruikelijke betekenis in katholiek Brabant. De Wikidata-match met een persoon die Fatima heet past niet."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -249,7 +312,10 @@
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   "notes": {
+    "en": "Reviewed correction: a street in a group named after leaders of the Boer War; filed as that kind, without naming the person",
+    "nl": "Reviewed correction: een straat in een groep die naar leiders uit de Boerenoorlog is vernoemd; als zodanig ingedeeld, zonder de persoon te noemen"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -261,7 +327,10 @@
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   "notes": {
+    "en": "Reviewed correction: a street in a group named after leaders of the Boer War; filed as that kind, without naming the person",
+    "nl": "Reviewed correction: een straat in een groep die naar leiders uit de Boerenoorlog is vernoemd; als zodanig ingedeeld, zonder de persoon te noemen"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -273,7 +342,10 @@
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   "notes": {
+    "en": "Reviewed correction: a street in a group named after leaders of the Boer War; filed as that kind, without naming the person",
+    "nl": "Reviewed correction: een straat in een groep die naar leiders uit de Boerenoorlog is vernoemd; als zodanig ingedeeld, zonder de persoon te noemen"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -285,7 +357,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: The Wikidata match on a person named Gerardus does not fit. A person may be meant; which one is not established"
+   "notes": {
+    "en": "Reviewed correction: The Wikidata match on a person named Gerardus does not fit. A person may be meant; which one is not established",
+    "nl": "Reviewed correction: De Wikidata-match met een persoon die Gerardus heet past niet. Mogelijk is een persoon bedoeld; welke staat niet vast"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -297,7 +372,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: The Wikidata match on a person named Gerardus does not fit. A person may be meant; which one is not established"
+   "notes": {
+    "en": "Reviewed correction: The Wikidata match on a person named Gerardus does not fit. A person may be meant; which one is not established",
+    "nl": "Reviewed correction: De Wikidata-match met een persoon die Gerardus heet past niet. Mogelijk is een persoon bedoeld; welke staat niet vast"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -309,7 +387,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: The Wikidata match on a person named Gijsbert does not fit. A person may be meant; which one is not established"
+   "notes": {
+    "en": "Reviewed correction: The Wikidata match on a person named Gijsbert does not fit. A person may be meant; which one is not established",
+    "nl": "Reviewed correction: De Wikidata-match met een persoon die Gijsbert heet past niet. Mogelijk is een persoon bedoeld; welke staat niet vast"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -318,12 +399,16 @@
    "subcategory": "musician_composer",
    "entity_label": "Christoph Willibald Gluck",
    "entity_description": {
-    "en": "German composer (1714-1787)"
+    "en": "German composer (1714-1787)",
+    "nl": "Duitse componist (1714-1787)"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; composer buurten. The Wikidata match on a person named Gluck does not fit."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; composer buurten. The Wikidata match on a person named Gluck does not fit.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; componistenbuurten. De Wikidata-match met een persoon die Gluck heet past niet."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -332,12 +417,16 @@
    "subcategory": "mythological_figure",
    "entity_label": "Hector of Troy",
    "entity_description": {
-    "en": "Trojan hero of the Iliad"
+    "en": "Trojan hero of the Iliad",
+    "nl": "Trojaanse held uit de Ilias"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; mythology buurten. The Wikidata match on a person named Hector does not fit."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; mythology buurten. The Wikidata match on a person named Hector does not fit.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; mythologiebuurten. De Wikidata-match met een persoon die Hector heet past niet."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -346,12 +435,16 @@
    "subcategory": "religious",
    "entity_label": "Saint Jerome",
    "entity_description": {
-    "en": "Church Father and Bible translator (about 342-420)"
+    "en": "Church Father and Bible translator (about 342-420)",
+    "nl": "Kerkvader en Bijbelvertaler (ongeveer 342-420)"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins Church scholars. The Wikidata match on a person named Hieronymus does not fit."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; adjoins Church scholars. The Wikidata match on a person named Hieronymus does not fit.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; grenst aan kerkleraren. De Wikidata-match met een persoon die Hieronymus heet past niet."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -360,12 +453,16 @@
    "subcategory": "legal_scholar",
    "entity_label": "Hugo Grotius",
    "entity_description": {
-    "en": "Dutch jurist (1583-1645)"
+    "en": "Dutch jurist (1583-1645)",
+    "nl": "Nederlandse rechtsgeleerde (1583-1645)"
    },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the usual meaning of the name. Replaces a Wikidata match on a 20th-century conductor."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; the usual meaning of the name. Replaces a Wikidata match on a 20th-century conductor.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; de gebruikelijke betekenis van de naam. Vervangt een Wikidata-match met een twintigste-eeuwse dirigent."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -374,12 +471,16 @@
    "subcategory": null,
    "entity_label": "Indigo (colour)",
    "entity_description": {
-    "en": "Deep blue colour and dye"
+    "en": "Deep blue colour and dye",
+    "nl": "Diepblauwe kleur en verfstof"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; buurten of colour names. The Wikidata match on a person named Indigo does not fit."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; buurten of colour names. The Wikidata match on a person named Indigo does not fit.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; buurten met kleurnamen. De Wikidata-match met een persoon die Indigo heet past niet."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -388,12 +489,16 @@
    "subcategory": "religious",
    "entity_label": "Isidore of Seville",
    "entity_description": {
-    "en": "Bishop and Doctor of the Church (about 560-636)"
+    "en": "Bishop and Doctor of the Church (about 560-636)",
+    "nl": "Bisschop en kerkleraar (ongeveer 560-636)"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins streets named after Church scholars. Replaces a Wikidata match on an Egyptian priest."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; adjoins streets named after Church scholars. Replaces a Wikidata match on an Egyptian priest.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; grenst aan straten die naar kerkleraren zijn vernoemd. Vervangt een Wikidata-match met een Egyptische priester."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -405,7 +510,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: The Wikidata match on a person named Jacoba does not fit. A person may be meant; which one is not established"
+   "notes": {
+    "en": "Reviewed correction: The Wikidata match on a person named Jacoba does not fit. A person may be meant; which one is not established",
+    "nl": "Reviewed correction: De Wikidata-match met een persoon die Jacoba heet past niet. Mogelijk is een persoon bedoeld; welke staat niet vast"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -414,12 +522,16 @@
    "subcategory": "artist_visual",
    "entity_label": "Jan van der Heyden",
    "entity_description": {
-    "en": "Dutch painter and inventor (1637-1712)"
+    "en": "Dutch painter and inventor (1637-1712)",
+    "nl": "Nederlandse schilder en uitvinder (1637-1712)"
    },
    "confidence": 0.8,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the buurt names painters, inventors or scientists. Replaces a Wikidata match on a 20th-century artist."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; the buurt names painters, inventors or scientists. Replaces a Wikidata match on a 20th-century artist.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; de buurt noemt schilders, uitvinders of wetenschappers. Vervangt een Wikidata-match met een twintigste-eeuwse kunstenaar."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -428,12 +540,16 @@
    "subcategory": "religious",
    "entity_label": "Cardinal Bernardus Alfrink",
    "entity_description": {
-    "en": "Archbishop of Utrecht and cardinal (1900-1987)"
+    "en": "Archbishop of Utrecht and cardinal (1900-1987)",
+    "nl": "Aartsbisschop van Utrecht en kardinaal (1900-1987)"
    },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the neighbourhood names Catholic clergy"
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; the neighbourhood names Catholic clergy",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; de buurt noemt katholieke geestelijken"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -442,12 +558,16 @@
    "subcategory": "mythological_figure",
    "entity_label": "Leto (mother of Apollo)",
    "entity_description": {
-    "en": "Mother of Apollo and Artemis in Greek mythology"
+    "en": "Mother of Apollo and Artemis in Greek mythology",
+    "nl": "Moeder van Apollo en Artemis in de Griekse mythologie"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins Pollux and Theseus. The Wikidata match on a person named Leto does not fit."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; adjoins Pollux and Theseus. The Wikidata match on a person named Leto does not fit.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; grenst aan Pollux en Theseus. De Wikidata-match met een persoon die Leto heet past niet."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -456,12 +576,16 @@
    "subcategory": "wood_type",
    "entity_label": "Limba",
    "entity_description": {
-    "en": "Tropical timber (Terminalia superba); the buurt (Notre Dame) names tropical woods"
+    "en": "Tropical timber (Terminalia superba); the buurt (Notre Dame) names tropical woods",
+    "nl": "Tropische houtsoort (Terminalia superba); de buurt (Notre Dame) noemt tropische houtsoorten"
    },
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: Wikidata matched a Romanian village"
+   "notes": {
+    "en": "Reviewed correction: Wikidata matched a Romanian village",
+    "nl": "Reviewed correction: Wikidata matchte een Roemeens dorp"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -473,7 +597,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: The Wikidata match on a person named Margaretha does not fit. A person may be meant; which one is not established"
+   "notes": {
+    "en": "Reviewed correction: The Wikidata match on a person named Margaretha does not fit. A person may be meant; which one is not established",
+    "nl": "Reviewed correction: De Wikidata-match met een persoon die Margaretha heet past niet. Mogelijk is een persoon bedoeld; welke staat niet vast"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -485,7 +612,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: The Wikidata match on a person named Mechtildis does not fit. A person may be meant; which one is not established"
+   "notes": {
+    "en": "Reviewed correction: The Wikidata match on a person named Mechtildis does not fit. A person may be meant; which one is not established",
+    "nl": "Reviewed correction: De Wikidata-match met een persoon die Mechtildis heet past niet. Mogelijk is een persoon bedoeld; welke staat niet vast"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -494,12 +624,16 @@
    "subcategory": "mythological_figure",
    "entity_label": "Minos (king of Crete)",
    "entity_description": {
-    "en": "King of Crete in Greek mythology"
+    "en": "King of Crete in Greek mythology",
+    "nl": "Koning van Kreta in de Griekse mythologie"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; mythology buurt. The Wikidata match on a person named Minos does not fit."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; mythology buurt. The Wikidata match on a person named Minos does not fit.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; mythologiebuurt. De Wikidata-match met een persoon die Minos heet past niet."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -508,12 +642,16 @@
    "subcategory": "politician_statesman",
    "entity_label": "Paul Kruger",
    "entity_description": {
-    "en": "President of the South African Republic (1825-1904)"
+    "en": "President of the South African Republic (1825-1904)",
+    "nl": "President van de Zuid-Afrikaansche Republiek (1825-1904)"
    },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; Boer War streets adjoin or share the buurt. Replaces a Wikidata match on a German jurist."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; Boer War streets adjoin or share the buurt. Replaces a Wikidata match on a German jurist.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; straten uit de Boerenoorlog grenzen eraan of liggen in dezelfde buurt. Vervangt een Wikidata-match met een Duitse jurist."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -525,7 +663,10 @@
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: a street in a group named after leaders of the Boer War; filed as that kind, without naming the person"
+   "notes": {
+    "en": "Reviewed correction: a street in a group named after leaders of the Boer War; filed as that kind, without naming the person",
+    "nl": "Reviewed correction: een straat in een groep die naar leiders uit de Boerenoorlog is vernoemd; als zodanig ingedeeld, zonder de persoon te noemen"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -534,12 +675,16 @@
    "subcategory": "region",
    "entity_label": "Saba (Caribbean island)",
    "entity_description": {
-    "en": "Caribbean island of the Netherlands"
+    "en": "Caribbean island of the Netherlands",
+    "nl": "Caribisch eiland van Nederland"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins Antillean island streets. The Wikidata match on a person named Saba does not fit."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; adjoins Antillean island streets. The Wikidata match on a person named Saba does not fit.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; grenst aan straten met Antilliaanse eilanden. De Wikidata-match met een persoon die Saba heet past niet."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -548,12 +693,16 @@
    "subcategory": "mythological_figure",
    "entity_label": "Selene (moon goddess)",
    "entity_description": {
-    "en": "Greek goddess of the moon"
+    "en": "Greek goddess of the moon",
+    "nl": "Griekse godin van de maan"
    },
    "confidence": 0.55,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; mythology buurt; spelled without e. The Wikidata match on a person named Selen does not fit."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; mythology buurt; spelled without e. The Wikidata match on a person named Selen does not fit.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; mythologiebuurt; zonder e gespeld. De Wikidata-match met een persoon die Selen heet past niet."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -567,7 +716,10 @@
    "confidence": 0.85,
    "source": "osm_etymology",
    "source_url": "https://www.wikidata.org/wiki/Q26180",
-   "notes": "Reviewed correction: the buurt (Goirke Noord) is named after the Dutch Antilles (Aruba, Bonaire, Curaçao, Saba); the island, not a saint"
+   "notes": {
+    "en": "Reviewed correction: the buurt (Goirke Noord) is named after the Dutch Antilles (Aruba, Bonaire, Curaçao, Saba); the island, not a saint",
+    "nl": "Reviewed correction: de buurt (Goirke Noord) is vernoemd naar de Nederlandse Antillen (Aruba, Bonaire, Curaçao, Saba); het eiland, geen heilige"
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -576,12 +728,16 @@
    "subcategory": "wood_type",
    "entity_label": "Tamarind",
    "entity_description": {
-    "en": "Tropical tree and its wood"
+    "en": "Tropical tree and its wood",
+    "nl": "Tropische boom en het hout ervan"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; buurt of tropical trees and woods. The Wikidata match on a person named Tamarinde does not fit."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; buurt of tropical trees and woods. The Wikidata match on a person named Tamarinde does not fit.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; buurt van tropische bomen en houtsoorten. De Wikidata-match met een persoon die Tamarinde heet past niet."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -590,12 +746,16 @@
    "subcategory": "technology_term",
    "entity_label": "Telegraph",
    "entity_description": {
-    "en": "Device for sending messages over wire"
+    "en": "Device for sending messages over wire",
+    "nl": "Toestel om berichten door een draad te sturen"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; adjoins Telefoon, Televisie. The Wikidata match on a person named Telegraaf does not fit."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; adjoins Telefoon, Televisie. The Wikidata match on a person named Telegraaf does not fit.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; grenst aan Telefoon, Televisie. De Wikidata-match met een persoon die Telegraaf heet past niet."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -604,12 +764,16 @@
    "subcategory": "religious",
    "entity_label": "Saint Vincent",
    "entity_description": {
-    "en": "Christian saint; which Vincent is not established"
+    "en": "Christian saint; which Vincent is not established",
+    "nl": "Christelijke heilige; welke Vincentius staat niet vast"
    },
    "confidence": 0.65,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the Latin form used for saints. Replaces a Wikidata match on a 5th-century poet."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; the Latin form used for saints. Replaces a Wikidata match on a 5th-century poet.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; de Latijnse vorm die voor heiligen wordt gebruikt. Vervangt een Wikidata-match met een dichter uit de vijfde eeuw."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -618,12 +782,16 @@
    "subcategory": "religious",
    "entity_label": "Saint Vincent",
    "entity_description": {
-    "en": "Christian saint; which Vincent is not established"
+    "en": "Christian saint; which Vincent is not established",
+    "nl": "Christelijke heilige; welke Vincentius staat niet vast"
    },
    "confidence": 0.65,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the Latin form used for saints. Replaces a Wikidata match on a 5th-century poet."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; the Latin form used for saints. Replaces a Wikidata match on a 5th-century poet.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; de Latijnse vorm die voor heiligen wordt gebruikt. Vervangt een Wikidata-match met een dichter uit de vijfde eeuw."
+   }
   },
   {
    "gemeente": "Tilburg",
@@ -635,7 +803,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: The Wikidata match on a person named Wolterbeek does not fit. A person may be meant; which one is not established"
+   "notes": {
+    "en": "Reviewed correction: The Wikidata match on a person named Wolterbeek does not fit. A person may be meant; which one is not established",
+    "nl": "Reviewed correction: De Wikidata-match met een persoon die Wolterbeek heet past niet. Mogelijk is een persoon bedoeld; welke staat niet vast"
+   }
   }
  ]
 }

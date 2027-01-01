@@ -9,7 +9,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37b857dc"
+     }
+    }
    }
   },
   {
@@ -21,7 +30,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "Erica is heather; the match with a village is wrong"
+    "en": "Erica is heather; the match with a village is wrong",
+    "nl": "Erica is heide; de match met een dorp is onjuist"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "ef4bb719"
+     }
+    }
    }
   },
   {
@@ -33,7 +51,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word, not the faraway place or person of the automatic match"
+    "en": "an ordinary word, not the faraway place or person of the automatic match",
+    "nl": "een gewoon woord, niet de verre plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "8a03cbe4"
+     }
+    }
    }
   },
   {
@@ -45,7 +72,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the Milky Way, or a milk route; the label named the river Melk"
+    "en": "the Milky Way, or a milk route; the label named the river Melk",
+    "nl": "de Melkweg, of een melkroute; het label noemde de rivier de Melk"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "f489e8a5"
+     }
+    }
    }
   },
   {
@@ -55,11 +91,27 @@
    "subcategory": "artist_visual",
    "entity_label": "Joseph Mendes da Costa",
    "entity_description": {
-    "en": "Dutch sculptor"
+    "en": "Dutch sculptor",
+    "nl": "Nederlandse beeldhouwer"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match named the wrong person or a place"
+    "en": "the automatic match named the wrong person or a place",
+    "nl": "de automatische match noemde de verkeerde persoon of een plaats"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "770a040f"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "a494952b"
+     }
+    }
    }
   },
   {
@@ -69,11 +121,27 @@
    "subcategory": "mountain",
    "entity_label": "Tafelberg",
    "entity_description": {
-    "en": "hill in the Gooi"
+    "en": "hill in the Gooi",
+    "nl": "heuvel in het Gooi"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match was a different place or thing of the same name"
+    "en": "the automatic match was a different place or thing of the same name",
+    "nl": "de automatische match was een andere plaats of zaak met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "3c9b926c"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "29964130"
+     }
+    }
    }
   },
   {
@@ -85,7 +153,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a thing, not the place or person of the automatic match"
+    "en": "a thing, not the place or person of the automatic match",
+    "nl": "een zaak, niet de plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "806f2d8d"
+     }
+    }
    }
   }
  ]

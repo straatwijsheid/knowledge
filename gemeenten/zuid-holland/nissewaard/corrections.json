@@ -9,7 +9,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a tree"
+    "en": "a tree",
+    "nl": "een boom"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "3772490f"
+     }
+    }
    }
   },
   {
@@ -21,7 +30,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37b857dc"
+     }
+    }
    }
   },
   {
@@ -33,7 +51,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word, not the faraway place or person of the automatic match"
+    "en": "an ordinary word, not the faraway place or person of the automatic match",
+    "nl": "een gewoon woord, niet de verre plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "8a03cbe4"
+     }
+    }
    }
   },
   {
@@ -45,7 +72,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a woman named in the street; which one is not confirmed"
+    "en": "a woman named in the street; which one is not confirmed",
+    "nl": "een vrouw die in de straatnaam wordt genoemd; welke is niet bevestigd"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "7a9a4fee"
+     }
+    }
    }
   },
   {
@@ -57,7 +93,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a thing, not the faraway place of the same name"
+    "en": "a thing, not the faraway place of the same name",
+    "nl": "een zaak, niet de verre plaats met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "400e1934"
+     }
+    }
    }
   },
   {
@@ -69,7 +114,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a thing, not the faraway place of the same name"
+    "en": "a thing, not the faraway place of the same name",
+    "nl": "een zaak, niet de verre plaats met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "400e1934"
+     }
+    }
    }
   },
   {
@@ -81,7 +135,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word, not the faraway place or person of the automatic match"
+    "en": "an ordinary word, not the faraway place or person of the automatic match",
+    "nl": "een gewoon woord, niet de verre plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "8a03cbe4"
+     }
+    }
    }
   },
   {
@@ -91,11 +154,27 @@
    "subcategory": "scientist",
    "entity_label": "Niels Bohr",
    "entity_description": {
-    "en": "Danish physicist"
+    "en": "Danish physicist",
+    "nl": "Deense natuurkundige"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match named the wrong person or a place"
+    "en": "the automatic match named the wrong person or a place",
+    "nl": "de automatische match noemde de verkeerde persoon of een plaats"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "770a040f"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "3172b2c9"
+     }
+    }
    }
   },
   {
@@ -107,7 +186,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word, not the faraway place or person of the automatic match"
+    "en": "an ordinary word, not the faraway place or person of the automatic match",
+    "nl": "een gewoon woord, niet de verre plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "8a03cbe4"
+     }
+    }
    }
   },
   {
@@ -119,7 +207,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a star of the constellation Gemini"
+    "en": "a star of the constellation Gemini",
+    "nl": "een ster in het sterrenbeeld Tweelingen"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "e6dc1809"
+     }
+    }
    }
   },
   {
@@ -131,7 +228,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the river; the automatic match named something else"
+    "en": "the river; the automatic match named something else",
+    "nl": "de rivier; de automatische match noemde iets anders"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37d2ef89"
+     }
+    }
    }
   },
   {
@@ -143,7 +249,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37b857dc"
+     }
+    }
    }
   },
   {
@@ -155,7 +270,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word; not a person or place"
+    "en": "an ordinary word; not a person or place",
+    "nl": "een gewoon woord; geen persoon of plaats"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "667deef8"
+     }
+    }
    }
   },
   {
@@ -167,7 +291,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a thing, not the faraway place of the same name"
+    "en": "a thing, not the faraway place of the same name",
+    "nl": "een zaak, niet de verre plaats met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "400e1934"
+     }
+    }
    }
   },
   {
@@ -179,7 +312,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the river; the automatic match named something else"
+    "en": "the river; the automatic match named something else",
+    "nl": "de rivier; de automatische match noemde iets anders"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37d2ef89"
+     }
+    }
    }
   },
   {
@@ -191,7 +333,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word, not the faraway place or person of the automatic match"
+    "en": "an ordinary word, not the faraway place or person of the automatic match",
+    "nl": "een gewoon woord, niet de verre plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "8a03cbe4"
+     }
+    }
    }
   },
   {
@@ -203,7 +354,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a thing, not the faraway place of the same name"
+    "en": "a thing, not the faraway place of the same name",
+    "nl": "een zaak, niet de verre plaats met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "400e1934"
+     }
+    }
    }
   },
   {
@@ -215,7 +375,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37b857dc"
+     }
+    }
    }
   },
   {
@@ -227,7 +396,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37b857dc"
+     }
+    }
    }
   },
   {
@@ -239,7 +417,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37b857dc"
+     }
+    }
    }
   },
   {
@@ -251,7 +438,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "planet names"
+    "en": "planet names",
+    "nl": "namen van planeten"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "5c2ed963"
+     }
+    }
    }
   },
   {
@@ -263,7 +459,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37b857dc"
+     }
+    }
    }
   },
   {
@@ -275,7 +480,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word, not the faraway place or person of the automatic match"
+    "en": "an ordinary word, not the faraway place or person of the automatic match",
+    "nl": "een gewoon woord, niet de verre plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "8a03cbe4"
+     }
+    }
    }
   },
   {
@@ -287,7 +501,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "what the name refers to is not established; the automatic match does not fit"
+    "en": "what the name refers to is not established; the automatic match does not fit",
+    "nl": "waar de naam naar verwijst staat niet vast; de automatische match past niet"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "ff64a3dd"
+     }
+    }
    }
   },
   {
@@ -299,7 +522,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a tree"
+    "en": "a tree",
+    "nl": "een boom"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "3772490f"
+     }
+    }
    }
   },
   {
@@ -311,7 +543,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37b857dc"
+     }
+    }
    }
   },
   {
@@ -323,7 +564,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37b857dc"
+     }
+    }
    }
   },
   {
@@ -335,7 +585,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the Milky Way, or a milk route; the label named the river Melk"
+    "en": "the Milky Way, or a milk route; the label named the river Melk",
+    "nl": "de Melkweg, of een melkroute; het label noemde de rivier de Melk"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "f489e8a5"
+     }
+    }
    }
   },
   {
@@ -347,7 +606,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a composer"
+    "en": "a composer",
+    "nl": "een componist"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "19297099"
+     }
+    }
    }
   },
   {
@@ -359,7 +627,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "named after a person; not a place of the same name"
+    "en": "named after a person; not a place of the same name",
+    "nl": "vernoemd naar een persoon; niet een plaats met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "cc2d090c"
+     }
+    }
    }
   },
   {
@@ -371,7 +648,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the river; the automatic match named something else"
+    "en": "the river; the automatic match named something else",
+    "nl": "de rivier; de automatische match noemde iets anders"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37d2ef89"
+     }
+    }
    }
   },
   {
@@ -383,7 +669,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "named after a person; not a place of the same name"
+    "en": "named after a person; not a place of the same name",
+    "nl": "vernoemd naar een persoon; niet een plaats met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "cc2d090c"
+     }
+    }
    }
   },
   {
@@ -395,7 +690,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a thing, not the faraway place of the same name"
+    "en": "a thing, not the faraway place of the same name",
+    "nl": "een zaak, niet de verre plaats met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "400e1934"
+     }
+    }
    }
   },
   {
@@ -407,7 +711,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a Dutch naval officer"
+    "en": "a Dutch naval officer",
+    "nl": "een Nederlandse marineofficier"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "e7687aa7"
+     }
+    }
    }
   },
   {
@@ -419,7 +732,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a star of the constellation Gemini"
+    "en": "a star of the constellation Gemini",
+    "nl": "een ster in het sterrenbeeld Tweelingen"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "e6dc1809"
+     }
+    }
    }
   },
   {
@@ -431,7 +753,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a thing, not the faraway place of the same name"
+    "en": "a thing, not the faraway place of the same name",
+    "nl": "een zaak, niet de verre plaats met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "400e1934"
+     }
+    }
    }
   },
   {
@@ -443,7 +774,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "what the name refers to is not established; the automatic match does not fit"
+    "en": "what the name refers to is not established; the automatic match does not fit",
+    "nl": "waar de naam naar verwijst staat niet vast; de automatische match past niet"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "ff64a3dd"
+     }
+    }
    }
   },
   {
@@ -455,7 +795,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a thing, not the faraway place of the same name"
+    "en": "a thing, not the faraway place of the same name",
+    "nl": "een zaak, niet de verre plaats met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "400e1934"
+     }
+    }
    }
   },
   {
@@ -467,7 +816,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "knights; not a place"
+    "en": "knights; not a place",
+    "nl": "ridders; geen plaats"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "f495ee2d"
+     }
+    }
    }
   },
   {
@@ -479,7 +837,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "what the name refers to is not established; the automatic match does not fit"
+    "en": "what the name refers to is not established; the automatic match does not fit",
+    "nl": "waar de naam naar verwijst staat niet vast; de automatische match past niet"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "ff64a3dd"
+     }
+    }
    }
   },
   {
@@ -491,7 +858,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a sign of the zodiac"
+    "en": "a sign of the zodiac",
+    "nl": "een teken van de dierenriem"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "1579a445"
+     }
+    }
    }
   },
   {
@@ -503,7 +879,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a composer"
+    "en": "a composer",
+    "nl": "een componist"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "19297099"
+     }
+    }
    }
   },
   {
@@ -515,7 +900,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a statesman"
+    "en": "a statesman",
+    "nl": "een staatsman"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "de9efda4"
+     }
+    }
    }
   },
   {
@@ -527,7 +921,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the neighbourhood is named after music"
+    "en": "the neighbourhood is named after music",
+    "nl": "de buurt is vernoemd naar muziek"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "a114f4d3"
+     }
+    }
    }
   },
   {
@@ -537,11 +940,27 @@
    "subcategory": "writer_poet",
    "entity_label": "Joost van den Vondel",
    "entity_description": {
-    "en": "Dutch poet and playwright"
+    "en": "Dutch poet and playwright",
+    "nl": "Nederlandse dichter en toneelschrijver"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match named the wrong person or a place"
+    "en": "the automatic match named the wrong person or a place",
+    "nl": "de automatische match noemde de verkeerde persoon of een plaats"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "770a040f"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "130c9537"
+     }
+    }
    }
   },
   {
@@ -553,7 +972,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the neighbourhood is named after Dutch statesmen and politicians"
+    "en": "the neighbourhood is named after Dutch statesmen and politicians",
+    "nl": "de buurt is vernoemd naar Nederlandse staatslieden en politici"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "6585e7b9"
+     }
+    }
    }
   },
   {
@@ -565,7 +993,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "Churchill is honoured as the wartime prime minister, not as a painter or soldier (the occupation priority picked those); OSM supplies the namesake"
+    "en": "Churchill is honoured as the wartime prime minister, not as a painter or soldier (the occupation priority picked those); OSM supplies the namesake",
+    "nl": "Churchill wordt geëerd als premier in oorlogstijd, niet als schilder of militair (de voorrang van beroepen koos die); OpenStreetMap levert de naamgever"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "9c5fcc62"
+     }
+    }
    }
   },
   {
@@ -577,7 +1014,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the river; the automatic match named something else"
+    "en": "the river; the automatic match named something else",
+    "nl": "de rivier; de automatische match noemde iets anders"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37d2ef89"
+     }
+    }
    }
   }
  ]

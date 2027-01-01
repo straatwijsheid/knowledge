@@ -8,12 +8,16 @@
    "subcategory": "local_landscape_feature",
    "entity_label": "Beemd",
    "entity_description": {
-    "en": "Dutch field-name word for grassland in a stream valley, used in Brabant, Limburg and Belgium"
+    "en": "Dutch field-name word for grassland in a stream valley, used in Brabant, Limburg and Belgium",
+    "nl": "Nederlands veldnaamwoord voor grasland in een beekdal, gebruikt in Brabant, Limburg en België"
    },
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": "https://nl.wikipedia.org/wiki/Beemd",
-   "notes": "Reviewed correction: same plain name as Eindhoven's Beemdstraat (form submission https://github.com/straatwijsheid/knowledge/issues/33). The linked page supports what the word means; no source states that this street is named for it; that rests on reading the name. The surroundings are mostly farmland with some grass. Replaces a weak automatic Wikidata match that had left the street unresolved. Water and land use as mapped in OpenStreetMap today."
+   "notes": {
+    "en": "Reviewed correction: same plain name as Eindhoven's Beemdstraat (form submission https://github.com/straatwijsheid/knowledge/issues/33). The linked page supports what the word means; no source states that this street is named for it; that rests on reading the name. The surroundings are mostly farmland with some grass. Replaces a weak automatic Wikidata match that had left the street unresolved. Water and land use as mapped in OpenStreetMap today.",
+    "nl": "Reviewed correction: dezelfde gewone naam als de Beemdstraat in Eindhoven (formulierinzending https://github.com/straatwijsheid/knowledge/issues/33). De gelinkte pagina onderbouwt wat het woord betekent; geen bron zegt dat deze straat ernaar is genoemd; dat berust op het lezen van de naam. De omgeving is vooral landbouwgrond met wat gras. Vervangt een zwakke automatische Wikidata-match waardoor de straat onopgelost bleef. Water en grondgebruik zoals nu in OpenStreetMap ingetekend."
+   }
   },
   {
    "gemeente": "Asten",
@@ -22,12 +26,16 @@
    "subcategory": "religious",
    "entity_label": "Our Lady (the Virgin Mary)",
    "entity_description": {
-    "en": "Mother of Jesus in Christian tradition"
+    "en": "Mother of Jesus in Christian tradition",
+    "nl": "Moeder van Jezus in de christelijke traditie"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: the maintainer's note from the accuracy audit (2026-11-30); adjoins Marialaan"
+   "notes": {
+    "en": "Reviewed correction: the maintainer's note from the accuracy audit (2026-11-30); adjoins Marialaan",
+    "nl": "Reviewed correction: de aantekening van de beheerder bij de nauwkeurigheidscontrole (30-11-2026); grenst aan de Marialaan"
+   }
   }
  ]
 }

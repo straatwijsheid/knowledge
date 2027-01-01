@@ -8,12 +8,16 @@
    "subcategory": "scientist",
    "entity_label": "Christiaan Huygens",
    "entity_description": {
-    "en": "Dutch mathematician, physicist and astronomer (1629-1695)"
+    "en": "Dutch mathematician, physicist and astronomer (1629-1695)",
+    "nl": "Nederlandse wiskundige, natuurkundige en astronoom (1629-1695)"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: the maintainer's note from the accuracy audit (2026-11-30) confirms Huygens; Christiaan rather than Constantijn because the adjoining streets are named after Einstein and Newton"
+   "notes": {
+    "en": "Reviewed correction: the maintainer's note from the accuracy audit (2026-11-30) confirms Huygens; Christiaan rather than Constantijn because the adjoining streets are named after Einstein and Newton",
+    "nl": "Reviewed correction: de aantekening van de beheerder bij de nauwkeurigheidscontrole (30-11-2026) bevestigt Huygens; Christiaan en niet Constantijn, omdat de aangrenzende straten naar Einstein en Newton zijn vernoemd"
+   }
   },
   {
    "gemeente": "Boxtel",
@@ -25,7 +29,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: The Wikidata match on a person named Melanie does not fit. What the name refers to is not established"
+   "notes": {
+    "en": "Reviewed correction: The Wikidata match on a person named Melanie does not fit. What the name refers to is not established",
+    "nl": "Reviewed correction: De Wikidata-match met een persoon die Melanie heet past niet. Waar de naam naar verwijst staat niet vast"
+   }
   },
   {
    "gemeente": "Boxtel",
@@ -37,7 +44,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: The Wikidata match on a person named Spanker does not fit. What the name refers to is not established"
+   "notes": {
+    "en": "Reviewed correction: The Wikidata match on a person named Spanker does not fit. What the name refers to is not established",
+    "nl": "Reviewed correction: De Wikidata-match met een persoon die Spanker heet past niet. Waar de naam naar verwijst staat niet vast"
+   }
   }
  ]
 }

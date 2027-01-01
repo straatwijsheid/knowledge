@@ -7,11 +7,27 @@
    "subcategory": "politician_statesman",
    "entity_label": "Winston Churchill",
    "entity_description": {
-    "en": "British statesman and wartime prime minister (1874-1965)"
+    "en": "British statesman and wartime prime minister (1874-1965)",
+    "nl": "Britse staatsman en premier in oorlogstijd (1874-1965)"
    },
    "confidence": 0.55,
    "reason": {
-    "en": "Churchill is filed as a statesman with a description, following the maintainer's note from the accuracy audit (2026-11-30) and the Winston Churchilllaan correction"
+    "en": "Churchill is filed as a statesman with a description, following the maintainer's note from the accuracy audit (2026-11-30) and the Winston Churchilllaan correction",
+    "nl": "Churchill is als staatsman ingedeeld met een omschrijving, volgens de aantekening van de beheerder bij de nauwkeurigheidscontrole (30-11-2026) en de correctie van de Winston Churchilllaan"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "ad6cd372"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "9e19dfc7"
+     }
+    }
    }
   },
   {
@@ -21,11 +37,27 @@
    "subcategory": "politician_statesman",
    "entity_label": "John F. Kennedy",
    "entity_description": {
-    "en": "President of the United States (1917-1963)"
+    "en": "President of the United States (1917-1963)",
+    "nl": "President van de Verenigde Staten (1917-1963)"
    },
    "confidence": 0.85,
    "reason": {
-    "en": "general knowledge, not checked against a naming record; the title and name leave no other likely person"
+    "en": "general knowledge, not checked against a naming record; the title and name leave no other likely person",
+    "nl": "algemene kennis, niet nagekeken in een naamgevingsbron; door titel en naam komt redelijkerwijs niemand anders in aanmerking"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "b1ec415d"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "da2e0b1d"
+     }
+    }
    }
   },
   {
@@ -37,7 +69,16 @@
    "entity_description": null,
    "confidence": 0.7,
    "reason": {
-    "en": "Wikidata matched an Austrian abbot; which Pater Petrus is meant is not established"
+    "en": "Wikidata matched an Austrian abbot; which Pater Petrus is meant is not established",
+    "nl": "Wikidata matchte een Oostenrijkse abt; welke Pater Petrus bedoeld is, staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "0ae5f188"
+     }
+    }
    }
   },
   {
@@ -49,7 +90,16 @@
    "entity_description": null,
    "confidence": 0.4,
    "reason": {
-    "en": "The Wikidata match on a person named Griet does not fit. A person may be meant; which one is not established"
+    "en": "The Wikidata match on a person named Griet does not fit. A person may be meant; which one is not established",
+    "nl": "De Wikidata-match met een persoon die Griet heet past niet. Mogelijk is een persoon bedoeld; welke staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "8369c129"
+     }
+    }
    }
   },
   {
@@ -61,7 +111,16 @@
    "entity_description": null,
    "confidence": 0.4,
    "reason": {
-    "en": "The Wikidata match on a person named Kei does not fit. The word reads as a local name with no namesake"
+    "en": "The Wikidata match on a person named Kei does not fit. The word reads as a local name with no namesake",
+    "nl": "De Wikidata-match met een persoon die Kei heet past niet. Het woord lijkt een plaatselijke naam zonder naamgever"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "58f1c1e9"
+     }
+    }
    }
   },
   {
@@ -73,7 +132,16 @@
    "entity_description": null,
    "confidence": 0.4,
    "reason": {
-    "en": "The Wikidata match on a person named Schuts does not fit. The word reads as a local name with no namesake"
+    "en": "The Wikidata match on a person named Schuts does not fit. The word reads as a local name with no namesake",
+    "nl": "De Wikidata-match met een persoon die Schuts heet past niet. Het woord lijkt een plaatselijke naam zonder naamgever"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "039bc35f"
+     }
+    }
    }
   },
   {
@@ -85,7 +153,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a local dyke name, not the city of Kokshetau"
+    "en": "a local dyke name, not the city of Kokshetau",
+    "nl": "een plaatselijke dijknaam, niet de stad Koksjetau"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "e656fd50"
+     }
+    }
    }
   }
  ]

@@ -13,7 +13,10 @@
    "confidence": 0.55,
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/345788045",
-   "notes": "Reviewed correction: The street lies beside the hill De Gloriëtte, which OpenStreetMap listed by that name until December 2026 and now maps as an unnamed viewpoint."
+   "notes": {
+    "en": "Reviewed correction: The street lies beside the hill De Gloriëtte, which OpenStreetMap listed by that name until December 2026 and now maps as an unnamed viewpoint.",
+    "nl": "Reviewed correction: De straat ligt naast de heuvel De Gloriëtte, die tot december 2026 onder die naam in OpenStreetMap stond en nu als naamloos uitzichtpunt is ingetekend."
+   }
   },
   {
    "gemeente": "Woensdrecht",
@@ -25,7 +28,10 @@
    "confidence": 0.5,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: Wikidata matched a Frankish queen; a path named after a farm, and which Emma is not established"
+   "notes": {
+    "en": "Reviewed correction: Wikidata matched a Frankish queen; a path named after a farm, and which Emma is not established",
+    "nl": "Reviewed correction: Wikidata matchte een Frankische koningin; een pad dat naar een boerderij is genoemd, en welke Emma staat niet vast"
+   }
   },
   {
    "gemeente": "Woensdrecht",
@@ -34,12 +40,16 @@
    "subcategory": "legal_scholar",
    "entity_label": "Hugo Grotius",
    "entity_description": {
-    "en": "Dutch jurist (1583-1645)"
+    "en": "Dutch jurist (1583-1645)",
+    "nl": "Nederlandse rechtsgeleerde (1583-1645)"
    },
    "confidence": 0.85,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the usual meaning of the name. Replaces a Wikidata match on a 20th-century conductor."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; the usual meaning of the name. Replaces a Wikidata match on a 20th-century conductor.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; de gebruikelijke betekenis van de naam. Vervangt een Wikidata-match met een twintigste-eeuwse dirigent."
+   }
   },
   {
    "gemeente": "Woensdrecht",
@@ -48,12 +58,16 @@
    "subcategory": "artist_visual",
    "entity_label": "Jan van der Heyden",
    "entity_description": {
-    "en": "Dutch painter and inventor (1637-1712)"
+    "en": "Dutch painter and inventor (1637-1712)",
+    "nl": "Nederlandse schilder en uitvinder (1637-1712)"
    },
    "confidence": 0.8,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; the buurt names painters, inventors or scientists. Replaces a Wikidata match on a 20th-century artist."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; the buurt names painters, inventors or scientists. Replaces a Wikidata match on a 20th-century artist.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; de buurt noemt schilders, uitvinders of wetenschappers. Vervangt een Wikidata-match met een twintigste-eeuwse kunstenaar."
+   }
   },
   {
    "gemeente": "Woensdrecht",
@@ -65,7 +79,10 @@
    "confidence": 0.7,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: the title says a Catholic cleric; who Frencken was is not established here"
+   "notes": {
+    "en": "Reviewed correction: the title says a Catholic cleric; who Frencken was is not established here",
+    "nl": "Reviewed correction: de titel zegt dat het een katholiek geestelijke is; wie Frencken was staat hier niet vast"
+   }
   }
  ]
 }

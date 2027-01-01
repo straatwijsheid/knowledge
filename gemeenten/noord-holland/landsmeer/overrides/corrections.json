@@ -8,12 +8,16 @@
    "subcategory": "dutch_region",
    "entity_label": "Waterland",
    "entity_description": {
-    "en": "region north of Amsterdam"
+    "en": "region north of Amsterdam",
+    "nl": "streek ten noorden van Amsterdam"
    },
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: the automatic match was a different place or thing of the same name"
+   "notes": {
+    "en": "Reviewed correction: the automatic match was a different place or thing of the same name",
+    "nl": "Reviewed correction: de automatische match was een andere plaats of zaak met dezelfde naam"
+   }
   },
   {
    "gemeente": "Landsmeer",
@@ -25,7 +29,10 @@
    "confidence": 0.45,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: a thing, not the place or person of the automatic match"
+   "notes": {
+    "en": "Reviewed correction: a thing, not the place or person of the automatic match",
+    "nl": "Reviewed correction: een zaak, niet de plaats of persoon van de automatische match"
+   }
   }
  ]
 }

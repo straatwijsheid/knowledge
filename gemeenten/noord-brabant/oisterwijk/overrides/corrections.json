@@ -8,12 +8,16 @@
    "subcategory": "flora_flower",
    "entity_label": "Marsh marigold",
    "entity_description": {
-    "en": "Yellow wetland flower (dotterbloem)"
+    "en": "Yellow wetland flower (dotterbloem)",
+    "nl": "Gele moerasbloem (dotterbloem)"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; plant buurt. The Wikidata match on a person named Dotter does not fit."
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; plant buurt. The Wikidata match on a person named Dotter does not fit.",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; plantenbuurt. De Wikidata-match met een persoon die Dotter heet past niet."
+   }
   },
   {
    "gemeente": "Oisterwijk",
@@ -22,12 +26,16 @@
    "subcategory": "religious",
    "entity_label": "Saint Ermelindis",
    "entity_description": {
-    "en": "Early medieval hermit and saint of Brabant"
+    "en": "Early medieval hermit and saint of Brabant",
+    "nl": "Vroegmiddeleeuwse kluizenaar en heilige uit Brabant"
    },
    "confidence": 0.75,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; a Sint street named after the saint"
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; a Sint street named after the saint",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; een Sint-straat, vernoemd naar de heilige"
+   }
   }
  ]
 }

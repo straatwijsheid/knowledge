@@ -7,11 +7,27 @@
    "subcategory": "politician_statesman",
    "entity_label": "Winston Churchill",
    "entity_description": {
-    "en": "British statesman and wartime prime minister (1874-1965)"
+    "en": "British statesman and wartime prime minister (1874-1965)",
+    "nl": "Britse staatsman en premier in oorlogstijd (1874-1965)"
    },
    "confidence": 0.5,
    "reason": {
-    "en": "Churchill is filed as a statesman with a description, following the maintainer's note from the accuracy audit (2026-11-30) and the Winston Churchilllaan correction"
+    "en": "Churchill is filed as a statesman with a description, following the maintainer's note from the accuracy audit (2026-11-30) and the Winston Churchilllaan correction",
+    "nl": "Churchill is als staatsman ingedeeld met een omschrijving, volgens de aantekening van de beheerder bij de nauwkeurigheidscontrole (30-11-2026) en de correctie van de Winston Churchilllaan"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "ad6cd372"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "9e19dfc7"
+     }
+    }
    }
   },
   {
@@ -21,11 +37,27 @@
    "subcategory": "monarch_statesman",
    "entity_label": "Princess Christina (Marijke)",
    "entity_description": {
-    "en": "Dutch princess (1947-2019), known as Marijke until 1963"
+    "en": "Dutch princess (1947-2019), known as Marijke until 1963",
+    "nl": "Nederlandse prinses (1947-2019), tot 1963 Marijke genoemd"
    },
    "confidence": 0.85,
    "reason": {
-    "en": "general knowledge, not checked against a naming record; Marijke was the name Princess Christina went by as a child"
+    "en": "general knowledge, not checked against a naming record; Marijke was the name Princess Christina went by as a child",
+    "nl": "algemene kennis, niet nagekeken in een naamgevingsbron; Marijke was de naam waaronder prinses Christina als kind bekendstond"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "0ceb1d10"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "7866e206"
+     }
+    }
    }
   }
  ]

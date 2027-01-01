@@ -9,7 +9,16 @@
    "entity_description": null,
    "confidence": 0.7,
    "reason": {
-    "en": "the title says a Catholic cleric; who Frencken was is not established here"
+    "en": "the title says a Catholic cleric; who Frencken was is not established here",
+    "nl": "de titel zegt dat het een katholiek geestelijke is; wie Frencken was staat hier niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "0035d240"
+     }
+    }
    }
   },
   {
@@ -21,7 +30,16 @@
    "entity_description": null,
    "confidence": 0.5,
    "reason": {
-    "en": "Wikidata matched a Frankish queen; a path named after a farm, and which Emma is not established"
+    "en": "Wikidata matched a Frankish queen; a path named after a farm, and which Emma is not established",
+    "nl": "Wikidata matchte een Frankische koningin; een pad dat naar een boerderij is genoemd, en welke Emma staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "8d9b0654"
+     }
+    }
    }
   },
   {
@@ -31,11 +49,27 @@
    "subcategory": "legal_scholar",
    "entity_label": "Hugo Grotius",
    "entity_description": {
-    "en": "Dutch jurist (1583-1645)"
+    "en": "Dutch jurist (1583-1645)",
+    "nl": "Nederlandse rechtsgeleerde (1583-1645)"
    },
    "confidence": 0.85,
    "reason": {
-    "en": "general knowledge, not checked against a naming record; the usual meaning of the name. Replaces a Wikidata match on a 20th-century conductor."
+    "en": "general knowledge, not checked against a naming record; the usual meaning of the name. Replaces a Wikidata match on a 20th-century conductor.",
+    "nl": "algemene kennis, niet nagekeken in een naamgevingsbron; de gebruikelijke betekenis van de naam. Vervangt een Wikidata-match met een twintigste-eeuwse dirigent."
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "7f7f3328"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "bf49c583"
+     }
+    }
    }
   },
   {
@@ -45,11 +79,27 @@
    "subcategory": "artist_visual",
    "entity_label": "Jan van der Heyden",
    "entity_description": {
-    "en": "Dutch painter and inventor (1637-1712)"
+    "en": "Dutch painter and inventor (1637-1712)",
+    "nl": "Nederlandse schilder en uitvinder (1637-1712)"
    },
    "confidence": 0.8,
    "reason": {
-    "en": "general knowledge, not checked against a naming record; the buurt names painters, inventors or scientists. Replaces a Wikidata match on a 20th-century artist."
+    "en": "general knowledge, not checked against a naming record; the buurt names painters, inventors or scientists. Replaces a Wikidata match on a 20th-century artist.",
+    "nl": "algemene kennis, niet nagekeken in een naamgevingsbron; de buurt noemt schilders, uitvinders of wetenschappers. Vervangt een Wikidata-match met een twintigste-eeuwse kunstenaar."
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "765c6d6d"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "a1716ba1"
+     }
+    }
    }
   },
   {
@@ -65,7 +115,16 @@
    "source": "osm_place",
    "source_url": "https://www.openstreetmap.org/node/345788045",
    "reason": {
-    "en": "The street lies beside the hill De Gloriëtte, which OpenStreetMap listed by that name until December 2026 and now maps as an unnamed viewpoint."
+    "en": "The street lies beside the hill De Gloriëtte, which OpenStreetMap listed by that name until December 2026 and now maps as an unnamed viewpoint.",
+    "nl": "De straat ligt naast de heuvel De Gloriëtte, die tot december 2026 onder die naam in OpenStreetMap stond en nu als naamloos uitzichtpunt is ingetekend."
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "460bf1f2"
+     }
+    }
    }
   }
  ]

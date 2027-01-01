@@ -11,7 +11,10 @@
    "confidence": 0.4,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: The Wikidata match on a person named Helerson does not fit. What the name refers to is not established"
+   "notes": {
+    "en": "Reviewed correction: The Wikidata match on a person named Helerson does not fit. What the name refers to is not established",
+    "nl": "Reviewed correction: De Wikidata-match met een persoon die Helerson heet past niet. Waar de naam naar verwijst staat niet vast"
+   }
   },
   {
    "gemeente": "Goirle",
@@ -20,12 +23,16 @@
    "subcategory": "religious",
    "entity_label": "Saint James",
    "entity_description": {
-    "en": "Apostle and saint"
+    "en": "Apostle and saint",
+    "nl": "Apostel en heilige"
    },
    "confidence": 0.65,
    "source": "claude_knowledge",
    "source_url": null,
-   "notes": "Reviewed correction: general knowledge, not checked against a naming record; a Sint street named after the saint; the earlier match was a moth named after him"
+   "notes": {
+    "en": "Reviewed correction: general knowledge, not checked against a naming record; a Sint street named after the saint; the earlier match was a moth named after him",
+    "nl": "Reviewed correction: algemene kennis, niet nagekeken in een naamgevingsbron; een Sint-straat, vernoemd naar de heilige; de eerdere match was een nachtvlinder die naar hem is vernoemd"
+   }
   }
  ]
 }

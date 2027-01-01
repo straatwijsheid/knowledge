@@ -11,7 +11,16 @@
    },
    "confidence": 0.45,
    "reason": {
-    "en": "an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place"
+    "en": "an ambachtsweg is a craft/trade road, a thing; set by hand so the same-name majority vote cannot turn it into an unnamed local place",
+    "nl": "een ambachtsweg is een weg voor ambacht en handel, een zaak; met de hand vastgelegd, zodat de meerderheid bij gelijke namen er geen onbekende plaatselijke plek van kan maken"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "4ba4326a"
+     }
+    }
    }
   },
   {
@@ -23,7 +32,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a thing, not the place or person of the automatic match"
+    "en": "a thing, not the place or person of the automatic match",
+    "nl": "een zaak, niet de plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "806f2d8d"
+     }
+    }
    }
   },
   {
@@ -33,11 +51,27 @@
    "subcategory": "region",
    "entity_label": "Asia",
    "entity_description": {
-    "en": "continent"
+    "en": "continent",
+    "nl": "werelddeel"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match was a different place or thing of the same name"
+    "en": "the automatic match was a different place or thing of the same name",
+    "nl": "de automatische match was een andere plaats of zaak met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "3c9b926c"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "cbb22101"
+     }
+    }
    }
   },
   {
@@ -47,11 +81,27 @@
    "subcategory": "other",
    "entity_label": "Robert Baden-Powell",
    "entity_description": {
-    "en": "British army officer and founder of the Scout movement (1857-1941)"
+    "en": "British army officer and founder of the Scout movement (1857-1941)",
+    "nl": "Brits officier en oprichter van de padvinderij (1857-1941)"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "general knowledge, not checked against a naming record; the usual meaning of a street of that name. Replaces a Wikidata match on a Brazilian guitarist."
+    "en": "general knowledge, not checked against a naming record; the usual meaning of a street of that name. Replaces a Wikidata match on a Brazilian guitarist.",
+    "nl": "algemene kennis, niet nagekeken in een naamgevingsbron; de gebruikelijke betekenis van een straat met die naam. Vervangt een Wikidata-match met een Braziliaanse gitarist."
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "5f15e197"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "1207fcd4"
+     }
+    }
    }
   },
   {
@@ -63,7 +113,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a thing, not the place or person of the automatic match"
+    "en": "a thing, not the place or person of the automatic match",
+    "nl": "een zaak, niet de plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "806f2d8d"
+     }
+    }
    }
   },
   {
@@ -77,7 +136,16 @@
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match was a different place or thing of the same name"
+    "en": "the automatic match was a different place or thing of the same name",
+    "nl": "de automatische match was een andere plaats of zaak met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "3c9b926c"
+     }
+    }
    }
   },
   {
@@ -87,11 +155,27 @@
    "subcategory": "astronomy",
    "entity_label": "Columba (constellation)",
    "entity_description": {
-    "en": "The constellation of the Dove"
+    "en": "The constellation of the Dove",
+    "nl": "Het sterrenbeeld Duif"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "general knowledge, not checked against a naming record; astronomy buurt. The Wikidata match on a person named Columba does not fit."
+    "en": "general knowledge, not checked against a naming record; astronomy buurt. The Wikidata match on a person named Columba does not fit.",
+    "nl": "algemene kennis, niet nagekeken in een naamgevingsbron; sterrenkundebuurt. De Wikidata-match met een persoon die Columba heet past niet."
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "e58ca9de"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "b3bb1de0"
+     }
+    }
    }
   },
   {
@@ -103,7 +187,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the neighbourhood is named after scientists"
+    "en": "the neighbourhood is named after scientists",
+    "nl": "de buurt is vernoemd naar wetenschappers"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "9a9136dd"
+     }
+    }
    }
   },
   {
@@ -113,11 +206,27 @@
    "subcategory": "explorer",
    "entity_label": "Yuri Gagarin",
    "entity_description": {
-    "en": "Soviet cosmonaut"
+    "en": "Soviet cosmonaut",
+    "nl": "Sovjetkosmonaut"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match named the wrong person or a place"
+    "en": "the automatic match named the wrong person or a place",
+    "nl": "de automatische match noemde de verkeerde persoon of een plaats"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "770a040f"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "8b366ce4"
+     }
+    }
    }
   },
   {
@@ -129,7 +238,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a thing, not the place or person of the automatic match"
+    "en": "a thing, not the place or person of the automatic match",
+    "nl": "een zaak, niet de plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "806f2d8d"
+     }
+    }
    }
   },
   {
@@ -141,7 +259,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an industrial estate; not a place named Industrie"
+    "en": "an industrial estate; not a place named Industrie",
+    "nl": "een industrieterrein; niet een plaats die Industrie heet"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "31f21ae3"
+     }
+    }
    }
   },
   {
@@ -153,7 +280,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a thing, not the place or person of the automatic match"
+    "en": "a thing, not the place or person of the automatic match",
+    "nl": "een zaak, niet de plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "806f2d8d"
+     }
+    }
    }
   },
   {
@@ -165,7 +301,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37b857dc"
+     }
+    }
    }
   },
   {
@@ -177,7 +322,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a street by a chapel"
+    "en": "a street by a chapel",
+    "nl": "een straat bij een kapel"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "10204f8b"
+     }
+    }
    }
   },
   {
@@ -189,7 +343,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a statesman"
+    "en": "a statesman",
+    "nl": "een staatsman"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "de9efda4"
+     }
+    }
    }
   },
   {
@@ -201,7 +364,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37b857dc"
+     }
+    }
    }
   },
   {
@@ -213,7 +385,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a statesman"
+    "en": "a statesman",
+    "nl": "een staatsman"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "de9efda4"
+     }
+    }
    }
   },
   {
@@ -223,11 +404,27 @@
    "subcategory": "region",
    "entity_label": "Texas",
    "entity_description": {
-    "en": "state of the United States"
+    "en": "state of the United States",
+    "nl": "staat van de Verenigde Staten"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match was a different place or thing of the same name"
+    "en": "the automatic match was a different place or thing of the same name",
+    "nl": "de automatische match was een andere plaats of zaak met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "3c9b926c"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "8cb02a4c"
+     }
+    }
    }
   },
   {
@@ -237,11 +434,27 @@
    "subcategory": null,
    "entity_label": "Trinidad",
    "entity_description": {
-    "en": "island in the Caribbean"
+    "en": "island in the Caribbean",
+    "nl": "eiland in het Caribisch gebied"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match was a different place or thing of the same name"
+    "en": "the automatic match was a different place or thing of the same name",
+    "nl": "de automatische match was een andere plaats of zaak met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "3c9b926c"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "7cd4f5f2"
+     }
+    }
    }
   },
   {
@@ -251,11 +464,27 @@
    "subcategory": "mythological_figure",
    "entity_label": "Triton",
    "entity_description": {
-    "en": "sea god of Greek myth"
+    "en": "sea god of Greek myth",
+    "nl": "zeegod uit de Griekse mythologie"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match named the wrong person or a place"
+    "en": "the automatic match named the wrong person or a place",
+    "nl": "de automatische match noemde de verkeerde persoon of een plaats"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "770a040f"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "ac8f6410"
+     }
+    }
    }
   },
   {
@@ -267,7 +496,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a statesman"
+    "en": "a statesman",
+    "nl": "een staatsman"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "de9efda4"
+     }
+    }
    }
   },
   {
@@ -279,7 +517,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37b857dc"
+     }
+    }
    }
   },
   {
@@ -291,7 +538,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the Dutch poet and playwright"
+    "en": "the Dutch poet and playwright",
+    "nl": "de Nederlandse dichter en toneelschrijver"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "7ef37ee5"
+     }
+    }
    }
   },
   {
@@ -303,7 +559,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a thing, not the place or person of the automatic match"
+    "en": "a thing, not the place or person of the automatic match",
+    "nl": "een zaak, niet de plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "806f2d8d"
+     }
+    }
    }
   },
   {
@@ -315,7 +580,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word, not the faraway place or person of the automatic match"
+    "en": "an ordinary word, not the faraway place or person of the automatic match",
+    "nl": "een gewoon woord, niet de verre plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "8a03cbe4"
+     }
+    }
    }
   }
  ]

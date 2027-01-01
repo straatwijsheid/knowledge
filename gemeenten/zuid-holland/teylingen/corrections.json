@@ -7,11 +7,27 @@
    "subcategory": "military",
    "entity_label": "Robert Baden-Powell",
    "entity_description": {
-    "en": "British army officer and founder of the Scouts"
+    "en": "British army officer and founder of the Scouts",
+    "nl": "Brits officier en oprichter van de padvinderij"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match named the wrong person or a place"
+    "en": "the automatic match named the wrong person or a place",
+    "nl": "de automatische match noemde de verkeerde persoon of een plaats"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "770a040f"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "d2bb1fab"
+     }
+    }
    }
   },
   {
@@ -23,7 +39,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "what the name refers to is not established; the automatic match does not fit"
+    "en": "what the name refers to is not established; the automatic match does not fit",
+    "nl": "waar de naam naar verwijst staat niet vast; de automatische match past niet"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "ff64a3dd"
+     }
+    }
    }
   },
   {
@@ -33,11 +58,27 @@
    "subcategory": null,
    "entity_label": "Cayenne",
    "entity_description": {
-    "en": "capital of French Guiana"
+    "en": "capital of French Guiana",
+    "nl": "hoofdstad van Frans-Guyana"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match was a different place or thing of the same name"
+    "en": "the automatic match was a different place or thing of the same name",
+    "nl": "de automatische match was een andere plaats of zaak met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "3c9b926c"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "cc3912f0"
+     }
+    }
    }
   },
   {
@@ -49,7 +90,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "Churchill is filed as a statesman with a description, as in Eindhoven; OSM supplies the namesake"
+    "en": "Churchill is filed as a statesman with a description, as in Eindhoven; OSM supplies the namesake",
+    "nl": "Churchill is als staatsman ingedeeld met een omschrijving, zoals in Eindhoven; OpenStreetMap levert de naamgever"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "0b036007"
+     }
+    }
    }
   },
   {
@@ -59,11 +109,27 @@
    "subcategory": "lake",
    "entity_label": "Dieperpoel",
    "entity_description": {
-    "en": "lake near Warmond"
+    "en": "lake near Warmond",
+    "nl": "meer bij Warmond"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match was a different place or thing of the same name"
+    "en": "the automatic match was a different place or thing of the same name",
+    "nl": "de automatische match was een andere plaats of zaak met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "3c9b926c"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "357dfb74"
+     }
+    }
    }
   },
   {
@@ -73,11 +139,27 @@
    "subcategory": null,
    "entity_label": "Elba",
    "entity_description": {
-    "en": "island in Italy"
+    "en": "island in Italy",
+    "nl": "eiland in Italië"
    },
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match was a different place or thing of the same name"
+    "en": "the automatic match was a different place or thing of the same name",
+    "nl": "de automatische match was een andere plaats of zaak met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "3c9b926c"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "e1ea9d05"
+     }
+    }
    }
   },
   {
@@ -89,7 +171,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word for a landscape feature; not the place of the same name"
+    "en": "an ordinary word for a landscape feature; not the place of the same name",
+    "nl": "een gewoon woord voor een landschapselement; niet de plaats met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "18cb08f6"
+     }
+    }
    }
   },
   {
@@ -99,11 +190,27 @@
    "subcategory": "aviation_pioneer",
    "entity_label": "Rinse Hofstra",
    "entity_description": {
-    "en": "early KLM pilot"
+    "en": "early KLM pilot",
+    "nl": "vroege KLM-piloot"
    },
    "confidence": 0.7,
    "reason": {
-    "en": "No source states this: the street lies in the Vliegeniersbuurt, beside streets named after early aviators, including Geyssendorffer, who joined KLM together with Hofstra. https://github.com/straatwijsheid/knowledge/issues/102"
+    "en": "No source states this: the street lies in the Vliegeniersbuurt, beside streets named after early aviators, including Geyssendorffer, who joined KLM together with Hofstra. https://github.com/straatwijsheid/knowledge/issues/102",
+    "nl": "Geen bron zegt dit: de straat ligt in de Vliegeniersbuurt, naast straten die naar vroege vliegeniers zijn vernoemd, onder wie Geyssendorffer, die samen met Hofstra bij de KLM kwam. https://github.com/straatwijsheid/knowledge/issues/102"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "c9d75e41"
+     }
+    },
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "bd6d14ae"
+     }
+    }
    }
   },
   {
@@ -115,7 +222,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a garden (hortus), not a French mountain"
+    "en": "a garden (hortus), not a French mountain",
+    "nl": "een tuin (hortus), geen Franse berg"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "1537f8f3"
+     }
+    }
    }
   },
   {
@@ -127,7 +243,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a garden (hortus), not a French mountain"
+    "en": "a garden (hortus), not a French mountain",
+    "nl": "een tuin (hortus), geen Franse berg"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "1537f8f3"
+     }
+    }
    }
   },
   {
@@ -139,7 +264,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "the automatic match is a different person with a similar name; which person is meant is not established"
+    "en": "the automatic match is a different person with a similar name; which person is meant is not established",
+    "nl": "de automatische match is een andere persoon met een vergelijkbare naam; wie bedoeld is, staat niet vast"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "37b857dc"
+     }
+    }
    }
   },
   {
@@ -151,7 +285,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "planet names"
+    "en": "planet names",
+    "nl": "namen van planeten"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "5c2ed963"
+     }
+    }
    }
   },
   {
@@ -163,7 +306,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "what the name refers to is not established; the automatic match does not fit"
+    "en": "what the name refers to is not established; the automatic match does not fit",
+    "nl": "waar de naam naar verwijst staat niet vast; de automatische match past niet"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "ff64a3dd"
+     }
+    }
    }
   },
   {
@@ -175,7 +327,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "what the name refers to is not established; the automatic match does not fit"
+    "en": "what the name refers to is not established; the automatic match does not fit",
+    "nl": "waar de naam naar verwijst staat niet vast; de automatische match past niet"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "ff64a3dd"
+     }
+    }
    }
   },
   {
@@ -187,7 +348,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a thing, not the faraway place of the same name"
+    "en": "a thing, not the faraway place of the same name",
+    "nl": "een zaak, niet de verre plaats met dezelfde naam"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "400e1934"
+     }
+    }
    }
   },
   {
@@ -199,7 +369,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "what the name refers to is not established; the automatic match does not fit"
+    "en": "what the name refers to is not established; the automatic match does not fit",
+    "nl": "waar de naam naar verwijst staat niet vast; de automatische match past niet"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "ff64a3dd"
+     }
+    }
    }
   },
   {
@@ -211,7 +390,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word, not a place"
+    "en": "an ordinary word, not a place",
+    "nl": "een gewoon woord, geen plaats"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "64355def"
+     }
+    }
    }
   },
   {
@@ -223,7 +411,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "a US statesman of the Second World War era"
+    "en": "a US statesman of the Second World War era",
+    "nl": "een Amerikaans staatsman uit de tijd van de Tweede Wereldoorlog"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "68de2fd5"
+     }
+    }
    }
   },
   {
@@ -235,7 +432,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "what the name refers to is not established; the automatic match does not fit"
+    "en": "what the name refers to is not established; the automatic match does not fit",
+    "nl": "waar de naam naar verwijst staat niet vast; de automatische match past niet"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "ff64a3dd"
+     }
+    }
    }
   },
   {
@@ -247,7 +453,16 @@
    "entity_description": null,
    "confidence": 0.45,
    "reason": {
-    "en": "an ordinary word, not the faraway place or person of the automatic match"
+    "en": "an ordinary word, not the faraway place or person of the automatic match",
+    "nl": "een gewoon woord, niet de verre plaats of persoon van de automatische match"
+   },
+   "text_from": {
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "8a03cbe4"
+     }
+    }
    }
   }
  ]
