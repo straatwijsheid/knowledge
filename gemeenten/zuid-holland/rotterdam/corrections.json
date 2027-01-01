@@ -63331,6 +63331,22 @@
    },
    "source": "gemeente_data",
    "source_url": "https://rotterdam.maps.arcgis.com/apps/instant/basic/index.html?appid=1adc2c33f8ad42b78073c7ec3e81b8cb"
+  },
+  {
+   "gemeente": "Rotterdam",
+   "street": "Boezemsingel",
+   "category": "place",
+   "subcategory": "river",
+   "entity_label": "Boezem",
+   "entity_description": {
+    "en": "canal (OpenStreetMap waterway=canal); the street is named after this local place"
+   },
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/137473697",
+   "reason": {
+    "en": "Read as named after the Boezem, the canal nearby. A drain called Boezemsingel shares the street's own name and does not explain it."
+   }
   }
  ]
 }

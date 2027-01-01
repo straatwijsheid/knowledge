@@ -3,6 +3,20 @@
  "overrides": [
   {
    "gemeente": "Zundert",
+   "street": "Fort Oranjestraat",
+   "category": "place",
+   "subcategory": "local_landmark",
+   "entity_label": "Fort Oranje",
+   "entity_description": {
+    "en": "natural=scrub (OpenStreetMap natural=scrub); the street is named after this local place"
+   },
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/way/505657927",
+   "notes": "Same-named OpenStreetMap feature 'Fort Oranje' (natural=scrub) 418 m from the street; read as named after the local place (policy: streets named after their own neighbourhood/hamlet are place / local name). Independent evidence the place exists here, not proof of the naming."
+  },
+  {
+   "gemeente": "Zundert",
    "street": "Luitertweg",
    "category": "place",
    "subcategory": "local_landscape_feature",

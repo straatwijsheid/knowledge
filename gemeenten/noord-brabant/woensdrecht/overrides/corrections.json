@@ -3,6 +3,20 @@
  "overrides": [
   {
    "gemeente": "Woensdrecht",
+   "street": "De Gloriëtte",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": "De Gloriëtte",
+   "entity_description": {
+    "en": "natural=hill (OpenStreetMap natural=hill); the street is named after this local place"
+   },
+   "confidence": 0.55,
+   "source": "osm_place",
+   "source_url": "https://www.openstreetmap.org/node/345788045",
+   "notes": "Reviewed correction: The street lies beside the hill De Gloriëtte, which OpenStreetMap listed by that name until December 2026 and now maps as an unnamed viewpoint."
+  },
+  {
+   "gemeente": "Woensdrecht",
    "street": "Emmahoeve",
    "category": "person",
    "subcategory": "unspecified_individual",
