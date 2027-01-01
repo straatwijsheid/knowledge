@@ -26,4 +26,12 @@ Leeuwarden entries with `"source": "gemeente_data"` are taken from Gemeente Leeu
 translations. No licence or reuse statement was found on the register or on the gemeente's disclaimer page (checked 1 January 2027), and the gemeente
 has not been asked. Credit Gemeente Leeuwarden when you reuse these entries.
 
+The Hague ('s-Gravenhage) entries with `"source": "gemeente_data"` name their namesake after the Haags Gemeentearchief's street name database
+(*Haags straatnamenoverzicht*, https://haagsgemeentearchief.nl/bronnen-en-collecties/haags-straatnamenoverzicht). The Dutch description is the database's
+own wording, shortened, with some plainly wrong life years corrected; the English one is our translation of it. Each entry's `source_url` is the record
+it came from. Licence basis, checked 1 January 2027: the database is not one of the archive's downloadable open datasets and no licence is named for it.
+We rely on the archive's open data page (https://haagsgemeentearchief.nl/over-ons/open-data), which describes open data as "gegevens zonder rechten of
+beperkingen" and counts among it other data listed in its source overview. That is our reading; the archive has not been asked. Credit Haags
+Gemeentearchief when you reuse these entries.
+
 Contributors agree that their pull requests are released under CC-BY 4.0.
