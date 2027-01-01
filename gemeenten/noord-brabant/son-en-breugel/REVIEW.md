@@ -22,7 +22,6 @@ Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend
 | Straat (Street) | Nu (Now) | Voorstel (Proposal) | Onze notitie (Our note) | Uw antwoord (Your answer) |
 |---|---|---|---|---|
 | Beeklaan | place: village (Beek) | place: local landscape feature | Ordinary Dutch word / field name; Wikidata matched an unrelated place of the same name | |
-| Lindenstraat | place: town (Linden) | place: foreign town (Linden) | Wikidata description named an obscure same-named place abroad, which would mislead; generic description used | |
 
 ## Gelezen via het buurtthema (Read from the buurt's theme only)
 

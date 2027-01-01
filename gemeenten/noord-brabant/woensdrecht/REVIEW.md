@@ -108,14 +108,6 @@ Deze straten lezen we als *een persoon van een bepaald soort*, maar wie het was 
 | Prins Karelpolder | unspecified individual | 3 |  | |
 | Van der Duijnspolderweg | other | 3 |  | |
 
-## Is dit wel een plaats? (Is this really a place?)
-
-Wikidata koppelde deze naam aan een plaats, maar dat lijkt onjuist of misleidend. Ons voorstel is nog niet toegepast. *Wikidata matched these names to a place that looks wrong or misleading; our proposal is not applied yet. Is the street named after a place, and which?*
-
-| Straat (Street) | Nu (Now) | Voorstel (Proposal) | Onze notitie (Our note) | Uw antwoord (Your answer) |
-|---|---|---|---|---|
-| Bredestraat | place: village (Brede) | place: local landscape feature | Ordinary Dutch word / field name; Wikidata matched an unrelated place of the same name | |
-
 ## Automatisch gekoppeld, klopt het? (Matched automatically: is it right?)
 
 Deze naam is automatisch aan Wikidata gekoppeld. De naam kan ook iemand of iets anders betekenen, en niets bevestigt de keuze. Vaak klopt het, maar niet altijd. *These names were matched to Wikidata automatically. The name could also mean someone or something else and nothing confirms the choice. Often right, not always. Answer `ja`, or say who or what it is.*
