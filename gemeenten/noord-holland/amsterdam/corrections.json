@@ -2817,6 +2817,39 @@
    "reason": {
     "en": "an ordinary word, not the faraway place or person of the automatic match"
    }
+  },
+  {
+   "gemeente": "Amsterdam",
+   "street": "Wilhelmus Leemansstraat",
+   "category": "person",
+   "subcategory": "engineer",
+   "entity_label": "Wilhelmus François Leemans",
+   "entity_description": {
+    "en": "hydraulic engineer and chief inspector of Rijkswaterstaat (1841–1929)",
+    "nl": "waterbouwkundige en hoofdinspecteur van Rijkswaterstaat (1841–1929)"
+   },
+   "confidence": 0.9,
+   "reason": {
+    "en": "after Gemeente Amsterdam's street register; from form submission https://github.com/straatwijsheid/knowledge/issues/116",
+    "nl": "naar het straatnamenregister van de gemeente Amsterdam; uit de formulierinzending https://github.com/straatwijsheid/knowledge/issues/116"
+   },
+   "source": "gemeente_data",
+   "source_url": "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/?naam=Wilhelmus+Leemansstraat",
+   "source_lang": "nl",
+   "text_from": {
+    "entity_description": {
+     "nl": {
+      "lang": "en",
+      "hash": "26307f48"
+     }
+    },
+    "reason": {
+     "nl": {
+      "lang": "en",
+      "hash": "1310f3cd"
+     }
+    }
+   }
   }
  ]
 }
