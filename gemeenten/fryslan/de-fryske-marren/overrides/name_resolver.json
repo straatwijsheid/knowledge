@@ -135,6 +135,18 @@
   },
   {
    "gemeente": "De Fryske Marren",
+   "street": "Hoofdweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 2 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.553, margin 0.28)"
+  },
+  {
+   "gemeente": "De Fryske Marren",
    "street": "Houtmolenstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -144,6 +156,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.488, margin 0.31)"
+  },
+  {
+   "gemeente": "De Fryske Marren",
+   "street": "Kapelsteeg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 33 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.508, margin 0.338)"
+  },
+  {
+   "gemeente": "De Fryske Marren",
+   "street": "Kerkhoflaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 5 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.763, margin 0.61)"
   },
   {
    "gemeente": "De Fryske Marren",
@@ -252,6 +288,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.536, margin 0.276)"
+  },
+  {
+   "gemeente": "De Fryske Marren",
+   "street": "Torenstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.558, margin 0.372)"
   },
   {
    "gemeente": "De Fryske Marren",

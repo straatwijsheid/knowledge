@@ -51,6 +51,18 @@
   },
   {
    "gemeente": "Lopik",
+   "street": "Dorp",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 3 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.491, margin 0.307)"
+  },
+  {
+   "gemeente": "Lopik",
    "street": "Dorp Noordzijde",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -72,6 +84,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.509, margin 0.509)"
+  },
+  {
+   "gemeente": "Lopik",
+   "street": "Dorpsplein",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.51, margin 0.51)"
   },
   {
    "gemeente": "Lopik",
@@ -144,6 +168,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'occupation_guild' backed by 9 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.538, margin 0.538)"
+  },
+  {
+   "gemeente": "Lopik",
+   "street": "Molenhof",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.486, margin 0.293)"
   },
   {
    "gemeente": "Lopik",

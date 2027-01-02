@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Leidschendam-Voorburg",
+   "street": "Abdijpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.466, margin 0.215)"
+  },
+  {
+   "gemeente": "Leidschendam-Voorburg",
    "street": "Alberdingk Thijmkade",
    "category": "person",
    "subcategory": "writer_poet",
@@ -348,6 +360,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.609, margin 0.345)"
+  },
+  {
+   "gemeente": "Leidschendam-Voorburg",
+   "street": "Spoorstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.45, margin 0.362)"
   },
   {
    "gemeente": "Leidschendam-Voorburg",

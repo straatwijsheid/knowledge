@@ -183,6 +183,18 @@
   },
   {
    "gemeente": "Vught",
+   "street": "Lievevrouwepark",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.477, margin 0.266)"
+  },
+  {
+   "gemeente": "Vught",
    "street": "Loonse Baan",
    "category": "place",
    "subcategory": "dutch_town",
@@ -192,6 +204,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'dutch_town' backed by 8 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.701, margin 0.52)"
+  },
+  {
+   "gemeente": "Vught",
+   "street": "Molenstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.511, margin 0.283)"
   },
   {
    "gemeente": "Vught",

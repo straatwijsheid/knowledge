@@ -207,6 +207,18 @@
   },
   {
    "gemeente": "Harlingen",
+   "street": "Raadhuissteeg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 30 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.458, margin 0.235)"
+  },
+  {
+   "gemeente": "Harlingen",
    "street": "Schapestraatje",
    "category": "thing",
    "subcategory": null,

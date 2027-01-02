@@ -1299,6 +1299,18 @@
   },
   {
    "gemeente": "Almere",
+   "street": "Kerkhofpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 5 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.855, margin 0.776)"
+  },
+  {
+   "gemeente": "Almere",
    "street": "Klavecimbelstraat",
    "category": "thing",
    "subcategory": "instrument",
@@ -2223,6 +2235,18 @@
   },
   {
    "gemeente": "Almere",
+   "street": "Spoordreef",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.456, margin 0.348)"
+  },
+  {
+   "gemeente": "Almere",
    "street": "Stadsweidepad",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -2316,6 +2340,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'mineral' backed by 6 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.602, margin 0.602)"
+  },
+  {
+   "gemeente": "Almere",
+   "street": "Torensteeg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.635, margin 0.292)"
   },
   {
    "gemeente": "Almere",

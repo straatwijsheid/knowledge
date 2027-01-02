@@ -99,6 +99,18 @@
   },
   {
    "gemeente": "Coevorden",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.721, margin 0.721)"
+  },
+  {
+   "gemeente": "Coevorden",
    "street": "Dwarsdijk",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -576,6 +588,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.85, margin 0.597)"
+  },
+  {
+   "gemeente": "Coevorden",
+   "street": "Spoorbaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.643, margin 0.456)"
   },
   {
    "gemeente": "Coevorden",

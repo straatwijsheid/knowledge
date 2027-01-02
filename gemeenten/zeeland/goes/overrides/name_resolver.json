@@ -135,6 +135,30 @@
   },
   {
    "gemeente": "Goes",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.635, margin 0.635)"
+  },
+  {
+   "gemeente": "Goes",
+   "street": "Dorpsweide",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.536, margin 0.536)"
+  },
+  {
+   "gemeente": "Goes",
    "street": "Dwarsewei",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -588,6 +612,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landmark' backed by 8 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.489, margin 0.346)"
+  },
+  {
+   "gemeente": "Goes",
+   "street": "Spoorstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.704, margin 0.409)"
+  },
+  {
+   "gemeente": "Goes",
+   "street": "Stadseweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 1 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.553, margin 0.215)"
   },
   {
    "gemeente": "Goes",

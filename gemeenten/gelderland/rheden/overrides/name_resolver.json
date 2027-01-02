@@ -51,6 +51,30 @@
   },
   {
    "gemeente": "Rheden",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.527, margin 0.527)"
+  },
+  {
+   "gemeente": "Rheden",
+   "street": "Dorpsweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.58, margin 0.58)"
+  },
+  {
+   "gemeente": "Rheden",
    "street": "Eerbeekse Veldpad",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -276,6 +300,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landmark' backed by 8 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.459, margin 0.378)"
+  },
+  {
+   "gemeente": "Rheden",
+   "street": "Spoorstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.467, margin 0.318)"
   },
   {
    "gemeente": "Rheden",

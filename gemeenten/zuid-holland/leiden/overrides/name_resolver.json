@@ -291,6 +291,18 @@
   },
   {
    "gemeente": "Leiden",
+   "street": "Botermarkt",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.508, margin 0.508)"
+  },
+  {
+   "gemeente": "Leiden",
    "street": "Brandts Buyskade",
    "category": "person",
    "subcategory": "musician_composer",
@@ -1263,6 +1275,18 @@
   },
   {
    "gemeente": "Leiden",
+   "street": "Parkstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 8 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.495, margin 0.316)"
+  },
+  {
+   "gemeente": "Leiden",
    "street": "Paviusstraat",
    "category": "person",
    "subcategory": "scientist_physician",
@@ -1548,6 +1572,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'writer_poet' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.718, margin 0.718)"
+  },
+  {
+   "gemeente": "Leiden",
+   "street": "Spoorlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.452, margin 0.341)"
   },
   {
    "gemeente": "Leiden",

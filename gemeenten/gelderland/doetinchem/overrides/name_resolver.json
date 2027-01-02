@@ -171,6 +171,18 @@
   },
   {
    "gemeente": "Doetinchem",
+   "street": "Hagelkruisweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 7 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.527, margin 0.527)"
+  },
+  {
+   "gemeente": "Doetinchem",
    "street": "Handelskade",
    "category": "person",
    "subcategory": "musician_composer",
@@ -252,6 +264,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'dutch_east_indies' backed by 4 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.484, margin 0.337)"
+  },
+  {
+   "gemeente": "Doetinchem",
+   "street": "Kerkhofweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 5 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.645, margin 0.532)"
   },
   {
    "gemeente": "Doetinchem",
@@ -447,6 +471,18 @@
   },
   {
    "gemeente": "Doetinchem",
+   "street": "Molenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.487, margin 0.278)"
+  },
+  {
+   "gemeente": "Doetinchem",
    "street": "Mosterdweg",
    "category": "thing",
    "subcategory": null,
@@ -528,6 +564,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.48, margin 0.224)"
+  },
+  {
+   "gemeente": "Doetinchem",
+   "street": "Spoorstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.633, margin 0.478)"
   },
   {
    "gemeente": "Doetinchem",

@@ -207,6 +207,18 @@
   },
   {
    "gemeente": "Breda",
+   "street": "Houtmarkt",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.485, margin 0.211)"
+  },
+  {
+   "gemeente": "Breda",
    "street": "Hovenierstraat",
    "category": "thing",
    "subcategory": "occupation_guild",
@@ -456,6 +468,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.479, margin 0.298)"
+  },
+  {
+   "gemeente": "Breda",
+   "street": "Torenstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.555, margin 0.384)"
   },
   {
    "gemeente": "Breda",

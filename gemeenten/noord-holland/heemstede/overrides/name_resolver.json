@@ -207,6 +207,18 @@
   },
   {
    "gemeente": "Heemstede",
+   "street": "Torenlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.468, margin 0.264)"
+  },
+  {
+   "gemeente": "Heemstede",
    "street": "Troelstralaan",
    "category": "person",
    "subcategory": "politician_statesman",

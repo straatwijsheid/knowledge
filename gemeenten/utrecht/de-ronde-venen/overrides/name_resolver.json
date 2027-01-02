@@ -183,6 +183,18 @@
   },
   {
    "gemeente": "De Ronde Venen",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.767, margin 0.767)"
+  },
+  {
+   "gemeente": "De Ronde Venen",
    "street": "Dwarskade",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -483,6 +495,18 @@
   },
   {
    "gemeente": "De Ronde Venen",
+   "street": "Spoordijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.665, margin 0.441)"
+  },
+  {
+   "gemeente": "De Ronde Venen",
    "street": "Spoordijkbrug",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -636,6 +660,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.812, margin 0.812)"
+  },
+  {
+   "gemeente": "De Ronde Venen",
+   "street": "spoordijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.481, margin 0.215)"
   }
  ]
 }

@@ -147,6 +147,18 @@
   },
   {
    "gemeente": "Maassluis",
+   "street": "Torenmolen",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.456, margin 0.227)"
+  },
+  {
+   "gemeente": "Maassluis",
    "street": "Touwslagerij",
    "category": "thing",
    "subcategory": "occupation_guild",
@@ -192,6 +204,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'dutch_town' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.946, margin 0.946)"
+  },
+  {
+   "gemeente": "Maassluis",
+   "street": "Walmolen",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.456, margin 0.227)"
   },
   {
    "gemeente": "Maassluis",

@@ -111,6 +111,18 @@
   },
   {
    "gemeente": "Berkelland",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.644, margin 0.644)"
+  },
+  {
+   "gemeente": "Berkelland",
    "street": "Dwarsweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -240,6 +252,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.536, margin 0.536)"
+  },
+  {
+   "gemeente": "Berkelland",
+   "street": "Kloosterweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 31 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.54, margin 0.352)"
   },
   {
    "gemeente": "Berkelland",
@@ -516,6 +540,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landmark' backed by 8 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.487, margin 0.357)"
+  },
+  {
+   "gemeente": "Berkelland",
+   "street": "Spoordijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.526, margin 0.353)"
+  },
+  {
+   "gemeente": "Berkelland",
+   "street": "Spoorweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.654, margin 0.511)"
   },
   {
    "gemeente": "Berkelland",

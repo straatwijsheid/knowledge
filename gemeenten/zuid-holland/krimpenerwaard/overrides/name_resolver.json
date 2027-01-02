@@ -15,6 +15,18 @@
   },
   {
    "gemeente": "Krimpenerwaard",
+   "street": "Achter de Kerk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 2 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.519, margin 0.519)"
+  },
+  {
+   "gemeente": "Krimpenerwaard",
    "street": "Achterweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -144,6 +156,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.701, margin 0.273)"
+  },
+  {
+   "gemeente": "Krimpenerwaard",
+   "street": "Dorpsplein",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.519, margin 0.519)"
+  },
+  {
+   "gemeente": "Krimpenerwaard",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.566, margin 0.566)"
   },
   {
    "gemeente": "Krimpenerwaard",
@@ -327,6 +363,30 @@
   },
   {
    "gemeente": "Krimpenerwaard",
+   "street": "Kerkhoflaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 5 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.505, margin 0.436)"
+  },
+  {
+   "gemeente": "Krimpenerwaard",
+   "street": "Kerksingel",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 57 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.492, margin 0.323)"
+  },
+  {
+   "gemeente": "Krimpenerwaard",
    "street": "Kleine Haven",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -495,6 +555,30 @@
   },
   {
    "gemeente": "Krimpenerwaard",
+   "street": "Molendijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.527, margin 0.314)"
+  },
+  {
+   "gemeente": "Krimpenerwaard",
+   "street": "Molenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.545, margin 0.325)"
+  },
+  {
+   "gemeente": "Krimpenerwaard",
    "street": "Nieuwlandsekade",
    "category": "place",
    "subcategory": "dutch_town",
@@ -660,6 +744,42 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.5, margin 0.5)"
+  },
+  {
+   "gemeente": "Krimpenerwaard",
+   "street": "Spoorsingel",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.48, margin 0.255)"
+  },
+  {
+   "gemeente": "Krimpenerwaard",
+   "street": "Spoorstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.48, margin 0.255)"
+  },
+  {
+   "gemeente": "Krimpenerwaard",
+   "street": "Sportlaantje",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 1 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.5, margin 0.5)"
   },
   {
    "gemeente": "Krimpenerwaard",

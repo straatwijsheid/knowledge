@@ -279,6 +279,18 @@
   },
   {
    "gemeente": "Heeze-Leende",
+   "street": "Kloosterlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 31 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.513, margin 0.333)"
+  },
+  {
+   "gemeente": "Heeze-Leende",
    "street": "Nachtegaal",
    "category": "thing",
    "subcategory": "fauna",
@@ -396,6 +408,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'instrument' backed by 6 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.51, margin 0.274)"
+  },
+  {
+   "gemeente": "Heeze-Leende",
+   "street": "Torenplein",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.552, margin 0.315)"
   },
   {
    "gemeente": "Heeze-Leende",

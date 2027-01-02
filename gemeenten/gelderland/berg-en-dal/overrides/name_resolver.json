@@ -39,6 +39,30 @@
   },
   {
    "gemeente": "Berg en Dal",
+   "street": "Dorpsplein",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.54, margin 0.54)"
+  },
+  {
+   "gemeente": "Berg en Dal",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.54, margin 0.54)"
+  },
+  {
+   "gemeente": "Berg en Dal",
    "street": "Erlecomsedam",
    "category": "place",
    "subcategory": "dutch_town",
@@ -135,6 +159,18 @@
   },
   {
    "gemeente": "Berg en Dal",
+   "street": "Kerkberg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 1 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.514, margin 0.514)"
+  },
+  {
+   "gemeente": "Berg en Dal",
    "street": "Klaverland",
    "category": "thing",
    "subcategory": null,
@@ -168,6 +204,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'dutch_town' backed by 0 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.533, margin 0.533)"
+  },
+  {
+   "gemeente": "Berg en Dal",
+   "street": "Molenveld",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.546, margin 0.328)"
   },
   {
    "gemeente": "Berg en Dal",
@@ -219,6 +267,18 @@
   },
   {
    "gemeente": "Berg en Dal",
+   "street": "Parklaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 8 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.622, margin 0.443)"
+  },
+  {
+   "gemeente": "Berg en Dal",
    "street": "Rijlaan",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -240,6 +300,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'artist_visual' backed by 2 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.637, margin 0.289)"
+  },
+  {
+   "gemeente": "Berg en Dal",
+   "street": "Spoorlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.467, margin 0.297)"
   },
   {
    "gemeente": "Berg en Dal",

@@ -75,6 +75,18 @@
   },
   {
    "gemeente": "Teylingen",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.571, margin 0.571)"
+  },
+  {
+   "gemeente": "Teylingen",
    "street": "Dragonweg",
    "category": "thing",
    "subcategory": null,
@@ -315,6 +327,18 @@
   },
   {
    "gemeente": "Teylingen",
+   "street": "Parklaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 8 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.461, margin 0.288)"
+  },
+  {
+   "gemeente": "Teylingen",
    "street": "Patrijslaantje",
    "category": "thing",
    "subcategory": null,
@@ -447,6 +471,18 @@
   },
   {
    "gemeente": "Teylingen",
+   "street": "Spoorlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.678, margin 0.551)"
+  },
+  {
+   "gemeente": "Teylingen",
    "street": "Spoorlaanbrug",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -480,6 +516,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.901, margin 0.901)"
+  },
+  {
+   "gemeente": "Teylingen",
+   "street": "Torenlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.494, margin 0.298)"
   },
   {
    "gemeente": "Teylingen",

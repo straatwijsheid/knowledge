@@ -387,6 +387,18 @@
   },
   {
    "gemeente": "Alkmaar",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.629, margin 0.629)"
+  },
+  {
+   "gemeente": "Alkmaar",
    "street": "Drebbelstraat",
    "category": "person",
    "subcategory": "scientist",
@@ -564,6 +576,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'musician_composer' backed by 2 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.787, margin 0.497)"
+  },
+  {
+   "gemeente": "Alkmaar",
+   "street": "Kapelsteeg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 33 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.47, margin 0.225)"
   },
   {
    "gemeente": "Alkmaar",
@@ -780,6 +804,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.553, margin 0.553)"
+  },
+  {
+   "gemeente": "Alkmaar",
+   "street": "Molenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.534, margin 0.269)"
   },
   {
    "gemeente": "Alkmaar",
@@ -1152,6 +1188,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'writer_poet' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.763, margin 0.763)"
+  },
+  {
+   "gemeente": "Alkmaar",
+   "street": "Spoorstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.462, margin 0.301)"
   },
   {
    "gemeente": "Alkmaar",

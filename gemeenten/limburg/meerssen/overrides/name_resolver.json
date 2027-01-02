@@ -159,6 +159,18 @@
   },
   {
    "gemeente": "Meerssen",
+   "street": "Papenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.451, margin 0.201)"
+  },
+  {
+   "gemeente": "Meerssen",
    "street": "Paus Joannesstraat",
    "category": "person",
    "subcategory": "religious",
@@ -168,6 +180,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'religious' backed by 3 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.563, margin 0.402)"
+  },
+  {
+   "gemeente": "Meerssen",
+   "street": "Spoorstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.457, margin 0.207)"
   },
   {
    "gemeente": "Meerssen",

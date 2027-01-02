@@ -315,6 +315,18 @@
   },
   {
    "gemeente": "Lansingerland",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.62, margin 0.62)"
+  },
+  {
+   "gemeente": "Lansingerland",
    "street": "Duinroos",
    "category": "thing",
    "subcategory": null,
@@ -543,6 +555,18 @@
   },
   {
    "gemeente": "Lansingerland",
+   "street": "Kerksingel",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 57 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.495, margin 0.462)"
+  },
+  {
+   "gemeente": "Lansingerland",
    "street": "Kikkerpad",
    "category": "thing",
    "subcategory": "fauna",
@@ -768,6 +792,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.674, margin 0.325)"
+  },
+  {
+   "gemeente": "Lansingerland",
+   "street": "Molenhof",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.453, margin 0.208)"
   },
   {
    "gemeente": "Lansingerland",
@@ -1308,6 +1344,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.535, margin 0.29)"
+  },
+  {
+   "gemeente": "Lansingerland",
+   "street": "Watermolen",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.571, margin 0.4)"
   },
   {
    "gemeente": "Lansingerland",

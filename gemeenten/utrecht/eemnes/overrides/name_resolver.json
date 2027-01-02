@@ -75,6 +75,18 @@
   },
   {
    "gemeente": "Eemnes",
+   "street": "Parklaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 8 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.638, margin 0.458)"
+  },
+  {
+   "gemeente": "Eemnes",
    "street": "Pijpestrootje",
    "category": "thing",
    "subcategory": null,
@@ -84,6 +96,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.517, margin 0.27)"
+  },
+  {
+   "gemeente": "Eemnes",
+   "street": "Raadhuislaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 30 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.469, margin 0.238)"
   },
   {
    "gemeente": "Eemnes",

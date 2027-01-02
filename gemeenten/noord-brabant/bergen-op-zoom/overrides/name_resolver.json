@@ -243,6 +243,18 @@
   },
   {
    "gemeente": "Bergen op Zoom",
+   "street": "Molenpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.466, margin 0.257)"
+  },
+  {
+   "gemeente": "Bergen op Zoom",
    "street": "Nieuwe Zandstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -339,6 +351,18 @@
   },
   {
    "gemeente": "Bergen op Zoom",
+   "street": "Spoorbaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.68, margin 0.572)"
+  },
+  {
+   "gemeente": "Bergen op Zoom",
    "street": "Talmastraat",
    "category": "person",
    "subcategory": "politician_statesman",
@@ -372,6 +396,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'flora' backed by 0 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.459, margin 0.282)"
+  },
+  {
+   "gemeente": "Bergen op Zoom",
+   "street": "Watermolenpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.523, margin 0.323)"
   },
   {
    "gemeente": "Bergen op Zoom",

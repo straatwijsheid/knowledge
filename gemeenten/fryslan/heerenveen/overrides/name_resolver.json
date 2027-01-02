@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Heerenveen",
+   "street": "Achter de Kerk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 2 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.507, margin 0.507)"
+  },
+  {
+   "gemeente": "Heerenveen",
    "street": "Berenklauw",
    "category": "thing",
    "subcategory": null,
@@ -75,6 +87,18 @@
   },
   {
    "gemeente": "Heerenveen",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.85, margin 0.85)"
+  },
+  {
+   "gemeente": "Heerenveen",
    "street": "Essenhaag",
    "category": "thing",
    "subcategory": null,
@@ -144,6 +168,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.75, margin 0.436)"
+  },
+  {
+   "gemeente": "Heerenveen",
+   "street": "Molenlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.493, margin 0.289)"
   },
   {
    "gemeente": "Heerenveen",

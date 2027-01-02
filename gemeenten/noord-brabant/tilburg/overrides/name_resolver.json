@@ -699,6 +699,18 @@
   },
   {
    "gemeente": "Tilburg",
+   "street": "Parklaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 8 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.601, margin 0.46)"
+  },
+  {
+   "gemeente": "Tilburg",
    "street": "Pascalerf",
    "category": "person",
    "subcategory": "scientist",
@@ -819,6 +831,18 @@
   },
   {
    "gemeente": "Tilburg",
+   "street": "Spoorpark",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.71, margin 0.459)"
+  },
+  {
+   "gemeente": "Tilburg",
    "street": "Stadstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -864,6 +888,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'musician_composer' backed by 1 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.702, margin 0.258)"
+  },
+  {
+   "gemeente": "Tilburg",
+   "street": "Torenpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.491, margin 0.32)"
   },
   {
    "gemeente": "Tilburg",

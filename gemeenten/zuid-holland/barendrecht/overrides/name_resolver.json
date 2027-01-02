@@ -99,6 +99,18 @@
   },
   {
    "gemeente": "Barendrecht",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.5, margin 0.5)"
+  },
+  {
+   "gemeente": "Barendrecht",
    "street": "Evertsenstraat",
    "category": "person",
    "subcategory": "military_naval_or_politician",
@@ -255,6 +267,18 @@
   },
   {
    "gemeente": "Barendrecht",
+   "street": "Molenpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.539, margin 0.328)"
+  },
+  {
+   "gemeente": "Barendrecht",
    "street": "Nieuwstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -372,6 +396,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'dutch_town' backed by 1 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.803, margin 0.803)"
+  },
+  {
+   "gemeente": "Barendrecht",
+   "street": "Spoorlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.703, margin 0.496)"
   },
   {
    "gemeente": "Barendrecht",

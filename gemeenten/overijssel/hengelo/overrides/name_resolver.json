@@ -423,6 +423,18 @@
   },
   {
    "gemeente": "Hengelo",
+   "street": "Spoorstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.486, margin 0.39)"
+  },
+  {
+   "gemeente": "Hengelo",
    "street": "Steenbokstraat",
    "category": "thing",
    "subcategory": "astronomy",
@@ -468,6 +480,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'mineral' backed by 6 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.585, margin 0.585)"
+  },
+  {
+   "gemeente": "Hengelo",
+   "street": "Torenlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.708, margin 0.598)"
   },
   {
    "gemeente": "Hengelo",

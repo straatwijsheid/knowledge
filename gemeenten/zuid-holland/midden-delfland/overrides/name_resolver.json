@@ -75,6 +75,30 @@
   },
   {
    "gemeente": "Midden-Delfland",
+   "street": "Dorpskade",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.676, margin 0.676)"
+  },
+  {
+   "gemeente": "Midden-Delfland",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.523, margin 0.523)"
+  },
+  {
+   "gemeente": "Midden-Delfland",
    "street": "Dwarshaven",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -183,6 +207,30 @@
   },
   {
    "gemeente": "Midden-Delfland",
+   "street": "Molenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.514, margin 0.292)"
+  },
+  {
+   "gemeente": "Midden-Delfland",
+   "street": "Molenweide",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.514, margin 0.292)"
+  },
+  {
+   "gemeente": "Midden-Delfland",
    "street": "Noord-Lierweg",
    "category": "place",
    "subcategory": "dutch_town",
@@ -240,6 +288,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.592, margin 0.381)"
+  },
+  {
+   "gemeente": "Midden-Delfland",
+   "street": "Spoorplaats",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.454, margin 0.241)"
   },
   {
    "gemeente": "Midden-Delfland",

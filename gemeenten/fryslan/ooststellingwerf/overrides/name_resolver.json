@@ -123,6 +123,18 @@
   },
   {
    "gemeente": "Ooststellingwerf",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.821, margin 0.821)"
+  },
+  {
+   "gemeente": "Ooststellingwerf",
    "street": "Elsjeshof",
    "category": "thing",
    "subcategory": null,
@@ -219,6 +231,18 @@
   },
   {
    "gemeente": "Ooststellingwerf",
+   "street": "Kruisweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 1 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.5, margin 0.2)"
+  },
+  {
+   "gemeente": "Ooststellingwerf",
    "street": "Laanakkers",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -252,6 +276,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.79, margin 0.79)"
+  },
+  {
+   "gemeente": "Ooststellingwerf",
+   "street": "Molenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.501, margin 0.283)"
   },
   {
    "gemeente": "Ooststellingwerf",

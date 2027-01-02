@@ -111,6 +111,30 @@
   },
   {
    "gemeente": "Zaltbommel",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.591, margin 0.591)"
+  },
+  {
+   "gemeente": "Zaltbommel",
+   "street": "Dorpsweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.512, margin 0.512)"
+  },
+  {
+   "gemeente": "Zaltbommel",
    "street": "Dwarssteeg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -303,6 +327,18 @@
   },
   {
    "gemeente": "Zaltbommel",
+   "street": "Oude Stationsweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 2 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.507, margin 0.507)"
+  },
+  {
+   "gemeente": "Zaltbommel",
    "street": "Oude Weidestraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -372,6 +408,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'politician_statesman' backed by 19 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.542, margin 0.226)"
+  },
+  {
+   "gemeente": "Zaltbommel",
+   "street": "Torenstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.762, margin 0.647)"
+  },
+  {
+   "gemeente": "Zaltbommel",
+   "street": "Torenstraatje",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.455, margin 0.219)"
   },
   {
    "gemeente": "Zaltbommel",

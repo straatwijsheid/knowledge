@@ -195,6 +195,18 @@
   },
   {
    "gemeente": "Woensdrecht",
+   "street": "Parklaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 8 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.464, margin 0.232)"
+  },
+  {
+   "gemeente": "Woensdrecht",
    "street": "Smirnofflaan",
    "category": "person",
    "subcategory": "aviation_pioneer",
@@ -204,6 +216,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'aviation_pioneer' backed by 2 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.521, margin 0.236)"
+  },
+  {
+   "gemeente": "Woensdrecht",
+   "street": "Spoorbaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.595, margin 0.409)"
   },
   {
    "gemeente": "Woensdrecht",

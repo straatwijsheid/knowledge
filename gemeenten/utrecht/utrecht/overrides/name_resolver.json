@@ -399,6 +399,30 @@
   },
   {
    "gemeente": "Utrecht",
+   "street": "Dorpsplein",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.517, margin 0.517)"
+  },
+  {
+   "gemeente": "Utrecht",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.517, margin 0.517)"
+  },
+  {
+   "gemeente": "Utrecht",
    "street": "Dragonstraat",
    "category": "thing",
    "subcategory": null,
@@ -1407,6 +1431,18 @@
   },
   {
    "gemeente": "Utrecht",
+   "street": "Parkweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 8 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.478, margin 0.3)"
+  },
+  {
+   "gemeente": "Utrecht",
    "street": "Pijlstaartvlinder",
    "category": "thing",
    "subcategory": null,
@@ -1731,6 +1767,30 @@
   },
   {
    "gemeente": "Utrecht",
+   "street": "Spoordijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.559, margin 0.24)"
+  },
+  {
+   "gemeente": "Utrecht",
+   "street": "Spoorstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.492, margin 0.254)"
+  },
+  {
+   "gemeente": "Utrecht",
    "street": "Stadhuisbrug",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -1848,6 +1908,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'mineral' backed by 6 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.575, margin 0.575)"
+  },
+  {
+   "gemeente": "Utrecht",
+   "street": "Torenplein",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.468, margin 0.258)"
   },
   {
    "gemeente": "Utrecht",

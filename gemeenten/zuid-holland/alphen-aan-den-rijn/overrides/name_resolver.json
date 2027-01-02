@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Alphen aan den Rijn",
+   "street": "Achter de Kerk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 2 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.63, margin 0.63)"
+  },
+  {
+   "gemeente": "Alphen aan den Rijn",
    "street": "Achtermiddenweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -156,6 +168,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'mineral' backed by 8 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.56, margin 0.381)"
+  },
+  {
+   "gemeente": "Alphen aan den Rijn",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.529, margin 0.529)"
   },
   {
    "gemeente": "Alphen aan den Rijn",
@@ -603,6 +627,18 @@
   },
   {
    "gemeente": "Alphen aan den Rijn",
+   "street": "Parklaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 8 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.496, margin 0.228)"
+  },
+  {
+   "gemeente": "Alphen aan den Rijn",
    "street": "Prinsenhof",
    "category": "person",
    "subcategory": "monarch_statesman",
@@ -687,6 +723,18 @@
   },
   {
    "gemeente": "Alphen aan den Rijn",
+   "street": "Spoorlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.678, margin 0.508)"
+  },
+  {
+   "gemeente": "Alphen aan den Rijn",
    "street": "Steenbokstraat",
    "category": "thing",
    "subcategory": "astronomy",
@@ -768,6 +816,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.635, margin 0.635)"
+  },
+  {
+   "gemeente": "Alphen aan den Rijn",
+   "street": "Torenpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.569, margin 0.386)"
+  },
+  {
+   "gemeente": "Alphen aan den Rijn",
+   "street": "Torenstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.462, margin 0.24)"
   },
   {
    "gemeente": "Alphen aan den Rijn",

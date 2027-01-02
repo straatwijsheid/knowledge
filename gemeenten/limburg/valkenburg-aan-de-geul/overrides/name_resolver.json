@@ -219,6 +219,18 @@
   },
   {
    "gemeente": "Valkenburg aan de Geul",
+   "street": "Spoorlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.454, margin 0.334)"
+  },
+  {
+   "gemeente": "Valkenburg aan de Geul",
    "street": "Steenbergswegske",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -228,6 +240,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.871, margin 0.871)"
+  },
+  {
+   "gemeente": "Valkenburg aan de Geul",
+   "street": "Torenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.498, margin 0.221)"
   },
   {
    "gemeente": "Valkenburg aan de Geul",

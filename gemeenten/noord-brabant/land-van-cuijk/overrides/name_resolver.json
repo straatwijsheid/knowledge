@@ -135,6 +135,18 @@
   },
   {
    "gemeente": "Land van Cuijk",
+   "street": "Het Spoor",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.544, margin 0.341)"
+  },
+  {
+   "gemeente": "Land van Cuijk",
    "street": "Hoevensedijk",
    "category": "place",
    "subcategory": "dutch_town",
@@ -180,6 +192,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.686, margin 0.686)"
+  },
+  {
+   "gemeente": "Land van Cuijk",
+   "street": "Kloosterpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 31 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.459, margin 0.293)"
   },
   {
    "gemeente": "Land van Cuijk",
@@ -279,6 +303,18 @@
   },
   {
    "gemeente": "Land van Cuijk",
+   "street": "Molenpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.525, margin 0.276)"
+  },
+  {
+   "gemeente": "Land van Cuijk",
    "street": "Pauwstraat",
    "category": "thing",
    "subcategory": "fauna",
@@ -348,6 +384,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'occupation_guild' backed by 11 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.687, margin 0.263)"
+  },
+  {
+   "gemeente": "Land van Cuijk",
+   "street": "Torenplein",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.638, margin 0.507)"
   },
   {
    "gemeente": "Land van Cuijk",

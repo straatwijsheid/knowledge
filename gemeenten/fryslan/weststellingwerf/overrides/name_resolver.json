@@ -99,6 +99,18 @@
   },
   {
    "gemeente": "Weststellingwerf",
+   "street": "Hoofdweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 2 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.526, margin 0.248)"
+  },
+  {
+   "gemeente": "Weststellingwerf",
    "street": "IJsvogelvlinder",
    "category": "thing",
    "subcategory": null,
@@ -144,6 +156,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.5, margin 0.243)"
+  },
+  {
+   "gemeente": "Weststellingwerf",
+   "street": "Molenstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.531, margin 0.286)"
   },
   {
    "gemeente": "Weststellingwerf",
@@ -228,6 +252,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.647, margin 0.354)"
+  },
+  {
+   "gemeente": "Weststellingwerf",
+   "street": "Spoorsingel",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.526, margin 0.403)"
   },
   {
    "gemeente": "Weststellingwerf",
