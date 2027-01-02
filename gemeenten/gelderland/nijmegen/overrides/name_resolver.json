@@ -219,6 +219,30 @@
   },
   {
    "gemeente": "Nijmegen",
+   "street": "Dorpsplein",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.531, margin 0.531)"
+  },
+  {
+   "gemeente": "Nijmegen",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.53, margin 0.53)"
+  },
+  {
+   "gemeente": "Nijmegen",
    "street": "Dorsvlegelstraat",
    "category": "thing",
    "subcategory": "technology_term",
@@ -1035,6 +1059,30 @@
   },
   {
    "gemeente": "Nijmegen",
+   "street": "Spoorstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.458, margin 0.24)"
+  },
+  {
+   "gemeente": "Nijmegen",
+   "street": "Staddijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 1 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.489, margin 0.231)"
+  },
+  {
+   "gemeente": "Nijmegen",
    "street": "Steenbokstraat",
    "category": "thing",
    "subcategory": "astronomy",
@@ -1092,6 +1140,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'mineral' backed by 6 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.584, margin 0.584)"
+  },
+  {
+   "gemeente": "Nijmegen",
+   "street": "Torenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.456, margin 0.247)"
   },
   {
    "gemeente": "Nijmegen",

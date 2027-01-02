@@ -147,6 +147,18 @@
   },
   {
    "gemeente": "Hardinxveld-Giessendam",
+   "street": "Spoorweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.733, margin 0.523)"
+  },
+  {
+   "gemeente": "Hardinxveld-Giessendam",
    "street": "Stationsdwarsstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -168,6 +180,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'politician_statesman' backed by 78 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.649, margin 0.343)"
+  },
+  {
+   "gemeente": "Hardinxveld-Giessendam",
+   "street": "Watertoren",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 4 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.501, margin 0.301)"
   },
   {
    "gemeente": "Hardinxveld-Giessendam",

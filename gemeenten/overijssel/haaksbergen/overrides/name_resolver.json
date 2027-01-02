@@ -159,6 +159,18 @@
   },
   {
    "gemeente": "Haaksbergen",
+   "street": "Spoorstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.534, margin 0.234)"
+  },
+  {
+   "gemeente": "Haaksbergen",
    "street": "Tormentil",
    "category": "thing",
    "subcategory": null,
@@ -192,6 +204,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.542, margin 0.542)"
+  },
+  {
+   "gemeente": "Haaksbergen",
+   "street": "Watermolenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.471, margin 0.255)"
   },
   {
    "gemeente": "Haaksbergen",

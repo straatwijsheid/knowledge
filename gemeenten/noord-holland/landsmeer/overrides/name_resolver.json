@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Landsmeer",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.548, margin 0.548)"
+  },
+  {
+   "gemeente": "Landsmeer",
    "street": "Duinkerker",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -96,6 +108,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'fauna' backed by 4 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.742, margin 0.305)"
+  },
+  {
+   "gemeente": "Landsmeer",
+   "street": "Spoorpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.521, margin 0.419)"
   },
   {
    "gemeente": "Landsmeer",

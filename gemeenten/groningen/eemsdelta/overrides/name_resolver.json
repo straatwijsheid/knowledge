@@ -63,6 +63,30 @@
   },
   {
    "gemeente": "Eemsdelta",
+   "street": "Dorpstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 3 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.608, margin 0.372)"
+  },
+  {
+   "gemeente": "Eemsdelta",
+   "street": "Dorpsweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.557, margin 0.557)"
+  },
+  {
+   "gemeente": "Eemsdelta",
    "street": "Dwarsstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -231,6 +255,30 @@
   },
   {
    "gemeente": "Eemsdelta",
+   "street": "Kloosterlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 31 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.478, margin 0.29)"
+  },
+  {
+   "gemeente": "Eemsdelta",
+   "street": "Kloosterweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 31 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.46, margin 0.252)"
+  },
+  {
+   "gemeente": "Eemsdelta",
    "street": "Koninginnelaan",
    "category": "person",
    "subcategory": "monarch_statesman",
@@ -315,6 +363,18 @@
   },
   {
    "gemeente": "Eemsdelta",
+   "street": "Molenstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.527, margin 0.314)"
+  },
+  {
+   "gemeente": "Eemsdelta",
    "street": "Noorderbinnensingel",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -384,6 +444,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.533, margin 0.533)"
+  },
+  {
+   "gemeente": "Eemsdelta",
+   "street": "Parklaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 8 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.457, margin 0.25)"
   },
   {
    "gemeente": "Eemsdelta",
@@ -495,6 +567,30 @@
   },
   {
    "gemeente": "Eemsdelta",
+   "street": "Spoorbaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.551, margin 0.275)"
+  },
+  {
+   "gemeente": "Eemsdelta",
+   "street": "Spoorstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.482, margin 0.302)"
+  },
+  {
+   "gemeente": "Eemsdelta",
    "street": "Stedeveldlaan",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -504,6 +600,42 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.506, margin 0.506)"
+  },
+  {
+   "gemeente": "Eemsdelta",
+   "street": "Torenlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.475, margin 0.234)"
+  },
+  {
+   "gemeente": "Eemsdelta",
+   "street": "Torenpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.744, margin 0.647)"
+  },
+  {
+   "gemeente": "Eemsdelta",
+   "street": "Torenstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.672, margin 0.565)"
   },
   {
    "gemeente": "Eemsdelta",

@@ -99,6 +99,18 @@
   },
   {
    "gemeente": "Meppel",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.808, margin 0.808)"
+  },
+  {
+   "gemeente": "Meppel",
    "street": "Eikepage",
    "category": "thing",
    "subcategory": null,

@@ -183,6 +183,18 @@
   },
   {
    "gemeente": "Oldenzaal",
+   "street": "Molenstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.497, margin 0.302)"
+  },
+  {
+   "gemeente": "Oldenzaal",
    "street": "Nachtschade",
    "category": "thing",
    "subcategory": null,

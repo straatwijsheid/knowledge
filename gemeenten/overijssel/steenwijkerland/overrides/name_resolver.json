@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Steenwijkerland",
+   "street": "'t Klooster",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 31 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.555, margin 0.41)"
+  },
+  {
+   "gemeente": "Steenwijkerland",
    "street": "Appelhofshoeve",
    "category": "thing",
    "subcategory": null,
@@ -72,6 +84,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.465, margin 0.272)"
+  },
+  {
+   "gemeente": "Steenwijkerland",
+   "street": "Bultweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 1 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.514, margin 0.219)"
   },
   {
    "gemeente": "Steenwijkerland",
@@ -243,6 +267,18 @@
   },
   {
    "gemeente": "Steenwijkerland",
+   "street": "Kerkhoflaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 5 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.489, margin 0.29)"
+  },
+  {
+   "gemeente": "Steenwijkerland",
    "street": "Kerkhoflaantje",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -252,6 +288,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.504, margin 0.504)"
+  },
+  {
+   "gemeente": "Steenwijkerland",
+   "street": "Kloosterdijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 31 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.615, margin 0.45)"
+  },
+  {
+   "gemeente": "Steenwijkerland",
+   "street": "Kloostersteeg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 31 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.555, margin 0.41)"
   },
   {
    "gemeente": "Steenwijkerland",
@@ -288,6 +348,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.747, margin 0.747)"
+  },
+  {
+   "gemeente": "Steenwijkerland",
+   "street": "Molenstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.512, margin 0.273)"
+  },
+  {
+   "gemeente": "Steenwijkerland",
+   "street": "Molenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.515, margin 0.265)"
   },
   {
    "gemeente": "Steenwijkerland",

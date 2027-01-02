@@ -51,6 +51,18 @@
   },
   {
    "gemeente": "Sint-Michielsgestel",
+   "street": "De Bleeke",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.489, margin 0.209)"
+  },
+  {
+   "gemeente": "Sint-Michielsgestel",
    "street": "De Bleker",
    "category": "thing",
    "subcategory": "occupation_guild",
@@ -171,6 +183,30 @@
   },
   {
    "gemeente": "Sint-Michielsgestel",
+   "street": "Kloosterhof",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 31 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.474, margin 0.285)"
+  },
+  {
+   "gemeente": "Sint-Michielsgestel",
+   "street": "Kloosterpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 31 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.462, margin 0.271)"
+  },
+  {
+   "gemeente": "Sint-Michielsgestel",
    "street": "Minervaplaats",
    "category": "person",
    "subcategory": "mythological_figure",
@@ -192,6 +228,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'dutch_town' backed by 4 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.576, margin 0.241)"
+  },
+  {
+   "gemeente": "Sint-Michielsgestel",
+   "street": "Torenplein",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.567, margin 0.382)"
   },
   {
    "gemeente": "Sint-Michielsgestel",

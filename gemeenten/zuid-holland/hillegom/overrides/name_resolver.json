@@ -111,6 +111,30 @@
   },
   {
    "gemeente": "Hillegom",
+   "street": "Parklaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 8 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.52, margin 0.36)"
+  },
+  {
+   "gemeente": "Hillegom",
+   "street": "Spoorlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.47, margin 0.318)"
+  },
+  {
+   "gemeente": "Hillegom",
    "street": "Thorbeckelaan",
    "category": "person",
    "subcategory": "politician_statesman",

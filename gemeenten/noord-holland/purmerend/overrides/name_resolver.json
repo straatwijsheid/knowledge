@@ -15,6 +15,18 @@
   },
   {
    "gemeente": "Purmerend",
+   "street": "Achter de Kerk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 2 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.549, margin 0.549)"
+  },
+  {
+   "gemeente": "Purmerend",
    "street": "Anjelierenstraat",
    "category": "thing",
    "subcategory": null,
@@ -180,6 +192,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'fauna' backed by 7 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.635, margin 0.306)"
+  },
+  {
+   "gemeente": "Purmerend",
+   "street": "Kerkhoflaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 5 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.48, margin 0.321)"
   },
   {
    "gemeente": "Purmerend",
@@ -432,6 +456,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.483, margin 0.294)"
+  },
+  {
+   "gemeente": "Purmerend",
+   "street": "Torenstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.695, margin 0.512)"
   },
   {
    "gemeente": "Purmerend",

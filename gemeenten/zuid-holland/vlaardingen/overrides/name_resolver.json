@@ -543,6 +543,30 @@
   },
   {
    "gemeente": "Vlaardingen",
+   "street": "Spoorsingel",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.458, margin 0.292)"
+  },
+  {
+   "gemeente": "Vlaardingen",
+   "street": "Spoorstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.458, margin 0.292)"
+  },
+  {
+   "gemeente": "Vlaardingen",
    "street": "Talingstraat",
    "category": "thing",
    "subcategory": null,

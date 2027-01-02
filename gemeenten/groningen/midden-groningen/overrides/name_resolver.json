@@ -99,6 +99,18 @@
   },
   {
    "gemeente": "Midden-Groningen",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.686, margin 0.686)"
+  },
+  {
+   "gemeente": "Midden-Groningen",
    "street": "EG-weg",
    "category": "thing",
    "subcategory": "technology_term",
@@ -159,6 +171,18 @@
   },
   {
    "gemeente": "Midden-Groningen",
+   "street": "Kapelstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 33 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.502, margin 0.288)"
+  },
+  {
+   "gemeente": "Midden-Groningen",
    "street": "Kieldieppad",
    "category": "place",
    "subcategory": "river",
@@ -216,6 +240,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.623, margin 0.623)"
+  },
+  {
+   "gemeente": "Midden-Groningen",
+   "street": "Parkstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 8 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.524, margin 0.341)"
   },
   {
    "gemeente": "Midden-Groningen",
@@ -339,6 +375,18 @@
   },
   {
    "gemeente": "Midden-Groningen",
+   "street": "Spoordijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.606, margin 0.298)"
+  },
+  {
+   "gemeente": "Midden-Groningen",
    "street": "Steenbok",
    "category": "thing",
    "subcategory": "astronomy",
@@ -384,6 +432,42 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'politician_statesman' backed by 78 classified streets elsewhere, rules ['famous_people'], OSM; neighbours in the buurt/wijk fit it (score 0.603, margin 0.263)"
+  },
+  {
+   "gemeente": "Midden-Groningen",
+   "street": "Torenlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.523, margin 0.292)"
+  },
+  {
+   "gemeente": "Midden-Groningen",
+   "street": "Torenplein",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.495, margin 0.242)"
+  },
+  {
+   "gemeente": "Midden-Groningen",
+   "street": "Torenstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.464, margin 0.243)"
   },
   {
    "gemeente": "Midden-Groningen",

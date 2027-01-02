@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Sittard-Geleen",
+   "street": "Achter de Kerk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 2 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.506, margin 0.506)"
+  },
+  {
+   "gemeente": "Sittard-Geleen",
    "street": "Achter de Kruiskapel",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -108,6 +120,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'fauna' backed by 7 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.452, margin 0.219)"
+  },
+  {
+   "gemeente": "Sittard-Geleen",
+   "street": "Dorpssteeg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.55, margin 0.55)"
+  },
+  {
+   "gemeente": "Sittard-Geleen",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.55, margin 0.55)"
   },
   {
    "gemeente": "Sittard-Geleen",
@@ -327,6 +363,30 @@
   },
   {
    "gemeente": "Sittard-Geleen",
+   "street": "Kerkhoflaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 5 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.504, margin 0.312)"
+  },
+  {
+   "gemeente": "Sittard-Geleen",
+   "street": "Kerkhofweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 5 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.523, margin 0.242)"
+  },
+  {
+   "gemeente": "Sittard-Geleen",
    "street": "Kleine Dries",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -360,6 +420,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'unspecified_individual' backed by 28 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.484, margin 0.231)"
+  },
+  {
+   "gemeente": "Sittard-Geleen",
+   "street": "Kloostertuin",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 4 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.461, margin 0.246)"
+  },
+  {
+   "gemeente": "Sittard-Geleen",
+   "street": "Kloosterweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 31 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.516, margin 0.322)"
   },
   {
    "gemeente": "Sittard-Geleen",
@@ -612,6 +696,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.552, margin 0.552)"
+  },
+  {
+   "gemeente": "Sittard-Geleen",
+   "street": "Spoorstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.473, margin 0.207)"
   },
   {
    "gemeente": "Sittard-Geleen",

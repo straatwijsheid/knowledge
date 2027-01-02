@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Vlissingen",
+   "street": "Achter de Kerk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 2 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.525, margin 0.525)"
+  },
+  {
+   "gemeente": "Vlissingen",
    "street": "Anjelierenlaan",
    "category": "thing",
    "subcategory": null,
@@ -144,6 +156,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.59, margin 0.59)"
+  },
+  {
+   "gemeente": "Vlissingen",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.857, margin 0.857)"
+  },
+  {
+   "gemeente": "Vlissingen",
+   "street": "Dorpsweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.857, margin 0.857)"
   },
   {
    "gemeente": "Vlissingen",
@@ -459,6 +495,18 @@
   },
   {
    "gemeente": "Vlissingen",
+   "street": "Spoorstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.53, margin 0.397)"
+  },
+  {
+   "gemeente": "Vlissingen",
    "street": "Tak van Poortvlietstraat",
    "category": "person",
    "subcategory": "politician_statesman",
@@ -516,6 +564,30 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'artist_visual' backed by 4 classified streets elsewhere, rules ['famous_people']; neighbours in the buurt/wijk fit it (score 0.681, margin 0.443)"
+  },
+  {
+   "gemeente": "Vlissingen",
+   "street": "Torenstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.476, margin 0.24)"
+  },
+  {
+   "gemeente": "Vlissingen",
+   "street": "Torenweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.615, margin 0.532)"
   },
   {
    "gemeente": "Vlissingen",

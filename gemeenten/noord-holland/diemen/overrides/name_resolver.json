@@ -183,6 +183,18 @@
   },
   {
    "gemeente": "Diemen",
+   "street": "Spoorpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.703, margin 0.548)"
+  },
+  {
+   "gemeente": "Diemen",
    "street": "Stormmeeuwpad",
    "category": "thing",
    "subcategory": null,

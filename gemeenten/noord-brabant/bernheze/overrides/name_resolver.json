@@ -147,6 +147,18 @@
   },
   {
    "gemeente": "Bernheze",
+   "street": "Kasteel",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.57,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.547, margin 0.292)"
+  },
+  {
+   "gemeente": "Bernheze",
    "street": "Urnenveld",
    "category": "thing",
    "subcategory": "archaeology_term",

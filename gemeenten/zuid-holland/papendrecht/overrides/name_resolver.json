@@ -195,6 +195,30 @@
   },
   {
    "gemeente": "Papendrecht",
+   "street": "Molenlaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.56, margin 0.308)"
+  },
+  {
+   "gemeente": "Papendrecht",
+   "street": "Molenpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.601, margin 0.355)"
+  },
+  {
+   "gemeente": "Papendrecht",
    "street": "Oudaenstraat",
    "category": "person",
    "subcategory": "writer_poet",
@@ -216,6 +240,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'writer_poet' backed by 1 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.765, margin 0.286)"
+  },
+  {
+   "gemeente": "Papendrecht",
+   "street": "Parkweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 8 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.61, margin 0.408)"
   },
   {
    "gemeente": "Papendrecht",

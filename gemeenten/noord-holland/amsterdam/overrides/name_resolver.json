@@ -747,6 +747,18 @@
   },
   {
    "gemeente": "Amsterdam",
+   "street": "Dorpsplein",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.771, margin 0.771)"
+  },
+  {
+   "gemeente": "Amsterdam",
    "street": "Duifjessteeg",
    "category": "thing",
    "subcategory": null,
@@ -1152,6 +1164,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.5, margin 0.5)"
+  },
+  {
+   "gemeente": "Amsterdam",
+   "street": "Hoofdweg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 2 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.47, margin 0.231)"
   },
   {
    "gemeente": "Amsterdam",
@@ -1791,6 +1815,18 @@
   },
   {
    "gemeente": "Amsterdam",
+   "street": "Molenpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.511, margin 0.269)"
+  },
+  {
+   "gemeente": "Amsterdam",
    "street": "Mondlanestraat",
    "category": "person",
    "subcategory": "explorer",
@@ -2184,6 +2220,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.667, margin 0.482)"
+  },
+  {
+   "gemeente": "Amsterdam",
+   "street": "Parkhof",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 8 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.567, margin 0.475)"
   },
   {
    "gemeente": "Amsterdam",
@@ -2751,6 +2799,30 @@
   },
   {
    "gemeente": "Amsterdam",
+   "street": "Torensteeg",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.677, margin 0.457)"
+  },
+  {
+   "gemeente": "Amsterdam",
+   "street": "Torenstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.505, margin 0.303)"
+  },
+  {
+   "gemeente": "Amsterdam",
    "street": "Torenven",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -2988,6 +3060,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.94, margin 0.94)"
+  },
+  {
+   "gemeente": "Amsterdam",
+   "street": "Watermolen",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.499, margin 0.216)"
   },
   {
    "gemeente": "Amsterdam",

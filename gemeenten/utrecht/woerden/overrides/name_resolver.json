@@ -3,6 +3,18 @@
  "overrides": [
   {
    "gemeente": "Woerden",
+   "street": "Achterhuis",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound'], OSM; neighbours in the buurt/wijk fit it (score 0.515, margin 0.515)"
+  },
+  {
+   "gemeente": "Woerden",
    "street": "Breeveld",
    "category": "person",
    "subcategory": "unspecified_individual",
@@ -36,6 +48,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 0 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.535, margin 0.535)"
+  },
+  {
+   "gemeente": "Woerden",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.506, margin 0.506)"
   },
   {
    "gemeente": "Woerden",
@@ -159,6 +183,18 @@
   },
   {
    "gemeente": "Woerden",
+   "street": "Kerkhoflaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 5 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.495, margin 0.362)"
+  },
+  {
+   "gemeente": "Woerden",
    "street": "Klompenmakersweg",
    "category": "thing",
    "subcategory": "occupation_guild",
@@ -243,6 +279,18 @@
   },
   {
    "gemeente": "Woerden",
+   "street": "Raadhuislaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 30 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.462, margin 0.309)"
+  },
+  {
+   "gemeente": "Woerden",
    "street": "Rietveld",
    "category": "thing",
    "subcategory": null,
@@ -264,6 +312,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'dutch_town' backed by 3 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.585, margin 0.201)"
+  },
+  {
+   "gemeente": "Woerden",
+   "street": "Torenwal",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.488, margin 0.291)"
   },
   {
    "gemeente": "Woerden",

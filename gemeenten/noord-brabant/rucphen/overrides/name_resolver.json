@@ -75,6 +75,18 @@
   },
   {
    "gemeente": "Rucphen",
+   "street": "Molenstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.58,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.558, margin 0.268)"
+  },
+  {
+   "gemeente": "Rucphen",
    "street": "Narcishof",
    "category": "thing",
    "subcategory": "flora_flower",

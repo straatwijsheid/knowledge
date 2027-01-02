@@ -171,6 +171,18 @@
   },
   {
    "gemeente": "Boxtel",
+   "street": "Molendijk",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 39 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.571, margin 0.297)"
+  },
+  {
+   "gemeente": "Boxtel",
    "street": "Monteverdistraat",
    "category": "person",
    "subcategory": "musician_composer",
@@ -240,6 +252,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'musician_composer' backed by 22 classified streets elsewhere, rules ['vocabulary'], OSM; neighbours in the buurt/wijk fit it (score 0.702, margin 0.592)"
+  },
+  {
+   "gemeente": "Boxtel",
+   "street": "Spoorpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.682, margin 0.496)"
   },
   {
    "gemeente": "Boxtel",

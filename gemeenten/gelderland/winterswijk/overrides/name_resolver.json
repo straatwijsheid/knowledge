@@ -123,6 +123,18 @@
   },
   {
    "gemeente": "Winterswijk",
+   "street": "Kerkhoflaan",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.56,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 5 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.519, margin 0.389)"
+  },
+  {
+   "gemeente": "Winterswijk",
    "street": "Kleine Binnenboomweg",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -219,6 +231,18 @@
   },
   {
    "gemeente": "Winterswijk",
+   "street": "Spoorstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 10 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.476, margin 0.321)"
+  },
+  {
+   "gemeente": "Winterswijk",
    "street": "Steurkampweg",
    "category": "thing",
    "subcategory": null,
@@ -228,6 +252,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'None' backed by 0 classified streets elsewhere, rules ['species']; neighbours in the buurt/wijk fit it (score 0.595, margin 0.595)"
+  },
+  {
+   "gemeente": "Winterswijk",
+   "street": "Torenstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.55,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.499, margin 0.281)"
   },
   {
    "gemeente": "Winterswijk",

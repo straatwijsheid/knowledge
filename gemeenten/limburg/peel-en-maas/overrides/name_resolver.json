@@ -147,6 +147,18 @@
   },
   {
    "gemeente": "Peel en Maas",
+   "street": "Dorpsstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.59,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 17 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.586, margin 0.586)"
+  },
+  {
+   "gemeente": "Peel en Maas",
    "street": "Dwarsstraat",
    "category": "place",
    "subcategory": "local_landscape_feature",
@@ -339,6 +351,18 @@
   },
   {
    "gemeente": "Peel en Maas",
+   "street": "Kerkhofpad",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.6,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 5 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.788, margin 0.652)"
+  },
+  {
+   "gemeente": "Peel en Maas",
    "street": "Kesselseweg",
    "category": "place",
    "subcategory": "dutch_town",
@@ -348,6 +372,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'dutch_town' backed by 1 classified streets elsewhere, rules ['directional_road']; neighbours in the buurt/wijk fit it (score 0.499, margin 0.441)"
+  },
+  {
+   "gemeente": "Peel en Maas",
+   "street": "Kloostertuin",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.53,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 4 classified streets elsewhere, rules ['ordinary_compound']; neighbours in the buurt/wijk fit it (score 0.465, margin 0.298)"
   },
   {
    "gemeente": "Peel en Maas",
@@ -672,6 +708,18 @@
    "source": "claude_knowledge",
    "source_url": null,
    "notes": "Name-level resolver: kind 'politician_statesman' backed by 9 classified streets elsewhere; neighbours in the buurt/wijk fit it (score 0.579, margin 0.237)"
+  },
+  {
+   "gemeente": "Peel en Maas",
+   "street": "Torenstraat",
+   "category": "place",
+   "subcategory": "local_landscape_feature",
+   "entity_label": null,
+   "entity_description": null,
+   "confidence": 0.54,
+   "source": "claude_knowledge",
+   "source_url": null,
+   "notes": "Name-level resolver: kind 'local_landscape_feature' backed by 15 classified streets elsewhere, OSM; neighbours in the buurt/wijk fit it (score 0.477, margin 0.304)"
   },
   {
    "gemeente": "Peel en Maas",
